@@ -48301,5 +48301,41 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "機材トラブルによる営業可否の不確定な状況報告であり、具体的な臨時休業や時間変更の確定情報ではないため変更なしと判定。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2126815887982485747",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2126815887982485747",
+    "postedAt": "2026-11-28T23:09:56.000Z",
+    "postText": "おはようございます。  11月29日(日)  しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  タマネギカレー🧅🍛  本日もよろしくお願いいたします。 https://t.co/Vi2BrCqy57",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QNM-Ll8ShbkQSdDARYLyPvrnkbJW7XeXUYALwfWlXBxDNgSJw0uAA4e-OgsTsH0lXXuFQRpv6cPLgV40BkwAfvpdN7aTV9V9Pf4BZWR2Vit9Cwim-l4HT6ED7maZpCw2Mg69l9V_1Y94FRqYX2hBkQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ukYKd_2iFIvwwNfFyMPMW9ptmDV9HONnX1F9d7-X8h4BX6aRasJNwnIacOTcz725BaO_K9aj8luCo6hAgfprVaTEbSN755K42P3gTztTdJEUp82yj1rqX-xJuxdvSe41tSZIiIO5JxhwH6gPMZecyA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（しょっぱ豚等）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_mejirodai_2126818435816640657",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2126818435816640657",
+    "postedAt": "2026-11-28T23:20:04.000Z",
+    "postText": "毎度ありがとうございます 本日29日(日)の営業時間は11〜15時となります なおゆず粉末入荷しましたので本日から通常のつけ麺やります アルバイトも募集中です よろしくお願いします🙇 https://t.co/sXBUXNhUC8",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-dK1x03ECabRWr3HEIyzgha_BFQqMfCWjQ6JxMdA2UCrXD0SHFkcQ27f23cDkerIqSwQNg-EDSoOO17bl9DF4WcScOFBFVWGoFidzHtmsgnw0Kg8NyI1_4nTiS8Mmog5X35wkQANqhBcWX69xnMrTTg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-PgFTNiw4AvhOfDsc422YdnZJ2uZ7pCK6PW6kWbRwXvoVFIFKqlaOkvnxyItQTLq7v_lGVymKi6hHmNfJSF_q4Su7VK90kTGIYeOI8Ru5NZcivPw7pFxpH4qRLTSN40v2OOZF4ftXx5rZt8m5ktLpoQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日29日(日)の営業時間は通常通り（11:00〜15:00）であり、変更はありません。"
   }
 ]
