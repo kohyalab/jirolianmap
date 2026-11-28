@@ -48286,5 +48286,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "店舗の営業情報に関する言及はなく、植物に関する日常投稿です。"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2126811246800548064",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2126811246800548064",
+    "postedAt": "2026-11-28T22:51:30.000Z",
+    "postText": "2026年11月29日（日） 仕込みはしてるんですが 部分的に機材トラブルが発生してて だめそうならお持ち帰りにします！  大丈夫だったら営業します！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "機材トラブルによる営業可否の不確定な状況報告であり、具体的な臨時休業や時間変更の確定情報ではないため変更なしと判定。"
   }
 ]
