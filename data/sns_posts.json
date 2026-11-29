@@ -48600,5 +48600,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "他店舗の開店祝いに関する投稿であり、西台駅前店の営業スケジュール変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_shndaita_20261130_0_2126879594989146490",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2126879594989146490",
+    "postedAt": "2026-11-29T03:23:05.000Z",
+    "postText": "あしたとあさってお休みなので 特に豚が大歓迎です！(切実) https://t.co/dbZAiFiiAv",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-01",
+      "hours": [],
+      "reason": "",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
