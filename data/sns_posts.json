@@ -48583,5 +48583,22 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2126863810132938901",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2126863810132938901",
+    "postedAt": "2026-11-29T02:20:22.000Z",
+    "postText": "ラーメン二郎松本店 開店おめでとうございます！  長野の方達に本物の二郎の味を 満喫させてあげて下さい。  お互いに頑張りましょう♪ (画像は赤塚くんのを使いました) https://t.co/HlnM0NJ7xi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZE6VWY4hggKsQ_C8popySxVdmOmNIjB36-_HzUkQRPAySXWIgE8bHShLiWlClggnZ3jNfk7ttCvI9A1FlUr7Yjgo7tiUvy6b8KxGR95jzV3sCUFjN9_CdnXX_U3iNnTUiNQt2EXuvrC16kcTtkwZtw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "他店舗の開店祝いに関する投稿であり、西台駅前店の営業スケジュール変更に関する言及はありません。"
   }
 ]
