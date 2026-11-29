@@ -6847,6 +6847,29 @@
         "reason": "",
         "sourceUrl": "https://x.com/jiro_chiba/status/2116332159908880495",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            21.5
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-29T23:32:24.052Z"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2026-12-31",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-29T23:32:24.070Z"
       }
     ],
     "shiftsByDay": {

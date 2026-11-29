@@ -49376,5 +49376,160 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定トッピングの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_chiba_20261206_0_2127183556053225497",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
+    "postedAt": "2026-11-29T23:30:55.000Z",
+    "postText": "12月の予定です。よろしくお願い致します。 https://t.co/bCDjWFqsF6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EVPn6jd3nPrsPWwKTUq7UDdxXXqj44hZzl5r27r8uMfrdN6vEhTXsfnV5iOXkJagZFjUoyGoNOPnTSPCA_PfIqQvgQjR7w3G4J3fToGyVf1_HaxXym3h4u__uQKUJ3-DUA71RHnfQURlkaE0iECDKA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_chiba_20261213_1_2127183556053225497",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
+    "postedAt": "2026-11-29T23:30:55.000Z",
+    "postText": "12月の予定です。よろしくお願い致します。 https://t.co/bCDjWFqsF6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EVPn6jd3nPrsPWwKTUq7UDdxXXqj44hZzl5r27r8uMfrdN6vEhTXsfnV5iOXkJagZFjUoyGoNOPnTSPCA_PfIqQvgQjR7w3G4J3fToGyVf1_HaxXym3h4u__uQKUJ3-DUA71RHnfQURlkaE0iECDKA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_chiba_20261220_2_2127183556053225497",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
+    "postedAt": "2026-11-29T23:30:55.000Z",
+    "postText": "12月の予定です。よろしくお願い致します。 https://t.co/bCDjWFqsF6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EVPn6jd3nPrsPWwKTUq7UDdxXXqj44hZzl5r27r8uMfrdN6vEhTXsfnV5iOXkJagZFjUoyGoNOPnTSPCA_PfIqQvgQjR7w3G4J3fToGyVf1_HaxXym3h4u__uQKUJ3-DUA71RHnfQURlkaE0iECDKA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_chiba_20261227_3_2127183556053225497",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
+    "postedAt": "2026-11-29T23:30:55.000Z",
+    "postText": "12月の予定です。よろしくお願い致します。 https://t.co/bCDjWFqsF6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EVPn6jd3nPrsPWwKTUq7UDdxXXqj44hZzl5r27r8uMfrdN6vEhTXsfnV5iOXkJagZFjUoyGoNOPnTSPCA_PfIqQvgQjR7w3G4J3fToGyVf1_HaxXym3h4u__uQKUJ3-DUA71RHnfQURlkaE0iECDKA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_chiba_20261230_4_2127183556053225497",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
+    "postedAt": "2026-11-29T23:30:55.000Z",
+    "postText": "12月の予定です。よろしくお願い致します。 https://t.co/bCDjWFqsF6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EVPn6jd3nPrsPWwKTUq7UDdxXXqj44hZzl5r27r8uMfrdN6vEhTXsfnV5iOXkJagZFjUoyGoNOPnTSPCA_PfIqQvgQjR7w3G4J3fToGyVf1_HaxXym3h4u__uQKUJ3-DUA71RHnfQURlkaE0iECDKA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          21.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-11-29T23:32:24.052Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_chiba_20261231_5_2127183556053225497",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
+    "postedAt": "2026-11-29T23:30:55.000Z",
+    "postText": "12月の予定です。よろしくお願い致します。 https://t.co/bCDjWFqsF6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EVPn6jd3nPrsPWwKTUq7UDdxXXqj44hZzl5r27r8uMfrdN6vEhTXsfnV5iOXkJagZFjUoyGoNOPnTSPCA_PfIqQvgQjR7w3G4J3fToGyVf1_HaxXym3h4u__uQKUJ3-DUA71RHnfQURlkaE0iECDKA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-29T23:32:24.070Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
