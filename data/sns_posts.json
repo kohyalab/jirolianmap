@@ -48623,5 +48623,20 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_daily_matsudo_2126935615111610594",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2126935615111610594",
+    "postedAt": "2026-11-29T07:05:41.000Z",
+    "postText": "松本店主産まれは馬橋なので松戸にも縁があります。  是非よろしくお願いいたします！ https://t.co/UzmGJqeeT1",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
