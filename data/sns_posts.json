@@ -48470,5 +48470,118 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_matsudo_2126856707154592044",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2126856707154592044",
+    "postedAt": "2026-11-29T01:52:08.000Z",
+    "postText": "遅ればせながらおめでとうございます！ https://t.co/mviyicbVz3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-fLk52ZIX2M7GXQGGSjLaW40Maf29H_qNZgfCsOHDymMoa_6GeAYnp6CH9tnU29f5yqFppZH4EUduA0j3BGY8XPJSPaAE0fIGoMiksMKcnsV_Ax7i8Z53qPQGFzbz_AFluaGDQss0MWi2N-9O89IZPw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0Ew1VSpouGnIGbC9GFPkBAptlYCkWO-mUHpNoTEXg9fcX_O0YNrKRX_vMPHpNv8LoLh90KKlHMhJyoHhHATXl0tRS5Dzhr5lKwkho63Q0VM0O7lVPDoMCNyQxvFjFjE2o7jbw-R86UOASE4aqWKZkQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な投稿であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_aizuwakamatsu_20261129_0_2126857056942731534",
+    "shopId": "aizuwakamatsu",
+    "shopName": "会津若松駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/aizu_jiro/status/2126857056942731534",
+    "postedAt": "2026-11-29T01:53:32.000Z",
+    "postText": "おはようございます。 本日11/29(日)11:00〜15:00臨時営業いたします。よろしくお願いいたしますm(__)m",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-11-29",
+      "endDate": "2026-11-29",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2126851591223587320",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2126851591223587320",
+    "postedAt": "2026-11-29T01:31:48.000Z",
+    "postText": "おはようございます！本日日曜通常営業です！  ちょっとだけ「煮ほ式」のテイクアウトあります！ニンニクは付きません。白ネギとか入れると美味しいです。1150円です！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日日曜は通常営業であり、テイクアウト販売のみの案内であるため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_omiyakoenekimae_2126856272675021074",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2126856272675021074",
+    "postedAt": "2026-11-29T01:50:25.000Z",
+    "postText": "ラーメン二郎松本店開店おめでとうございます㊗️うまい！ https://t.co/POxPA2gA34",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-o-3gjWDrnzUWFgJTPoDPKwqY7mUyx-DgqIRKpNnbI0YNsIaZR-NdbIa73T9cKR9Y2SBY73gZev17i-EJTtfnQl-DWzXI6vKTPl5pXur4cF3I07QgVAb8DgAUwrae6fJ02Mt8s-B89OVR6PEpYgj1vg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6FGHI4IxJZZ9XJ9KLngLSP1XGSzg87PGHNlLltuEO9C26y8rJxwx2VWymNT5CdjJ7bJtit6E_7FuwOnSHOx91VE6qm1RH9sDakkla1_b8LHVa1gQpqEBQgZ66glijef_dpBry_QPSB5UJZxmRIS4Zg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2126857216896749796",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2126857216896749796",
+    "postedAt": "2026-11-29T01:54:10.000Z",
+    "postText": "おはようございます！！ 本日寒いですが、天気はいいです！！ ロケットナウご利用のお客様ありがとうございます！ 店内営業優先ですので、材料無くなったり、お店が忙しい時は注文を受けれない場合がございます。 すみません。 お家で食べる際は、白米や卵など色々なトッピング試してみてください！！ https://t.co/OvkLguCc3h",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-4JvNfHYxkyaLT8PNI4QJnAbkmAwNDeofMg9KvW2HmHPI_CEiXc_R8yiENa1zUTMlJQ7SWtidLAne_AMhQ1Jl0D5EegvMCZbR9WARGqBojSJkCGYyHmKn2H-CCWpO5joZxLamXkK2Jgy0fBIEcmMuGQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-swBffpoBhEGOJLbKUh4nDrvnYgZLndRJUxhbJwplvEsC8TUwg_vFVmlu06kr6TV4ubz-cui1rmxvmLD3ieS9S3H4TOThDr_HPOkicQ-0DWedJPe3EaZJ5A5F1LMR4cbM0WumGkd-ksFEgsAfX3S2Mg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5jWjhLX11MubQzSbDHBGEQT05Hx_VG8O7Vm8Vmym4TieEZBKiac53zqCKjBt_jjm9h-IJQTF11XFOI5XavsgrZuFpBozxC3k4eX4-BHvxBEe-65bqOe8QLNb-tl-XumR9etWtKQdVs5LzKDTDHvwzw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業に関する投稿であり、臨時休業や営業時間変更の告知はありません。"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2126856169566449745",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2126856169566449745",
+    "postedAt": "2026-11-29T01:50:00.000Z",
+    "postText": "@fhGkDNSzNoGgb23 いやー！！楽しみです！！ モスバーガーも出来てくれないかしら❣️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
