@@ -48766,5 +48766,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "機材トラブルによる休業および営業再開の告知ですが、具体的な再開日程が確定していないため変更なしと判定します。"
+  },
+  {
+    "id": "sns_post_mention_shndaita_2127023373289246965",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127023373289246965",
+    "postedAt": "2026-11-29T12:54:25.000Z",
+    "postText": "@jirolianriku めちゃくちゃわかりますw あしたいます？",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127018692173341161",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127018692173341161",
+    "postedAt": "2026-11-29T12:35:48.000Z",
+    "postText": "@IrieNaoki62 野菜とかニンニクとかアブラはおかわりできますよ！量が激減してるとか言われてるんですか？ おかわり出来るって結構知ってる人多いと思ってたのですが、張り紙作ります！ 味落ちてるって言われてるんですか？やってる事変わらないのですが？なんでしょう？ 頑張ります！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
