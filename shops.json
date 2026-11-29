@@ -7655,6 +7655,15 @@
         "reason": "都合により",
         "sourceUrl": "https://x.com/ikuta_jiro/status/2116697434315424142",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-01",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/ikuta_jiro/status/2126829231498002926",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-29T00:32:32.512Z"
       }
     ],
     "shiftsByDay": {

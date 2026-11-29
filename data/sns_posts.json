@@ -48359,5 +48359,71 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定トッピング（紅しょうが・刻みしょうが）の提供に関する案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2126836237122343209",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2126836237122343209",
+    "postedAt": "2026-11-29T00:30:48.000Z",
+    "postText": "おはようございます！ 昨日は急なお休みご迷惑をおかけしました。  本日もトマトの波動 スライスチーズあります。  揚げ玉はご希望の方は「アレ」でお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的なメニュー案内のみであり、営業時間の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2126829481025495388",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2126829481025495388",
+    "postedAt": "2026-11-29T00:03:57.000Z",
+    "postText": "【29日〜5日 営業時間のご案内】  27日(日)テイクアウト営業  スタッフ募集中  基本ラストオーダー宣告ナシ 列が途切れたら閉店  テーブル席あり〼 利用者 限定 お子様連れ優先案内  複数名の方 ロットまたがない様にご案内し〼  割り箸・玉子の殻は丼の中で大丈夫  ペットボトルキャップ集めて〼 https://t.co/74qElDyonQ",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KsD6ELxZbbcTN-Fqbps-nAK0Q-WHnmQ89ICGqE0cSaPFcNtaY_iQW9LkfK-HqisbH57uAQi-q_AF6AjH1SZ_C0DQVta-MV2K7wG-6nnfp_VvfDLZwnfgB8UkKAT0tQo8Yiafy_WfbPnvlZRNQxDBQw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AZrf-Xs-tyUP03tjXGdFdSZur-eIw_SUOIF9w_5C-Yz_5NXZS0h8RZ_6AIqecv0HAsqLt8aM8hFjZzm1tj0qntt0oH8N64Z2Vh15g0iJV4z4WhvbVwEulEVYnXTNnPRTgzZJsfvY9XtLXZQ9kw7ZSw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xeNlKd0ycMtTHkMYsPEbwMd8SNm3j6LavQZBIWpvumqm2fljBJ-_qQXUwVkrH4RY8hrHVjeeFPR6ifXOViid1l9YwlIvzooAKMfYbGk1WBLi3_BbMtGdpPGZlHFKH99-ZcyrYswC0nRl26-4x-hV2A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-PvCiL5B-kSDVAUWD-qaAdxd49QZc_NaH_vZWRw7DR32YLazrczJGZjA3eOrEqdPCkl2sTb6j0_jHOoUs9FheY_8bCq6tQiYM6Lx5rRaaZ9wNVS6KyvAglDTqhMM3VyCi8aiwLpBbKphmiyWihXeHyQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-LcHAE_lqnsVS3XkEQWDMG49jCtFHRBzfUB01H-64BLGDCNAF9N8DVBWJk400gZ0188mExy1f_PYgTcKNF-A2g82fWMdLKHS1KCSR1FYI-QfHu84tHwHMOnjNHgfBWWnNGQ-34er_-8qP_zX_cWztRg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yObJi0zGOygcKNQ_DsjDwLUDgJrNFoqDOGd9I1Igpx5zSiynXVk_s_YjXiwNHtlxJEXXdKVZ0wnLlGWv9qE9WBYGZD0H6jlNcIXhoPX1MJnawyVKYzpwSAaCOvwYVvAkT2cXS7__KVKvDJheHI0HRg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UuU7bhR9t1C_zvTs6USeh-fJVdncC3vVHwmm6IK0uhkfJPG3J1aGpa4b8O2pZchnhQTzHOrWdFieoYy5ZyLwRPk-fhKb42wg468fSIqslrO-2BJLSSLsUF6nIMtMgcB21E_oqi1IbrN3B9BXH9t2Uw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6dLW4hN0-1HJVct7rngVnln9ZcY39uYt0vHbUc93WoZ_M4rqUXYTic3h3Yoerl8iS15Q2-_62A3ZrrKHouTpG0SMWNIPWD5cYpEQknw7QNoWU3ZWqCpzrd35lv_APRcEd8y3aRH8Gw9Fw54dJ-mtUw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cnQOIcO7k4KAyCz9uGvwM26xLqWjxOul95-gnT2HcqG3K69L_fA2w8auUneBinMt_wjE6fU4Zl2V2ghFW4HygEH1OVhJbHt8JSPwYYUiGvhv_PMeCKeDhDXB4ESKVQ2s8WIzVjHuMeUNJeXcStObPw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿および画像内の情報はテイクアウト営業の告知であり、店内営業の臨時休業や時間変更は含まれていないため変更なしと判定します。"
+  },
+  {
+    "id": "sns_post_ikuta_20261201_0_2126829231498002926",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2126829231498002926",
+    "postedAt": "2026-11-29T00:02:58.000Z",
+    "postText": "本日「ごま玉 麻辣ver.」あります🔴 溶かすと胡麻味噌麻辣湯ぽくなります。 少しビリビリしますがキムチが食べれれば大丈夫な辛さです。 ※普通のごま玉はありません  店内にて告知済みですが、12月1日(火)はお休みになります。  よろしくお願いします。 https://t.co/28BMZKUAcn",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vTQV7gkIoci2kHRtEHXsp0FoozPQsLrYoMAIci9KMWaxSMlzwv0D7gpM-HMCF8-sG9JOSrLPi8T_6wPQn20kQomn1dcEeB4H7OWUqIhoSQni0anQLhJGLkx80UXT0TJTth02d8uLRhtVdoutWi_DDQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-JI_pUhW0dk2myRrx3Cj6zRxS_VXsOvpTetZ7xqgVhsKZGJ9JFLsRWLQA9s0CmYMsPYUxPEhNRj2r0M4xjIrt4z9JuZvtgSmsNIjcDQ_0dWvtzk-RHQDIxFoOfmp72XVpXrytdB_14VrgSwJmA8xNrA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-29T00:32:32.512Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
