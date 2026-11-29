@@ -48721,5 +48721,50 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、変更なし"
+  },
+  {
+    "id": "sns_post_daily_kameido_2127012015298502849",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2127012015298502849",
+    "postedAt": "2026-11-29T12:09:17.000Z",
+    "postText": "店主も気をつけなければ… https://t.co/jDcfeOzVJi",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_mention_shndaita_2127014443641147735",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127014443641147735",
+    "postedAt": "2026-11-29T12:18:56.000Z",
+    "postText": "@jirolianriku ね！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2127011362597675200",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127011362597675200",
+    "postedAt": "2026-11-29T12:06:41.000Z",
+    "postText": "機材トラブル直ったら水曜日からやります！ 味噌ラーメンは一旦お休みで 『松本オープンにあやかりたい』(＋200円)をやります！ わさび味です！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "機材トラブルによる休業および営業再開の告知ですが、具体的な再開日程が確定していないため変更なしと判定します。"
   }
 ]
