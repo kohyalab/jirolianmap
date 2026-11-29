@@ -48425,5 +48425,46 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2126837797164335146",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2126837797164335146",
+    "postedAt": "2026-11-29T00:37:00.000Z",
+    "postText": "11/29(日)、昼夜とも時間内売切れなし営業です。 昼11:00-14:30 夜17:00-21:30  ①カレー変更券 　新たなver.で仕込んだので売切れなし！ 　違いが分かったら教えて下さい♪  ②玉ねぎとネギ両方あり  ③持帰りラーメン販売します。 　標準:2人前のスープと生麺+ブタハーフ https://t.co/pZyOTkLGdD",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FJv6_RZxrQdVkCMDS8WZEMPNERMN_zueyvBLKqamet8DZkpPzyJOpIXs7OoIINIQBK0oJtHA8wuN58DTBFq-m2hVO_KTXcooapA-k3XOuqlK2R1C4bOiqqjtxRoDMpgPustMa-jrlPNVtGatIx0lRw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-DAloGQtpDEcD5CGImphI7rL0WjH4EGcV-QW4X_7X6S0dMFcwgT0UHGlz7HaVxMg3zgGP3DQBnxBgSHqzdA4HU7tpmnK9bM9rQbM_4L87JrSULgoFXzBqfSOl5pVsehM4fEThOSa32HRnIgGRu9vlfg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や時間変更はありません。"
+  },
+  {
+    "id": "sns_post_shndaita_20261129_0_2126841883582476423",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2126841883582476423",
+    "postedAt": "2026-11-29T00:53:14.000Z",
+    "postText": "2026年11月29日（日） お持ち帰りだけです！ 店内飲食はありません！  (手ぶら用) 豚一本 2000円 豚半分 1000円 麺だけ 100g 100円  (入れ物必要) ラーメンか汁なし 1000円 (生麺 豚2枚 ヤサイ)  11:00～売り切れるまでです！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-11-29",
+      "endDate": "2026-11-29",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
