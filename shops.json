@@ -969,6 +969,20 @@
         "reason": "従業員体調不良のため",
         "sourceUrl": "https://x.com/ikejikabuji/status/2108523276037407086",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-11-29",
+        "endDate": "2026-11-29",
+        "hours": [
+          [
+            17,
+            21
+          ]
+        ],
+        "reason": "排水管チェックのため",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2127002120566267906",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-29T11:30:47.889Z"
       }
     ],
     "holidaySpecialShifts": [

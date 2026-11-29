@@ -48678,5 +48678,33 @@
     "aiReason": "営業時間の変更を検出",
     "autoApplyConfirmed": true,
     "autoApplyConfirmedAt": "2026-11-29T10:10:12.907Z"
+  },
+  {
+    "id": "sns_post_ikebukuro_20261129_0_2127002120566267906",
+    "shopId": "ikebukuro",
+    "shopName": "池袋東口店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikejikabuji/status/2127002120566267906",
+    "postedAt": "2026-11-29T11:29:57.000Z",
+    "postText": "池袋店です‼️ 本日、排水管チェックの為、21時までの営業となります。 ご迷惑おかけしますが、よろしくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-11-29",
+      "endDate": "2026-11-29",
+      "hours": [
+        [
+          17,
+          21
+        ]
+      ],
+      "reason": "排水管チェックのため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-29T11:30:47.889Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 排水管チェックのため"
   }
 ]
