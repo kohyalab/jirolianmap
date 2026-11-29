@@ -48484,8 +48484,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0Ew1VSpouGnIGbC9GFPkBAptlYCkWO-mUHpNoTEXg9fcX_O0YNrKRX_vMPHpNv8LoLh90KKlHMhJyoHhHATXl0tRS5Dzhr5lKwkho63Q0VM0O7lVPDoMCNyQxvFjFjE2o7jbw-R86UOASE4aqWKZkQ=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "aiStatus": "no_change",
     "aiReason": "日常的な投稿であり、営業情報の変更は含まれていません。"
   },
@@ -48511,8 +48511,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
@@ -48527,8 +48527,8 @@
     "postText": "おはようございます！本日日曜通常営業です！  ちょっとだけ「煮ほ式」のテイクアウトあります！ニンニクは付きません。白ネギとか入れると美味しいです。1150円です！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "aiStatus": "no_change",
     "aiReason": "本日日曜は通常営業であり、テイクアウト販売のみの案内であるため変更なし。"
   },
@@ -48545,8 +48545,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6FGHI4IxJZZ9XJ9KLngLSP1XGSzg87PGHNlLltuEO9C26y8rJxwx2VWymNT5CdjJ7bJtit6E_7FuwOnSHOx91VE6qm1RH9sDakkla1_b8LHVa1gQpqEBQgZ66glijef_dpBry_QPSB5UJZxmRIS4Zg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
   },
@@ -48564,8 +48564,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5jWjhLX11MubQzSbDHBGEQT05Hx_VG8O7Vm8Vmym4TieEZBKiac53zqCKjBt_jjm9h-IJQTF11XFOI5XavsgrZuFpBozxC3k4eX4-BHvxBEe-65bqOe8QLNb-tl-XumR9etWtKQdVs5LzKDTDHvwzw=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業に関する投稿であり、臨時休業や営業時間変更の告知はありません。"
   },
@@ -48579,8 +48579,8 @@
     "postText": "@fhGkDNSzNoGgb23 いやー！！楽しみです！！ モスバーガーも出来てくれないかしら❣️",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -48596,8 +48596,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZE6VWY4hggKsQ_C8popySxVdmOmNIjB36-_HzUkQRPAySXWIgE8bHShLiWlClggnZ3jNfk7ttCvI9A1FlUr7Yjgo7tiUvy6b8KxGR95jzV3sCUFjN9_CdnXX_U3iNnTUiNQt2EXuvrC16kcTtkwZtw=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "aiStatus": "no_change",
     "aiReason": "他店舗の開店祝いに関する投稿であり、西台駅前店の営業スケジュール変更に関する言及はありません。"
   },
@@ -48618,8 +48618,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -48634,8 +48634,8 @@
     "postText": "松本店主産まれは馬橋なので松戸にも縁があります。  是非よろしくお願いいたします！ https://t.co/UzmGJqeeT1",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -48649,8 +48649,8 @@
     "postText": "夜の部テイクアウトあります！ 煮ぼ式のテイクアウトもあります！ 破片豚もあります！（お一人様お一つ）",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-29T10:11:08.927Z",
     "aiStatus": "no_change",
     "aiReason": "テイクアウトおよび限定メニューの案内のみであり、営業時間の変更はありません。"
   },
@@ -48675,6 +48675,8 @@
     "processedAt": "2026-11-29T09:30:51.168Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-29T10:10:12.907Z"
   }
 ]
