@@ -48653,5 +48653,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウトおよび限定メニューの案内のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_ogikubo_20261202_0_2126966219693760737",
+    "shopId": "ogikubo",
+    "shopName": "荻窪店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ogkb_jiro/status/2126966219693760737",
+    "postedAt": "2026-11-29T09:07:18.000Z",
+    "postText": "12月2日（水）は休業します",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-29T09:30:51.168Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
