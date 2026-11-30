@@ -49618,5 +49618,250 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kameido_2127218113674674191",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2127218113674674191",
+    "postedAt": "2026-11-30T01:48:14.000Z",
+    "postText": "お世話になってます。11月最終日で明日からいよいよ12月が始まりますね。そろそろ食べ納めがよぎる時期です。年末年始の予定は分かり次第またお知らせします！本日もよろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日11/30(月)の営業に関する変更の言及はなく、通常営業の投稿です。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2127220486417625096",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2127220486417625096",
+    "postedAt": "2026-11-30T01:57:40.000Z",
+    "postText": "おはようございます！ 今日もトマトの波動からの スライスチーズあります！ 揚げ玉はあと少しですがご希望の方は「アレ」でお願いします。 今日も皆さん良い1日を😊",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な限定トッピングの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2127220447389585783",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2127220447389585783",
+    "postedAt": "2026-11-30T01:57:31.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  トマトの波動は赤の食券で、スライスチーズは紫の食券でお買い求めください。  揚玉もあるのでコール時に「アレ」とお伝え下さい。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の営業案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261231_0_2127218675552047230",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2127218675552047230",
+    "postedAt": "2026-11-30T01:50:28.000Z",
+    "postText": "今年もやります！  ※12/1より 【周年福袋】販売！ 【年末予約】を承ります。 ※福袋につきましては、お食事のお客様にのみ2セットまで販売です。 ※年末予約はご予約のみでも承ります。  ◎今年は［乱切りチャーシュー］のご予約も承っております。  ※ご質問などがあれば店員にお尋ねください。 https://t.co/0csDQSCLFZ",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-F-q2nBDKafmZgVhjIk51CKFeCTmUSBmYqY5HlXZBwqFBbNxnFFRSK8yXPXRNnBVjidpGcIyShHb8-DFZk85FqhcgHzXWgIMVpLTlxNjuF71XNslw4axIPjVhKcZTOpddV0vO3d0zz-vDJTfMnQoGpA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-p-hbBcIGodqBYVYKi0SF1EeXIULrEB42-BrLHHswmMV6cQZA9e7PrzAGTwQjfACaHJKUccOuu-Zq385Cs-eE6LM8tPB45M_wkxdBdHeBWCBUJRbnTHcx7ugf5FsjPVVMvUWej-ic-gHPXDgIJ9oKHA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9itDVQjXSiUdyuoz7phKiN0GzlwCiFX0VGGqpraEbeRJFc94t6kVX8RW-cGrTysvsd4np3LQ7avkr32iqZTBCpLuBXGV8CJbA-C8VFPWteRqYeFaaDjzJfkX96VJj19Yy46YPq_nOEyCdtMZTDNQJw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-N1d6S7VuyYInvZSH_rw0Glm6a-KWAaH1FsxC9HJK9-edkPXmeRnpBPINxpJ6poa6MgdJb3uLixiyiqo3rXTVGMOZ9Tpy2XIS6TzKmYJLLDBKZp0ZB16Epw_rX_qtYfAzzW5Fd26gAaUOiElLLmJjUw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-MiDSGQWQbXF_MNiOtfeXuNIIy4IdBiVoZRmi2B88Rr1YvhKVuvtAyUinabPrj5DPVjltI6WO0i3bXgHTxdUvmZQQbSlnui3E727reF_a-GMveWpDYv4DAE1IBOt0XLDJmElZlqoc7uz5yVSw5pLFOw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eHUW5Z_4CDoJuFi2YIH8WSL9wAYDzf0kG5y_WOlBDoyOT2UDzQFfX6bDwvBmdA-0frzGbZDkoPPmqH0XyqWOOHl1GXV_nLqMOVtSoMXn7-ceZTJD9SVJnb8pQsCrTB71slVeyQDJ2sp6PmVeTnBmIg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "年末テイクアウト販売のみ実施のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T02:01:58.128Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末テイクアウト販売のみ実施のため"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261201_0_2127214411094069252",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2127214411094069252",
+    "postedAt": "2026-11-30T01:33:31.000Z",
+    "postText": "今週も →［グッチーズカレー］やります！ →［相撲部屋のしょうがダレ］ →［ニンニククタクタ煮］  明日 ◇12/1火［昼のみ］ ◇12/2水［昼&夜］ ◇12/3木［昼のみ］ ◇12/4金［夜のみ］ ◇11/5土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺しました！ ◇12/6日10〜15 ◆12/7月【定休日】 https://t.co/qhynkvIJ6k",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nTlMfSAGb4ftNj1gzkzqBnjnCHy0Y31WT7Hqx3u1c3DVrU6CQhzFe18zluIz54gcokFyM3u7_JO7QKkltYYrBNyvY_UIZMV3dyzjfamTN5efBLHXt5_AbH3J0hCl2aNJVJRG82prLqmCSkbapx9lxg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-T-EPFcM5IgV-Ix6FaDCnTnaSgqa0DdbFDaZjDZDxKuTTzQEhQerMKB2SA_fCbNUPk8nvZqcHT05yEh0FYqXnJIiQ2WS15GFAp_4OJIysv_eR186iDzhC1OoBV-6j9a6onXEMA9c8ABDb-AQTh-E8yQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1jCi6v-839uvSXniwtbh55MqVsX9PkrDlTeHY3FtuEV_oWbIaMX8Bs16yNYzuElWuwoYBA4_a7kQeoIo7_-gAvYzRONwyQmejLqds97ZUPKi9qtXGjkdXL6yo6X5lopAYNhm4Ln2_7Bz9E0YFbI7TQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YI6dz6PTDf73KnGJDN673ShJcJsDjFSsR5-ctqD88DpuvbKl1NO9N9ShmC3k4-4ASZ0_NouZDTMlXl1JPw1z_B3VogeNgsJOi9wQ1dfAUkbGYi_mKerrpGD43tU7f2M70lOKNbqN28iKrhM3DNoMEQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2cbggbvd8RsAWDBDIE2Y3GVmBk170nRUN4BAYt_2CXai64qPyTHUu2qZMEUBdyYCVwzgrY_0d0KX65BovyFHsnO6iqbSSi4UC-hVko5MgNZjpJDy7qhGk-myIY1SNXWrdgH8ZyLq_ZLwkXvhMlv0FQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-azNvc8xbn9xZMRfDoyDuWv48PBEaNh92UHGs-cz5NfrA6gc0lOh7C_z7a7B2tzX59NYpBrBSiY7IjLTGyxQOicDJ1vKFxAIaeClITWJy2xfz1yx58Fisybm4OQY2oya7uga0b2UaMlIJBziKZY82zg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Sc0z_qYm4c2_LS63oXBOzDLpjdGTn-UEkZKuG7JhQTomfuSACqbZr34t_4_I9WvhjfvQwwPqixIWjS44gCRgl8EjGe4W07CeDotzySoqp8xoxDQjVfJn_95EHCC7M5ouhE1Stz42fqI3wOGgEIGN_Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261203_1_2127214411094069252",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2127214411094069252",
+    "postedAt": "2026-11-30T01:33:31.000Z",
+    "postText": "今週も →［グッチーズカレー］やります！ →［相撲部屋のしょうがダレ］ →［ニンニククタクタ煮］  明日 ◇12/1火［昼のみ］ ◇12/2水［昼&夜］ ◇12/3木［昼のみ］ ◇12/4金［夜のみ］ ◇11/5土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺しました！ ◇12/6日10〜15 ◆12/7月【定休日】 https://t.co/qhynkvIJ6k",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nTlMfSAGb4ftNj1gzkzqBnjnCHy0Y31WT7Hqx3u1c3DVrU6CQhzFe18zluIz54gcokFyM3u7_JO7QKkltYYrBNyvY_UIZMV3dyzjfamTN5efBLHXt5_AbH3J0hCl2aNJVJRG82prLqmCSkbapx9lxg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-T-EPFcM5IgV-Ix6FaDCnTnaSgqa0DdbFDaZjDZDxKuTTzQEhQerMKB2SA_fCbNUPk8nvZqcHT05yEh0FYqXnJIiQ2WS15GFAp_4OJIysv_eR186iDzhC1OoBV-6j9a6onXEMA9c8ABDb-AQTh-E8yQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1jCi6v-839uvSXniwtbh55MqVsX9PkrDlTeHY3FtuEV_oWbIaMX8Bs16yNYzuElWuwoYBA4_a7kQeoIo7_-gAvYzRONwyQmejLqds97ZUPKi9qtXGjkdXL6yo6X5lopAYNhm4Ln2_7Bz9E0YFbI7TQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YI6dz6PTDf73KnGJDN673ShJcJsDjFSsR5-ctqD88DpuvbKl1NO9N9ShmC3k4-4ASZ0_NouZDTMlXl1JPw1z_B3VogeNgsJOi9wQ1dfAUkbGYi_mKerrpGD43tU7f2M70lOKNbqN28iKrhM3DNoMEQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2cbggbvd8RsAWDBDIE2Y3GVmBk170nRUN4BAYt_2CXai64qPyTHUu2qZMEUBdyYCVwzgrY_0d0KX65BovyFHsnO6iqbSSi4UC-hVko5MgNZjpJDy7qhGk-myIY1SNXWrdgH8ZyLq_ZLwkXvhMlv0FQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-azNvc8xbn9xZMRfDoyDuWv48PBEaNh92UHGs-cz5NfrA6gc0lOh7C_z7a7B2tzX59NYpBrBSiY7IjLTGyxQOicDJ1vKFxAIaeClITWJy2xfz1yx58Fisybm4OQY2oya7uga0b2UaMlIJBziKZY82zg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Sc0z_qYm4c2_LS63oXBOzDLpjdGTn-UEkZKuG7JhQTomfuSACqbZr34t_4_I9WvhjfvQwwPqixIWjS44gCRgl8EjGe4W07CeDotzySoqp8xoxDQjVfJn_95EHCC7M5ouhE1Stz42fqI3wOGgEIGN_Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261204_2_2127214411094069252",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2127214411094069252",
+    "postedAt": "2026-11-30T01:33:31.000Z",
+    "postText": "今週も →［グッチーズカレー］やります！ →［相撲部屋のしょうがダレ］ →［ニンニククタクタ煮］  明日 ◇12/1火［昼のみ］ ◇12/2水［昼&夜］ ◇12/3木［昼のみ］ ◇12/4金［夜のみ］ ◇11/5土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺しました！ ◇12/6日10〜15 ◆12/7月【定休日】 https://t.co/qhynkvIJ6k",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nTlMfSAGb4ftNj1gzkzqBnjnCHy0Y31WT7Hqx3u1c3DVrU6CQhzFe18zluIz54gcokFyM3u7_JO7QKkltYYrBNyvY_UIZMV3dyzjfamTN5efBLHXt5_AbH3J0hCl2aNJVJRG82prLqmCSkbapx9lxg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-T-EPFcM5IgV-Ix6FaDCnTnaSgqa0DdbFDaZjDZDxKuTTzQEhQerMKB2SA_fCbNUPk8nvZqcHT05yEh0FYqXnJIiQ2WS15GFAp_4OJIysv_eR186iDzhC1OoBV-6j9a6onXEMA9c8ABDb-AQTh-E8yQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1jCi6v-839uvSXniwtbh55MqVsX9PkrDlTeHY3FtuEV_oWbIaMX8Bs16yNYzuElWuwoYBA4_a7kQeoIo7_-gAvYzRONwyQmejLqds97ZUPKi9qtXGjkdXL6yo6X5lopAYNhm4Ln2_7Bz9E0YFbI7TQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YI6dz6PTDf73KnGJDN673ShJcJsDjFSsR5-ctqD88DpuvbKl1NO9N9ShmC3k4-4ASZ0_NouZDTMlXl1JPw1z_B3VogeNgsJOi9wQ1dfAUkbGYi_mKerrpGD43tU7f2M70lOKNbqN28iKrhM3DNoMEQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2cbggbvd8RsAWDBDIE2Y3GVmBk170nRUN4BAYt_2CXai64qPyTHUu2qZMEUBdyYCVwzgrY_0d0KX65BovyFHsnO6iqbSSi4UC-hVko5MgNZjpJDy7qhGk-myIY1SNXWrdgH8ZyLq_ZLwkXvhMlv0FQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-azNvc8xbn9xZMRfDoyDuWv48PBEaNh92UHGs-cz5NfrA6gc0lOh7C_z7a7B2tzX59NYpBrBSiY7IjLTGyxQOicDJ1vKFxAIaeClITWJy2xfz1yx58Fisybm4OQY2oya7uga0b2UaMlIJBziKZY82zg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Sc0z_qYm4c2_LS63oXBOzDLpjdGTn-UEkZKuG7JhQTomfuSACqbZr34t_4_I9WvhjfvQwwPqixIWjS44gCRgl8EjGe4W07CeDotzySoqp8xoxDQjVfJn_95EHCC7M5ouhE1Stz42fqI3wOGgEIGN_Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "hours": [
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261130_0_2127215466498453598",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2127215466498453598",
+    "postedAt": "2026-11-30T01:37:43.000Z",
+    "postText": "【11月30日 月曜日 営業の件】  本日 諸事情により 昼の部の営業時間を 11：00〜13：30 に変更させていただきます。  夜の部は通常通り 17：30〜21：00 での営業になります。  ご迷惑おかけいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-11-30",
+      "endDate": "2026-11-30",
+      "hours": [
+        [
+          11,
+          13.5
+        ],
+        [
+          17.5,
+          21
+        ]
+      ],
+      "reason": "諸事情により",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T02:02:55.132Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 諸事情により"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127220783332385219",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127220783332385219",
+    "postedAt": "2026-11-30T01:58:51.000Z",
+    "postText": "@tyingycff80654 @IrieNaoki62 太いブタとかだと薄くして大体同じグラムになるようにはしてます！ 小さかったら2枚のとこは3枚とかにしてました！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2127215455807095034",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2127215455807095034",
+    "postedAt": "2026-11-30T01:37:41.000Z",
+    "postText": "おはようございます。  お陰様で本日で開店してから１周年を迎える事ができました。 ありがとうございます！ 特別なことはできませんが、今後ともラーメン二郎をよろしくお願いいたします。  本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告"
   }
 ]

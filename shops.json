@@ -3643,6 +3643,15 @@
         "reason": "",
         "sourceUrl": "https://x.com/sumo_jiro/status/2122106148707021096",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2026-12-31",
+        "hours": [],
+        "reason": "年末テイクアウト販売のみ実施のため",
+        "sourceUrl": "https://x.com/sumo_jiro/status/2127218675552047230",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T02:01:58.128Z"
       }
     ],
     "shiftsByDay": {
@@ -7207,6 +7216,24 @@
         "reason": "",
         "sourceUrl": "https://x.com/26_hitachinaka/status/2118412336348405901",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-11-30",
+        "endDate": "2026-11-30",
+        "hours": [
+          [
+            11,
+            13.5
+          ],
+          [
+            17.5,
+            21
+          ]
+        ],
+        "reason": "諸事情により",
+        "sourceUrl": "https://x.com/26_hitachinaka/status/2127215466498453598",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T02:02:55.132Z"
       }
     ],
     "shiftsByDay": {
