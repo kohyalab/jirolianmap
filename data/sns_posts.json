@@ -49586,5 +49586,37 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 冷蔵庫の設定ミスによる食材の凍結のため"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2127202011326394449",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2127202011326394449",
+    "postedAt": "2026-11-30T00:44:15.000Z",
+    "postText": "11/30(月)、昼夜とも時間内売切れなし営業です。 昼11:00-14:30 夜17:00-21:30  ①カレー変更券 　新たなver.で仕込んだので売切れなし。 　違いが分かったら教えて下さい♪  ②ほぐしブタ復活しました。  ③持帰りラーメン販売します。 　標準:2人前のスープと生麺+ブタハーフ https://t.co/osjBs4yJ6m",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WaIgFYjy1xd6IpplM86751v7pmPqEiKQpVLow_qI4_8uHhlKC71kDkunEo8FSfQ9WxfuIaW3pvB-pl8g8pn7csiXurUXELTrG63DjEdRRP2k9p-fyxzWPpiJe0Tz-vM1DJKavf31K126kCA5Y-36gQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_omiyakoenekimae_2127206272173007057",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2127206272173007057",
+    "postedAt": "2026-11-30T01:01:11.000Z",
+    "postText": "カチコチ笑 https://t.co/z4yVPXSghr",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
