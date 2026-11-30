@@ -49548,5 +49548,43 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューおよびテイクアウト販売の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2127197337382715702",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2127197337382715702",
+    "postedAt": "2026-11-30T00:25:41.000Z",
+    "postText": "30日(月)通常営業です🍜 12:30〜14:00 「サブ塩ラーメン(ニンニク有無のみ)」 対応します。ラーメン食券＋現金100円 必ず、スタッフ確認時に申告して下さい。  サブスープのデフォルトをお楽しみ下さい🍜  お客様からの質問🙋 「サブスープとは？」",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_asakuragaido_20261130_0_2127197158051070369",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2127197158051070369",
+    "postedAt": "2026-11-30T00:24:58.000Z",
+    "postText": "毎度ありがとうございます。 大変申し訳ございません。本日臨時休業いたします。 普段使わない長期休み用冷蔵庫の設定を私が誤り、食材をカチコチに冷凍してしまいました。  ご来店予定のお客様大変申し訳ございません。 何卒よろしくお願い申し上げます。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-11-30",
+      "endDate": "2026-11-30",
+      "hours": [],
+      "reason": "冷蔵庫の設定ミスによる食材の凍結のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T00:32:39.123Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 冷蔵庫の設定ミスによる食材の凍結のため"
   }
 ]
