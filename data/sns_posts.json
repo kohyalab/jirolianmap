@@ -48705,7 +48705,9 @@
     "processedAt": "2026-11-29T11:30:47.889Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 排水管チェックのため"
+    "aiReason": "営業変更検出: 排水管チェックのため",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T14:47:40.099Z"
   },
   {
     "id": "sns_post_routine_kameido_2127003362034114871",
@@ -48717,8 +48719,8 @@
     "postText": "只今並びの方までで本日の営業は終了です。申し訳ありません",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、変更なし"
   },
@@ -48732,8 +48734,8 @@
     "postText": "店主も気をつけなければ… https://t.co/jDcfeOzVJi",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -48747,8 +48749,8 @@
     "postText": "@jirolianriku ね！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -48762,8 +48764,8 @@
     "postText": "機材トラブル直ったら水曜日からやります！ 味噌ラーメンは一旦お休みで 『松本オープンにあやかりたい』(＋200円)をやります！ わさび味です！  よろしくお願いします！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "機材トラブルによる休業および営業再開の告知ですが、具体的な再開日程が確定していないため変更なしと判定します。"
   },
@@ -48777,8 +48779,8 @@
     "postText": "@jirolianriku めちゃくちゃわかりますw あしたいます？",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -48792,8 +48794,8 @@
     "postText": "@IrieNaoki62 野菜とかニンニクとかアブラはおかわりできますよ！量が激減してるとか言われてるんですか？ おかわり出来るって結構知ってる人多いと思ってたのですが、張り紙作ります！ 味落ちてるって言われてるんですか？やってる事変わらないのですが？なんでしょう？ 頑張ります！！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -48810,8 +48812,8 @@
       "https://video.twimg.com/amplify_video/2127055162019811328/pl/9o9hbvn6-quOoNu4.m3u8"
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "unresolved",
     "aiReason": "解析時エラー: Gemini API Error: All model candidates failed. Last error: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
   },
@@ -48825,8 +48827,8 @@
     "postText": "@funatsukazuki ありがとうございます✨ぜひぜひ！今度はちがう釣りも🎣よろしくお願いします✨",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -48840,8 +48842,8 @@
     "postText": "@funatsukazuki お疲れ様でした！ヒラメは昆布締めしても美味しいですから✨羨ましい！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -48855,8 +48857,8 @@
     "postText": "@jirolianriku 了解です……",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -48879,8 +48881,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -48904,8 +48906,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -48929,8 +48931,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -48954,8 +48956,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -48983,7 +48985,9 @@
     "processedAt": "2026-11-29T20:01:24.899Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_ichinoe_20261201_5_2127127533049258264",
@@ -49013,8 +49017,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49047,8 +49051,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49081,8 +49085,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49115,8 +49119,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49149,8 +49153,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49183,8 +49187,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49217,8 +49221,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49251,8 +49255,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49285,8 +49289,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49319,8 +49323,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49337,8 +49341,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-g4g3H6fauIdiuWbCnmO914cj2WKtNnS0VYxx0PE_L-AZV8QWzv3w1OuBDMLZCIw59tMWb4vJTSbkI8U45ptCPPcb_keRSKtPOnbWABFukA6e2vDPGFgSnUOgpcjY_t_58wGxl1dyg4zU5tLhenfvJg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
   },
@@ -49354,8 +49358,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eUmt-2qp6Udw8UlGQG2dmITuVSTGLRkLf4LrME49BCgtxWS9B9dBjYaMVbKN-CpfdDd7IcipbZxLt7i60dFNQ7bKnLXpw-rnFVEJ4GcMusHZcRdfZB1cWqIJCArpZRK9FSgsQoDrEa3fyEnchFgY2Q=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業時間の案内であり、変更はありません。"
   },
@@ -49372,8 +49376,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vfszS01A3qObhEK7nND2p8U2x8o1oZS_6lEhNp_KZYezJ35GSs4KDRboASB0a4KAtXJ8vDVQVr-Fu8PbGE79iE45viR5jsCDuR9Z5TmM52CNx-ulOgsqWaGvwCfBYNtYgwlOAG5xnRMvSMeGk1Nynw=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "限定トッピングの案内であり、営業時間の変更はありません。"
   },
@@ -49396,8 +49400,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49421,8 +49425,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49446,8 +49450,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49471,8 +49475,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49505,7 +49509,9 @@
     "processedAt": "2026-11-29T23:32:24.052Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_chiba_20261231_5_2127183556053225497",
@@ -49530,7 +49536,9 @@
     "processedAt": "2026-11-29T23:32:24.070Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_routine_nishidai_2127190421294162164",
@@ -49544,8 +49552,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Eiss6WiktRq9Y9Q2WvseT_cJrvF2yesqpGnwVcayT3LilVh9ibWF1agF16D-eQ3JRk-7r1fvLjOpFBdYHYnw2xtqowdysoJOYXIG3bpynP91x4QNlqpihAJYAEJHyLHp4Vdfshe4t7CHkqUG90WjTA=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "限定メニューおよびテイクアウト販売の案内であり、営業時間の変更はありません。"
   },
@@ -49559,8 +49567,8 @@
     "postText": "30日(月)通常営業です🍜 12:30〜14:00 「サブ塩ラーメン(ニンニク有無のみ)」 対応します。ラーメン食券＋現金100円 必ず、スタッフ確認時に申告して下さい。  サブスープのデフォルトをお楽しみ下さい🍜  お客様からの質問🙋 「サブスープとは？」",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内および限定メニューの告知であり、営業時間の変更はありません。"
   },
@@ -49585,7 +49593,9 @@
     "processedAt": "2026-11-30T00:32:39.123Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 冷蔵庫の設定ミスによる食材の凍結のため"
+    "aiReason": "営業変更検出: 冷蔵庫の設定ミスによる食材の凍結のため",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_routine_tachikawa_2127202011326394449",
@@ -49599,8 +49609,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WaIgFYjy1xd6IpplM86751v7pmPqEiKQpVLow_qI4_8uHhlKC71kDkunEo8FSfQ9WxfuIaW3pvB-pl8g8pn7csiXurUXELTrG63DjEdRRP2k9p-fyxzWPpiJe0Tz-vM1DJKavf31K126kCA5Y-36gQ=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
   },
@@ -49614,8 +49624,8 @@
     "postText": "カチコチ笑 https://t.co/z4yVPXSghr",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -49629,8 +49639,8 @@
     "postText": "お世話になってます。11月最終日で明日からいよいよ12月が始まりますね。そろそろ食べ納めがよぎる時期です。年末年始の予定は分かり次第またお知らせします！本日もよろしくお願いします🙇‍♂️",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "本日11/30(月)の営業に関する変更の言及はなく、通常営業の投稿です。"
   },
@@ -49644,8 +49654,8 @@
     "postText": "おはようございます！ 今日もトマトの波動からの スライスチーズあります！ 揚げ玉はあと少しですがご希望の方は「アレ」でお願いします。 今日も皆さん良い1日を😊",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "日常的な限定トッピングの案内であり、営業時間の変更はありません。"
   },
@@ -49659,8 +49669,8 @@
     "postText": "おはようございます。ラーメン二郎横浜関内店です。  トマトの波動は赤の食券で、スライスチーズは紫の食券でお買い求めください。  揚玉もあるのでコール時に「アレ」とお伝え下さい。  本日もよろしくお願いします。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "日常の営業案内であり、臨時休業や営業時間変更の記載はありません。"
   },
@@ -49692,7 +49702,9 @@
     "processedAt": "2026-11-30T02:01:58.128Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末テイクアウト販売のみ実施のため"
+    "aiReason": "営業変更検出: 年末テイクアウト販売のみ実施のため",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_sagamiohno_20261201_0_2127214411094069252",
@@ -49724,8 +49736,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49760,8 +49772,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49796,8 +49808,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -49832,7 +49844,9 @@
     "processedAt": "2026-11-30T02:02:55.132Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 諸事情により"
+    "aiReason": "営業変更検出: 諸事情により",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_mention_sendai2_2127220783332385219",
@@ -49844,8 +49858,8 @@
     "postText": "@tyingycff80654 @IrieNaoki62 太いブタとかだと薄くして大体同じグラムになるようにはしてます！ 小さかったら2枚のとこは3枚とかにしてました！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -49859,8 +49873,8 @@
     "postText": "おはようございます。  お陰様で本日で開店してから１周年を迎える事ができました。 ありがとうございます！ 特別なことはできませんが、今後ともラーメン二郎をよろしくお願いいたします。  本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の報告"
   },
@@ -49874,8 +49888,8 @@
     "postText": "@takaya_SV お疲れ様でした！ぜひぜひまた行きましょう🎣違う魚種の釣りも✨お店でもお待ちしております🙇‍♂️",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -49891,8 +49905,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-t6iplaCK-KPDxud2mJ4FprAs2VBFgyD_iVSVBiYrysoW_-_Ru4ETCpZ782b6KlwMSBXbm_ZkJqQaKmF7i0Xc27EHHuHw9TprkZVIXE12aRADRi6tz4WCSe_hce5ETJiT6dGxhNb3BI04s3a54v3qJA=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な食事の感想であり、営業情報の変更に関する言及はありません。"
   },
@@ -49910,8 +49924,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EXiX86ehnMkyzagx55buos4Bf_LqcEpW3-NIJGG7BvdOJXsKd6HHV4m3NUMfU6TphzhnbqbmJGlP85hZu-l2oyw8tV1JFjEr9p0SbxQsx9ZT01W3WtQXwO_5ElA3ib_nYe8VnPC5LRV0iRZ_tFufZA=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する言及はありません。"
   },
@@ -49925,8 +49939,8 @@
     "postText": "ごめんなさい、揚げ玉終了しました。 ありがとうございました！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "揚げ玉終了の報告のみであり、営業時間の変更は含まれていません。"
   },
@@ -49940,8 +49954,8 @@
     "postText": "ラーメン二郎名古屋大曽根店です。 寒い中ご来店ありがとうございます。 只今の時間、並びをもちまして本日昼の部の営業は終了とさせていただきます。 夜の部もよろしくお願いいたします。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "本日昼の部の終了告知のみであり、臨時休業や営業時間変更には該当しません。"
   },
@@ -49955,8 +49969,8 @@
     "postText": "@asaura_seizon いえいえ、次はもっと穏やかな釣りに行きましょうね笑",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -49970,8 +49984,8 @@
     "postText": "@inouemasahal こちらこそありがとうございました！またぜひ一緒に釣り行きましょう✨",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -49989,8 +50003,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FZ79DepV7BnUFuaG-YpzAj3GV9AWvvOhQQJBHRF9DZUDU52MePL6ftT4cW0TTgDENxAiv4mUAqa9Rp-l9zSfeSasB973uE-mKuo_V8XdL86LTBsAgBM3_I3RjvjrxFKf6OpcNXfWob7qrHwILELPrw=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "スタンプラリーの進捗報告であり、営業情報の変更は含まれていません。"
   },
@@ -50020,7 +50034,9 @@
     "processedAt": "2026-11-30T06:32:43.239Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: コンロの不調のため"
+    "aiReason": "営業変更検出: コンロの不調のため",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_routine_nishidai_2127292388616065509",
@@ -50037,8 +50053,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OvWsON2oWlH0DTWGwV7qpqZawLrl_vFTGyLegGHkGltfOYrfUMcI6ozLlX8HURjvofKGs2Uxg91FeSV--4-Y9Njw930OeGSD_7gbnUqHlgnpXO5EKdRhKsq9Si6D5Ep7PegoF2TpVQ1o07NURybu6g=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "本日の営業に関する案内および限定メニューの告知であり、臨時休業や営業時間変更の記載はありません。"
   },
@@ -50063,7 +50079,9 @@
     "processedAt": "2026-11-30T07:02:22.953Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_sapporo_20261209_1_2127293219520324078",
@@ -50086,7 +50104,9 @@
     "processedAt": "2026-11-30T07:02:22.972Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_sapporo_20261216_2_2127293219520324078",
@@ -50109,7 +50129,9 @@
     "processedAt": "2026-11-30T07:02:22.973Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_sapporo_20261223_3_2127293219520324078",
@@ -50132,7 +50154,9 @@
     "processedAt": "2026-11-30T07:02:22.974Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_routine_sengawa_2127296882951237807",
@@ -50144,8 +50168,8 @@
     "postText": "本日17時から店内営業とテイクアウト販売します。営業時間17：00〜21：00",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
   },
@@ -50159,8 +50183,8 @@
     "postText": "こんにちは！本日通常営業です！  テイクアウトあります！（煮ぼ式は売り切れです）",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の報告であり、臨時休業や営業時間変更の記載はありません。"
   },
@@ -50176,8 +50200,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-dg17MoYCgB_FsEJYfWirDDF_H4e8lNO76_7K-6xIClIdBVDwaw0rUcPGnSwUPaILN438KcUjXoBSimtIY4Gcpn6Sthb6Zfi2k2ZLffX0pXnMh65kjEcv1SA3IwTA2qgI9Dr-ShDR3yuaNu5ejkQZ9g=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "限定トッピング（タレの具材）に関する日常的な告知であり、営業時間の変更はありません。"
   },
@@ -50191,8 +50215,8 @@
     "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、スケジュール変更なし。"
   },
@@ -50206,8 +50230,8 @@
     "postText": "ラーメン二郎名古屋大曽根店です。 寒い中お待ちいただき誠にありがとうございました。 また開店1周年に際しまして沢山のご来店、誠に有難うございました。 只今の時間、並びをもちまして本日の営業は終了とさせていただきます。 よろしくお願いいたします。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更の告知は含まれていません。"
   },
@@ -50230,8 +50254,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -50264,7 +50288,9 @@
     "processedAt": "2026-11-30T12:32:08.767Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_aizuwakamatsu_20261214_2_2127378223579476411",
@@ -50285,8 +50311,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -50310,8 +50336,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -50344,7 +50370,9 @@
     "processedAt": "2026-11-30T12:32:08.785Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-11-30T15:11:06.287Z"
   },
   {
     "id": "sns_post_aizuwakamatsu_20261227_5_2127378223579476411",
@@ -50374,8 +50402,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -50399,8 +50427,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-11-30T15:11:16.857Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
