@@ -50021,5 +50021,117 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: コンロの不調のため"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2127292388616065509",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2127292388616065509",
+    "postedAt": "2026-11-30T06:43:23.000Z",
+    "postText": "こんにちは。  本日、30日、夜の部 煮込みFZ味付き肩ロース ¥3500×1 ¥2500×1 ¥1800×1  あります。 https://t.co/twXXNhiDoa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WwSORiQNc5d_LqCxYphTtHWLIO2sr3ngHP2IAOUIbY822Gm3-6_rjwa7-ELvQN435dSW6nX8hrl92ewEpYuMlFdqauySk0he2319BDw8oYzpsn8P1N0BbIIzRz7vx4g0DY7JqWRq-UKaRESD4_VKHg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-G0I85fcOpUUpTnzt0MC79nh5iTVnLJkrOFOsAlE4Tuu-AH-77NmD7w_W8-u5NL8XeWiufsAkRAB1gEUVjIUoCdkxDC6_-ljnouhgwi_Pwde0Uzl90TZcHfr6ayQJr5UxldJEYxOmJjOzwR2FTJWzEg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-IYSTEkRI60pe0Y_A_oGxd365-Kgek1HRhk8jPZsz82CW4GjsmZHYjAmnaAUGsvXtFL4wIajgWqfSexa4l1034oJGx-nrSWW9MEMvkbu2b-lhx2xeabG_3O1TIJs0ZOY9yhRLGy9tBoT1V3GqSM003Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OvWsON2oWlH0DTWGwV7qpqZawLrl_vFTGyLegGHkGltfOYrfUMcI6ozLlX8HURjvofKGs2Uxg91FeSV--4-Y9Njw930OeGSD_7gbnUqHlgnpXO5EKdRhKsq9Si6D5Ep7PegoF2TpVQ1o07NURybu6g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業に関する案内および限定メニューの告知であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_sapporo_20261202_0_2127293219520324078",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
+    "postedAt": "2026-11-30T06:46:41.000Z",
+    "postText": "12月お休みのお知らせ  12月2日(水)終日休業 12月9日(水)終日休業 12月16日(水)終日休業 12月23日(水)終日休業  宜しくお願い致します。  年末年始の日程は、追ってお知らせ致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T07:02:22.953Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261209_1_2127293219520324078",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
+    "postedAt": "2026-11-30T06:46:41.000Z",
+    "postText": "12月お休みのお知らせ  12月2日(水)終日休業 12月9日(水)終日休業 12月16日(水)終日休業 12月23日(水)終日休業  宜しくお願い致します。  年末年始の日程は、追ってお知らせ致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T07:02:22.972Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261216_2_2127293219520324078",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
+    "postedAt": "2026-11-30T06:46:41.000Z",
+    "postText": "12月お休みのお知らせ  12月2日(水)終日休業 12月9日(水)終日休業 12月16日(水)終日休業 12月23日(水)終日休業  宜しくお願い致します。  年末年始の日程は、追ってお知らせ致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T07:02:22.973Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261223_3_2127293219520324078",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
+    "postedAt": "2026-11-30T06:46:41.000Z",
+    "postText": "12月お休みのお知らせ  12月2日(水)終日休業 12月9日(水)終日休業 12月16日(水)終日休業 12月23日(水)終日休業  宜しくお願い致します。  年末年始の日程は、追ってお知らせ致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T07:02:22.974Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]

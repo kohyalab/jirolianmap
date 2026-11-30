@@ -4527,6 +4527,42 @@
         "startDate": "2026-11-25",
         "endDate": "2026-11-25",
         "hours": []
+      },
+      {
+        "startDate": "2026-12-02",
+        "endDate": "2026-12-02",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T07:02:22.953Z"
+      },
+      {
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-09",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T07:02:22.972Z"
+      },
+      {
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-16",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T07:02:22.973Z"
+      },
+      {
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-23",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T07:02:22.974Z"
       }
     ],
     "shiftsByDay": {
