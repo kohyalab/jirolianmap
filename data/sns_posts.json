@@ -49974,5 +49974,52 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2127283254176911403",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2127283254176911403",
+    "postedAt": "2026-11-30T06:07:05.000Z",
+    "postText": "ようやく34店/47店  モタモタしてると永遠に全店制覇出来そうにありません… https://t.co/wYX1WXvD3Z",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tSTzL2qH0kZxjEzwmwb4Mh9ZU8Wjksmmu3Dja34LoVqWtPi3AzN10rZlcLHXpn2IxodJNZMG9txq0Eoxpx0i0mHLXe-tpN6bvyJZnjXurCq6pI4FtIEWYgC2AXNDO5NgW7bYW3rxm4-H78rnjTa2tA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pYX-DztJfuWC3w7E3xW8yCQWMbPt38iUiqWOt6NQFVSvO7PDy9U9fXS6nY4znyVTQx7zwBf-hU01fGAy_T4yNo4y_dwIxXypCzXuXAj-mL1vR17sUDI7wUY6gCVtsKIx30N-h2r6bKbn0fpPcdy8rw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FZ79DepV7BnUFuaG-YpzAj3GV9AWvvOhQQJBHRF9DZUDU52MePL6ftT4cW0TTgDENxAiv4mUAqa9Rp-l9zSfeSasB973uE-mKuo_V8XdL86LTBsAgBM3_I3RjvjrxFKf6OpcNXfWob7qrHwILELPrw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "スタンプラリーの進捗報告であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_mejirodai_20261130_0_2127283411991835027",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2127283411991835027",
+    "postedAt": "2026-11-30T06:07:43.000Z",
+    "postText": "毎度ありがとうございます 本日30日(月)の夜の部はコンロの不調により臨時休業とさせていただきます 申し訳ありませんがよろしくお願いします🙇",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-11-30",
+      "endDate": "2026-11-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "コンロの不調のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T06:32:43.239Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: コンロの不調のため"
   }
 ]

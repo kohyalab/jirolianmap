@@ -6269,6 +6269,20 @@
         "hours": [],
         "sourceUrl": "https://x.com/mejirodai_jiro/status/2116509399284109555",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-11-30",
+        "endDate": "2026-11-30",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "コンロの不調のため",
+        "sourceUrl": "https://x.com/mejirodai_jiro/status/2127283411991835027",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T06:32:43.239Z"
       }
     ],
     "shiftsByDay": {
