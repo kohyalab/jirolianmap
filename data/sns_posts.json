@@ -49863,5 +49863,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の報告"
+  },
+  {
+    "id": "sns_post_mention_kameido_2127226204365476084",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2127226204365476084",
+    "postedAt": "2026-11-30T02:20:23.000Z",
+    "postText": "@takaya_SV お疲れ様でした！ぜひぜひまた行きましょう🎣違う魚種の釣りも✨お店でもお待ちしております🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
