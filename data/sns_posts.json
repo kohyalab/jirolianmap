@@ -49914,5 +49914,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2127246962600952133",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2127246962600952133",
+    "postedAt": "2026-11-30T03:42:52.000Z",
+    "postText": "ごめんなさい、揚げ玉終了しました。 ありがとうございました！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "揚げ玉終了の報告のみであり、営業時間の変更は含まれていません。"
   }
 ]
