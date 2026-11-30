@@ -50449,5 +50449,227 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2127533245902504164",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2127533245902504164",
+    "postedAt": "2026-11-30T22:40:28.000Z",
+    "postText": "ラー油あります！  ※営業時間10時30分〜 15時30分ラストオーダー！ https://t.co/i4p562Qbq2",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rooM-ANOL8y-0tZokJn9TcE1BMjfcRGEDmAVUZiLAjYZxJlIothRv4Qu43J_sHydsMZHqY1vSRSAo1cwMmpzvLtmNBp6D1ida_LSaPGSbRRm3-E46GMKOdMYLgTS8WL7of8Vo9Ly0BbzsoaQLfaSzA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2127538356892704864",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2127538356892704864",
+    "postedAt": "2026-11-30T23:00:46.000Z",
+    "postText": "本日 ◇12/1火 【昼の部のみ営業🈺】 10:20から〜14:00迄に ご来店ご到着お並びの お客様まで営業致します。  →［相撲部屋のしょうがダレ］只今仕込み分にて終了予定です☑️ →［ニンニククタクタ煮🧄］販売中！ →［お茶漬け〜麺］ やっております！  年末予約受付中！ 福袋販売中！ https://t.co/pllJYKWLRt",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-r2ZBG3wYlRpRkYNooNHdrKS1WvirXEHjCtPrm7hEcHU3yFNsNBEdBwFayRdO-md2mJG2PULt7TJZQ394jntGOTv4V6mbVwEoZkulb4B0vydK9eHc0xeR2wQ9PGDm9s4KMLRV3paA_BiYMM_W3j26Jw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wQZ6PwDjnkfhpC2gEW1sOgshPoKb4_uMMq_kUnGB-6UQo8z2HaOl8uK643gjTzuvuUoBnt9VK1TFedKIuxIIYGrpPyz5ZE3OZKUGJ7dYC0Im5_vSD38iqceORUL00F-CJJYU_rsa-KuXO_Q1TIw1cA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-JnkZnA5UGct7Z4U5rYGkK0JsmI7jIcelr_M0uA3zswTlGdJsmnqAvWQj_8gk8f7Jk1rsV109bnOZyknCqhbDdRwQviY6Ye0fR6gCdXrTI27gS4zIHx9LUBrAcfWwzFV3k3FqGAFVhVreTxEov-ru6A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-f-eghHClRTu3ujU7cTlLsiWa_c3bNbrjVFSC44QUn0Lq-QStfWKPaKvZVDCS65JbVH40CBNPwnMFz9SPpXDeQna56adFNqfUrO6EKIcY5RdoGL1cJlZ0IfQH-I9tk35uCh4in73yXRbVn2e_PvZAMQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3bBK2s3UMcvrL8vNA3ZWGazz2kRwJO0ikl1GvMkDXCFSF62huDtW6XnaJmGOZW4TscuUG4U3Wh0HBCzqYiwSk96eGTrKGpl4sugwA7RHiFP947nuqjLSc8LkCYX1-u1NSnDJbTRqaL387s_vhQaTNA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-V8GBt01a2onCyayaSZN18toTr7Mv8lliJWe3zBACxA-1p37hdExnHs2jW36zM6b6dAuhMJcA0a9V67ti_4ABhIqVRcsiCbBisxrrKpF0r4uaiBqZ6seFJW-mKXBz0Mw2KbGn0iU24XBI9y3wt4g_8w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/1(火)は通常営業（昼の部のみ）であり、営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_ikuta_20261201_0_2127536330339164521",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2127536330339164521",
+    "postedAt": "2026-11-30T22:52:43.000Z",
+    "postText": "12月の予定です。水曜定休日。 1日(火) 11日(金) 15日(火)はお休みになります。  28日(月) 11〜15時 29日(火) 11〜15時 31日(木)  11〜15時 ※28日(月) 29日(火) 31(木)は夜の部お休みです。 年始の予定は後日お知らせします。元旦から営業する予定です。 よろしくお願いします。 https://t.co/40HtB8NSih",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iO15MxR6arfnrXdmknwGbNIv12bQL5BpnMg6znBd7epuve6RY3XAEIxgBq8nbmaq8vOS78Ey9v_tOdEEtvZZGAL1EYxWr663i3p-gEE0SZpUxjmFmVmTmUT1z4qPJ7BCc2Af6YX_HOXYu_RXHSVw2Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_ikuta_20261211_1_2127536330339164521",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2127536330339164521",
+    "postedAt": "2026-11-30T22:52:43.000Z",
+    "postText": "12月の予定です。水曜定休日。 1日(火) 11日(金) 15日(火)はお休みになります。  28日(月) 11〜15時 29日(火) 11〜15時 31日(木)  11〜15時 ※28日(月) 29日(火) 31(木)は夜の部お休みです。 年始の予定は後日お知らせします。元旦から営業する予定です。 よろしくお願いします。 https://t.co/40HtB8NSih",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iO15MxR6arfnrXdmknwGbNIv12bQL5BpnMg6znBd7epuve6RY3XAEIxgBq8nbmaq8vOS78Ey9v_tOdEEtvZZGAL1EYxWr663i3p-gEE0SZpUxjmFmVmTmUT1z4qPJ7BCc2Af6YX_HOXYu_RXHSVw2Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T23:02:52.270Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_ikuta_20261215_2_2127536330339164521",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2127536330339164521",
+    "postedAt": "2026-11-30T22:52:43.000Z",
+    "postText": "12月の予定です。水曜定休日。 1日(火) 11日(金) 15日(火)はお休みになります。  28日(月) 11〜15時 29日(火) 11〜15時 31日(木)  11〜15時 ※28日(月) 29日(火) 31(木)は夜の部お休みです。 年始の予定は後日お知らせします。元旦から営業する予定です。 よろしくお願いします。 https://t.co/40HtB8NSih",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iO15MxR6arfnrXdmknwGbNIv12bQL5BpnMg6znBd7epuve6RY3XAEIxgBq8nbmaq8vOS78Ey9v_tOdEEtvZZGAL1EYxWr663i3p-gEE0SZpUxjmFmVmTmUT1z4qPJ7BCc2Af6YX_HOXYu_RXHSVw2Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T23:02:52.286Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_ikuta_20261228_3_2127536330339164521",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2127536330339164521",
+    "postedAt": "2026-11-30T22:52:43.000Z",
+    "postText": "12月の予定です。水曜定休日。 1日(火) 11日(金) 15日(火)はお休みになります。  28日(月) 11〜15時 29日(火) 11〜15時 31日(木)  11〜15時 ※28日(月) 29日(火) 31(木)は夜の部お休みです。 年始の予定は後日お知らせします。元旦から営業する予定です。 よろしくお願いします。 https://t.co/40HtB8NSih",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iO15MxR6arfnrXdmknwGbNIv12bQL5BpnMg6znBd7epuve6RY3XAEIxgBq8nbmaq8vOS78Ey9v_tOdEEtvZZGAL1EYxWr663i3p-gEE0SZpUxjmFmVmTmUT1z4qPJ7BCc2Af6YX_HOXYu_RXHSVw2Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T23:02:52.286Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_ikuta_20261229_4_2127536330339164521",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2127536330339164521",
+    "postedAt": "2026-11-30T22:52:43.000Z",
+    "postText": "12月の予定です。水曜定休日。 1日(火) 11日(金) 15日(火)はお休みになります。  28日(月) 11〜15時 29日(火) 11〜15時 31日(木)  11〜15時 ※28日(月) 29日(火) 31(木)は夜の部お休みです。 年始の予定は後日お知らせします。元旦から営業する予定です。 よろしくお願いします。 https://t.co/40HtB8NSih",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iO15MxR6arfnrXdmknwGbNIv12bQL5BpnMg6znBd7epuve6RY3XAEIxgBq8nbmaq8vOS78Ey9v_tOdEEtvZZGAL1EYxWr663i3p-gEE0SZpUxjmFmVmTmUT1z4qPJ7BCc2Af6YX_HOXYu_RXHSVw2Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20261231_5_2127536330339164521",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2127536330339164521",
+    "postedAt": "2026-11-30T22:52:43.000Z",
+    "postText": "12月の予定です。水曜定休日。 1日(火) 11日(金) 15日(火)はお休みになります。  28日(月) 11〜15時 29日(火) 11〜15時 31日(木)  11〜15時 ※28日(月) 29日(火) 31(木)は夜の部お休みです。 年始の予定は後日お知らせします。元旦から営業する予定です。 よろしくお願いします。 https://t.co/40HtB8NSih",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iO15MxR6arfnrXdmknwGbNIv12bQL5BpnMg6znBd7epuve6RY3XAEIxgBq8nbmaq8vOS78Ey9v_tOdEEtvZZGAL1EYxWr663i3p-gEE0SZpUxjmFmVmTmUT1z4qPJ7BCc2Af6YX_HOXYu_RXHSVw2Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-11-30T23:02:52.287Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2127535859818017115",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2127535859818017115",
+    "postedAt": "2026-11-30T22:50:51.000Z",
+    "postText": "おはようございます。告知済みになりますが、本日12月1日(火)はお休みになります。明日も定休日で連休になります。お気をつけください。  ※3日(木) ごま玉あります🟤 よろしくお願いします！ https://t.co/hAFcbe3dDs",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-r39dKO9M4jdnu7IMrOMC2UUZQ3c3iQiKhXn1OxegSnH8H7Tgu8FPrN0P62zv-C0gTzlUqq8QUZIOQRmLh1W-SQ_K8CGs7eOLJZaA9xIOjS5kLrCeZ-2DUsIWR9Xu1fIGtkcWkd3AHUQ92fehRk971g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xI-aNwCR30Qs1nxBqXpQT_sWmH6C9SVyojG9k7MVJDfiY7V1t4ZG8byD6-pqctoKF37gRt3ObbgQQbi-70lVUT9pKT9jD6ZbxhiOcQR6h7eGCWBxlCzHH38rYK0sEIwicKYHGHfxIFIIn_gVz6TMJg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12月1日(火)は既に登録済みの臨時休業日であり、新たな変更はありません。"
   }
 ]
