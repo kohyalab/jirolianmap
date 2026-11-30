@@ -49878,5 +49878,41 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2127230364641063114",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127230364641063114",
+    "postedAt": "2026-11-30T02:36:55.000Z",
+    "postText": "きょう食べた二郎です！ 食べやすくて満足感もあって 木曜日よりだいぶおいしくなってました！ お客さんたくさんいてうらやましいw 愛されてください！ https://t.co/IwJ2pt1kXC",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-t6iplaCK-KPDxud2mJ4FprAs2VBFgyD_iVSVBiYrysoW_-_Ru4ETCpZ782b6KlwMSBXbm_ZkJqQaKmF7i0Xc27EHHuHw9TprkZVIXE12aRADRi6tz4WCSe_hce5ETJiT6dGxhNb3BI04s3a54v3qJA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的な食事の感想であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2127229389943562699",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127229389943562699",
+    "postedAt": "2026-11-30T02:33:03.000Z",
+    "postText": "先日、札幌店主との会話なのですが、  札幌店、掃除は2人で1時間ちょいで終わるとの事。 当店と広さも似たようなものだし、札幌店主は掃除を妥協するようなタイプじゃないので、うちは3人で2時間切るくらいと比べるとめちゃくちゃ早い。 何か秘策があると思い、掃除のコツを聞くと https://t.co/zaaw84XItf",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ktfGjweRVifDJtozxNHlcf2faVBaRau6YN8wU8j1Q0XeW7QIO840ozOQb3LdlkTCrXUFfDjuauE4j2igR5Hefi1BcYhexaDKqfUFJF9YYcxcHdkMfJlzM7GnR9w6hRZ4aPOvRiJRpiVvaTaUwXtSrA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-aOjx68hRRpfEnOBVm-Wv4cvX_eMxRmmM1j-FDbHqEAPT4obrR3U9-UelQGbTk_NfHxk-1AiPFqKehvSA0KMwsMzLylIGTrliFVPhvvUct2rtSPluGmJi8e9onQ5bZvb0BDwnR1GIPWkfFGPDjg8sig==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EXiX86ehnMkyzagx55buos4Bf_LqcEpW3-NIJGG7BvdOJXsKd6HHV4m3NUMfU6TphzhnbqbmJGlP85hZu-l2oyw8tV1JFjEr9p0SbxQsx9ZT01W3WtQXwO_5ElA3ib_nYe8VnPC5LRV0iRZ_tFufZA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する言及はありません。"
   }
 ]
