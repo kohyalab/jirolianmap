@@ -5348,6 +5348,34 @@
         ],
         "sourceUrl": "https://x.com/aizu_jiro/status/2116687237853446541",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/aizu_jiro/status/2127378223579476411",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T12:32:08.767Z"
+      },
+      {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/aizu_jiro/status/2127378223579476411",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-11-30T12:32:08.785Z"
       }
     ],
     "specialShifts": [
