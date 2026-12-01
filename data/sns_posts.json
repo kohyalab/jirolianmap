@@ -52020,5 +52020,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 従業員体調不良のため"
+  },
+  {
+    "id": "sns_post_daily_hibarigaoka_2127775537498407255",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2127775537498407255",
+    "postedAt": "2026-12-01T14:43:14.000Z",
+    "postText": "その後はどうでしょうか？",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
