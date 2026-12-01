@@ -51026,5 +51026,144 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2127576027530776702",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2127576027530776702",
+    "postedAt": "2026-12-01T01:30:28.000Z",
+    "postText": "本日から豚増し券は300円です。  よろしくお願いいたします🙏 https://t.co/5B4lNIuLBh",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BynqKPEQQvRiQJk6xem_Hh9BaVH4bPA_lSou8TyTAA9ENZhw_3pQDrSfaxvPTx8qiErIp0xscDzZ2ljlRom1XvUWtgMkc8cR-0kckq45ypdG8TLm8tzEu0gA0fvhRQqkesWSQkS_peITH0XLi10t-A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "豚増しの価格改定に関する告知であり、営業時間の変更や臨時休業の告知ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261201_0_2127570725360013695",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2127570725360013695",
+    "postedAt": "2026-12-01T01:09:23.000Z",
+    "postText": "本日もやります！  ◇12/1火 【昼の部のみ営業】 ご申告制🈸 【テイクアウト割り🈹】  →こちらをご覧のお客様限定→［テイクアウト割🈹］やっております！食券にて。  着席時に『テイクアウト割りお願いします。』と従業員にお申し付けください。各サービス🈂️致します！ ※店内お食事の方のみです。 https://t.co/V2TMjw3Q2v",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-m4trdL3XsqrOAcl5VhN_rdmnq7rjH30WzruMTFBy2tF7O5AcvAfN0NjNGMRu4reBvnc_19jCoDLJtEgWngvOWb8EHBlmROCdzYdbFL8-7urKwXwWi1uQ3PPUFfCKFpM_o1EcbnqS1Oh_Teciib0vtQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127576162977341947",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127576162977341947",
+    "postedAt": "2026-12-01T01:31:00.000Z",
+    "postText": "@Apple3939393939 @shige_hun 言葉強めですが、りんごさんのおっしゃる通り、 各店舗やり方が違います。 私も\"当店は\"とつけるべきでした！ ありがとうございます！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127575823633035543",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127575823633035543",
+    "postedAt": "2026-12-01T01:29:39.000Z",
+    "postText": "@tree_tu7 @shige_hun ドナルドさんご指摘の通りです！  私も\"当店は\"をつけるべきでした！！ ありがとうございます！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127575322073989538",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127575322073989538",
+    "postedAt": "2026-12-01T01:27:39.000Z",
+    "postText": "@shige_hun 当店はおかわりできるという話でした。  各店舗やり方が異なるので、色々なお店行ってみてください！！ ちょっと怖いと思ってるかもしれませんが、素敵で美味しいお店がたくさんあります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2127574320209904079",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127574320209904079",
+    "postedAt": "2026-12-01T01:23:41.000Z",
+    "postText": "@me_ak177907 @BBBeer___BBBeer いやー。 15年もやってると、 同じつもりでやっていたのに、気付かぬうちに変わってったりする事もあるので、修正していけたらなと！ 木曜日はおそらく二日酔いです笑 いつもありがとうございます！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的な会話であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2127573361727537515",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127573361727537515",
+    "postedAt": "2026-12-01T01:19:52.000Z",
+    "postText": "@ike_no18 ありがとうございます！！ やはりラーメンに入れてる怪しい白い粉が飛ぶのに、いい仕事をしてくれてます笑 https://t.co/3kYYOS8Lmo",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CF0tgrGNfy8Mb9KB03-dnSK_JZqDppi_krG23AX7RuQld0XYJw6hrIBkcPOyuvLSwtNK8tcE7Na1Ri-Bn3sou4TDQTR8NYGBvFETt6HWYJPqy4qQXxS1heImoqwi4NIN3D-hpVWIu_CLMsEDiLRd2Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127572713158115528",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127572713158115528",
+    "postedAt": "2026-12-01T01:17:17.000Z",
+    "postText": "@rcaopk237 食べ切れる方だけですが、いくらでも大丈夫です！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
