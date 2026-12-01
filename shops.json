@@ -4537,6 +4537,24 @@
         "hours": []
       },
       {
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-01",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17,
+            20
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127567132070478277",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-01T01:02:37.277Z"
+      },
+      {
         "startDate": "2026-12-02",
         "endDate": "2026-12-02",
         "hours": [],
