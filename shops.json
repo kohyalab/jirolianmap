@@ -3432,6 +3432,15 @@
         "reason": "材料の都合",
         "sourceUrl": "https://x.com/senjujirou26/status/2117021831416926275",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-02",
+        "endDate": "2026-12-02",
+        "hours": [],
+        "reason": "体調不良のため",
+        "sourceUrl": "https://x.com/senjujirou26/status/2127892278169801209",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-01T22:31:40.404Z"
       }
     ],
     "shiftsByDay": {

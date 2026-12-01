@@ -52085,5 +52085,58 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内"
+  },
+  {
+    "id": "sns_post_senjuohashi_20261202_0_2127892278169801209",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2127892278169801209",
+    "postedAt": "2026-12-01T22:27:08.000Z",
+    "postText": "大変申し訳ございませんが本日12月2日は体調不良の為休業となりますのでご注意の程お願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "hours": [],
+      "reason": "体調不良のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-01T22:31:40.404Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 体調不良のため"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2127892683385696502",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127892683385696502",
+    "postedAt": "2026-12-01T22:28:44.000Z",
+    "postText": "なみだ汁なし(+200円)もやります！  麺の量と一緒に しるなしでって言ってください！ ラーメンのひとはらーめんでって言ってくれるとわかりやすいです！  麺の量を聞かれた時に じぶんから言ってください！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2127892298063347843",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127892298063347843",
+    "postedAt": "2026-12-01T22:27:12.000Z",
+    "postText": "2026年12月2日(水)  通常営業です！ 11:00～16:00くらいです！  よろしくお願いします！  ※住宅地なのでおしゃべりしないで待っててください",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内"
   }
 ]
