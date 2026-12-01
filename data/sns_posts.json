@@ -51628,5 +51628,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日昼の部の営業終了告知のみであり、臨時休業や営業時間変更には該当しないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2127639685396845040",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2127639685396845040",
+    "postedAt": "2026-12-01T05:43:25.000Z",
+    "postText": "ただいまお並びのお客様をもちまして本日の営業は終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、スケジュール変更なし"
   }
 ]
