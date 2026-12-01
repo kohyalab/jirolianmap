@@ -51895,5 +51895,20 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kannai_2127656346690715758",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2127656346690715758",
+    "postedAt": "2026-12-01T06:49:37.000Z",
+    "postText": "こんにちは。 昼の部ありがとうございました。 トマトの波動終了しました。  なので、海老っちょ辣油作りました。　 ご希望の方は赤の食券でおねがいします！！  引き続き夜の部もよろしくおねがいします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の限定メニュー案内であり、営業時間の変更はありません。"
   }
 ]
