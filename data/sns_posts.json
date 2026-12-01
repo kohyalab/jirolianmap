@@ -52050,5 +52050,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容に具体的な営業情報の変更が記載されていないため、変更なしと判定しました。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2127866257940816137",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2127866257940816137",
+    "postedAt": "2026-12-01T20:43:44.000Z",
+    "postText": "おはようございます。  12月2日(水)  しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  タマネギカレー🧅🍛  本日もよろしくお願いいたします。 https://t.co/ByuvgV8VF7",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-NDK6oYB5eEN5LRJ7Fgf29ogUtMYgtE2D-oKMQ4bE2hWjbEEC77L1G5lv6FHZHaW6PUsVI3v8Y3KBJ9dCMBkI7MQBIe8UxV5Iyn61RTr8puZr2oi4mbaHcNEfCe9BWVjrzg6OE6VvM3AJggUAXAcxPg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OSc_xqYuL9YqedFbKJyZCmpF887YvG-kqclCmji_zziDAz3aKAXBuv5sCWtbQyZGyRV36C970UOP4zGGXZRElwXGUX9L-QVxWyuevNFlTymnk2pVGZx-7NepKU1nPhTz_DiwegtXIH-wjiV4f_0FZg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング等の案内であり、営業時間の変更はありません。"
   }
 ]
