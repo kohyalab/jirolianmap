@@ -51165,5 +51165,241 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_kannai_2127581057843409199",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2127581057843409199",
+    "postedAt": "2026-12-01T01:50:27.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  トマトの波動が残りわずかとなりました。無くなり次第終了となります。赤の食券でお買い求めください。 スライスチーズはまだ余裕があります。紫の食券でお買い求めください。  急な暖かさに少し戸惑いもありますが本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（トマト）の在庫状況に関する日常投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_shndaita_20261202_0_2127576756274208877",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127576756274208877",
+    "postedAt": "2026-12-01T01:33:21.000Z",
+    "postText": "2026年12月1日（火） 解ってる範囲の営業予定です！  水 〇 木 〇 金 〇(15:00くらい) 土 〇(15:00くらい) 日 〇  11:00〜16:00くらい お客さんたくさんいてうらやましくてなみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-03",
+      "hours": [
+        [
+          11,
+          16
+        ]
+      ],
+      "reason": "",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-01T02:02:00.451Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_shndaita_20261204_1_2127576756274208877",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127576756274208877",
+    "postedAt": "2026-12-01T01:33:21.000Z",
+    "postText": "2026年12月1日（火） 解ってる範囲の営業予定です！  水 〇 木 〇 金 〇(15:00くらい) 土 〇(15:00くらい) 日 〇  11:00〜16:00くらい お客さんたくさんいてうらやましくてなみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-05",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-01T02:02:00.466Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_shndaita_20261206_2_2127576756274208877",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127576756274208877",
+    "postedAt": "2026-12-01T01:33:21.000Z",
+    "postText": "2026年12月1日（火） 解ってる範囲の営業予定です！  水 〇 木 〇 金 〇(15:00くらい) 土 〇(15:00くらい) 日 〇  11:00〜16:00くらい お客さんたくさんいてうらやましくてなみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "hours": [
+        [
+          11,
+          16
+        ]
+      ],
+      "reason": "",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-01T02:02:00.466Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kawagoe_2127576783855948008",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2127576783855948008",
+    "postedAt": "2026-12-01T01:33:28.000Z",
+    "postText": "おはようございます！ 本日通し営業です☀️ ○11:00~20:00  🍜持ち帰りあります！  ウーバーイーツ始めました～🏍️  無料トッピング｢紅生姜｣あります☺️ トッピング時に「アレ」で！  よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127583580931178597",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127583580931178597",
+    "postedAt": "2026-12-01T02:00:28.000Z",
+    "postText": "@tyingycff80654 @ramenjiro_jal 太いブタとかだと薄くして大体同じグラムになるようにはしてます！ 小さかったら2枚のとこは3枚とかにしてました！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127583213518569521",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127583213518569521",
+    "postedAt": "2026-12-01T01:59:01.000Z",
+    "postText": "@tyingycff80654 昔も今も変わらず、ブタは大体これくらいというのは変えてません。 ステルス値上げって悲しいじゃないですか。  親方と二代目に 細かい事は考えず、余ったお金を頂く商売をやれと言われていまだにやってます！値上げしても追いつかず年々儲けが減ってます笑",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127581628516225373",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127581628516225373",
+    "postedAt": "2026-12-01T01:52:43.000Z",
+    "postText": "@kjMAjp3pEKsV6BL @26shinshindaita そういう事は多少はやってますよ！！  そういう日々の細かい話ではなく、大きくズレてってる何かがあるのなら修正したいなと。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127580325266252001",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127580325266252001",
+    "postedAt": "2026-12-01T01:47:32.000Z",
+    "postText": "@Justiceguy7 ありがとうございますありがとうございます！頑張ります！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127580116964503609",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127580116964503609",
+    "postedAt": "2026-12-01T01:46:43.000Z",
+    "postText": "@ramenjiro_jal @tree_tu7 喧嘩はやめてー🎵2人を止めてー🎶  お二人とも当店を愛してくださりありがとうございます🩷  兄弟子達みたく常連さんが食べれるか食べれないかのギリギリの量で盛る事ができず、少し食べきれなくて、大体お互い気まずい感じになるので、おかわりシステムをずっとやってます笑",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127578469655802338",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127578469655802338",
+    "postedAt": "2026-12-01T01:40:10.000Z",
+    "postText": "@tree_tu7 @hatakenorikun ドナルドさん、語気強めですが、擁護ありがとうございます！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2127577779495637263",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127577779495637263",
+    "postedAt": "2026-12-01T01:37:25.000Z",
+    "postText": "@tree_tu7 @hatakenorikun 態度悪かったですか？おそらくテンパってラーメン作ってただけなので、ご容赦ください。すみません。 券を出した時とは、着席時でしょうか？ ラーメンのかためは最初に言っていただかないと対応できません。汁なしはかため対応しておりません。(ヤワメは可)",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2127578751039082660",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2127578751039082660",
+    "postedAt": "2026-12-01T01:41:17.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。  昼の部11:00〜14:00 夜の部17:00〜20:00 よろしくお願いいたします！ https://t.co/ITJmvalakU",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QifAV6TKtvVJzqs7kn7xlD2LWHNhd2TIk6c6wr5elBVWHiDzQT_kjtIX09JLdwNgTVGh3sDoYrw9iArNFCS09lD4E89P1HTtEy3Iy_d_4NaUw1l2LZ52YihD45dIvzICmV_DCI_txXn17qm3wvANnw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
   }
 ]
