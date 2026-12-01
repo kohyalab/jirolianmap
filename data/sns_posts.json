@@ -51581,5 +51581,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日分の売り切れ報告のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2127621002301694303",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2127621002301694303",
+    "postedAt": "2026-12-01T04:29:10.000Z",
+    "postText": "申し訳ありません、ただいまの方まででお昼の部終了です。夜の部もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの昼の部終了告知のため、営業時間の変更には該当しません。"
   }
 ]
