@@ -52138,5 +52138,42 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2127898418072965128",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2127898418072965128",
+    "postedAt": "2026-12-01T22:51:31.000Z",
+    "postText": "本日 ◇12/2 【昼】 →こちらをご覧のお客様限定です！ ↓ ※お客様ご自身で→丸の🟥赤又は白🤍食券を１枚お取りになって席までお越しください。→食券は券売機の前の台の二段目に置いておきます。 ※必ず着席時にお出しください。 ※サービス中の目印は［黄色いハンカチ］ どうぞご利用下さい♪ https://t.co/aRnrUI17oB https://t.co/HuPhVZCi4f",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rKvyOQlKcOdH7oloNG_-794Ocgjv6vhrXWJuyphleLsVXia87sC2nzH_sl6k4n6zbWVM5Nl2vM1j_pRuutiaJK4ybYA7srXouSYywa4TDWQ3XdcAlAz4uXWZCIro6YlCZs2OuQ3Jc9fM1XtRl-ZWyw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ot1XiGIDz_uDY8KXxanZX3cHdVIukwp3V8jcjZONcdp4e4siMO8_KilF_22eVUcYcbheAAmHOiGitqRA9XnbmeFHSlcu4ZUXmaBwDovvI7vATwxS35c_cCmdIQ9YhjU4MMVhlWvkMo_txcoTOKiSZg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zaZ4SPdHkshtyU5HLpWO6R2v6I2UBEhLhVWYpfs4qDFRB0VnVtij28O1UP2_gG4gKGV6G9-tLXC2JNuYR7PJE9r922q4bQixqx0l8PLreZFsijopl4-TPatJW2RHpXTX-dWLCOcsgXOmuP3kf7fVIw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nCdaeH0aBa-lojQkVAnoMYElFu5-vrezCCnTH534HW9CJx1HA6VbUOFB3HetKmWJffD-n_uFCct5mRJwCnpGV0xsgxX7agnh3gA0W4Vgyj88Hnhb2lagX7dAWGZLN25c7Drhfk_65a4w20lJBI3BWw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eJvQUkz4n-A07O1DGQHVgprnM3OdfFbg4cOg0WLhER6gIuz2jf9i5lpwbJ6c9DzpW5w7fco-l1aLYWtvNURu3ot8QCGg0R1jlHrCq468aG9GRywkwoqc5OY6iocm3KroE1mNuTuNGBIvG7A083-J-Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CVyxAmCeSpxGy07ABI9_iTD_NdcxEHJbODfdjV0Hjyk4Hy8vYhYGxqcIvIBaNCutLOdbY9P0e3x0aNU4kqAB2vddzuwRIJ-2-CZAFlezRCAGPCiRoI2d_BsBxIxznwxCT0RFxohzF6fr9L-vy_27vQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（刻みしょうが）の提供に関する案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2127900433813500044",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2127900433813500044",
+    "postedAt": "2026-12-01T22:59:32.000Z",
+    "postText": "大泣きもやります！ わさび増量です！  ＋1  100円 ＋2 200円です！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
