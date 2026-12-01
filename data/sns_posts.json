@@ -51992,5 +51992,33 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_kyoto_20261201_0_2127725500114280630",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2127725500114280630",
+    "postedAt": "2026-12-01T11:24:25.000Z",
+    "postText": "大変急ではありますが、従業員体調不良の為、本日21時に閉店させていただきます。 遅い時間にご予定してくださっていた方には申し訳ありません。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "hours": [
+        [
+          17,
+          21
+        ]
+      ],
+      "reason": "従業員体調不良のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-01T11:32:03.517Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 従業員体調不良のため"
   }
 ]

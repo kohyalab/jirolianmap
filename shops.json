@@ -6202,6 +6202,20 @@
         "reason": "材料の都合",
         "sourceUrl": "https://x.com/jiro_kyoto/status/2125131887601742082",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-01",
+        "hours": [
+          [
+            17,
+            21
+          ]
+        ],
+        "reason": "従業員体調不良のため",
+        "sourceUrl": "https://x.com/jiro_kyoto/status/2127725500114280630",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-01T11:32:03.517Z"
       }
     ],
     "shiftsByDay": {
