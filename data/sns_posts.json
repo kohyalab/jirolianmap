@@ -51566,5 +51566,20 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2127607285241553345",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2127607285241553345",
+    "postedAt": "2026-12-01T03:34:40.000Z",
+    "postText": "本日、12/1、昼の部 肩ロース、切り落としは 売り切れました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日分の売り切れ報告のみであり、営業時間の変更はありません。"
   }
 ]
