@@ -51910,5 +51910,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の限定メニュー案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2127664488795251065",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2127664488795251065",
+    "postedAt": "2026-12-01T07:21:58.000Z",
+    "postText": "お世話になってます。今日のタレはニラと肉カス多め、タマネギ、ニンニクがメインです！ラーメンにかけたら実質ギョウザになるタレです🥟笑　希望の方はニンニク入れますか？の時にタレとお伝えください！ https://t.co/F3VcUrJfGg",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ba-DVqCz0sSdRavuruyYhMJm2rmjE4TiCKB29YlTii3pSVHnb2gfghMvnVGCpFsmvneiJI9DAyDiOzsllnlSo3JVfP5sg8eBbVuCDuz-99JyrXyp5dVWSk3qLoUjl3hNCduF2m95W9BI9gidKlmvtg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（タレ）の案内であり、営業時間の変更はありません。"
   }
 ]
