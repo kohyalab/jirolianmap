@@ -51942,5 +51942,25 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2127684684935205247",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2127684684935205247",
+    "postedAt": "2026-12-01T08:42:14.000Z",
+    "postText": "明日 ◇12/2水 【昼の部】 10:20〜14:00 【夜の部】 17:00〜20:30  →［グッチーズチーズ］ →［相撲部屋のしょうがダレ］ やっております！  →明日昼夜［すき焼きタレ生たまご］🉐🈹！ ※券売機50円引き設定  どうぞー♪ https://t.co/zfy1UV6POX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Y2qbEb7EpXI4mf_dNKoDRbHkCnoCWeDduIaFlbX9bsQ4F8EvXanu3v6YY_k_xaTVnHI3nry0HoUgBO2OtwIiKvrh6j8EM7SFhoqj0794Kdz0h6LRyByQKBo6ROv7tZ6XVXpWZyfaO5PWD3426qud6g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CPo9soegs978-3uEQ5Y1L65FKtFutYXRqQDaJ6y1wm9x-asCkI6i8MTAglEQXj_gqObUHXPLmSj9ZJ1G8DlE44QW6m-AV9Jy55VPibf1fibZirICGtZWFvE6ylxDORdSFrrcIBtTBbwhXNqzyuL8qQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OmdL_TwXueM4gGz1-yF3_6eoAS4Y_usJdYxWp_6RdMNJA0A5IAR8qxkviY0hDrQKYZp9GrPgESE0YB0FLhwumtdSKGEhrnNvY09NXMvOQlyLmVul2l-8K4f29MnS2uXxuWpaH14hfV7MkUyPc7w8NQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BsdKRIfK65V-XrYLxyeG5pJzgDpa6dtwVs9_haRL08IucYW7jp5CSFwRrebzoFfyM_miWu9y8-9RbmA3sJAReWLSM0kd5jhF9W5mTlaxVm3dBDH2U0CqKW1toTLqLPgtcoGi6WXM9h31SnqtDVDnvA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューおよびトッピングの案内であり、営業時間の変更はありません。"
   }
 ]
