@@ -52434,5 +52434,25 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2127945624205357216",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2127945624205357216",
+    "postedAt": "2026-12-02T01:59:06.000Z",
+    "postText": "おはようございます！ 商店街のお客様感謝祭が行われてるみたいです！ ラーメン食べがてらこちらのカード持って行って御応募ください！！ 本日もお待ちしております！ https://t.co/EDOJqQaFN4",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OKApP4Q8LDkJOHRZIe5t4yvAV3EznyUhtBplet01HjVI70ALwKG8oUuxIavqVwauZ2DPqieRCi9vSSxRUMphrxEhMvc6H0KeS8uyH28S-jA2ARWUD8n9hXTysiSYynQ3WONQWLMWcu4RbHgjHma-dA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AeOQts559yoiP8q1K-rW5eiiDF5ZBrolBHxXTzUqoS9Xq4oMsNQuGTw1AqsNjmP1UjRlhtFjS_8TVfwW1DIOl_4m-uxaDa_0VrMc217STCfOu_TL29e58a1GBH2MZCOnDKiPi-0C9JEh_C80uKPYvQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zztjfuyYL2peb3U4H_G_cxDXQppjIj6qqlrr_YWPamZC1v-Kn0rnOjCRPjea2uDSOMa8cinKSZ1YXk2DgAZRxPpiw5KnCHx_8MmLjuw60TQ0v17EfjsL9qs2sskY8aDueZYBxql5ZHLKnMoXhlfWfA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-I_JNxsB3nyOJKgEGnUFjfTq037mVvLDLr_N36zblRu6stSNZIwttPuUbcy30_H7iy_0lKmpFpkhrMw98zfhlrSgIktalAH8FX0e0ht_DAhEV8FPQ3nY6WYbT0PrnrD8Nl0qY6Nr-UakKGzQ8QAt4Uw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
   }
 ]
