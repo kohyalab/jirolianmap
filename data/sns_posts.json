@@ -52813,5 +52813,28 @@
     "processedAt": "2026-12-02T16:07:11.176Z",
     "aiStatus": "no_change",
     "aiReason": "営業時間の変更や臨時休業に関する言及はなく、日常のプライベートな投稿です。"
+  },
+  {
+    "id": "sns_post_shndaita_20261203_0_2128229132299534398",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2128229132299534398",
+    "postedAt": "2026-12-02T20:45:40.000Z",
+    "postText": "2026年12月3日(木) 機材トラブルでお休みします！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "hours": [],
+      "reason": "機材トラブルのため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-02T21:01:40.214Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 機材トラブルのため"
   }
 ]
