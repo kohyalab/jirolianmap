@@ -52293,5 +52293,146 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の報告であり、臨時休業や時間変更はありません。"
+  },
+  {
+    "id": "sns_post_nishidai_20261229_0_2127938361998676338",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2127938361998676338",
+    "postedAt": "2026-12-02T01:30:15.000Z",
+    "postText": "おはようございます。 ご確認をお願いします。 https://t.co/8Qx62hKgE3 https://t.co/X7AHGIyGnT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VcM7H6jgUl-h3-gWieeA5EytUoXYhJIkmaWQMt12BDupwkz_VQDO81NeFv1xEZYCpdCf0Q7uPMw460Xf3-ZkI6rW_phEtMvA65ALnSmkZnqa3LU_Utrp6VIp2e_K9VSvH3dnzTbBnIaO8wFv-tt0mQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Rd7OOCEoWBHa86GKRj8gkv9A4w3NWhPOYDJw9zDE_o5C97Bj0Q0Zen1R5cqYL28BwYU59k2vqIluODkHZaF0mBLaF9uImlW7dGVQwMlK2IQmtJkqasT9BeHIE8yNoBNLZViEkIsQNz9e7bbZYeeJrg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rd9rbrqS6w9BSrWGVTsRYMaZY_1gwfzR1A1xIEP2RTwJyv2HshZR0jPKCMFgQ-tPmZWYwoJgKYhg_oA97XJoESJkBiq1JQ-8HM6KzTf8__93d0pvtyKchPlU2dwDOJ6xtW2BkvU1GxkGFfR1aF_bCg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          10.25,
+          13.5
+        ],
+        [
+          17.25,
+          20.5
+        ]
+      ],
+      "reason": "年末営業",
+      "confidence": 0.9
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_nishidai_20261230_1_2127938361998676338",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2127938361998676338",
+    "postedAt": "2026-12-02T01:30:15.000Z",
+    "postText": "おはようございます。 ご確認をお願いします。 https://t.co/8Qx62hKgE3 https://t.co/X7AHGIyGnT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VcM7H6jgUl-h3-gWieeA5EytUoXYhJIkmaWQMt12BDupwkz_VQDO81NeFv1xEZYCpdCf0Q7uPMw460Xf3-ZkI6rW_phEtMvA65ALnSmkZnqa3LU_Utrp6VIp2e_K9VSvH3dnzTbBnIaO8wFv-tt0mQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Rd7OOCEoWBHa86GKRj8gkv9A4w3NWhPOYDJw9zDE_o5C97Bj0Q0Zen1R5cqYL28BwYU59k2vqIluODkHZaF0mBLaF9uImlW7dGVQwMlK2IQmtJkqasT9BeHIE8yNoBNLZViEkIsQNz9e7bbZYeeJrg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rd9rbrqS6w9BSrWGVTsRYMaZY_1gwfzR1A1xIEP2RTwJyv2HshZR0jPKCMFgQ-tPmZWYwoJgKYhg_oA97XJoESJkBiq1JQ-8HM6KzTf8__93d0pvtyKchPlU2dwDOJ6xtW2BkvU1GxkGFfR1aF_bCg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 0.9
+    },
+    "processed": true,
+    "processedAt": "2026-12-02T01:31:52.080Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
+  },
+  {
+    "id": "sns_post_nishidai_20261230_0_2127933692853276873",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2127933692853276873",
+    "postedAt": "2026-12-02T01:11:42.000Z",
+    "postText": "おはようございます。 ご確認をお願いします。 https://t.co/CwAS9dRBnX https://t.co/X7AHGIyGnT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VcM7H6jgUl-h3-gWieeA5EytUoXYhJIkmaWQMt12BDupwkz_VQDO81NeFv1xEZYCpdCf0Q7uPMw460Xf3-ZkI6rW_phEtMvA65ALnSmkZnqa3LU_Utrp6VIp2e_K9VSvH3dnzTbBnIaO8wFv-tt0mQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため"
+  },
+  {
+    "id": "sns_post_nishidai_20261231_1_2127933692853276873",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2127933692853276873",
+    "postedAt": "2026-12-02T01:11:42.000Z",
+    "postText": "おはようございます。 ご確認をお願いします。 https://t.co/CwAS9dRBnX https://t.co/X7AHGIyGnT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VcM7H6jgUl-h3-gWieeA5EytUoXYhJIkmaWQMt12BDupwkz_VQDO81NeFv1xEZYCpdCf0Q7uPMw460Xf3-ZkI6rW_phEtMvA65ALnSmkZnqa3LU_Utrp6VIp2e_K9VSvH3dnzTbBnIaO8wFv-tt0mQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261203_0_2127935616692425003",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2127935616692425003",
+    "postedAt": "2026-12-02T01:19:20.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00  ※明日、12月3日はお昼のみの営業とさせていただきます。ご迷惑をおかけいたします。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-02T01:32:52.754Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]

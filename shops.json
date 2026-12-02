@@ -3953,6 +3953,15 @@
         "sourceUrl": "https://x.com/jiro_nishidai/status/2125031958271152174",
         "autoApplied": true,
         "autoAppliedAt": "2026-11-24T01:01:45.270Z"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [],
+        "reason": "テイクアウト販売のみのため店内営業は休業",
+        "sourceUrl": "https://x.com/jiro_nishidai/status/2127938361998676338",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-02T01:31:52.080Z"
       }
     ],
     "shiftsByDay": {
@@ -8631,6 +8640,20 @@
         "reason": "",
         "sourceUrl": "https://x.com/jiro_NGY/status/2123640140560257037",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-03",
+        "endDate": "2026-12-03",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_NGY/status/2127935616692425003",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-02T01:32:52.754Z"
       }
     ],
     "shiftsByDay": {
