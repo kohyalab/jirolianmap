@@ -52536,5 +52536,40 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定トッピング（刻みしょうが）の提供に関する案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2128010246140682389",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2128010246140682389",
+    "postedAt": "2026-12-02T06:15:53.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/nh6aDQXwMR",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Z30nv1MJMJQfXiFavE2xnV9P-l7zk3W4dMojeBDSncXtPCna1R1_9SLzzpUE06DfznCs-T4CHzPud1RBX36N1Vd2daBOS2B8jyD3CV1YjQEJAe8imTCbAhjZOy--2Yk-vjBwPP_u0NlfF3M6jCX9ZA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rMcRULKKIS4eCLnpr7K6KW9zAg4eKbuuZMyZGjiuNVqstrj8b4XeyocpsW7BFweTxpmNF5sWu3VIfg5SITYphLjqk_hPfzfRKzay4aolGDgCT6IF8DaaPZNRANcLqN_ClpFCDEIvZOqXvi6NK-CnuQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-B2AfCLXH7N8DtCIhKG3g-DsO6HGHxMRk5FqU_vQQh36NSdbVPTDfJ5MCK776c_OQIGIqUDEy9995f6YJ44KeVnHgPA1TKr9vyjj9_uNYcqvZz7ERSHD6ikSdoxbiNy2ocSwgOd9OgykJ2HQ0lzNvOA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-PdVYpkOygIwRdIVX2Rj9fIYr-CahLBhjQyq-bkmyuy0VCXKmBESw_pf33amfksLGHzNg7BoSQej12pNogqNCAQWrd_5-p5g9J-rKQ_8qPeEbsgBYMwNVWVB95o8Jm4L90BE8V00otEEspd3t5o-Ulg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2128013741975613711",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2128013741975613711",
+    "postedAt": "2026-12-02T06:29:47.000Z",
+    "postText": "いまいるひとでおわりです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
