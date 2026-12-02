@@ -52641,5 +52641,37 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2128037595330597137",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2128037595330597137",
+    "postedAt": "2026-12-02T08:04:34.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_tochigikaido_2128038798319919554",
+    "shopId": "tochigikaido",
+    "shopName": "栃木街道店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Tochigikaidoten/status/2128038798319919554",
+    "postedAt": "2026-12-02T08:09:21.000Z",
+    "postText": "先日は周年のお祝いをありがとうございました。お声がけしていただいた方もありがとうございました。嬉しかったです。もう少し頑張れそうです。さて今季の新米もだいぶ減ってきましてあと2週間もつかどうかという感じです。まだまだラーメン&ライスを楽しみたい方はお早めに〜🍜🍚 https://t.co/nxr32lw5zI",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-qVECHF3keaLBqHldrq-UlIgDUfX_1ZpF8cYK62LGJ49uCkD5PIE6RHJuViKFfBWu2xhWhLxTfWLdGXVOJ6dyRSmT6X_vu_IGlxIlIfIZqZY-gwcMr__M1RBphRl_iquNLYCM0NoP9wYW5eFIHyW2wQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "周年のお祝いに対する感謝と新米の在庫状況に関する日常投稿であり、営業時間の変更や臨時休業に関する記載はありません。"
   }
 ]
