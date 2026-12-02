@@ -52205,5 +52205,93 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_tachikawa_20261208_0_2127924021060882439",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2127924021060882439",
+    "postedAt": "2026-12-02T00:33:16.000Z",
+    "postText": "12/2(水)、昼夜とも時間内売切れなし営業です。 昼11:00-14:30 夜17:00-21:30  ①カレー変更券 　新たなver.で仕込んだので売切れなし。  ②持帰りラーメン販売します。 　標準:2人前のスープと生麺+ブタハーフ https://t.co/9lGYWkgA2s",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-k4HMun9bt1qLvm2j1v55gRY2WpeuYl2mXQN_8dvgr-ect9lQBAugqr7_sFFJNlbwJhLIVxmVo-TFjfY7cer9uQXDR3gYnqd7hYgCXv9G9z7XvEt2VxcastTGjQCyUoXkNRIUaCbymUtQ-no6cNAtcg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ltTuo3kgjmX09ZnEHipldMfgc6y80EWVWo2jIWHUdYCElM79uDXgaBYcdgKoi5kjnAMEeNYAMDTThfK5VoRpVk1zFW0TV40B1eo95WaLDmIIg7QimGIRYbcG3XgHrO282mu0c3Z5LOKVe8lj8_zIbQ=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "hours": [
+        [
+          11,
+          14.5
+        ],
+        [
+          17,
+          21.5
+        ]
+      ],
+      "reason": "特別営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-02T01:03:34.124Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 特別営業"
+  },
+  {
+    "id": "sns_post_tachikawa_20261222_1_2127924021060882439",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2127924021060882439",
+    "postedAt": "2026-12-02T00:33:16.000Z",
+    "postText": "12/2(水)、昼夜とも時間内売切れなし営業です。 昼11:00-14:30 夜17:00-21:30  ①カレー変更券 　新たなver.で仕込んだので売切れなし。  ②持帰りラーメン販売します。 　標準:2人前のスープと生麺+ブタハーフ https://t.co/9lGYWkgA2s",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-k4HMun9bt1qLvm2j1v55gRY2WpeuYl2mXQN_8dvgr-ect9lQBAugqr7_sFFJNlbwJhLIVxmVo-TFjfY7cer9uQXDR3gYnqd7hYgCXv9G9z7XvEt2VxcastTGjQCyUoXkNRIUaCbymUtQ-no6cNAtcg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ltTuo3kgjmX09ZnEHipldMfgc6y80EWVWo2jIWHUdYCElM79uDXgaBYcdgKoi5kjnAMEeNYAMDTThfK5VoRpVk1zFW0TV40B1eo95WaLDmIIg7QimGIRYbcG3XgHrO282mu0c3Z5LOKVe8lj8_zIbQ=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "hours": [
+        [
+          11,
+          14.5
+        ],
+        [
+          17,
+          21.5
+        ]
+      ],
+      "reason": "特別営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-02T01:03:34.143Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 特別営業"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2127930238298677675",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2127930238298677675",
+    "postedAt": "2026-12-02T00:57:58.000Z",
+    "postText": "本日通常営業いたします。  おかげさまで二周年を迎えることができました。 お祝いのお言葉、差し入れありがとうございました。 今後ともよろしくお願いいたします。 https://t.co/mHtuFwEw74",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iEi0jmcjkH60FVIWFcYZr44_hbFxPK61BrHHNlVIYBpXrT8vs1aXasgyTWRLRJ3_GY3YJRWeHhsOcG16dOtDV5hysAp9XlGHlZ2lQ2adk6wsW-b07CEHpbN6EEfd7Hx0zG8JXcN-azSbGTBvXXABcA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-U24b9KIwk-2Z8bVDQ6L95MmpDLVabUddWYxr_ndeeA905FU_RQ22jx7OD1OZ5lW4d5xfotVFNnLLiXPG4DwH7NP94yVFT241NY2YXW_XwE8_a6tvsB5VvbEQGbcVeP-Fe_3aQuxeFhgUbc6Jo3BH_Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の報告であり、臨時休業や時間変更はありません。"
   }
 ]
