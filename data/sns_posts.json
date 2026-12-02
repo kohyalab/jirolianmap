@@ -52609,5 +52609,37 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kameido_2128028513416684031",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2128028513416684031",
+    "postedAt": "2026-12-02T07:28:29.000Z",
+    "postText": "ウチのネコたちに早めのクリスマスプレゼントを🎁🎄 https://t.co/tddPXw8tRE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-JjaS-Xrb5K3N47KUMbwc1e8UouZhlAjL4QlnEbWeMecFhIoDBmuATjmJHAbVM5P7XIV3hLl-3a6IGBvXxuukDDgz4OMX8f4wMiKiyZAR-y9PN60K-jW5iyZTAllCsCV_KkVTbWXTiNby1m5rRAaLSg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_mention_kameido_2128023061828153465",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2128023061828153465",
+    "postedAt": "2026-12-02T07:06:49.000Z",
+    "postText": "@ippatu358 ノーマル買った後にアーリーアクセス権ついたフルバージョンの存在を知り出費覚悟でフルバージョンも買ったら先にノーマルを予約した場合アーリーアクセス権が使えないのを後から知り絶望してます😇",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
