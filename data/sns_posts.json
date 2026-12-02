@@ -52571,5 +52571,43 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2128017116880367714",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2128017116880367714",
+    "postedAt": "2026-12-02T06:43:11.000Z",
+    "postText": "毎度ありがとうございます。 ラーメン二郎越谷店です。  夜の部「つけ麺」やります！ 塩ラーメン「現金100円」にて対応します。 ご来店お待ちしております🙇 https://t.co/v30C76PmXt",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の限定メニュー案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20261203_0_2128016212357771305",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2128016212357771305",
+    "postedAt": "2026-12-02T06:39:36.000Z",
+    "postText": "こんにちは。  明日12/3金曜日　終日  【臨時休業】  急で申し訳ないです。 宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-02T07:02:52.735Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
