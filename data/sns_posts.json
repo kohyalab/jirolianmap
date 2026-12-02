@@ -52728,5 +52728,22 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kameido_2128109470584799720",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2128109470584799720",
+    "postedAt": "2026-12-02T12:50:10.000Z",
+    "postText": "気に入ってくれたみたいで良かったぜ✨ https://t.co/fiCUXvwjBd https://t.co/gABme5MtBt",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7T9DyWaosn2-KDplNVzy5fntCEO3DjE4UP15gsimAxKYm5m-frX3gTAhv6QYLn4npuBsFJdNGPU7yjJrT3v6a2eMlSUuanrClHQbZbGS5Y_pynPWWZ-uEJsexjYjTcNFbhT2MyeHMdo5mEpIOW6bjQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業時間の変更や臨時休業に関する言及はなく、日常の投稿です。"
   }
 ]
