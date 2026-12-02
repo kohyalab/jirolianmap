@@ -52705,5 +52705,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日夜の部の営業終了告知のみであり、臨時休業や営業時間変更の告知は含まれていないため、変更なしと判定。"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20261203_0_2128078263893590373",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2128078263893590373",
+    "postedAt": "2026-12-02T10:46:10.000Z",
+    "postText": "こんにちは。  明日12/3木曜日　終日  【臨時休業】  急で申し訳ないです。 宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
