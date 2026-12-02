@@ -52673,5 +52673,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "周年のお祝いに対する感謝と新米の在庫状況に関する日常投稿であり、営業時間の変更や臨時休業に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2128048247759663231",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2128048247759663231",
+    "postedAt": "2026-12-02T08:46:54.000Z",
+    "postText": "【お知らせ】  差し入れ・贈り物について、今後の対応を統一させていただくことにしました。  これまでお気遣いいただいた皆様には感謝しております。  今後はお気持ちだけありがたく頂戴いたしますので、ご理解とご協力をお願いいたします。  小岩二郎 https://t.co/vm9g4iONli",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-LpFF2tlISt9M3E8nvsn2rtQtSkmK5-VqrBMqdiyQbteyPU_ItpvmoeN0WptqOCv0OJ3smb3n4AQShpqa8S6xbIw36y7DycLkL80U2TOjUQB1pcr8AO6U1h-CSYYayVFTKVmhucSZ355pcHj7OCFApg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "差し入れ・贈り物に関する方針変更の告知であり、営業時間の変更や臨時休業に関する情報はありません。"
   }
 ]
