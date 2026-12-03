@@ -53465,5 +53465,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の報告のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2128384467047968793",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2128384467047968793",
+    "postedAt": "2026-12-03T07:02:55.000Z",
+    "postText": "夜の部もタレあります！ https://t.co/jq9sujiRNz",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な営業案内であり、臨時休業や営業時間変更の記載はありません。"
   }
 ]
