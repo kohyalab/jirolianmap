@@ -7942,6 +7942,20 @@
         "sourceUrl": "https://x.com/genkimoriya/status/2125200950457688424",
         "autoApplied": true,
         "autoAppliedAt": "2026-11-24T12:33:00.416Z"
+      },
+      {
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [
+          [
+            10.5,
+            16
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/genkimoriya/status/2128407930940854626",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-03T09:02:03.257Z"
       }
     ],
     "shiftsByDay": {
