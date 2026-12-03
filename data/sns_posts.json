@@ -53218,5 +53218,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "オーダー方法の変更および価格改定に関する告知であり、営業時間の変更や臨時休業の告知ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_mention_shndaita_2128331171952214177",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2128331171952214177",
+    "postedAt": "2026-12-03T03:31:08.000Z",
+    "postText": "@WAKATU106 西武線運転見合わせ中！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
