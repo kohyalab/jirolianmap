@@ -8773,6 +8773,29 @@
         "sourceUrl": "https://x.com/jiro_NGY/status/2127935616692425003",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-02T01:32:52.754Z"
+      },
+      {
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_NGY/status/2128618102275584283",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-03T22:32:38.871Z"
+      },
+      {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_NGY/status/2128618102275584283",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-03T22:32:38.964Z"
       }
     ],
     "shiftsByDay": {
