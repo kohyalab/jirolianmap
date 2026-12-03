@@ -53037,5 +53037,20 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2128293665101713720",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2128293665101713720",
+    "postedAt": "2026-12-03T01:02:06.000Z",
+    "postText": "3日(木)通常営業です🍜",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "3日(木)は通常営業です。"
   }
 ]
