@@ -53052,5 +53052,152 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "3日(木)は通常営業です。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2128303990958129384",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2128303990958129384",
+    "postedAt": "2026-12-03T01:43:08.000Z",
+    "postText": "お世話になってます。本日のタレは肉カス、生姜、青トウガラシ、ニラ（少々）です！やはり一味唐辛子より生の青トウガラシの方が旨味がありますね🌶️少し辛いのでご注意ください🥵希望の方はニンニク入れますか？の時にタレとお伝えください。よろしくお願いします。 https://t.co/ag832mt1j3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-fhXvRZXmrzY77qYvbO7uqWHialoseOsiNQ4BQyVh2KupGgK2TzAeVVYzXIBrecfuAMiuS6puFPsBobxVMR0EmQaV-Di_KwZ0Ap_Hzw-bNcHsHBlKJBiRSufJDssKI-sYhbSMwePOpeb_Aqg0YTm0vw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（タレ）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2128306902547484731",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2128306902547484731",
+    "postedAt": "2026-12-03T01:54:42.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  エビッチョラー油、スライスチーズ用意しています。券売機でお買い求めください。  寒かったり暖かかったりで体調を崩しやすくなってきたので、皆様も体調にはお気をつけください。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2128302043723112567",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2128302043723112567",
+    "postedAt": "2026-12-03T01:35:23.000Z",
+    "postText": "12/3(木)昼夜とも時間内売切れなしです。 昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに  ②からいカレー変更 　「赤」をカレーに加えたver.です！  ③持帰りラーメン販売します。 　標準:2人前のスープと生麺+ブタハーフ https://t.co/SFHAO10b6i",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UmEfTx6B-KeULmf5YGVp0_Y6joUgO9tWS1vPEyECaic9o_669npWHAC-CbJ7TfHA7aYH_caJpBrz9FpeVnu9cOl3Ks_EPVeZw9wwqkNiZCniBVHOMiCSyPneaWxaMncFcSN3lxBhM5yFZAbbSqqkWA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EZYPMVDrlNQsgGNKH9zQZU0w4TDq0l8zmuIAfnsC_33ueWnbE6TCFaoWGaeFqz3Aaps2PhITWz0OrL4b5pBHXCsFbOMXhofEaOSt_9H9_imyP9icuUiiGlBA5JlUIvno7NYbcvFEgjh7dpFg_Z0Nlg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kawagoe_2128306650650140715",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2128306650650140715",
+    "postedAt": "2026-12-03T01:53:42.000Z",
+    "postText": "おはようございます！ 本日通し営業です☀️ ○11:00~20:00  🍜持ち帰りあります！  ウーバーイーツ始めました～🏍️  無料トッピング｢紅生姜｣あります☺️ トッピング時に「アレ」で！  よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の範囲内であり、臨時休業や時間変更の告知はありません。"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2128307241543684150",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2128307241543684150",
+    "postedAt": "2026-12-03T01:56:03.000Z",
+    "postText": "本日通常営業！ ネギあります！ よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2128308238219444584",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2128308238219444584",
+    "postedAt": "2026-12-03T02:00:00.000Z",
+    "postText": "おはようございます！！本日天気も良くラーメン二郎日和です！ 平日のお昼割と空いてますので、おすすめです！お子さん連れが増えて欲しくてテーブル席作ったのですが、そこまで増えません笑 怖くないので是非どうぞ！！ ナベ、テイクアウト、ロケットナウも承りますので是非是非！！ https://t.co/HoGXIIZ0IA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-J2XICQaBC2j9n6XzzMbPzNIPLbgwNL2nHww-1PRPsTHYCHLg_PB7y4sM6EUB09Tb5E9uIl2nWawtanF9WaBeqkQYYNQdInNclQvjQXfqyECAQtA8a6Fr8nzrBk3642E-x1IF_l16ZmJYZFTwbev_Fw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gMMdHe5ZNqTQIuLfQnbn-ySG_NHNqNvDRy6Gr5sFAq1sjcrLRHlj9qekO4NbYSYerXMgYb_8AdS2D9QXNoAs13g2NPJAAxsDVYEme5J5z1UQi-akRzCQsRE5225YJUn9z-mW0OkSkUI-821PVKuORQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-JjXgDT81p-uC2xkGivooD5hXX_Yr5yPVhDM8BRJq0W57ajkn3s9NioKNaiAgTfSNYLYJ3zPvns4k5-ltO8I4qCtqqMmHjggMKP3mKm5F9450UJltswRndcxu2DYghUcfpmj0TnpzX0E1KGYBA26L2g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SmSbBxXHz-NFD7U9A8ghQO_sdbgJ-gn56rGdZYcipwvQnlstjb0Tb2PfxuIZjZLFnPEhGGXROaI5ek-2h64ZZPBTIXRQCo_GoYQAuFIUxb-P3p10TYutJiNeQUvu2ZyGYAeBNlCwWPe9eRz6DyY_vw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261203_0_2128301595800805609",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2128301595800805609",
+    "postedAt": "2026-12-03T01:33:37.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。  本日は昼のみ営業となります。 営業時間11:00〜14:00  よろしくお願いいたします。 https://t.co/nHPHOcolRr",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-h8dUDR405DVLPV1FUWotSSqClUouX8LjpRZk4OTlxKpqew44pApTW2Ge6ET8FiFXjXFlEvOm1Gsrl54ERlm7EY9g-aR9tLbRaXG5LURXZdp20YkW9FAJFBcF2fEAck2z6AzJHMBGq4DiI_zpee1ibw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_okinawa_2128308920527749425",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2128308920527749425",
+    "postedAt": "2026-12-03T02:02:43.000Z",
+    "postText": "島唐辛子が手に入りましたので、練り唐辛子を仕込みました。※豆板醤風  まだ量産できるほどの量はご用意できないため、今回は仕込めた分だけの販売となります。  数に限りがございますので、ぜひお早めにどうぞ。  辛いです🥵 辛いもの好きの方はぜひお試しください！ 🌶️ https://t.co/BlTsQ5Vjai",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zvl9Ehb0jMEheRi8Jm6GAToFJ3unNWtwfT_xzC5SvPsc4nqFDvH2T3SOOpDFfRexysdV-VIngXz8mI7Y_I5GppeQ2NqdolzzAZVT1O-H2QKh-CPf1D-GFKoy6r39weYhMsHaA3M6hlkqZI1E7vG6aA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（練り唐辛子）の販売告知であり、営業時間の変更はありません。"
   }
 ]
