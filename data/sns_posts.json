@@ -53630,5 +53630,22 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2128600406620336613",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2128600406620336613",
+    "postedAt": "2026-12-03T21:20:59.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月4日(金) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇 https://t.co/zTBdbUvUQg",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zQU7CeYLNqbr81CKZae7bjwJrD7wI5PXCG93jEhc_uKw3K-FJJ1uX63HZAn3RVC4JIoQDcAOIKScBYfGEa8cH6Y4sQ53IPuu8kQPvt9bVz7VVEDvzGeLvFfO-Vp8ITeL35hi1DFBUNG7kGe5NNSf1A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内"
   }
 ]
