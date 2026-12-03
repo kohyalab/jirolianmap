@@ -9168,7 +9168,13 @@
     "takeout": "",
     "hoursNotes": "",
     "remarks": "",
-    "temporary": [],
+    "temporary": [
+      {
+        "startDate": "2026-12-02",
+        "endDate": "2026-12-03",
+        "hours": []
+      }
+    ],
     "shiftsByDay": {
       "0": [
         [
