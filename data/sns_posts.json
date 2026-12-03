@@ -53293,5 +53293,177 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了報告のため、変更なし。"
+  },
+  {
+    "id": "sns_post_sengawa_20261206_0_2128376728129273885",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2128376728129273885",
+    "postedAt": "2026-12-03T06:32:09.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/bz0HKaSSJT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tZna-sULoKrw9nB7aYIoYjcnfMuxgWS-YdEi6XO5uY3CO-EFavTyTJEZaNdTHEmhdg40cguom1S6JgS03xPv37V0FLnJsIa03zSS8rjkz_41pDzxo2-bDQ5kEDKtGAOQbj-Q7tO15JcVG0h-msOJoA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sengawa_20261213_1_2128376728129273885",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2128376728129273885",
+    "postedAt": "2026-12-03T06:32:09.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/bz0HKaSSJT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tZna-sULoKrw9nB7aYIoYjcnfMuxgWS-YdEi6XO5uY3CO-EFavTyTJEZaNdTHEmhdg40cguom1S6JgS03xPv37V0FLnJsIa03zSS8rjkz_41pDzxo2-bDQ5kEDKtGAOQbj-Q7tO15JcVG0h-msOJoA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sengawa_20261220_2_2128376728129273885",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2128376728129273885",
+    "postedAt": "2026-12-03T06:32:09.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/bz0HKaSSJT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tZna-sULoKrw9nB7aYIoYjcnfMuxgWS-YdEi6XO5uY3CO-EFavTyTJEZaNdTHEmhdg40cguom1S6JgS03xPv37V0FLnJsIa03zSS8rjkz_41pDzxo2-bDQ5kEDKtGAOQbj-Q7tO15JcVG0h-msOJoA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sengawa_20261227_3_2128376728129273885",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2128376728129273885",
+    "postedAt": "2026-12-03T06:32:09.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/bz0HKaSSJT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tZna-sULoKrw9nB7aYIoYjcnfMuxgWS-YdEi6XO5uY3CO-EFavTyTJEZaNdTHEmhdg40cguom1S6JgS03xPv37V0FLnJsIa03zSS8rjkz_41pDzxo2-bDQ5kEDKtGAOQbj-Q7tO15JcVG0h-msOJoA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sengawa_20261230_4_2128376728129273885",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2128376728129273885",
+    "postedAt": "2026-12-03T06:32:09.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/bz0HKaSSJT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tZna-sULoKrw9nB7aYIoYjcnfMuxgWS-YdEi6XO5uY3CO-EFavTyTJEZaNdTHEmhdg40cguom1S6JgS03xPv37V0FLnJsIa03zSS8rjkz_41pDzxo2-bDQ5kEDKtGAOQbj-Q7tO15JcVG0h-msOJoA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-02",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kameido_2128382362476322906",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2128382362476322906",
+    "postedAt": "2026-12-03T06:54:33.000Z",
+    "postText": "ホドロフスキーのDUNEを観ると元気が出るぜ！ https://t.co/V2eiGWlmWE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EjLQvblee7PVgl-zU2NfnS5wMgVev7pAsOa6R6juYr8veNv7x3phvJ_Ukl3EaZ4BNzvla2-KWL9eQeMQHU2ud6eYQsGdlsQhx9iB2oWKaNersfL_rRmqQS-tQ3Eb9y4KC6z5_VvEQ2DDYhqGA9OkBw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2128380818494288127",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2128380818494288127",
+    "postedAt": "2026-12-03T06:48:25.000Z",
+    "postText": "こんにちは。 本日、3日、夜の部  煮込みFZ味付き肩ロース ¥3500×1 煮込みFZ味付き切り落とし ¥1000×1 煮込みFZ味付き崩れ ¥1000×1  あります。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の限定メニュー販売告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2128379936876736604",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2128379936876736604",
+    "postedAt": "2026-12-03T06:44:54.000Z",
+    "postText": "こんにちは！本日通常営業です！ テイクアウトあります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告のみであり、営業時間の変更はありません。"
   }
 ]
