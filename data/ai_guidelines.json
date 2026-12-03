@@ -2,6 +2,120 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_omiyakoenekimae_20261204_0_2128439561386852528",
+      "timestamp": "2026-12-03T11:46:59.080Z",
+      "shopId": "omiyakoenekimae",
+      "shopName": "大宮公園駅前店",
+      "postDate": "2026-12-03T10:41:50.000Z",
+      "postText": "こんばんは。  明日12/4金曜日も終日  【臨時休業】  急で申し訳ないです。 宜しくお願い致します。",
+      "aiStatus": "match",
+      "aiReason": "既に登録済みの臨時スケジュールと一致",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_kashiwa_20261206_0_2128407930940854626",
+      "timestamp": "2026-12-03T11:46:50.110Z",
+      "shopId": "kashiwa",
+      "shopName": "柏店",
+      "postDate": "2026-12-03T08:36:09.000Z",
+      "postText": "お世話になっております。 ラーメン二郎柏店です。  12月6日（日）は都合により営業致します。 10時30分〜16時までとなります。  どうぞよろしくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [
+          [
+            10.5,
+            16
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [
+          [
+            10.5,
+            16
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261207_0_2128392644166668449",
+      "timestamp": "2026-12-03T11:46:50.109Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-03T07:35:24.000Z",
+      "postText": "池袋店です‼️ 12月7日(月)ですが、都合によりお休みとさせて頂きます。 8日(火)も定休日の為、お休みとなりますので、お間違いのないようにお越しください。 ご迷惑おかけしますが、よろしくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [],
+        "reason": "都合により"
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261203_0_2128229132299534398",
+      "timestamp": "2026-12-03T11:46:50.106Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-02T20:45:40.000Z",
+      "postText": "2026年12月3日(木) 機材トラブルでお休みします！ ごめんなさい！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 機材トラブルのため",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-03",
+        "endDate": "2026-12-03",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-03",
+        "endDate": "2026-12-03",
+        "hours": [],
+        "reason": "機材トラブルのため"
+      }
+    },
+    {
       "id": "sns_post_omiyakoenekimae_20261203_0_2128016212357771305",
       "timestamp": "2026-12-02T16:07:03.855Z",
       "shopId": "omiyakoenekimae",
@@ -2857,13 +2971,28 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 110,
+      "correct": 114,
       "unnecessary": 0,
       "incorrect": 0
     },
     "byShop": {
       "omiyakoenekimae": {
-        "correct": 4,
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kashiwa": {
+        "correct": 3,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "ikebukuro": {
+        "correct": 2,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "shndaita": {
+        "correct": 13,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -2889,11 +3018,6 @@
       },
       "kyoto": {
         "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "shndaita": {
-        "correct": 12,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -2952,11 +3076,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "ikebukuro": {
-        "correct": 1,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "ogikubo": {
         "correct": 4,
         "unnecessary": 0,
@@ -2982,11 +3101,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "kashiwa": {
-        "correct": 2,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "koshigaya": {
         "correct": 5,
         "unnecessary": 0,
@@ -3008,6 +3122,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-02T16:07:03.855Z"
+    "updatedAt": "2026-12-03T11:46:59.080Z"
   }
 }
