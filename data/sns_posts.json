@@ -53788,5 +53788,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2128628630079348951",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2128628630079348951",
+    "postedAt": "2026-12-03T23:13:08.000Z",
+    "postText": "2026-12-04  11時～15時  17時半～21時  ✨鍋二郎、テイクアウトあります 並ばず買えます  ︎ ︎💫きまぐれたまご しそにんにく  Naあります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびテイクアウト・限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
