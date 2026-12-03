@@ -53199,5 +53199,24 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定トッピング（練り唐辛子）の販売告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2128314022340780093",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2128314022340780093",
+    "postedAt": "2026-12-03T02:22:59.000Z",
+    "postText": "本日よりオーダー方法の変更＆価格改定を行います。 https://t.co/to899XeZbN",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3EHVm_0XegT_u6BNOwjCsmNUdf9sUioR9WGo6O7WYMOAQ2FoTlkK2ElKsYIvLOaGi25XWQLxHM8NbOIKmZv1MmKOZ5NOjanjMMBsg3oNxsnmuwssmELWa9gWdHdJuhLLEbBasej92dsbPJ96FUG3qQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gOnBbGDCX2JbE7tmSYr9la8HvK1zKaY8bFD47upZHA3OYjAyDj7u49Zylzy9zJtoElsKfc16o9loOrfAiwSpOeev4gm2kNjs6NFqHTlaqSALjFCet2TqmtSJ8b0CipvcyokP72-LCOYRoONP9y4Yxw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rQbAN_0QDggYk2P2sw7ABxSnjvKgQeHW4SAc-R9dRPLStMyuS5U5tYt9koO7NBbAp-puzALHQ3A3vDxi88yYSq0DH3j_Ipdinwy_RE0xMusYbXEcrati744EB5vFaft8EznukJGrZfKOEHG0H5XGYw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "オーダー方法の変更および価格改定に関する告知であり、営業時間の変更や臨時休業の告知ではないため変更なし。"
   }
 ]
