@@ -52942,5 +52942,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2128285906847297885",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2128285906847297885",
+    "postedAt": "2026-12-03T00:31:16.000Z",
+    "postText": "おはようございます。  12月3日(木)  しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  野山商店特製味噌青葱  本日もよろしくお願いいたします。 https://t.co/VYcxxpGh7g",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TQYJKdStJr_uBR4wexv9acADK9evOieJYDvPmzfa0RjE9AYzxMAenbyNHSRDBnt-lqoLY8vwuPlPxtTT8mAYr0Bx_t5E5TxfL3vm_3cIWf1mJNcNtTmQRu5tsC81fcAzOyDkNcRI_Gw32-2ThxOq6A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12/3(木)の営業に関する案内ですが、限定トッピング（しょっぱ豚等）の告知であり、営業時間の変更や臨時休業の記載はありません。"
   }
 ]
