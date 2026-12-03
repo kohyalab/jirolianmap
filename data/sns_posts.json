@@ -53563,5 +53563,43 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の売り切れ報告であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_kyoto_2128444105630130476",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2128444105630130476",
+    "postedAt": "2026-12-03T10:59:54.000Z",
+    "postText": "Uberで自分で茹でるラーメンを販売開始してます。 大きめのお鍋と電子レンジがあれば、少し手間はあるけど、お店で食べるのと遜色ないラーメンがお家で楽しめます。  クラスのみんなには内緒だよ！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20261204_0_2128439561386852528",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2128439561386852528",
+    "postedAt": "2026-12-03T10:41:50.000Z",
+    "postText": "こんばんは。  明日12/4金曜日も終日  【臨時休業】  急で申し訳ないです。 宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
