@@ -2,6 +2,164 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_hitachinaka_20261205_0_2128736713816338755",
+      "timestamp": "2026-12-04T14:01:54.487Z",
+      "shopId": "hitachinaka",
+      "shopName": "ひたちなか店",
+      "postDate": "2026-12-04T06:22:37.000Z",
+      "postText": "【12月5日 土曜日の件】  諸事情により 明日5日(土曜日)は臨時休業 となります。 申し訳ございません。  本日4日(金曜日)夜の部は通常通り 17：30〜21：00 (宣告ナシ 列が途切れたら閉店) で営業させていただきます。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 諸事情により",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [],
+        "reason": "諸事情により"
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20261204_0_2128727944000602155",
+      "timestamp": "2026-12-04T14:01:54.486Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-04T05:47:46.000Z",
+      "postText": "大変ありがたいことに、本日昼の部にて想定を上回る多くのお客様にご来店いただきました。  つきましては、仕入れ・準備のため、本日の夜の部は  17時30分オープン  とさせていただきます。 何卒ご理解のほどよろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 仕入れ・準備のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "reason": "仕入れ・準備のため"
+      }
+    },
+    {
+      "id": "sns_post_nagoyaosone_20261205_1_2128618102275584283",
+      "timestamp": "2026-12-04T14:01:54.483Z",
+      "shopId": "nagoyaosone",
+      "shopName": "名古屋大曽根店",
+      "postDate": "2026-12-03T22:31:18.000Z",
+      "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。  本日、大変申し訳ございませんがお休みさせていただきます。  明日は10:00〜14:00まで営業いたします。 ご迷惑をおかけいたします。 よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_nagoyaosone_20261204_0_2128618102275584283",
+      "timestamp": "2026-12-04T14:01:54.479Z",
+      "shopId": "nagoyaosone",
+      "shopName": "名古屋大曽根店",
+      "postDate": "2026-12-03T22:31:18.000Z",
+      "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。  本日、大変申し訳ございませんがお休みさせていただきます。  明日は10:00〜14:00まで営業いたします。 ご迷惑をおかけいたします。 よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_ogikubo_20261207_0_2128494114287292891",
+      "timestamp": "2026-12-04T14:01:54.476Z",
+      "shopId": "ogikubo",
+      "shopName": "荻窪店",
+      "postDate": "2026-12-03T14:18:37.000Z",
+      "postText": "12月7日（月）は休業します",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
       "id": "sns_post_omiyakoenekimae_20261204_0_2128439561386852528",
       "timestamp": "2026-12-03T11:46:59.080Z",
       "shopId": "omiyakoenekimae",
@@ -2971,11 +3129,31 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 114,
+      "correct": 119,
       "unnecessary": 0,
       "incorrect": 0
     },
     "byShop": {
+      "hitachinaka": {
+        "correct": 7,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "okinawa": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "nagoyaosone": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "ogikubo": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "omiyakoenekimae": {
         "correct": 5,
         "unnecessary": 0,
@@ -2993,11 +3171,6 @@
       },
       "shndaita": {
         "correct": 13,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "nagoyaosone": {
-        "correct": 3,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -3051,11 +3224,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "hitachinaka": {
-        "correct": 6,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "sagamiohno": {
         "correct": 3,
         "unnecessary": 0,
@@ -3073,11 +3241,6 @@
       },
       "ichinoe": {
         "correct": 2,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "ogikubo": {
-        "correct": 4,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -3115,13 +3278,8 @@
         "correct": 1,
         "unnecessary": 0,
         "incorrect": 0
-      },
-      "okinawa": {
-        "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-03T11:46:59.080Z"
+    "updatedAt": "2026-12-04T14:01:54.487Z"
   }
 }
