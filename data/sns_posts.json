@@ -53945,5 +53945,24 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内および限定トッピング・テイクアウト・デリバリーの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2128661618104115648",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2128661618104115648",
+    "postedAt": "2026-12-04T01:24:13.000Z",
+    "postText": "12/4(金)昼夜とも時間内売切れなしです。 昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに  ②からいカレー変更 　「赤」をカレーに加えたver.です！  ③持帰りラーメン販売します。 　標準:2人前のスープと生麺+ブタハーフ https://t.co/zm0AkGpz1H",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-IyW1Z7kP_Fi7eqpFpGaJXxzPlejZbDI-WEzgye7vPd39tol8-NI5L0WZnV8aEVC2aSyX-LFJf_bheG3Uj6oX0tpbGp9IOpnx8-ohdC-xkV-BgEWRh_GZzBsXY8wGHx9IT2w-RyywuZSLdxpRzsZT-w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fKkHoBphaflufzpbXr5foK03RSF1jYicLDcZ_6qQ5ytbpqCVKFLzDPWiioHF5Fpj1BMI0aW2Ssb554STbCo_vEQlIH9k5A4mkJH08WYkAfA4N5VmQGw4DX__1gkR9eumdHW-S7oNJU1vOCIGNvAPw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GADVfYcdvgfAO1-i8geK0L9eV74pbE6IF7hLwGoljWlKws7MTQfTdzD003tvFoS9Hujra7KmpjAHY2vtcLxhh8nD5YtdFLw6tmob5aWr4eLEcf07AWh8iQ5VfqYa2c3OFlcxZ4rReOPnKL8bMvywAQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更はありません。"
   }
 ]
