@@ -7814,7 +7814,6 @@
         "startDate": "2026-11-01",
         "endDate": "2026-11-01",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/1284jiro/status/2116444048416293134",
         "_isAiImported": true
       },
@@ -7831,7 +7830,6 @@
             20.5
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/1284jiro/status/2116444048416293134",
         "_isAiImported": true
       },
@@ -7848,9 +7846,13 @@
             20.5
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/1284jiro/status/2116444048416293134",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": []
       }
     ],
     "shiftsByDay": {
