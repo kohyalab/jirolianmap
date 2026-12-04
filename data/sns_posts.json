@@ -54326,8 +54326,8 @@
     "postText": "@hiroerei おめでとうございます！これからも健康で益々のご活躍を楽しみにしています✨",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-04T22:20:56.314Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -54341,8 +54341,8 @@
     "postText": "@hiroerei マジすか！嬉しいです✨ぜひお店でお待ちしてます！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-04T22:20:56.314Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   }
