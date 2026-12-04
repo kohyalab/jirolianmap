@@ -54290,5 +54290,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な画像投稿であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_daily_kameido_2128837205972099327",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2128837205972099327",
+    "postedAt": "2026-12-04T13:01:56.000Z",
+    "postText": "お世話になってます。バッグの忘れ物があります！心当たりのある方はスタッフにお声掛けください！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
