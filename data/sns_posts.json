@@ -53803,5 +53803,79 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内およびテイクアウト・限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261231_0_2128637272849526865",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2128637272849526865",
+    "postedAt": "2026-12-03T23:47:28.000Z",
+    "postText": "今年もやります！  ※12/1より 【周年福袋】販売！ 【年末予約】を承ります。 ※福袋につきましては、お食事のお客様にのみ2セットまで販売です。 ※年末予約はご予約のみでも承ります。  ◎今年は［乱切りチャーシュー］のご予約も承っております。  ※ご質問などがあれば店員にお尋ねください。 https://t.co/uyIFz0dSZv",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jBnLe9qAhhjVDB_dc7tSHTF_mjruSpjoXmBbneCe4C7kFuDNpJ2FDvo7faZus53EDuoZxQ7FQSPCZnkRpHk0a0z5N-9WJaUeuu9wOfEz2rg63W2EVwUzT2cUPntozeBGQz7k_-TNK1iRc_y4gCXb1Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GhoZ11B698LhFRvGRLJULKB0i2a4bedy5P5fCJkKCLGbqiQzna3EWMFOJffyCb-BMcOVMYPcUQGOr6zYD7zQjtrTWd-BG1TPOYsXFoMNxqaOOz_lSk4SeikZl8M4GM4r8DQC6Sc42YbXNI71505c9g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xtydkl-TheNpF14AG0kFKJ_tbW3OoVsaNOS55I3k_Hk1eBPZORqGeY-wL8VqZZYbria1e4MSewMQlBuGEW07cKDGAg_BJtdbqyiRZWS5oMtQB8zQLHaxquPG1nKSOvcINzP7loLDbsGrI7KjxgezPg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Xq_OnfdjTqRsshBlDM9YZ4VD3i89V5kf79V_OsajzdXrLYIzYlVNHEFvTDDhYXCUA5sixwNPHob2xb91fGP3LwMrLJ9EQpbmXq9XpapkeEVxrxITQk45Ia4w-yYjgXkN4K8zw1Mdk5B3AI0glWDkyg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3rsoD5lGK79lY9plM7PRtPIZFG3Zoe_Q8OUGtXQTQVBp5qARVBJ8wQQoNLTEcruyyKW0K0mRBr9eD7ut2vp1zj4nErOghgJ6wZHKzRw7HhOH7BTpL_eLhktbEJJTURucwLppRyxWAp6BqABBu5-eeg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-DY8TjeixKTxXd_4n4PemhzhXaFYcbp_0rbnEZzJue9-WQXB5Hz4C3rbt68DOrb4KozenDleryhsevdFkHP9KvcqmRaohWNY2Ypaqhdy1raUhn0ZYIQexoqrgZ5R1LM05OJIS17Y3PKKjSH_ZCmDUKQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "年末テイクアウト予約商品の受け渡しのみ実施のため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末テイクアウト予約商品の受け渡しのみ実施のため"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2128636692634763528",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2128636692634763528",
+    "postedAt": "2026-12-03T23:45:10.000Z",
+    "postText": "本日 ◇12/4金 【夜】 →こちらをご覧のお客様限定です！ ↓ ※お客様ご自身で→丸の🟥赤又は白🤍食券を１枚お取りになって席までお越しください。→食券は券売機の前の台の二段目に置いておきます。 ※必ず着席時にお出しください。 ※サービス中の目印は［黄色いハンカチ］ どうぞご利用下さい♪ https://t.co/ubNm1EdXPm https://t.co/iiYIWXOMsy",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-NGymwkV90U3tgF4rFQfRPUK6QskRFxwLi7WcDtRArO2Fn8ZQ6bNIvcscgc267eqeMn7vnFwBi9w15TNgJrJI-ECNCXFga5nUyaXI06p7T5uLBxena3d9nwvyKVYUUgljPpTew2_t_urhDt-HyUkpHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CSY4jFDuXwpx_Ac0aI-P5-OUU9k35z71AhnMzxXVKzHSBhOEwUTHIKh8yk1exBbOGwLmypiiC9UB5vK8dlZE-188v53LyAN0DVqLTCK_humOhZGVimIThnHux8TLNJMxC0YIAEzhbqrHvOh9vDzUeA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_g2CX2wEzFfc0Oib__xEf0-UYHLYifijDZkj0QuRqiA7pw2mfiZNd-OHkcXrtG9W1DGghVswdzbE7QwmSwLD8X-lBhEPsxgN-EWmMh6ZLDHmOaJ8nEzUUQ0HrGxXvlYEYPTHfooWyRqi9qoVsFqTxw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SePIioHlNIRvvR3iDlhhta-tw7MQGTVy4DMMmcgq_zq7VRC6NUutWDityxVRylj4gUrjwEVq7Mt4CHuPBjJOYbr18dkPyV1HeP4pFrUrF_cYyK266XW84hO_5d3vHsA1-upLkNBOzFYEgNukLV7YMw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Sokqp1AsXs_I7HLEsV1gWydqv1XWqwmr793xgjJSRqRoVub5vyUeJ2YaUFhljcyNDaXdfvXbala8VjPMi0e371W073oTGsRtC3A5BbISi__W5Bk647uO8QuBtOSBLHDww9lM0dNE5uKng-5YtV4Y3Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vfNB0dph0NvISqqW9cScTNHelqGyWJF6fVDkOiADlJqJ6OREI0lBeAFMG_DHJMWNAlGGsT4yLklatvutyQt3RNiphfRr5VutbUp6IH32mW1GGeO1PHcpwJTiaKROqUnwPrC--I9HJXfFxSqQ1Jxmfw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（刻みしょうが）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2128635496670883921",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2128635496670883921",
+    "postedAt": "2026-12-03T23:40:25.000Z",
+    "postText": "本日 ◇12/4金 【夜の部のみ🈺営業】 17:00から〜 20:30迄にご来店ご到着お並びのお客様まで営業致します。  →［グッチーズカレー］ →［相撲部屋のしょうがダレ］ →［ニンニククタクタ煮🧄］ →［お椀でとろけるチーズ🧀］販売です！ ※グッチーズ🧀チーズ✖️2倍！にどうぞ！笑  どうぞー♪ https://t.co/cxdTzYXVpE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--DKteYn5ZMuDpMZ5K1GmYqT7JMtVmQxtNCtlcyopgNSey7iHLYBHmgPwLk_ATag_ul12dGcOKHmrIm8HLgNpDiw6Vwh17AQ7j4JNQkQPPekmj_sieVU5m9CPwrc13tPtlASRmWhBAILvZ9ruD2r8Ew==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-18GNxUex9xXxspHST-UqLFPO13pTAhkb8NF6rz_bdkjuZQnzO4UCiKwrQRLqdHXdZzyGZrZM7MEEqeR-BApoyuL8nYhxpHaSuRtX2fY-E3Qf-k1jcsTm4WmJ7GHFEcx4iLJuZFnG9_EO46d9VhMIAg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kpkWbR4rnsSWjf2k4tBd-rcSYdh523IQe_7VF3OfS4mZRe2-33Qum2-dnqw9hCtr402sXo-5uv-MWpWjpmbL5w83q10JIP9454_C9__F6UPH-wnTJ2u-qr_77o5fsA7yh6HMKvkg0IEueQEuG5zWUg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YQS1rLeen3JJUsi1NaftpthtJq43w0D0kQtH4DM61p3lifd1eiFFsjMKsny9llpVpPmGuaWWMhE1Kzcu6U4ao6lTfdf-CBC9foq23ezOyoAXxrle81WVyF3gG5uf90HlADNgTb7wqScXs7EEhiVUlw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Kl0hQANhbXW6Qgl7dhmkYSSum2Dc0IjtjwrUEuH-h_Alnl4_oEp4xCB9e1tre-tbI03koHQlLhDH6Y3ss2TsSSqq0Ll8NJFJ_2639Mipf9l9_HwHkK87SQUpkfVdMJ8W8kteOBQGeL5sK2VL_5CUNQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VSu8YTNkcgTcJJCxyOGpZI2Ip7hes-gAWhCQlKr_7frKsCd1sgQ7nmHCv9WrW-RBNoJM97lnbGNBNMZpoay7lYejeT-7LSLTYWhkSg2lEJr-SbeUaRErzwVOIu_6Ncan3v6Wj3di1dHWle2Y0ZFYnA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/4(金)は通常営業（夜の部のみ）のため、変更なしと判定します。"
   }
 ]
