@@ -54064,5 +54064,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の報告および限定トッピング（ニンニク増し不可）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2128699829677392209",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2128699829677392209",
+    "postedAt": "2026-12-04T03:56:03.000Z",
+    "postText": "現在外並び25名",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "現在外並び25名というリアルタイムの混雑状況報告であり、営業時間の変更や臨時休業に関する言及はありません。"
   }
 ]
