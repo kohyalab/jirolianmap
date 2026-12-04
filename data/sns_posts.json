@@ -54032,5 +54032,37 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定トッピングの販売に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nakayamaekimae_2128671130081013836",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2128671130081013836",
+    "postedAt": "2026-12-04T02:02:00.000Z",
+    "postText": "おはようございます。m(._.)m https://t.co/MgLDjilljl",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WUiuNXOGUdZeYRFTijWaSY33GSziHeN4vclmbswga8MmFGecj_350OYu44kXdR5d-XFX5NI7bfQsxkm81q9GZEr_CYkpLtnjtjrOjyb5h3O-4tRf3tCs7SieOUZF4k8K4D6gUfJYF6S-rr6c8-9vvQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な挨拶投稿であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2128676949380014212",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2128676949380014212",
+    "postedAt": "2026-12-04T02:25:08.000Z",
+    "postText": "本日通常営業！  申し訳ありませんが本日昼の部ニンニク増やせません。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告および限定トッピング（ニンニク増し不可）の案内であり、営業時間の変更はありません。"
   }
 ]
