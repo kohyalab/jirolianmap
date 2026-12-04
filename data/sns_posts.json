@@ -54315,5 +54315,20 @@
     "processedAt": "2026-12-04T14:15:48.394Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_mention_kameido_2128875114892783646",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2128875114892783646",
+    "postedAt": "2026-12-04T15:32:34.000Z",
+    "postText": "@hiroerei おめでとうございます！これからも健康で益々のご活躍を楽しみにしています✨",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
