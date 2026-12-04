@@ -53877,5 +53877,43 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "12/4(金)は通常営業（夜の部のみ）のため、変更なしと判定します。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2128646928040870160",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2128646928040870160",
+    "postedAt": "2026-12-04T00:25:50.000Z",
+    "postText": "【ご案内】 お陰様で23周年を迎えます！ 日頃のご愛顧に感謝です♪  つきましては… 12/5土 昼＆夜 12/6日 10→15時  限定 【白いグッチーズ】販売致します！ ※食材終売の為、消滅の危機でしたが代用品を見つけました♪思いの他、上出来なので前倒しでお披露目です　笑笑！ ※クリスマスも🎄販売予定 https://t.co/WUnmqeZ4mR",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Tb8gk_WjERzB7z1LnqscgZdeFoCgpIKeGkcjHQPsLvKeW06ckurfJSRKXqiuRtPJr_XHPl9LjH9fLJ8Mr-uvd5yUI5E3Wv_DGoQsxPSPWaVuoy269AtpusXuTIpU37_NqNIuoh2M48JBaoRMLG9Idw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HDv92hUypFo8p6CpIJcAPDTJOyVL9lioUDe3eRROYgDdTVzgcBYYd0_KWm6Fy15F_115Geid5b7NBx23a7GKg_dj19EYXTfpXs6I7FXB9FMIqvgFSxOn_Vr0Wo_BjgiiEfmf70LqXvDrg-VRzpC6Lw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mmborFmGNTmj0zapKdMYW6EP28X7jlfMB_WtbczPmzizddAbiaiGPMNomWqhB6O5GRoEcPXCIpzC5E0SGKsaJ1DDfwsu8TLvQN0QK0qrpNQBoZevk-jzR_yRMUFMR3JoAYpRIIRNwryr1Pf0F0MNyg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-dHCGrak34EAuyBwamFwXbZ7PxmK8AW9DGtBmf-j2xdapdPcrFTYXOw584XhCnEDbOeLAjV-Llq1arCTS92_JHW_UybEg3BmZCTILGvW8cim-TwONr9kbJo0wOcYVE7kQdQsPW3w09I59L8_qA8sBYg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー「白いグッチーズ」の販売告知であり、営業時間の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2128645914281890099",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2128645914281890099",
+    "postedAt": "2026-12-04T00:21:48.000Z",
+    "postText": "おはようございます。  12月4日(金)  豚チゲ🐷 無料トッピング 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々  粉チーズよくあいます。  野山商店特製味噌青葱🌈  本日もよろしくお願いいたします。 https://t.co/rtN5n4Q2Fo",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-T0AS0Dn8MPe4fELoOYmiF8fK-VzMQlCnrYPWnsl7Jo8ic2eWwIGfa5yKrSzjcVzdE6NUd2nm__Zie4Rw4yjnJTS_4_y7Q2ba0nXYjzZAi_cBjT3yisYEHdyHn4GXhd1Wfd5fnwfITLEbA227n66Pyw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-i61bPuT4E6okDx6--2y52B2w7QGFWRWDHlfxrhCv5WJIRNYW8AMr5gypbFJeQ2S8hd5sFfUjDy7VnmHstQFMu3_IeZ3vHU1bEWG6NeNF7WftF2LfnFbrYty9GIPHArLzNF4aVMgEiKyKiN54pptshQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（豚チゲ）の案内であり、営業時間の変更はありません。"
   }
 ]
