@@ -7801,6 +7801,15 @@
         "reason": "",
         "sourceUrl": "https://x.com/1284jiro/status/2116444048416293134",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [],
+        "reason": "体調不良のため",
+        "sourceUrl": "https://x.com/1284jiro/status/2128851505876971716",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-04T14:02:04.532Z"
       }
     ],
     "shiftsByDay": {
