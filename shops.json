@@ -9104,6 +9104,24 @@
         "reason": "仕入れ・仕込みのため",
         "sourceUrl": "https://x.com/okinawa_jiro/status/2123675448488108154",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "reason": "仕入れ・準備のため",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2128727944000602155",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-04T06:02:15.712Z"
       }
     ],
     "holidaySpecialShifts": [

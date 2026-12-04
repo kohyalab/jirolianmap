@@ -54109,5 +54109,52 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみのため、変更なし"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2128727115931742583",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2128727115931742583",
+    "postedAt": "2026-12-04T05:44:28.000Z",
+    "postText": "いまいるひとでおわりです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_okinawa_20261204_0_2128727944000602155",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2128727944000602155",
+    "postedAt": "2026-12-04T05:47:46.000Z",
+    "postText": "大変ありがたいことに、本日昼の部にて想定を上回る多くのお客様にご来店いただきました。  つきましては、仕入れ・準備のため、本日の夜の部は  17時30分オープン  とさせていただきます。 何卒ご理解のほどよろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "hours": [
+        [
+          11,
+          14
+        ],
+        [
+          17.5,
+          20
+        ]
+      ],
+      "reason": "仕入れ・準備のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-04T06:02:15.712Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 仕入れ・準備のため"
   }
 ]
