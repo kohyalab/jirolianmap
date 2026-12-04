@@ -54273,5 +54273,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の営業案内であり、臨時休業や営業時間変更の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2128816416480784805",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2128816416480784805",
+    "postedAt": "2026-12-04T11:39:19.000Z",
+    "postText": "かわいい https://t.co/6iABGEW4lY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hqo5cf-bNrL6dnsDJvpGeeI6te2JsLb-svvK6hwvuj6s_GLwozSIErLPNBLxwbBi2r2YfTfCyfFiIB63wXCc6xryrB7C4hgNkd0AKlvtgvKz5sukSdajESk8Ms_NY4SKrZiCjMCh230SZWurxjpfkw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的な画像投稿であり、営業情報の変更に関する言及はありません。"
   }
 ]
