@@ -54194,5 +54194,50 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニュー（トマト、カレー）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2128756179874852981",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2128756179874852981",
+    "postedAt": "2026-12-04T07:39:58.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2128754191548162449",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2128754191548162449",
+    "postedAt": "2026-12-04T07:32:04.000Z",
+    "postText": "こんにちは。 本日、4分、夜の部  煮込みFZ味付き切り落とし ¥1000×3  あります。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の限定メニュー販売告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2128756832550404423",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2128756832550404423",
+    "postedAt": "2026-12-04T07:42:33.000Z",
+    "postText": "こんにちは！本日通常営業です！  テイクアウトあります！ Uberやってます！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の告知"
   }
 ]
