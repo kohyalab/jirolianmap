@@ -54403,5 +54403,142 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2128983547642032544",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2128983547642032544",
+    "postedAt": "2026-12-04T22:43:27.000Z",
+    "postText": "本日 ◇12/5土 【昼】 →こちらをご覧のお客様限定です！ ↓ ※お客様ご自身で→丸の🟥赤又は白🤍食券を１枚お取りになって席までお越しください。→食券は券売機の前の台の二段目に置いておきます。 ※必ず着席時にお出しください。 ※サービス中の目印は［黄色いハンカチ］ どうぞご利用下さい♪ https://t.co/zyoRwaLGVF https://t.co/2Tp93nYo3e",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0AQn6-9p3Xr4RTRUn0xIPdjZkd4ulDpvKf28nr4Bo5oVVeH3A-YlIgG-8Ro6eMGzWvwlLVgKwh76ABaBlszevBhGth21MjnQwnx4addwiphCQlLlW6bYDdfIgP9kPGX4rCXPg2JFG4IL4RfyFe85IA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-k-O2_r1IfpSn5ta29zRf_MWLJtFtriOQOKIRiYFiNNPug7w8E4nBD_WEvMbp49fdgPb7y2gAZh8ju0hwEzKE58dTlTchk5y7jmy7CL81tBrEIRHWUF7wFyXQwbiUxrHKwWy-qbGexJWfVn5N3rRpkw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZUZLEAeWTc--tRUUiiGWjScHzqeqKvf3XohLGuWmj5Bnn_eQ4kXyk4sZRH8dXDxH-o4oCSL7WyO3W3NNYXV0FbJDaEuIaD3ADY4A1MmOnTLhJ4mSGNBDzJ97gGIbuVlg1aHTorxz6hGkAttYJYCwxA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-esTRRHBtMDe8MMCBnOVayIzVeG_WaAyMSS-be3rhbtK_WiLTcM3ig2dw3A81Cjrr4TeO60HGjHcCkm_ALXOZ56kWbctZnUvkgGWe5b4NWaCBKBGqMC6-n16OSdbuqQfS5N9OtRboKHst3G7yOIBYZw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne---levQjuuCBkNc3hHHoh_6LXTp4PajoL3m7Y_BneRuVeZnZ5atRl7qe-lb7d2Ju1Ysg_Ps9tR793AkD9Hbg-qHyVSTiui-RJ_Kl9lKjGGxHb3xBDl8gWjhRfAvdbnNv_gObknXwvc09uFoD1KOnStA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nuPtSi9XnOIC5soMXovuBOr8C3hPGrqdxycmUlamgiiNSVIWFf2Yki6SDYybdJqS9F-tafPTHozZxx57AAREN6ApFJxliPeiTGb2dmqf_vnMIuGM7Un0cdeg_uc2Ohn9MuAoOgnAHmpaDdsxZxIDwg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（刻みしょうが）の提供に関する案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2128982835054969129",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2128982835054969129",
+    "postedAt": "2026-12-04T22:40:37.000Z",
+    "postText": "お陰様で23周年！  本日 ◇12/5土 【昼の部】 10:00から14:00迄に ご来店ご到着お並びの お客様まで営業🈺 限定◎白いグッチーズ  【夜の部】 16:30から20:00迄に ご来店ご到着お並びの お客様まで営業🈺 限定◎白いグッチーズ  ［味付けうずらの玉子🥚］  やっております！ https://t.co/pGM4QCDLCq",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-if3quOCTs_83I77nZysI13XOq6y6zV3LndSGow8MKhzDSiSL7NYKWwH-j-u_KHrG-dBH1kJRKpVr2hDMQ9SUIdMi_8_W8OGs2PtaU2kU1C5rAlxORj_vNzfCRUP3H7QygITQM_mHj-N3AmblXnt55Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--3ovBknC1gP9CM9hntB081ISRuNm9wu8RsQpdTivXWtbNAZphxiNp5MH7GA62ZcYRVRmUiUDelomcoMOlUzTRLMsba2JdAMBYDeBM9ldP73X8WcnJ192FhLRXh6txpfvPBXLZz37e5kVsgwzFUSsog==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bd2uXjJzjBa3HTIbVOk8vPtYRpzgT_VDbe4HT32duaovjg_04rW9PTpAl6SHpsXDccjriAXVYNUV-A-u9CvCxa_bDwpNlbspCep8p8H7eCHlkj3lGY209lFdgA_yHee_Oj66eWB2Hg3xaxcg3fkeHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-IFwrUvAri6Q5Ma45h-6CWYXoB65_RCxwOcSagmmAxeGwsBwgisHQnwgU1tjg3cHHzRLotdp6AUSH8bP-MtHWPHE6iAUKCHNCfaPhoGxo38wGoOGBxs7w7UfzTtQ9xGmj0wooEWbhL9D0aadJPSz0sg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2128981053847347311",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2128981053847347311",
+    "postedAt": "2026-12-04T22:33:32.000Z",
+    "postText": "おはようございます。  12月5日(土)  生かんずり背脂 新潟妙高より 雪ぐに皆様に感謝です🔥  豚チゲ🐷 無料トッピング。 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  野山商店特製味噌青葱🌈 ￼ 本日もよろしくお願いします。 https://t.co/V0RyUEulOb",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YuhtBUwVugny4DSV5pf4JbB-tmXp9YiTXgmS_PbX-WW_gOIbyP7-8pOsc05mWBh4S9LBU-4JL3P4YB45duAAgUcjFHv5WLFT-uzraMyAUHpbDR8BeXxqpuHTxSCGUkQPDy0cSKbH4O4oMq8swP-26A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日は限定トッピング等の案内のみであり、営業時間の変更に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_nishidai_20261212_0_2128986679952453696",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2128986679952453696",
+    "postedAt": "2026-12-04T22:55:53.000Z",
+    "postText": "おはようございます。 本日、5日、  煮込みFZ味付き切り落とし ¥1000×4  あります。 https://t.co/BqcYDhg78p",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3Ck91EFWu1k45XZF8qy6js4VuCCwUOkNORKUf2Opi4Uq-3dC5iDKqaRocRN9EOGvTP_LLHey09nyOE2niVLwsoOQ-m2YstlL5OIzng_hLmxtbKyB05sCDv5TBxDKh5zQ6TN5fnEMogKiYSIoRGvR7g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-LUC70oN6sDkQz8mn2SmX1MzWaXT-ztHoDjgwFddRl3SQGdIqfJAOuNxWkceY6A5gc0zMzOvHX6xPcrPvn-GyLIn_0wQxt08ipDkjuhYe1V-ckoQswlUA3lPqHtOM-cPLQiUIMuQ8u9f4jbqCt9akJw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_nishidai_20261230_1_2128986679952453696",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2128986679952453696",
+    "postedAt": "2026-12-04T22:55:53.000Z",
+    "postText": "おはようございます。 本日、5日、  煮込みFZ味付き切り落とし ¥1000×4  あります。 https://t.co/BqcYDhg78p",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3Ck91EFWu1k45XZF8qy6js4VuCCwUOkNORKUf2Opi4Uq-3dC5iDKqaRocRN9EOGvTP_LLHey09nyOE2niVLwsoOQ-m2YstlL5OIzng_hLmxtbKyB05sCDv5TBxDKh5zQ6TN5fnEMogKiYSIoRGvR7g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-LUC70oN6sDkQz8mn2SmX1MzWaXT-ztHoDjgwFddRl3SQGdIqfJAOuNxWkceY6A5gc0zMzOvHX6xPcrPvn-GyLIn_0wQxt08ipDkjuhYe1V-ckoQswlUA3lPqHtOM-cPLQiUIMuQ8u9f4jbqCt9akJw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_nishidai_20261231_2_2128986679952453696",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2128986679952453696",
+    "postedAt": "2026-12-04T22:55:53.000Z",
+    "postText": "おはようございます。 本日、5日、  煮込みFZ味付き切り落とし ¥1000×4  あります。 https://t.co/BqcYDhg78p",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3Ck91EFWu1k45XZF8qy6js4VuCCwUOkNORKUf2Opi4Uq-3dC5iDKqaRocRN9EOGvTP_LLHey09nyOE2niVLwsoOQ-m2YstlL5OIzng_hLmxtbKyB05sCDv5TBxDKh5zQ6TN5fnEMogKiYSIoRGvR7g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-LUC70oN6sDkQz8mn2SmX1MzWaXT-ztHoDjgwFddRl3SQGdIqfJAOuNxWkceY6A5gc0zMzOvHX6xPcrPvn-GyLIn_0wQxt08ipDkjuhYe1V-ckoQswlUA3lPqHtOM-cPLQiUIMuQ8u9f4jbqCt9akJw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
