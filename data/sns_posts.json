@@ -54239,5 +54239,39 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の告知"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2128783744555430202",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2128783744555430202",
+    "postedAt": "2026-12-04T09:29:30.000Z",
+    "postText": "本日、4日の切り落としは 売り切れました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日分の切り落とし売り切れ報告のみであり、営業時間の変更や臨時休業の告知ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2128782395021361210",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2128782395021361210",
+    "postedAt": "2026-12-04T09:24:08.000Z",
+    "postText": "みんなヒカペー行ってまって、暇ナウですので是非どうぞ！ https://t.co/D25Pze9cjL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-s8Sv8nSGUzDTt1p9TAv0Z0NgunhjcMOgIO3bQHi37kHuwLGSKazeClkhaRKP3pHSpTh3nZONDrn8BCq2KZzyi3kxh5XC9avzXE2pxbiJ4dCG5-B1GHQIe04SzQTbgdYEYyboZdkqDkCpCpHZ8OdWUw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lnhI8T2ISV38UQ9ZJqlki9etujkrXJMU2t3cCVweCFkPfnRgAohJWkiFL-zGS7rKCkJUgFUs7sxcYb8HZAPjWtObsoV7A-8d9EpePufP58xMytOY9rezXKJ3NXWTiTjZSexbio6AHtzKdWXzITUXrQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1QzMfi0PWppCLGSalWK-UMm76oQCAN4g1KaKRqaB_vVCWXAKuntJNNB1LQgiwfuI91tYmf27os6FTvplXgeMqS-m-8_X3apWKz06f1FBG3TDBmYmtxlWiF69TyCnqrequcTKeTZOIXV2pPrEevv_zw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の営業案内であり、臨時休業や営業時間変更の告知は含まれていません。"
   }
 ]
