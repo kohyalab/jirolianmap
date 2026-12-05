@@ -55736,5 +55736,23 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_kameido_2129211675765301258",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2129211675765301258",
+    "postedAt": "2026-12-05T13:49:56.000Z",
+    "postText": "今日は地元横浜で忘年会でした✨年の瀬ですねぇ https://t.co/do0hOXR2tZ",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-I59szZb7txOEm2EQX4JQmNqUqLeQ1Zwm3g2AD4kbM6wX2ToLG2ddLwzNZCxDSij7mMo039OvMd77wYvDKAXxqYOyCprARtL4K7sCuSD0YhruJNpSr9lEWZ6RMGMlIp4M2-238PwXyIfgkmOYPh7jIg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wBTDyvWE8LDvcA3mL4B1TY392u-ePByZPrVcl7JP5GpOGSl2cPWbuIfWuTBoixOqqUiZrnqrmMUnoE8mYbInrSBrwjFECgW8eA7VFsPY4x4FU6go5E7i0BJNM0Rc_p4osG9QrBJ7Pr0qK0RNhq4CNg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な投稿であり、営業情報の変更は含まれていません。"
   }
 ]
