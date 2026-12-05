@@ -7974,6 +7974,14 @@
         "startDate": "2026-12-05",
         "endDate": "2026-12-05",
         "hours": []
+      },
+      {
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/1284jiro/status/2129180802953224485",
+        "_isAiImported": true
       }
     ],
     "shiftsByDay": {
