@@ -55635,5 +55635,22 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2129139789379318011",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129139789379318011",
+    "postedAt": "2026-12-05T09:04:17.000Z",
+    "postText": "混雑無くなりました！ どうぞー！🈳🈳🈳 https://t.co/w46JYIKiln",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rOrqZV03Cd4BNhT30LCRzTp_D129MAgGpayTs4cHy1CWUVwN9Ikdnq5juSh93BU43QVJ1Z8BL5ijSka72VrlL17lpRUT2M-RoSV73VgCgLzZLSuMX1fOJTXqfwzD2lgBu3HV191Ie0K5Vw60t9zufw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
