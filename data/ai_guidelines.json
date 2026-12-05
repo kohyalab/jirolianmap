@@ -2,6 +2,104 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_sagamiohno_20270101_3_2129012441837429066",
+      "timestamp": "2026-12-05T05:37:57.381Z",
+      "shopId": "sagamiohno",
+      "shopName": "相模大野店",
+      "postDate": "2026-12-05T00:38:15.000Z",
+      "postText": "【12月の予定】 【1月の予定】  よろしくお願い致します。 https://t.co/f5bOmkOZKa",
+      "aiStatus": "match",
+      "aiReason": "既に登録済みの臨時スケジュールと一致",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_asakuragaido_20261205_0_2129045762680164746",
+      "timestamp": "2026-12-05T05:37:36.752Z",
+      "shopId": "asakuragaido",
+      "shopName": "朝倉街道駅前店",
+      "postDate": "2026-12-05T02:50:40.000Z",
+      "postText": "本日12:00-15:00営業いたします。 西鉄ストア様、西日本シティ銀行様、他店舗病院等駐車禁止 空いていても一般的なコインパーキングをご利用下さい。 グループの方は歩道を塞がずお静かにお願いします。 代表待ち、割込み、飲酒喫煙禁止 朝倉街道駅徒歩1分、天拝山駅7分",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [
+          [
+            12,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [
+          [
+            12,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_sagamiohno_20270107_4_2129012441837429066",
+      "timestamp": "2026-12-05T05:37:36.749Z",
+      "shopId": "sagamiohno",
+      "shopName": "相模大野店",
+      "postDate": "2026-12-05T00:38:15.000Z",
+      "postText": "【12月の予定】 【1月の予定】  よろしくお願い致します。 https://t.co/f5bOmkOZKa",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 初売り",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2027-01-07",
+        "endDate": "2027-01-07",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-07",
+        "endDate": "2027-01-07",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "reason": "初売り"
+      }
+    },
+    {
       "id": "sns_post_hitachinaka_20261205_0_2128736713816338755",
       "timestamp": "2026-12-04T14:01:54.487Z",
       "shopId": "hitachinaka",
@@ -3129,11 +3227,21 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 119,
+      "correct": 122,
       "unnecessary": 0,
       "incorrect": 0
     },
     "byShop": {
+      "sagamiohno": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "asakuragaido": {
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "hitachinaka": {
         "correct": 7,
         "unnecessary": 0,
@@ -3224,16 +3332,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "sagamiohno": {
-        "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "asakuragaido": {
-        "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "chiba": {
         "correct": 2,
         "unnecessary": 0,
@@ -3280,6 +3378,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-04T14:01:54.487Z"
+    "updatedAt": "2026-12-05T05:37:57.381Z"
   }
 }
