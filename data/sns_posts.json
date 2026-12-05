@@ -54894,5 +54894,69 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の投稿であり、臨時休業や時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2129029367640850647",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2129029367640850647",
+    "postedAt": "2026-12-05T01:45:31.000Z",
+    "postText": "おはようございます！  本日、トマトの波動、スライスチーズあります。ご希望の方は券売機でお願いします。 かれー君ご希望の方は「アレ」でお願いします。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の限定メニュー案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2129027144198291812",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2129027144198291812",
+    "postedAt": "2026-12-05T01:36:41.000Z",
+    "postText": "せっかくはやく開けたのにwww https://t.co/ZHulgEI4II",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2129033064584241662",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2129033064584241662",
+    "postedAt": "2026-12-05T02:00:12.000Z",
+    "postText": "おはようございます！  この前、藤崎の前の交差点で信号待ちしてたら、後ろにいた人が 「あ、二郎だ！ ニンニクいれない時、ナシじゃなくて、ヌキって言わないとマシと聞き違えるから怒鳴られるらしいよ」 と後ろから聞こえてしょんぼりしながら帰りました笑 https://t.co/vompA8Hw4c",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bbsNl5SdZTCS43HcWWo44fvzEejh5J1ofCKI0piIgIFw5pVJM2t1eBMHRxgoyWAB9sHPdamG6hJdDnn3_FMhtXwRbVoZ-y7WDCxyb_c5BpOU9X_WEGmOzQzrRuoQeTVXpKZZ8Dq-9PSX1oayKFjRbw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OUJU0nfzKC5u2Dr7dF7Ouc-u9iNeDzBXmQvM6mRgH1juJe2HkA6V272TJiHsqMHZ9y0HMw1uUkvdKkTdYwcbhUC9j_akt6Twar1-TxoPDZiyUdS_U7HAjZs9pggus-JGCM44pVFYMvycbvqpH_5U6g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kEIwgNjU057VpbLdIZE8og4XfUMqcvfrmllXwnJnLAnlycd4TcCzyGIPphO6D-_jU1cuAMtGjCp2TSK1Rj57uL1A_OwAR5Ge5WNmeAp_Y1SAHD4Cs5heYltdydUlM5mghiz6jDgDD5lkfcQMeXUHsg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2129029715226952105",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2129029715226952105",
+    "postedAt": "2026-12-05T01:46:54.000Z",
+    "postText": "ラーメン二郎名古屋大曽根店です。 寒い中お待ちいただきありがとうございます。 現在お並びの方で本日の営業は終了となります。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しません。"
   }
 ]
