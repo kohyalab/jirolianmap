@@ -55005,5 +55005,59 @@
     "processedAt": "2026-12-05T05:41:37.326Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2129090401382641949",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2129090401382641949",
+    "postedAt": "2026-12-05T05:48:02.000Z",
+    "postText": "12/5の追加メニュー  🐷豚ハーフ 🐽くずれ豚 📍生麺 📍汁なしの素 📍味付き脂  個数制限無し  ※くずれ豚は2個以上ご購入で１個あたり800円→700円にお値下げします。  追加メニューだけのご購入も大歓迎です。  ※つけ麺の素はありません😭",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "追加メニューの販売告知であり、営業時間の変更や臨時休業に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2129093420354568701",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2129093420354568701",
+    "postedAt": "2026-12-05T06:00:02.000Z",
+    "postText": "只今の時間より🍜  SH脂蕎麦セット 2人前1セット  1500円 （麺1玉2袋、豚入脂パック2つ）  ノーマル1つとPlus  ラー油🐖or魚粉油そば🐟 味噌脂🐖or1010カレー🐖 生姜醤油脂🫚復刻BP塩油そば🐖 よりお1つお選び下さい！  お1人様  2セットまで！  豚1本1500円🐷 https://t.co/ETvV9453dX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VZNsGGp8t15anCHQ3C7YeiO7lUo_lKbKTzRObRl2TFxmJPaVB5CYGpd06nYbg_9Z4_nu6zvtmpLB7VaGmY4-WBU4K9a9crW3O0onGsrIiXjuO0dhxKCgmew-enJgepBc8EvOavfkZHR7c6l3KgYVdg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、営業時間の変更や臨時休業に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2129092779246776651",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129092779246776651",
+    "postedAt": "2026-12-05T05:57:29.000Z",
+    "postText": "本日 ◇12/5土 【夜】 →こちらをご覧のお客様限定です！ ↓ ※お客様ご自身で→丸の🟥赤又は白🤍食券を１枚お取りになって席までお越しください。→食券は券売機の前の台の二段目に置いておきます。 ※必ず着席時にお出しください。 ※サービス中の目印は［黄色いハンカチ］ どうぞご利用下さい♪ https://t.co/KopA85mp4L https://t.co/2Tp93nYo3e",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BMYFQOEUYAOP0f_lfsvDruL0qr7aNjZ2eGwVCLNeXiaeKTfFDLTG-dsRw4p0aJq02Vs4w46OP8QhfDeJE59nzz7tLj4lMTWVyYyNxVD9m84ov30b2N3xRvV8t73y0rMMWiFc7TNarUdeSYn3G-_ylg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6fE1gMab-2Jyk-pRqkkZo8f89HiguZQK_pLUPKuymMV5c2BjwW20eUUEt3FBa1Bxor2rodfVmJNlFExR-cuZWHpqLdp-OCroxCeSsTjcGB_SJLmY1HM0PFmUl8Ltknj7R173EjlSx18aU-K4rVyeBA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OLUEQWQ-0Xov2A5kEnnFrzjYjXyDd2QEeXD0IfKMG9KDbAw99bPKMNUn6ginJEWbrfsJYsUB1uiw-00ypRsS7slz8sCn5L4KNbM2pPkkOcwRRp03XoFF2B14jhB3c94dB7cyzneEkxsqa1pa3HB3RA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-fweUefkcnsJM3s2OsgrGqlV_Q4qhHxFRgGW4a9dcY1IBOyRhuA29chXI30mIMrROhPOOoh47CmQjiYlZ2oUcAAQ76HcKpoq6oTMCdVt8dlckEvLqbVBL9OakxQKFPeqcSI1hg6BEASbm-n4sSX2b1Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yCw5X11pmgBpFIiee-PwQ_-Wj4NAfCGIx9dvj14rzb02prdD25wUr4_WX2thaIXe2hVWlt6UjflEVplP1MZHy6vzJG45bxoeiW2En9SrTgJ2vdn7Ce8KvA8AzKyVv6OLv-EMYe6a3nIPfBjqCz-m2w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-crnifa0aJdSNynWayMcGWybcVIPfTnRokf0J2Iu4X9g9tepvEW53ypHlaG3d80yGwblCDAQ8_yLZ2-n5656x_00VRdl9bXZ7PgWjHMVJE2VGKY_3Z4Wq7J_SNzGH2etFggOsFxjKsB-fISvWc91GbA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（刻みしょうが）の案内であり、営業時間の変更はありません。"
   }
 ]
