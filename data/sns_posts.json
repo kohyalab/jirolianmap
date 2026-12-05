@@ -55652,5 +55652,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kashiwa_2129147028655759737",
+    "shopId": "kashiwa",
+    "shopName": "柏店",
+    "postSource": "x",
+    "postUrl": "https://x.com/genkimoriya/status/2129147028655759737",
+    "postedAt": "2026-12-05T09:33:03.000Z",
+    "postText": "お世話になっております。 ラーメン二郎柏店です。  明日12月6日（日）は 10時30分〜16時まで通常営業致します。  どうぞ宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12月6日(日)は通常営業の範囲内であるため変更なし"
   }
 ]
