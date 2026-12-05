@@ -8527,6 +8527,20 @@
         "sourceUrl": "https://x.com/r26akgd/status/2127197158051070369",
         "autoApplied": true,
         "autoAppliedAt": "2026-11-30T00:32:39.123Z"
+      },
+      {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [
+          [
+            12,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/r26akgd/status/2129045762680164746",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T03:02:10.173Z"
       }
     ],
     "shiftsByDay": {
