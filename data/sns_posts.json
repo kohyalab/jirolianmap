@@ -54689,5 +54689,165 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日12/5(土)の営業時間は通常通りであり、変更はありません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261224_0_2129012441837429066",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129012441837429066",
+    "postedAt": "2026-12-05T00:38:15.000Z",
+    "postText": "【12月の予定】 【1月の予定】  よろしくお願い致します。 https://t.co/f5bOmkOZKa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zeKdAL6Qkje7zwQ4Vh4WYD2yZaBDEh7ze0T9zLj1XQqqM63MXai9cw-zEBet87WpYcxOY1btNo_WexGSA19sy35RvlJ_fczFvJZEEjr1sfqS6Sl9zT6O_TRx7ZRMKeN1ojYgvpo4qmLNAeLfeO6KUg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-roU8G42MJ2dvX3VJ5e6G92icSFa9JTdgVcZLk9BxUzon4fEVFw4jiGLZxG5R4Dj0DUFbvL3Fc0T-g_Pp8K_DA7KXdKyLfXYI8GHzZQydXpSFQdUz_cRgF5e5nhPt0r9QTW8214vYnSfOo2NGBhlEEw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261230_1_2129012441837429066",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129012441837429066",
+    "postedAt": "2026-12-05T00:38:15.000Z",
+    "postText": "【12月の予定】 【1月の予定】  よろしくお願い致します。 https://t.co/f5bOmkOZKa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zeKdAL6Qkje7zwQ4Vh4WYD2yZaBDEh7ze0T9zLj1XQqqM63MXai9cw-zEBet87WpYcxOY1btNo_WexGSA19sy35RvlJ_fczFvJZEEjr1sfqS6Sl9zT6O_TRx7ZRMKeN1ojYgvpo4qmLNAeLfeO6KUg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-roU8G42MJ2dvX3VJ5e6G92icSFa9JTdgVcZLk9BxUzon4fEVFw4jiGLZxG5R4Dj0DUFbvL3Fc0T-g_Pp8K_DA7KXdKyLfXYI8GHzZQydXpSFQdUz_cRgF5e5nhPt0r9QTW8214vYnSfOo2NGBhlEEw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261231_2_2129012441837429066",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129012441837429066",
+    "postedAt": "2026-12-05T00:38:15.000Z",
+    "postText": "【12月の予定】 【1月の予定】  よろしくお願い致します。 https://t.co/f5bOmkOZKa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zeKdAL6Qkje7zwQ4Vh4WYD2yZaBDEh7ze0T9zLj1XQqqM63MXai9cw-zEBet87WpYcxOY1btNo_WexGSA19sy35RvlJ_fczFvJZEEjr1sfqS6Sl9zT6O_TRx7ZRMKeN1ojYgvpo4qmLNAeLfeO6KUg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-roU8G42MJ2dvX3VJ5e6G92icSFa9JTdgVcZLk9BxUzon4fEVFw4jiGLZxG5R4Dj0DUFbvL3Fc0T-g_Pp8K_DA7KXdKyLfXYI8GHzZQydXpSFQdUz_cRgF5e5nhPt0r9QTW8214vYnSfOo2NGBhlEEw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20270101_3_2129012441837429066",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129012441837429066",
+    "postedAt": "2026-12-05T00:38:15.000Z",
+    "postText": "【12月の予定】 【1月の予定】  よろしくお願い致します。 https://t.co/f5bOmkOZKa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zeKdAL6Qkje7zwQ4Vh4WYD2yZaBDEh7ze0T9zLj1XQqqM63MXai9cw-zEBet87WpYcxOY1btNo_WexGSA19sy35RvlJ_fczFvJZEEjr1sfqS6Sl9zT6O_TRx7ZRMKeN1ojYgvpo4qmLNAeLfeO6KUg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-roU8G42MJ2dvX3VJ5e6G92icSFa9JTdgVcZLk9BxUzon4fEVFw4jiGLZxG5R4Dj0DUFbvL3Fc0T-g_Pp8K_DA7KXdKyLfXYI8GHzZQydXpSFQdUz_cRgF5e5nhPt0r9QTW8214vYnSfOo2NGBhlEEw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20270107_4_2129012441837429066",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129012441837429066",
+    "postedAt": "2026-12-05T00:38:15.000Z",
+    "postText": "【12月の予定】 【1月の予定】  よろしくお願い致します。 https://t.co/f5bOmkOZKa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zeKdAL6Qkje7zwQ4Vh4WYD2yZaBDEh7ze0T9zLj1XQqqM63MXai9cw-zEBet87WpYcxOY1btNo_WexGSA19sy35RvlJ_fczFvJZEEjr1sfqS6Sl9zT6O_TRx7ZRMKeN1ojYgvpo4qmLNAeLfeO6KUg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-roU8G42MJ2dvX3VJ5e6G92icSFa9JTdgVcZLk9BxUzon4fEVFw4jiGLZxG5R4Dj0DUFbvL3Fc0T-g_Pp8K_DA7KXdKyLfXYI8GHzZQydXpSFQdUz_cRgF5e5nhPt0r9QTW8214vYnSfOo2NGBhlEEw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-07",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "初売り",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-05T01:01:23.938Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 初売り"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2129017599073882234",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2129017599073882234",
+    "postedAt": "2026-12-05T00:58:45.000Z",
+    "postText": "10:30くらいに開けれそうです！ よろしくお願いします！ https://t.co/r0JdULwuif",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な開店準備の報告であり、営業時間の変更には該当しません。"
   }
 ]

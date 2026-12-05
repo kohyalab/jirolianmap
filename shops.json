@@ -3813,6 +3813,20 @@
         "startDate": "2027-01-01",
         "endDate": "2027-01-03",
         "hours": []
+      },
+      {
+        "startDate": "2027-01-07",
+        "endDate": "2027-01-07",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "reason": "初売り",
+        "sourceUrl": "https://x.com/sumo_jiro/status/2129012441837429066",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T01:01:23.938Z"
       }
     ],
     "shiftsByDay": {
