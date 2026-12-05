@@ -54555,5 +54555,70 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内およびテイクアウト・限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2129002815779692553",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2129002815779692553",
+    "postedAt": "2026-12-05T00:00:00.000Z",
+    "postText": "おはようございます。  本日のテイクアウトラーメン購入URLです⇩ https://t.co/EOmdw59DyC  本日から1セット2,400円となりますので、よろしくお願い申し上げます。  フォロワーの皆さま、リポストにて拡散のご協力をお願いいたします✨ https://t.co/sF51gs58U8",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-fQVtJ2_b-Qi6urU3cQ8WdSPo1Y5JaTEEC5n_sNCwn5eQIuCV9ewQmxqGGVrhvTSgLKCZfoMFExu0EXjGmcNBBUtrTrVOydaGOPsmqpqnrEOI6LQ3uWXe5swHIyfDpkrEoEQh-99i9-_eHStpR58P4w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売に関する告知であり、店舗の営業時間の変更ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261205_0_2129001765517623433",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2129001765517623433",
+    "postedAt": "2026-12-04T23:55:50.000Z",
+    "postText": "告知済みではございますが、 本日5日(土曜日)は 臨時休業となります。  申し訳ございません。 https://t.co/64ENOGbxZA",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2128999486907420697",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2128999486907420697",
+    "postedAt": "2026-12-04T23:46:47.000Z",
+    "postText": "【駐車場 ご利用のお願い】  満車時、場内での待機はご遠慮下さい  近隣の施設(デイサービス・リラクゼーションサロン)のご利用の方の迷惑となります  場内 広くはない為、事故の原因になります (場内 行き止まり)  公道での待機はご遠慮下さい  山新 田彦店の駐車場は 二郎の駐車場ではございません https://t.co/gRMAzKarTk",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pg-Vmp27L9nMuR-Sq0Z3yzzoqlHBcKRAFXzvswYvgG5iL79jqAgKpiqUcfMLW4DwwSI9Tq-Hep6WuluLt7vNmZR0fSDbRsubOKh1D8xoPcxxKYzybLxyzBHUBxgsUTvWlVJq0U21UkCiXGxS7bSLOg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-K_ixJRF_78R4omN0H7n7f1y51cu-GN2XM9B7gK5RXVYKBMLfBHZLjiPpfx62VcltyI3bXvkRONey9QzCrJSLYE6wNA9D-RF0xc8zjE45XKZJD3ZM7DRIMLfFuZ6A1sXUIjIrNpaeaOnyWEqHkZakFg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-F4CUiZrQgfql4YRpKuUnvrBv8yzM8NkpTA9NJ3ECNym3sbogTiYWxxGH1KSfzpwvrL-nIhqZ4ylzxy_D49Jd2rod3fEVdfmPPFGB2mOO4H7UJiH4JpSBJ5fWn98In3y_PA4K0O4eUdB6x6d3wf-8vg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-O-F1-lwSRBgOQczUxwTzmxgWFyYG5K4JeutK14qOhraCTywu_xOuHyZ7UH6PlZim3-vlbof7itjh6VzEr9-sjGXy6evkh3OP2P_KXKM0wj9Ami_RZHtghttZiRzwrXVbWibs4UL0UgHGHsWBUxOrmw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-l43EomMEBGxpsCHget_Gkfgu8vvw6C4Hqk5ncH-d1rVDpl7lK0tzH8lRS3cNQVnZeWFHhThuUcIY1D9rud5-71CqDbRNWUJvj-PrF3lBY5_KK_8UCG8LXO_QgyAgNV2FUN3oCQ9PEae5aaMdrJfF-w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-z7YaRa0ajjKsvfM0-73nqR6mGsNKdVER_Mwd_h7YqcV35q8KZRsaFIoyjcWwJHUB7xk1Dc5v36sfLjHMR0Cmepi3-iCGqYNQdDKOGMObZn8LhUP35M_4Pkv_TjZXPtXeKKj1Mv1SG_0NHQ4ttJvusA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hGlAXDUihLUYg8H0lpaprN4L_YDOhjFV2NOUYC1VUaBbcP8y6ZObC-O736F_i1v4QAckY54LV2BbQhc0ccvRBPV20rnC1fIWVPyS3yvSMxv-ymJ56p-h2vcNoAg0tE1BclM_jngW6UuOARYtd6dqWg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-E8Veo7rASb8Z7WKSCcIedgTqucfmQNXNg_mAOK67ET6oTjbOW5G5EUJKNbIb9PMsExj-gYVAhT7if6guIJ1E8c1yEgs2xoe4xYNbkRCWT6Jp3IM5ZuS2T8TD_iOkdip8L0A-djnfvxM_l7TsHwRL2w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-qFS4HQNYCOcaszrr850xtR9-zokWdcu-k32zyICHH9Qmf4pbc-23lBmJVSK27tBgSv_sZKTYfYM5UXPcyKcmmkF865x1rZB1M910HGJIZ16f8RfBMbVdQEQvxo1RZCIPLeL40hQfE3sMjY-9Af7S8g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "駐車場利用に関する注意喚起の投稿であり、営業時間の変更や臨時休業の告知は含まれていません。"
   }
 ]
