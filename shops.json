@@ -3811,8 +3811,10 @@
       },
       {
         "startDate": "2027-01-01",
-        "endDate": "2027-01-03",
-        "hours": []
+        "endDate": "2027-01-06",
+        "hours": [],
+        "sourceUrl": "https://x.com/sumo_jiro/status/2129012441837429066",
+        "_isAiImported": true
       },
       {
         "startDate": "2027-01-07",
@@ -3824,9 +3826,12 @@
           ]
         ],
         "reason": "初売り",
-        "sourceUrl": "https://x.com/sumo_jiro/status/2129012441837429066",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-05T01:01:23.938Z"
+        "sourceUrl": "https://x.com/sumo_jiro/status/2129012441837429066"
+      },
+      {
+        "startDate": "2027-01-12",
+        "endDate": "2027-01-12",
+        "hours": []
       }
     ],
     "shiftsByDay": {
