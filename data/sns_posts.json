@@ -55769,5 +55769,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "12月6日(日)の営業案内。通常営業時間内でのテイクアウト・鍋二郎の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2129326632242642948",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2129326632242642948",
+    "postedAt": "2026-12-05T21:26:44.000Z",
+    "postText": "おはようございます 12月6日(日)  生かんずり背脂 新潟妙高より 生は風味抜群🔥  豚チゲ🐷 無料トッピング 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます  とり野菜味噌青葱 青葱なくなり次第タマネギになります 本日ももよろしくお願いします https://t.co/5xC8AgOklc",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gXpYSw3zWkuIVyBAr3ZaLw4P-tH3EwV2998BU-XCOBVhY92Wcb5KpTFQE9kEw3b0qUoyudyvpkfrY_JKw0j_GU0J6CKTM-oBCH6yAmPpJzZ3qmfhtwiyvCanqbmRVT4Ly5N6zmGOiM8kIFmAZdrgVg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-szDWqzcYJp6Oka9pK01TlwAmt6UNbxWFWgqto21A3kVHyqGNchZCqq9GzE6Za01XmZJpxtPn1E24krJguGgouh2CbdiyZGZaU84Ylv3WIgI3f6EiI0L77K-KOdSXwH-MZZmLzoRYUJEfmTMEuO5E4g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングの案内であり、営業時間の変更はありません。"
   }
 ]
