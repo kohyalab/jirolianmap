@@ -55935,5 +55935,22 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_mejirodai_2129352510737641719",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2129352510737641719",
+    "postedAt": "2026-12-05T23:09:34.000Z",
+    "postText": "毎度ありがとうございます 本日6日(日)の営業時間は11〜15時となります なおアルバイト募集中ですのでXのDMの方までご連絡お待ちしてます よろしくお願いします🙇 https://t.co/3SMEU0Dtv1",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-58LG7wJHycwZp4xfL6i1X7xZDmS22kb0ZjpFn2TeFdVpLYUahx0u-Xzw8JVbslk52zq8gKh14F9ZP74Hu8oHXp6DU1WLvo0eDINxKgfNmcjqGxDliHPH00wxYkZPfo9zLaYKMHqY-QNyq1gPhROGfQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日6日(日)の営業時間は通常通り（11:00〜15:00）であり、変更はありません。"
   }
 ]
