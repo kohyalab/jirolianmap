@@ -2,6 +2,320 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_routine_koiwa_2129090401382641949",
+      "timestamp": "2026-12-05T13:17:45.732Z",
+      "shopId": "koiwa",
+      "shopName": "小岩店",
+      "postDate": "2026-12-05T05:48:02.000Z",
+      "postText": "12/5の追加メニュー  🐷豚ハーフ 🐽くずれ豚 📍生麺 📍汁なしの素 📍味付き脂  個数制限無し  ※くずれ豚は2個以上ご購入で１個あたり800円→700円にお値下げします。  追加メニューだけのご購入も大歓迎です。  ※つけ麺の素はありません😭",
+      "aiStatus": "no_change",
+      "aiReason": "追加メニューの販売告知であり、営業時間の変更や臨時休業に関する記載はありません。",
+      "aiProposal": null,
+      "humanAction": "applied",
+      "evaluation": "incorrect",
+      "subReason": "manual_override_apply",
+      "finalDetails": {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_hitotsubashi_20261206_0_2129180802953224485",
+      "timestamp": "2026-12-05T13:16:34.296Z",
+      "shopId": "hitotsubashi",
+      "shopName": "一橋学園店",
+      "postDate": "2026-12-05T11:47:16.000Z",
+      "postText": "申し訳ありませんが、12/6(日)も臨時休業させていただきます。よろしくお願いいたします。",
+      "aiStatus": "match",
+      "aiReason": "既に登録済みの臨時スケジュールと一致",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_mejirodai_20261205_0_2129101718097154292",
+      "timestamp": "2026-12-05T13:16:31.058Z",
+      "shopId": "mejirodai",
+      "shopName": "めじろ台店",
+      "postDate": "2026-12-05T06:33:01.000Z",
+      "postText": "毎度ありがとうございます 本日5日(土)の夜の営業は都合により臨時休業とさせていただきます 申し訳ありませんがよろしくお願いします🙇",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-05",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261213_7_2129100766472556732",
+      "timestamp": "2026-12-05T13:16:31.057Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-05T06:29:14.000Z",
+      "postText": "2026年12月5日(土) 解ってる範囲の営業予定です！  日 〇 月 〇(15:00くらい) 火 お休み 水 〇(15:00くらい) 木 〇 金 〇(15:00くらい) 土 〇 日 お休み  11:00〜16:00くらい なみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261212_6_2129100766472556732",
+      "timestamp": "2026-12-05T13:16:31.055Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-05T06:29:14.000Z",
+      "postText": "2026年12月5日(土) 解ってる範囲の営業予定です！  日 〇 月 〇(15:00くらい) 火 お休み 水 〇(15:00くらい) 木 〇 金 〇(15:00くらい) 土 〇 日 お休み  11:00〜16:00くらい なみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261211_5_2129100766472556732",
+      "timestamp": "2026-12-05T13:16:31.054Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-05T06:29:14.000Z",
+      "postText": "2026年12月5日(土) 解ってる範囲の営業予定です！  日 〇 月 〇(15:00くらい) 火 お休み 水 〇(15:00くらい) 木 〇 金 〇(15:00くらい) 土 〇 日 お休み  11:00〜16:00くらい なみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261210_4_2129100766472556732",
+      "timestamp": "2026-12-05T13:16:31.052Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-05T06:29:14.000Z",
+      "postText": "2026年12月5日(土) 解ってる範囲の営業予定です！  日 〇 月 〇(15:00くらい) 火 お休み 水 〇(15:00くらい) 木 〇 金 〇(15:00くらい) 土 〇 日 お休み  11:00〜16:00くらい なみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261209_3_2129100766472556732",
+      "timestamp": "2026-12-05T13:16:31.051Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-05T06:29:14.000Z",
+      "postText": "2026年12月5日(土) 解ってる範囲の営業予定です！  日 〇 月 〇(15:00くらい) 火 お休み 水 〇(15:00くらい) 木 〇 金 〇(15:00くらい) 土 〇 日 お休み  11:00〜16:00くらい なみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-09",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-09",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261208_2_2129100766472556732",
+      "timestamp": "2026-12-05T13:16:31.050Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-05T06:29:14.000Z",
+      "postText": "2026年12月5日(土) 解ってる範囲の営業予定です！  日 〇 月 〇(15:00くらい) 火 お休み 水 〇(15:00くらい) 木 〇 金 〇(15:00くらい) 土 〇 日 お休み  11:00〜16:00くらい なみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261207_1_2129100766472556732",
+      "timestamp": "2026-12-05T13:16:31.048Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-05T06:29:14.000Z",
+      "postText": "2026年12月5日(土) 解ってる範囲の営業予定です！  日 〇 月 〇(15:00くらい) 火 お休み 水 〇(15:00くらい) 木 〇 金 〇(15:00くらい) 土 〇 日 お休み  11:00〜16:00くらい なみだ汁なし(＋200円)もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
       "id": "sns_post_sagamiohno_20270101_3_2129012441837429066",
       "timestamp": "2026-12-05T05:37:57.381Z",
       "shopId": "sagamiohno",
@@ -3227,11 +3541,31 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 122,
+      "correct": 131,
       "unnecessary": 0,
-      "incorrect": 0
+      "incorrect": 1
     },
     "byShop": {
+      "koiwa": {
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 1
+      },
+      "hitotsubashi": {
+        "correct": 1,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "mejirodai": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "shndaita": {
+        "correct": 20,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "sagamiohno": {
         "correct": 5,
         "unnecessary": 0,
@@ -3277,11 +3611,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "shndaita": {
-        "correct": 13,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "nishidai": {
         "correct": 3,
         "unnecessary": 0,
@@ -3304,11 +3633,6 @@
       },
       "sapporo": {
         "correct": 11,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "mejirodai": {
-        "correct": 5,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -3357,11 +3681,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "koiwa": {
-        "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "koshigaya": {
         "correct": 5,
         "unnecessary": 0,
@@ -3378,6 +3697,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-05T05:37:57.381Z"
+    "updatedAt": "2026-12-05T13:17:45.733Z"
   }
 }
