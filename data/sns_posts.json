@@ -54620,5 +54620,74 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "駐車場利用に関する注意喚起の投稿であり、営業時間の変更や臨時休業の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2129008885851996399",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2129008885851996399",
+    "postedAt": "2026-12-05T00:24:08.000Z",
+    "postText": "12/5(土)昼・夜とも時間内売切れなし  昼11:00-14:30 夜17:00-21:30  隣接タイムズ様が閉鎖されました。  埼玉からソロドライブでお越しの方等は近隣のCPご利用を！  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/zrga0T1PwS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WAbEKmuqA5YK8PWidpHuiiv8nw_bYgOtStUc4AycMRcANBv0njxYm-aNR_wKmfdHcIhHUdhNE1JtsYKC4h_sYX665yd7BAX4UHqS6VQIfdv4vwaOdPMq16BNJdz67hCWmjdDWjKMpeswQMTAqhmJzg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lChUldVurrDr8kqBTvN58jEDPnA2Rz_S4on1gpz0UG8ff4RO6LPI-WIlUuCnqiMY9uPaTdlnlCZhwK31ql191Z_sdCymds0zRpGrWIuYWpgl2yZnp8wpsAkojQ9qyDGkagd1DfUWIrEYgmvjDBLEFA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KWGHyEmpMoRDGZgf86yE5J2bJ2xS8eNaqzogGF6_J9ko_YDJyL2QvQdd_rSxr5CyJgOpP08T2xKSwBf_4fKEyA4XiI31SoLcos0GNPzIPUdlk76ElFqxdgqc-vmIiWF11VKKtmqyYTTh-uWJpB_Ghg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および駐車場閉鎖に関する注意喚起であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2129010390524940695",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2129010390524940695",
+    "postedAt": "2026-12-05T00:30:06.000Z",
+    "postText": "本日は15時30分前よりテイクアウト販売のみの営業となりますのでご注意をお願いいたします！  フォロワー限定🐖 味噌脂蕎麦🐖魚粉油そば🐖 生姜醤油脂🐖1010カレー脂🐖 BP塩油そば🐖豚１本🐖 https://t.co/2meREkneVb",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9VXAVoLgL2KVXoaSRMzT7dyAzc07sQlfMWLDZtD0y4VPPWSMgfHyOtDPxOMs-Vn30lO6IdnWITYpuV_g7b44uIAoOVBDGexofvYQmfZKMd1Godw4yw0yoPpNQXPqrzbjSNoPkKTbumZX6qbwVVw5YA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_fYSXyN2RHuOLNSUO5jJlY6KLkNBM-XtbPir5AsdH5WYQPslerLDKOcxap7DRf2--q6YaJ90dG-N0BQuBJ0-BVl0uLqkMCvD5FoQLePvW0TxbvWQuURYLDgnXJ1aKn0YXXMT-3PlN7ibkJ7zqgrA7A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売のみの営業に関する告知であり、店内営業の変更ではないため対象外。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2129009148943897034",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2129009148943897034",
+    "postedAt": "2026-12-05T00:25:10.000Z",
+    "postText": "5日(土) 「こくまろ辛味噌(醤油ベース)」やってます🔥  土曜日ですが、ロケットナウも少しやってます🚀",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2129008012362981524",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2129008012362981524",
+    "postedAt": "2026-12-05T00:20:39.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。  本日の営業時間 10:00〜14:00（材料が無くなり次第終了） よろしくお願いいたします。 引き続きスタッフさん募集しております。 https://t.co/RYCXJzjzpp",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5DB4WV5fYKs9RZKuNBZ7vdHrvGCrMq-IvV2ESu3mUDM03vqllTemYTj-tZFaeSm4p7IUbz2P4dnJraGG-2ezIEQN_WUaPjPwQB4sIcKP5r5xOXRo4XF9KuYWPhcu5O8CjwlNcpt711HUwslWNZYvsw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12/5(土)の営業時間は通常通りであり、変更はありません。"
   }
 ]
