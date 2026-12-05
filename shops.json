@@ -5425,6 +5425,94 @@
         "sourceUrl": "https://x.com/26shinshindaita/status/2127576756274208877",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-01T02:02:00.466Z"
+      },
+      {
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T06:32:09.766Z"
+      },
+      {
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T06:32:09.783Z"
+      },
+      {
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-09",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T06:32:09.783Z"
+      },
+      {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T06:32:09.784Z"
+      },
+      {
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T06:32:09.785Z"
+      },
+      {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T06:32:09.785Z"
+      },
+      {
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-05T06:32:09.785Z"
       }
     ],
     "shiftsByDay": {
