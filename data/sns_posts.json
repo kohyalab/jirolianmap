@@ -55577,5 +55577,63 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2129105240033255467",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2129105240033255467",
+    "postedAt": "2026-12-05T06:47:00.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、スケジュール変更なし"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2129106508118143003",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2129106508118143003",
+    "postedAt": "2026-12-05T06:52:03.000Z",
+    "postText": "くずれ豚も売り切れました😭",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な売り切れ報告のため、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_mejirodai_20261205_0_2129101718097154292",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2129101718097154292",
+    "postedAt": "2026-12-05T06:33:01.000Z",
+    "postText": "毎度ありがとうございます 本日5日(土)の夜の営業は都合により臨時休業とさせていただきます 申し訳ありませんがよろしくお願いします🙇",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-05T07:01:52.293Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
