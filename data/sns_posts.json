@@ -56135,5 +56135,105 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "夜の部は通常営業の報告であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20261210_0_2129491549318947328",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2129491549318947328",
+    "postedAt": "2026-12-06T08:22:04.000Z",
+    "postText": "臨時休業してしまい申し訳ありませんでした。12/7(月)からは営業予定です。アルバイトもまだ募集中です。よろしくお願いいたします。 https://t.co/tEcYWNypgE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kyMYiDufpDVaxD48cewLgJAxmKb9PGB6U1Gagr6C1jKlsfOtvmrqlFZ9k-F5tX4DFKJntTFlec8vp3vwlXqOFHJRgBvz8V7HEP1pGITuCeDN_TYiYPc1_FXjVmlEmApXHoNB48ya61yhk9dvsRsQ_w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20261217_1_2129491549318947328",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2129491549318947328",
+    "postedAt": "2026-12-06T08:22:04.000Z",
+    "postText": "臨時休業してしまい申し訳ありませんでした。12/7(月)からは営業予定です。アルバイトもまだ募集中です。よろしくお願いいたします。 https://t.co/tEcYWNypgE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kyMYiDufpDVaxD48cewLgJAxmKb9PGB6U1Gagr6C1jKlsfOtvmrqlFZ9k-F5tX4DFKJntTFlec8vp3vwlXqOFHJRgBvz8V7HEP1pGITuCeDN_TYiYPc1_FXjVmlEmApXHoNB48ya61yhk9dvsRsQ_w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20261223_2_2129491549318947328",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2129491549318947328",
+    "postedAt": "2026-12-06T08:22:04.000Z",
+    "postText": "臨時休業してしまい申し訳ありませんでした。12/7(月)からは営業予定です。アルバイトもまだ募集中です。よろしくお願いいたします。 https://t.co/tEcYWNypgE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kyMYiDufpDVaxD48cewLgJAxmKb9PGB6U1Gagr6C1jKlsfOtvmrqlFZ9k-F5tX4DFKJntTFlec8vp3vwlXqOFHJRgBvz8V7HEP1pGITuCeDN_TYiYPc1_FXjVmlEmApXHoNB48ya61yhk9dvsRsQ_w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-24",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-06T08:32:32.587Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20261231_3_2129491549318947328",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2129491549318947328",
+    "postedAt": "2026-12-06T08:22:04.000Z",
+    "postText": "臨時休業してしまい申し訳ありませんでした。12/7(月)からは営業予定です。アルバイトもまだ募集中です。よろしくお願いいたします。 https://t.co/tEcYWNypgE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kyMYiDufpDVaxD48cewLgJAxmKb9PGB6U1Gagr6C1jKlsfOtvmrqlFZ9k-F5tX4DFKJntTFlec8vp3vwlXqOFHJRgBvz8V7HEP1pGITuCeDN_TYiYPc1_FXjVmlEmApXHoNB48ya61yhk9dvsRsQ_w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-07",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
