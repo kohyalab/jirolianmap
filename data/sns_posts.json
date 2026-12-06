@@ -56075,5 +56075,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_daily_kyoto_2129403515047186593",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2129403515047186593",
+    "postedAt": "2026-12-06T02:32:15.000Z",
+    "postText": "中華そばは薄味気味にしてるので、薄かったら卓上のタレで調整してください。濃かったら遠慮なく言ってください！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
