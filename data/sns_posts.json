@@ -56250,5 +56250,20 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_kannai_2129518944541433910",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2129518944541433910",
+    "postedAt": "2026-12-06T10:10:55.000Z",
+    "postText": "トマトの波動終了しました。 ありがとうございました。 エビッチョラー油用意出来ましたのでご希望の方は赤の食券でお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの終了および新メニューの告知のみであり、営業時間の変更はありません。"
   }
 ]
