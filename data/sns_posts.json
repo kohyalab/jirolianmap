@@ -56334,5 +56334,60 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウト販売のみの案内であり、店内営業の変更ではないため対象外。"
+  },
+  {
+    "id": "sns_post_koshigaya_20261212_0_2129688868098310500",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2129688868098310500",
+    "postedAt": "2026-12-06T21:26:08.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月7日(月) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇  12月12日(土)　臨時営業 10:00〜14:30LО  12月13日(日) テイクアウト 12:00頃〜  12月14日(月)　お休みします。 以上、よろしくお願いします🙇 https://t.co/zTBdbUvUQg",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zQU7CeYLNqbr81CKZae7bjwJrD7wI5PXCG93jEhc_uKw3K-FJJ1uX63HZAn3RVC4JIoQDcAOIKScBYfGEa8cH6Y4sQ53IPuu8kQPvt9bVz7VVEDvzGeLvFfO-Vp8ITeL35hi1DFBUNG7kGe5NNSf1A=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "hours": [
+        [
+          10,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_koshigaya_20261214_1_2129688868098310500",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2129688868098310500",
+    "postedAt": "2026-12-06T21:26:08.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月7日(月) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇  12月12日(土)　臨時営業 10:00〜14:30LО  12月13日(日) テイクアウト 12:00頃〜  12月14日(月)　お休みします。 以上、よろしくお願いします🙇 https://t.co/zTBdbUvUQg",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zQU7CeYLNqbr81CKZae7bjwJrD7wI5PXCG93jEhc_uKw3K-FJJ1uX63HZAn3RVC4JIoQDcAOIKScBYfGEa8cH6Y4sQ53IPuu8kQPvt9bVz7VVEDvzGeLvFfO-Vp8ITeL35hi1DFBUNG7kGe5NNSf1A=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
