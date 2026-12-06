@@ -56295,5 +56295,44 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な営業終了告知のため、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2129676994283782454",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2129676994283782454",
+    "postedAt": "2026-12-06T20:38:57.000Z",
+    "postText": "おはようございます。  12月7日(月)  生かんずりタマネギ🧅 新潟妙高より 生は風味抜群🔥  豚チゲ🐷 無料トッピング 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます  本日もよろしくお願いいたします。 https://t.co/4seisXBtSi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cSJGReGUL-6Nl4a7mqFOzQEcYCStKTLefrj5Qf_X_B2SE101xQDpxYwdACZYBF0uExSJqIp_rJUo_6wEKHQL8ylkE0fkg9I6gzVbOjx1YUvLhiS3JJLeFlxPggtdrLZxVgDHQPwNiE9Dorr4M3AttA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5VjMr66f7SGFI6D64RilXIZoP-BPV_2qWkCxLoiDQbvR_GirBlI5i4MvAarOkkz7w5PJE2zBKJQi1ZLS5Fe44rGkh2GjSKJERWUOeVrQ0TDeJkJLoezrYn_DuQd98x0OG6uW8R0I4MRjlP2ZKQrE1Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2129679813560717549",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2129679813560717549",
+    "postedAt": "2026-12-06T20:50:09.000Z",
+    "postText": "【27日(日)テイクアウトのご案内】  魚粉 マシ現金50円 マシマシ現金100円  麻婆の素 前年比 辛さ控えめ 食べやすくなる方向性   豚(チャーシュー)の大きさに応じて、 返金・追い金あり〼  オペレーション変更で、 だいぶ回転良くなりました！ https://t.co/EN5aF7j0HI",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-dVbQGs3QHduL2zFKCzFkoeBC4aUwVnDm_VYwHLqzV5DxM2slqkuX2UiV_C3-7fsyQ-spWK3rIkG76mnHXiM6iQYmmCw9STm8_5AoVLaaUdyERHcTp0WfaLpS3syS1eM70t-VvbziCFxtRiwJizXFYQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mP5J6JI0qFQ8io7zpw4_O_f5MnUlztnkBi3ib9n8cjCFiRToR_6x_eHkDnYyzNH_CvWi9p6p_DSNbTq-TakUe7F2uFrXjCvoGMbs6WHyQOL0t3F-h5UCpo-ghLILlwzDgm6S_aw1jQyPXH0eVlpWKA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CUIyDX3iBbLkSNtAVkUXFkQRGFXR7MWm27l0XMRYk1TmlfiQ7Y7YEk57er0fulqJIcbtVrn7MoLm_fhJuBBWN3cMyWL-KegRnRm_RoYQBJK2LH9at-1IIUjcyzrS4AGrmSua3CVwiy7CCFH2RocLxw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-B7mAYssFWmwGrui8fe6GxXU6hAc6ohDz1djF2RcfCk_SNbxlf5xA6Sl_EgofznZA6qujglzx_jX__s2c7iXKzKIhtcnx-8DqAj8TqF89y64_BzW9XUZueyzsVBLBo1BuEFUEWBsslLms_3yePbVe8w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mN5gPOTiZ6V9P2Tob6t2BBazFG2MScpR2bm0zrJYRWUkTNEhG8sjz5KQyl333UiFpCQkVdy3tbybw8Th_KAjqdeR6xSbUOTyyp_cCFshC9fexcQhKVBRTG-1Fc6MHTZ5v0aqsNHeptk6SB_OOLr24A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売のみの案内であり、店内営業の変更ではないため対象外。"
   }
 ]
