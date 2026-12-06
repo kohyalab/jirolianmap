@@ -1316,6 +1316,20 @@
         "sourceUrl": "https://x.com/jiro_kame/status/2126085333481926916",
         "autoApplied": true,
         "autoAppliedAt": "2026-11-26T23:00:52.429Z"
+      },
+      {
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [
+          [
+            17,
+            21
+          ]
+        ],
+        "reason": "仕込み中のトラブル発生のため",
+        "sourceUrl": "https://x.com/jiro_kame/status/2129378959876108392",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-06T01:01:03.060Z"
       }
     ],
     "shiftsByDay": {

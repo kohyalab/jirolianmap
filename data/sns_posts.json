@@ -55952,5 +55952,94 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日6日(日)の営業時間は通常通り（11:00〜15:00）であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_kameido_20261206_0_2129378959876108392",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2129378959876108392",
+    "postedAt": "2026-12-06T00:54:40.000Z",
+    "postText": "お世話になってます。大変申し訳ありません、仕込み中にトラブルが発生したため本日6日(日)の昼の部はお休みさせていただきます。夜の部は営業予定です。申し訳ありませんがよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "hours": [
+        [
+          17,
+          21
+        ]
+      ],
+      "reason": "仕込み中のトラブル発生のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-06T01:01:03.060Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 仕込み中のトラブル発生のため"
+  },
+  {
+    "id": "sns_post_routine_kannai_2129380417472188417",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2129380417472188417",
+    "postedAt": "2026-12-06T01:00:28.000Z",
+    "postText": "おはようございます。  本日もトマトの波動、スライスチーズありますのでご希望の方は券売機でお願いします。 カレー君ご希望の方は「アレ」でお願いします。  本日もよろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の営業案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2129376436201091343",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2129376436201091343",
+    "postedAt": "2026-12-06T00:44:38.000Z",
+    "postText": "12/6(日)昼・夜とも時間内売切れなし  昼11:00-14:30 夜17:00-21:30  隣接タイムズ様が閉鎖、車でお越しの方等は近隣のCPご利用を！  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/EdKsfZIKwO",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-c9fKND-Pg9mkNJvhlCTg3GujWuR-OyZpkHkIUOeGQtGoKGvxTq9RmbwZvggwEyc6OBRJpF41hyrAOZbDuECzYUI3cEV7xvgm1n5vIyTUQPAWkBcxUlml3ii8d4cOAkGe8KugeoA8IyX8PUt-bBiL0A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zM6mXbxGfQBcTrCo3xBm7QGPMtK3OJu3G3eMumDcldljoVAWqiBhkQSjpfvv2IN05E9RNhba2eWQSlFe1dQDRNa2gjZ2ijHvucEtPiFt5kaDVbFsRSGrng5U9n6sMKFzw2MxwMbiV_9UXQ5IEGr4qw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/6(日)は通常営業です。近隣駐車場閉鎖に関する案内のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_kawagoe_20261206_0_2129375535826636896",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2129375535826636896",
+    "postedAt": "2026-12-06T00:41:04.000Z",
+    "postText": "おはようございます！ 本日昼のみ営業です☔ ○11:00~14:00  🍜持ち帰りあります！  ウーバーイーツ始めました🏍️  無料トッピング｢紅生姜｣あります☺️ トッピング時に「アレ」で！  トイレ故障中です💧 使えません❗ お気をつけください  よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
