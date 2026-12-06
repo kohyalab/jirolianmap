@@ -56105,5 +56105,20 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kannai_2129471288498598193",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2129471288498598193",
+    "postedAt": "2026-12-06T07:01:33.000Z",
+    "postText": "こんにちは。 トマトの波動夜の部途中で無くなってしまいそうです。 スライスチーズは途中からチェダーからモッツァレラに変わります。 カレー君ご希望の方は「アレ」でお願いします。 横浜只今風が強いので お気をつけ下さい。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な限定メニューの案内および天候への注意喚起であり、営業時間の変更は含まれていません。"
   }
 ]
