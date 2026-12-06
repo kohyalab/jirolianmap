@@ -56041,5 +56041,39 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2129390062957965429",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2129390062957965429",
+    "postedAt": "2026-12-06T01:38:47.000Z",
+    "postText": "おはようございます！本日日曜通常営業です！ 本日はいつもの麺と違う麺で営業します！  その麺に合う「中華そば」あります！ヤサイの代わりに白ネギ、味玉、メンマがはいります！コールは無いです。ご希望の方は100円の限定1の食券を追加でご購入ください！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日日曜の通常営業および限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2129395478399947252",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2129395478399947252",
+    "postedAt": "2026-12-06T02:00:18.000Z",
+    "postText": "おはようございます！  天気は小雨で少し肌寒いですが、御来店お待ちしております！！ テイクアウトもあるので是非！！ https://t.co/LMvJBrk0Zd",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UWQmT4__Vk5VHBlrJKgcOx9jPpyrCjo3UlFr56ynk4LxiXB3xcU6c9aAEiaL9sEOo0QF7TsZ2uFCorT3Xu5ttEFfPcbEmDPX-hFUKH6gaPAseOABKLZHancFw5TqmzTgEZyGr9nTcwTdnkwsGx3GVg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-g_W3xrtUjLBJOKOPKH7TJtLDRotfRbObkG8m7qIlnYg6F0balUy9tnjbg66enX274o5B7CLNbtMu7_Cs2d_8mdi98kpF65HRX76sKDD4mYw50d2FqknZ1T447lRT9cpn1InB3pGpWxA6cDV3HT9VfQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-COYAZQcDDnpeSe-VyiZaXAmSC0J8QTHblIkKuYFrhwwtR3Qj6FZefK-hDNTIq6dZCqpVJXrY-zT9njflQwmrY05R2-bffenxNBPiUdWWuIpkqytjpwlsALvY0GHwaHMnADKNgypxMYw-UgMv_EXMvg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
   }
 ]
