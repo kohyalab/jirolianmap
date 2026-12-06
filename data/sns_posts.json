@@ -56120,5 +56120,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な限定メニューの案内および天候への注意喚起であり、営業時間の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2129478972895641907",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2129478972895641907",
+    "postedAt": "2026-12-06T07:32:05.000Z",
+    "postText": "お世話になってます。お昼の部は大変失礼しました。夜の部は予定通り通常営業します！よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "夜の部は通常営業の報告であり、営業時間の変更はありません。"
   }
 ]
