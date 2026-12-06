@@ -56265,5 +56265,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの終了および新メニューの告知のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2129538098937950331",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2129538098937950331",
+    "postedAt": "2026-12-06T11:27:02.000Z",
+    "postText": "只今並びの方までで本日の営業は終了です。申し訳ありません",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみのため、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2129536136603431401",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2129536136603431401",
+    "postedAt": "2026-12-06T11:19:14.000Z",
+    "postText": "変な時間に列切れたのでよろしかったらどうぞー！！！ 明日仕事行きたく無いでござるな方の御来店お待ちしております！！ https://t.co/RT501ewHoc",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な営業終了告知のため、変更なし。"
   }
 ]
