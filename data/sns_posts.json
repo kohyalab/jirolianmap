@@ -56611,5 +56611,23 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2129719013836279813",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2129719013836279813",
+    "postedAt": "2026-12-06T23:25:55.000Z",
+    "postText": "本日 発汗（ピリ辛ラーメン）やります🔥 昼夜売り切れなし ※よく聞かれますが、一般的なキムチ程度の辛さなのでキムチの辛さが大丈夫であれば食べれると思います。辛いのが得意な方はダブル（食券2枚買ってください）もできます。 https://t.co/0hJXlmuxQa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2HITR0cZ5yG0aqc6ZzHeJMxW4aim25DOdsbrKCsFxDsgpB1YIU7NMW4MQrbK4tD-BjbEtIZArK7xqncMOmbzzpVtTskaCyw4OlIscf-2Db4SuQ2YMzs7FpnovxgI9uh7hbe55J39MPfMdW4LydasMw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pwSC6pdODMxDpuO-1ITxVW6klOEdAX7xHnSQvx9ksI-SHNOOrW7A8Az6tiHmjakK6EK2jItB8KwrwR5A4blCJeZ5OD6HJJH2yBXt4MGmPN9CTfeiE7a2nE67Ok9aSRQPXOY7fZbnKsDHA33toxtfZQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー「発汗」の提供に関する投稿であり、営業時間の変更はありません。"
   }
 ]
