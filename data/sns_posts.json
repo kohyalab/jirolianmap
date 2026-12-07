@@ -56954,5 +56954,75 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2129831214391701552",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2129831214391701552",
+    "postedAt": "2026-12-07T06:51:46.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。営業時間17：00〜21：00",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2129831799748759749",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2129831799748759749",
+    "postedAt": "2026-12-07T06:54:06.000Z",
+    "postText": "ただ今お並びのお客様までで、本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_nishidai_20261212_0_2129827613007126950",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2129827613007126950",
+    "postedAt": "2026-12-07T06:37:27.000Z",
+    "postText": "こんにちは。 本日、7日、夜の部 煮込みFZ味付き切り落とし ¥1000×2  あります。 https://t.co/g5BEYB60B5",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ch-6d_33aRjynSDK9aAiPBlPcrXNoISe0dn1Q0uqB2siumVI4iqXyUCsI3k6ix_kOu_BG53RYxumxfvlt9JokmqSiwwQPakKaeDyOE1ch0wFQr7qieYhaC25vWKD9ePNL-rz6h-pAwkD22DP5MG_2w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2129828433010303076",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2129828433010303076",
+    "postedAt": "2026-12-07T06:40:43.000Z",
+    "postText": "7日(月)夜の部 17:00〜18:30 「塩汁なし(醤油ベース)」対応します。 プラス現金１００円🧂 必ずスタッフ確認時に申告して下さい。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの提供時間に関する投稿であり、営業時間の変更はありません。"
   }
 ]
