@@ -57047,5 +57047,37 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kannai_2129841220583366790",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2129841220583366790",
+    "postedAt": "2026-12-07T07:31:32.000Z",
+    "postText": "カレーくん、無くなり次第終了となります。 夜の部17時30分〜22時まで並びの方までご案内できます。 よろしくお願いします！ https://t.co/3xn51CMqnf",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SNWe7Qbk0EMzUCizIthNu8f0MnJTBthQP3ndcV2AgDrGDSfG20V4GlmWYc3Z1WHEtTOGzZLDPlovBFiWXhLi4Mv96H3SpWscrchxG6CPsRqOMaukdrvSUCEWZ-8lToPr0ra8yQNAr511crc2zMa6_Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は限定メニュー（カレーくん）の案内および通常営業の告知であり、営業時間の変更はありません。画像は既に登録済みの12月8日(火)の休業告知です。"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2129846340121514445",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2129846340121514445",
+    "postedAt": "2026-12-07T07:51:52.000Z",
+    "postText": "こんにちは！本日通常営業です！ 昨日の麺が余っているので、開店してしばらくはいつもと違う麺です！ 「黒酢とネギのつけ麺」あります！いつもと違う麺にもいつもの麺にもあいます！ ご希望の方は100円の限定1の食券を追加でご購入ください！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業および限定メニューの案内であり、営業時間の変更はありません。"
   }
 ]
