@@ -56683,5 +56683,88 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "7日(月)は通常営業であり、記載された時間は限定メニューの提供時間帯であるため変更なし。"
+  },
+  {
+    "id": "sns_post_daily_tachikawa_2129736615388238094",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2129736615388238094",
+    "postedAt": "2026-12-07T00:35:52.000Z",
+    "postText": "昨日のカサのお忘れ物お預かりしています。  「ちいかわ」のグッズが付いてるのですが、何かはご申告下さい！ たぶん非売品で大切なものです。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_tachikawa_20261208_0_2129735560764043569",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2129735560764043569",
+    "postedAt": "2026-12-07T00:31:40.000Z",
+    "postText": "12月でも営業日28日！  ①火曜(定休)特別営業 　8(火)と22(火)、味噌ラーメンを 　新たに冬仕様でご提供します♫  ②年末年始営業 　30-31日も営業、営業時間は 　改めてお知らせします。 https://t.co/6Eu03tvQWI",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wpcIH2Yfm98DF1ZSfXn9RO5X7DvnGp5bpnj5mu8Jd69efKYLcrbEHN_cGNhnyNC4kAAR0HpTptSdJ7ItLXPMS0HAe2Ym8jDV537flFyeXhkTWm_9lYp1MNF1oG8EfNTHIixBuZgprbbqOB8cXjbR-A=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "hours": [
+        [
+          11,
+          14.5
+        ],
+        [
+          17,
+          21.5
+        ]
+      ],
+      "reason": "特別営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 特別営業"
+  },
+  {
+    "id": "sns_post_tachikawa_20261222_1_2129735560764043569",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2129735560764043569",
+    "postedAt": "2026-12-07T00:31:40.000Z",
+    "postText": "12月でも営業日28日！  ①火曜(定休)特別営業 　8(火)と22(火)、味噌ラーメンを 　新たに冬仕様でご提供します♫  ②年末年始営業 　30-31日も営業、営業時間は 　改めてお知らせします。 https://t.co/6Eu03tvQWI",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wpcIH2Yfm98DF1ZSfXn9RO5X7DvnGp5bpnj5mu8Jd69efKYLcrbEHN_cGNhnyNC4kAAR0HpTptSdJ7ItLXPMS0HAe2Ym8jDV537flFyeXhkTWm_9lYp1MNF1oG8EfNTHIixBuZgprbbqOB8cXjbR-A=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "hours": [
+        [
+          11,
+          14.5
+        ],
+        [
+          17,
+          21.5
+        ]
+      ],
+      "reason": "特別営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 特別営業"
   }
 ]
