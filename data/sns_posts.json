@@ -56847,5 +56847,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "店舗からのお願い（両替に関する注意喚起）であり、営業時間の変更や臨時休業に関する情報はありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2129758627015835781",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2129758627015835781",
+    "postedAt": "2026-12-07T02:03:20.000Z",
+    "postText": "やってまーす https://t.co/FM3BxMGBGl",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
