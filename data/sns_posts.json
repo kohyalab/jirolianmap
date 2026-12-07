@@ -56650,5 +56650,38 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "23周年記念の100円引きキャンペーンに関する告知であり、営業時間の変更や臨時休業ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2129733271709966774",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2129733271709966774",
+    "postedAt": "2026-12-07T00:22:35.000Z",
+    "postText": "12/7(月)昼・夜とも時間内売切れなし  明日の特別営業は味噌(冬仕様)！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　　※生玉子は別売り  ②煮干し変更  ③ほぐし(しょうが)は途中から 　ほぐし(プレーン)に  ④持帰りラーメン販売中 https://t.co/0xnFfl4aiW",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-V4q3u_bRAkbS-fti5Lsl7YMWqTnrxLEeUHeH6iUafQZHOMl0NzoEYbUbd9Wvpy0KPROBC-1EjCDQf4WVjriCqPpJZugKvKPl_hAP_yZNK7nHuj95TPyhQuhYohFvtslgP7YyBTdMBymkBcmvICSbqQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hfy2FkWu4C3OkkNM7_1aE7po0tZFVuS-2uSa9fk8k5wKm5dvZdPuDGoBTd8ynswcfafjycq60TCPBdQ_A4Rm25jyuSR__UWNUQW8cmajxVpv75elo83b-BiWWRJ9c97XsiePCzXff-FvCfb18Lutiw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業および限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2129734773753225545",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2129734773753225545",
+    "postedAt": "2026-12-07T00:28:33.000Z",
+    "postText": "7日(月)通常営業です🍜 12:30〜14:00 「サブ塩ラーメン(ニンニク有無のみ)」 対応します。ラーメン食券＋現金100円 必ず、スタッフ確認時に申告して下さい。  サブスープのデフォルトをお楽しみ下さい🍜  お客様からの質問🙋 「サブスープとは？」",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "7日(月)は通常営業であり、記載された時間は限定メニューの提供時間帯であるため変更なし。"
   }
 ]
