@@ -56877,5 +56877,52 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2129782947410817212",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2129782947410817212",
+    "postedAt": "2026-12-07T03:39:58.000Z",
+    "postText": "お持ち帰りの豚もあります！ 1本2000円です！  入れ物は無くて大丈夫です！  たべて買うひとは 最初に麺の量を聞かれた時に言ってください！  お持ち帰りだけのひとは ならばないで 入口から声をかけてください！  これが消えたら売り切れです！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売に関する案内のみであり、営業時間の変更や臨時休業の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_okinawa_20261207_0_2129786945891115400",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2129786945891115400",
+    "postedAt": "2026-12-07T03:55:52.000Z",
+    "postText": "本日は仕入れの都合により、夜の部の営業時間を 18:00〜20:00（予定） とさせていただきます。  ご来店を予定されていたお客様には、ご迷惑をお掛けしてしまい誠に申し訳ございません。  少しでも早く営業を開始できるよう努めてまいりますので、何卒ご理解・ご容赦のほどよろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "hours": [
+        [
+          11,
+          14
+        ],
+        [
+          18,
+          20
+        ]
+      ],
+      "reason": "仕入れの都合のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-07T04:02:52.542Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 仕入れの都合のため"
   }
 ]
