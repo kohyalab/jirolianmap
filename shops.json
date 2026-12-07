@@ -7104,6 +7104,27 @@
         "reason": "祝日特別営業",
         "sourceUrl": "https://x.com/ksgy26/status/2123887168066314676",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            10,
+            14.5
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/ksgy26/status/2129688868098310500",
+        "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/ksgy26/status/2129688868098310500",
+        "_isAiImported": true
       }
     ],
     "shiftsByDay": {
@@ -7774,6 +7795,14 @@
         "sourceUrl": "https://x.com/26_hitachinaka/status/2128736713816338755",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-04T06:31:57.130Z"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-04",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/26_hitachinaka/status/2129343899089195328",
+        "_isAiImported": true
       }
     ],
     "shiftsByDay": {
@@ -8002,27 +8031,32 @@
         "startDate": "2026-12-06",
         "endDate": "2026-12-06",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/1284jiro/status/2129180802953224485",
         "_isAiImported": true
-      },
-      {
-        "startDate": "2026-12-08",
-        "endDate": "2026-12-08",
-        "hours": [],
-        "reason": "通院のため",
-        "sourceUrl": "https://x.com/1284jiro/status/2129932730880426190",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-07T14:02:40.012Z"
       },
       {
         "startDate": "2026-12-23",
         "endDate": "2026-12-24",
         "hours": [],
-        "reason": "",
+        "sourceUrl": "https://x.com/1284jiro/status/2129491549318947328"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-31",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ]
+      },
+      {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-07",
+        "hours": [],
+        "reason": "年末年始休業",
         "sourceUrl": "https://x.com/1284jiro/status/2129491549318947328",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-06T08:32:32.587Z"
+        "_isAiImported": true
       }
     ],
     "shiftsByDay": {
