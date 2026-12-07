@@ -56629,5 +56629,26 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニュー「発汗」の提供に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2129727974958375197",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129727974958375197",
+    "postedAt": "2026-12-07T00:01:32.000Z",
+    "postText": "【ご案内】 12/8火9水10木！ 感謝の３日間！！ ［ラーメン］100円引きにて販売致します！  お陰様で23周年です♪  ありがとうございます😊 https://t.co/Qpsg8L3gxb",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-DfDNaQ8LRoPaKU17HfO_ErLu107QjhOGFvaaNbLjd4EEDYa2unZp52-LRHZ2e8xS9sPD0isqMErQoZzc0tNNt96P2XMdoPhKAetILhS5DmTg1i0wSL9eDaDoyX9ZPNuFjAfsH84_nzt6rfYGAk5dmg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uEqC0o854Bq9gfeA-tlbPhxWy2Opx7uZc0dwpg6RJSF_48nCmOfqLNEbUqyRBNb3pcWmVX5ECLs_IzgfeyVv3sL6-5Cjpl7DcbUBBwgwpg7aqttrotcppZtwlHxS8djNQKFVpQYn-NQaRnzrJy9KTw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iP3jYbklvFlzK6ll0l_S_BxClu1vLgbpfNbFvRm0SEHRPKW19-e90YPDc6iEImf2VXf0a6AGaZ3WjwQydphWuPXZBWZn1SPVnmqx8cXU5kWk28sZqyrJNNMPEmhow61hG3cdF9ka0MrzCWxzgPSNOA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BaGI_oa4FSxIwBv7sQbWmwFItMfXq0xnS3rAVRLZlhpUsEriz2d4HWRCCs1Nss9qfGgGR7yDqCOTiof4CXipuCYjuBKE2Fq3g6KfgDFgyCncF4ffsW8pUiYIPygKzYsHawbr1tizRsXBwSIsBSEqUQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7_R4HOukcWOjO6jZF60GYtLx3R-PiuPLN_8Wf0r-dLsG1-aGDbt9DHmDrN2jrs3V0vcRJv9oU8BTbSOT7BOAD_J_Qk_bQh3_melvgbm-qZpUgTaPGjghbV-hIslMgaEbcqnlhwcvQX23OlXCNxStqA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "23周年記念の100円引きキャンペーンに関する告知であり、営業時間の変更や臨時休業ではないため変更なし。"
   }
 ]
