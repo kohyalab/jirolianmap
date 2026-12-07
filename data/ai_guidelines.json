@@ -2,6 +2,190 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_hitachinaka_20261230_0_2129343899089195328",
+      "timestamp": "2026-12-07T15:32:15.393Z",
+      "shopId": "hitachinaka",
+      "shopName": "ひたちなか店",
+      "postDate": "2026-12-05T22:35:21.000Z",
+      "postText": "【6日〜12日 営業時間のご案内】  27日(日)テイクアウト営業  スタッフ募集中  基本ラストオーダー宣告ナシ 列が途切れたら閉店  テーブル席あり〼 利用者 限定 お子様連れ優先案内  複数名の方 ロットまたがない様にご案内し〼  割り箸・玉子の殻は丼の中で大丈夫  ペットボトルキャップ集めて〼 https://t.co/vRJV2HQmkW",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始休業",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-04",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-04",
+        "hours": [],
+        "reason": "年末年始休業"
+      }
+    },
+    {
+      "id": "sns_post_hitotsubashi_20261208_0_2129932730880426190",
+      "timestamp": "2026-12-07T15:31:58.109Z",
+      "shopId": "hitotsubashi",
+      "shopName": "一橋学園店",
+      "postDate": "2026-12-07T13:35:09.000Z",
+      "postText": "12/8(火)は通院のため臨時休業とさせていただきます。最近臨休が多くて申し訳ありません。よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 通院のため",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [],
+        "reason": "通院のため"
+      }
+    },
+    {
+      "id": "sns_post_kannai_20261208_0_2129838705599029398",
+      "timestamp": "2026-12-07T15:31:58.108Z",
+      "shopId": "kannai",
+      "shopName": "横浜関内店",
+      "postDate": "2026-12-07T07:21:32.000Z",
+      "postText": "こんにちは。 急で大変申し訳ないのですが 明日8(火)9(水)と連休させて頂きます。 ご迷惑をお掛けしますが 宜しくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-09",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-09",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20261207_0_2129786945891115400",
+      "timestamp": "2026-12-07T15:31:58.106Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-07T03:55:52.000Z",
+      "postText": "本日は仕入れの都合により、夜の部の営業時間を 18:00〜20:00（予定） とさせていただきます。  ご来店を予定されていたお客様には、ご迷惑をお掛けしてしまい誠に申し訳ございません。  少しでも早く営業を開始できるよう努めてまいりますので、何卒ご理解・ご容赦のほどよろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 仕入れの都合のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-07",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "reason": "仕入れの都合のため"
+      }
+    },
+    {
+      "id": "sns_post_hitotsubashi_20261223_2_2129491549318947328",
+      "timestamp": "2026-12-07T15:31:58.104Z",
+      "shopId": "hitotsubashi",
+      "shopName": "一橋学園店",
+      "postDate": "2026-12-06T08:22:04.000Z",
+      "postText": "臨時休業してしまい申し訳ありませんでした。12/7(月)からは営業予定です。アルバイトもまだ募集中です。よろしくお願いいたします。 https://t.co/tEcYWNypgE",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-24",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-24",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_kameido_20261206_0_2129378959876108392",
+      "timestamp": "2026-12-07T15:31:58.100Z",
+      "shopId": "kameido",
+      "shopName": "亀戸店",
+      "postDate": "2026-12-06T00:54:40.000Z",
+      "postText": "お世話になってます。大変申し訳ありません、仕込み中にトラブルが発生したため本日6日(日)の昼の部はお休みさせていただきます。夜の部は営業予定です。申し訳ありませんがよろしくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 仕込み中のトラブル発生のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [
+          [
+            17,
+            21
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "hours": [
+          [
+            17,
+            21
+          ]
+        ],
+        "reason": "仕込み中のトラブル発生のため"
+      }
+    },
+    {
       "id": "sns_post_routine_koiwa_2129090401382641949",
       "timestamp": "2026-12-05T13:17:45.732Z",
       "shopId": "koiwa",
@@ -3541,20 +3725,40 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 131,
+      "correct": 137,
       "unnecessary": 0,
       "incorrect": 1
     },
     "byShop": {
+      "hitachinaka": {
+        "correct": 8,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "hitotsubashi": {
+        "correct": 3,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kannai": {
+        "correct": 3,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "okinawa": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kameido": {
+        "correct": 3,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "koiwa": {
         "correct": 4,
         "unnecessary": 0,
         "incorrect": 1
-      },
-      "hitotsubashi": {
-        "correct": 1,
-        "unnecessary": 0,
-        "incorrect": 0
       },
       "mejirodai": {
         "correct": 6,
@@ -3573,16 +3777,6 @@
       },
       "asakuragaido": {
         "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "hitachinaka": {
-        "correct": 7,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "okinawa": {
-        "correct": 5,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -3671,16 +3865,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "kannai": {
-        "correct": 2,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "kameido": {
-        "correct": 2,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "koshigaya": {
         "correct": 5,
         "unnecessary": 0,
@@ -3697,6 +3881,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-05T13:17:45.733Z"
+    "updatedAt": "2026-12-07T15:32:15.394Z"
   }
 }
