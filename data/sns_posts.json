@@ -57132,5 +57132,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニュー（カレーくん）終了の報告であり、営業時間の変更や臨時休業はありません。"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20261208_0_2129932730880426190",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2129932730880426190",
+    "postedAt": "2026-12-07T13:35:09.000Z",
+    "postText": "12/8(火)は通院のため臨時休業とさせていただきます。最近臨休が多くて申し訳ありません。よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "hours": [],
+      "reason": "通院のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-07T14:02:40.012Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 通院のため"
   }
 ]
