@@ -57024,5 +57024,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの提供時間に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_kannai_20261208_0_2129838705599029398",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2129838705599029398",
+    "postedAt": "2026-12-07T07:21:32.000Z",
+    "postText": "こんにちは。 急で大変申し訳ないのですが 明日8(火)9(水)と連休させて頂きます。 ご迷惑をお掛けしますが 宜しくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-09",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-07T07:31:18.716Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
