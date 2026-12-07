@@ -57325,5 +57325,45 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_koiwa_20261208_0_2130065953438515348",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2130065953438515348",
+    "postedAt": "2026-12-07T22:24:32.000Z",
+    "postText": "【臨時休業】  本日12/8(火)は都合により臨時休業いたします。  小岩二郎",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "hours": [],
+      "reason": "都合により",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-07T22:31:48.067Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 都合により"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2130067291828351101",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2130067291828351101",
+    "postedAt": "2026-12-07T22:29:51.000Z",
+    "postText": "ラー油あります！  ※営業時間10時30分〜 15時30分ラストオーダー！ https://t.co/cwnRXHah8c",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mW0luOpDiXhfJ9KNFXEsbeyMyMWSxjdHBT0JXFlt3V5bvMv2qDnlKq3FDIS4diswlsHn19JvIYmuJGX7vA6dGsvo3-OaKrdgHzUDTzlJMWh9WDQDYinrkUQY12lthE7EKL5YqBqxgCD2PcASRZMWTg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業時間の案内であり、変更はありません。"
   }
 ]
