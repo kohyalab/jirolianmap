@@ -57165,5 +57165,20 @@
     "aiReason": "営業変更検出: 通院のため",
     "autoApplyConfirmed": true,
     "autoApplyConfirmedAt": "2026-12-07T15:31:58.097Z"
+  },
+  {
+    "id": "sns_post_mention_kameido_2130005198353625182",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2130005198353625182",
+    "postedAt": "2026-12-07T18:23:07.000Z",
+    "postText": "@Souryu_std クランチロールの海外ランキングだと日本と全然ランキング違うみたいですからね",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
