@@ -56481,39 +56481,6 @@
     "aiReason": "営業時間の変更を検出"
   },
   {
-    "id": "sns_post_sagamiohno_20261208_0_2129712116588576991",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2129712116588576991",
-    "postedAt": "2026-12-06T22:58:31.000Z",
-    "postText": "今週もよろしくお願い致します！  ［相撲部屋のしょうがダレ］一旦終了です☑️  ◆12/7月【定休日】 ◇12/8火［昼のみ］ ◇12/9水［昼&夜］ ◇12/10木［昼のみ］ ◇12/11金［夜のみ］ ◇11/12土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◇12/13日10〜15時 ◆12/14月【定休日】 https://t.co/SfA1EqhQff",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-r7QUSC3NvvJ0wWd0xXUsQbEahfk0fNFmOit6nbztR866A52z8qr4fiZ_6M9G4BHyFWjl4XycNgSKiusIKyVoI9IGDPMGP28amlaStR-xVYvM7QJApe3jC_8Xn54MXxVLdqAeEoudFEA9f2NEUpGjyg==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkFElgAlahrgILMM4MQMDr-LDzP1F6ebxHQOGQitnI63_NBKLat2gpQRLo72zGWqhSmbFyz7wFsSBly-2psQZk__1bVh8iV5H3mYr2fx68mKuiVVqo10UEdRjjsp37iRZH1fjkm-5hO3KYnsmzX9rw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AA8ELa22heDSjjh2MgyF2T4FWA0BZ6dVFWH2CnzXrhcbjqy0QAw4ftPTj_uySxuz6RD1cJ4YssD8FAvOL50HeLLPGWzrmZXZEOjrE3wMeEEi5WZJy4Kw1vWvYDmPeTgzSQm5ULua9K4aHS9wQ3SQjw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ULWJtmawBsZ3-k13Yk4DaFbf3GIxmH7invnqTfAy7poT__cMQu1Kv2gGrBJN56Ng700W1EzkWsM1o1DaJoOFYl5hf3ImCjFuJVBqHVwpW_Zx8zHfQ7YJva_RtLC8BVLbQHvn7mcskIxkpcOzCpztsw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "hours": [
-        [
-          10.333333333333334,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
-  },
-  {
     "id": "sns_post_sagamiohno_20261210_1_2129712116588576991",
     "shopId": "sagamiohno",
     "shopName": "相模大野店",
@@ -57079,5 +57046,38 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業および限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261208_0_2129854526421373216",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129854526421373216",
+    "postedAt": "2026-12-07T08:24:24.000Z",
+    "postText": "明日 ◇12/8火 【昼の部のみ営業】 10:20から14:00迄に ご来店ご到着お並びのお客様まで営業致します🈺  →［相撲部屋のしょうがダレ］只今仕込み分にて年内最後となります。 今週いっぱいといったところでしょうか。  【感謝の３日間！】 やっております！  よろしくお願い致します。 https://t.co/Md0Pkv5JxK",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Cj5IWX10EgC0jMTmrDWY6tseQNCyw3xXUnBTkhQhL9qNvw3QeuUY0WAaeYNfzJg_rHDwBoe8vXjzwk4KD_3Y_svC9xAZoP8kM6Wiy3CKb_4J1UHLWrTdQuYqoHmGyY2vUr2_VTno3I5R2iohgmyzsw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Wc-Y_3aZ3sRY8dp8b3GYtk9NbMVCc7qrfsuYEHmud0EZWx9If5EpaxpOq64tFdCZV2J76BS1guQtfUlAVHEyO2qypaV_WfFMhzn_F_QY5DTlkZKmOxnvwYs4Hi5nQrtMBgU0hDBUZrGwoPzFhaOlbA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3cENJqpUK83JEseSOwP2K7Q2PL5DOIh0nQxyPAX7CxlpQusX7kxdN3vvd5Z7h_S4RlG-n4rS40xot38gcepYof1Y-qPqrGrT6I-4hF9GN0gZld4BfgrjCMpkqjXEw2jkbzoVdK6owpEqnC58sw6lgg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BqEUSr28NzFBZ7xBAbPbw1AKEKMl1QFXTKyYaqoAVGpA0sumpI7r_h0GIijwWV0FwfFdYG8HiR8smT5uW1pKjICUKmsZVzOk4wSWc03TOEdy_Ip9CyWla2tARIKoCcDWa8fiiGMVi1eeufR3WxkPqA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
