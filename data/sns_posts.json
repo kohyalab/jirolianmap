@@ -56813,5 +56813,39 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内およびスタッフ募集の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2129754095913508963",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2129754095913508963",
+    "postedAt": "2026-12-07T01:45:20.000Z",
+    "postText": "お世話になってます。今朝は冷たい雨が降ってますね☔️こんな日は割と空いていると思うのですんなり入れると思います😅 ご来店の際は暖かくして足元に気をつけてご来店ください！あと、お客さんから島二郎の目印チャームいただきました！ありがとうございます✨ https://t.co/lPb0mGCWrE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_wyRbrNBiertoA9zcsTa55GiW5RHx4hMZ7_NJD5dUQVqnO9yDwfA8HNWfimYvIvcY-zlakmX3LFH2gzuei_nL1cxMqkWMZ4UfN4_cho-phLbgxmL6GHXYgjI454kKut7tfUx_viGciUIIJzhF12o_g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な投稿であり、営業時間の変更や臨時休業に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2129752331982155971",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2129752331982155971",
+    "postedAt": "2026-12-07T01:38:19.000Z",
+    "postText": "【お願い】 欠損のある紙幣の両替はご遠慮ください。 ※ATMで読み込まない場合、窓口での交換が必要となってしまいます。 ※従業員との業務確認不足の為、受付をしてしまいました💦　  申し訳ございませんが、次回より欠損をしたお札の両替はお断りをさせて頂きます💦  よろしくお願い致します。 https://t.co/3v3IXIqLcn",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-c2INdKY0c-uwjaGV5Nk8qXXmGF-4fH5G9k4aTFMgn3WIsSqhOdNx1EKTlsHTzla8bUfoBIooWyspwE7IEPs37y1syjDr8ZTWEDEKGwTOqa-f3nE5A02ryDYNXQtkJIAupD3LiQO9uPkQlZTsDJ_UPQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "店舗からのお願い（両替に関する注意喚起）であり、営業時間の変更や臨時休業に関する情報はありません。"
   }
 ]
