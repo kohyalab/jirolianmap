@@ -57117,5 +57117,20 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kannai_2129910451031216455",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2129910451031216455",
+    "postedAt": "2026-12-07T12:06:38.000Z",
+    "postText": "カレーくん終了しました。 ありがとうございます！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー（カレーくん）終了の報告であり、営業時間の変更や臨時休業はありません。"
   }
 ]
