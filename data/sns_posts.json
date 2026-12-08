@@ -57673,5 +57673,56 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2130218110502486409",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2130218110502486409",
+    "postedAt": "2026-12-08T08:29:09.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、スケジュール変更なし"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2130215290059571438",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2130215290059571438",
+    "postedAt": "2026-12-08T08:17:57.000Z",
+    "postText": "極太麺終了しました！  味噌は最後まであります。 https://t.co/gmxI4KAt2z",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの終了報告であり、営業時間の変更ではないため対象外。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2130216002273296821",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2130216002273296821",
+    "postedAt": "2026-12-08T08:20:47.000Z",
+    "postText": "明日もやっております！ 感謝の３日間🎵 ◇12/9水 【昼の部】 10:20〜14:00 【夜の部】 17:00〜20:30  →［相撲部屋のしょうがダレ］そろそろ終了☑️です♪  よろしくお願い致します。 https://t.co/ZDo6IUej5R",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-B1-6LYe0rSvZNhLedDoZCCkCqJlfZL8SFxdxPap8fw9g9oHdg7IU2fKbDY3srBNbXFZ15OOPMJsIJAfVzsaNxZR7IaOydBSe57Qq5OAqCcfjppceGiZuCszObdfFx9FHQvWY773kd4MXoYGeBirtdQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8QvNsD6QqKGVeWXpT3rgwOend8po28tntnf70DcH6pcBx5RsGeIkS4CZ777u3IpKN-ozS4hzg5qZsqAUa-nfIKc44grP59tWBMsoGdbSl2r7jtHUFbiU0Khubk8IYc6Fr6VMRLO8E86ODRdaoQaO0g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-93ZsvN7lNVQ-B2xEDlUb3dDzrVo5NzNG8nonfalYuVzHLOLwQTB54ATV0JTLWedyfOoKeofmpZZN4SNfHWomyIAP49yyqcfPSRSXeN_DRQVnaFyYtT93vX0WYAj7gYWsf07ZwqI-Y4deqk1aqjPpTQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UdE_q0HyKsLxkKS_anjiZtZgfbZKY5KFFciYvw3jdJAOf4-jl0M9UDXc7hNfW2OuRH4f0ccy44rYM1n-d7bs7dPd3qFhnja1_jWiD6fcDfP48zbH3pF7gEbPJvZKa-U2U84CZ7QlSuBCPFCURy9esA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_dC8x9oFncumspEJDpmf2287xTl3RLsTX1UTZ6syuLilA7cx484maYemdF1Rit_rWZyEHLmvMQytlUmm0Uj61iCFobSbisIiDMvAN7u0zpci-WMg4vcPCTBPZVfFwLOHT3Qf_Gs9ex6W2SIMH6sLXw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/8〜12/10は周年記念の割引営業ですが、営業時間自体は通常通りであるため変更なしと判定します。"
   }
 ]
