@@ -2,6 +2,130 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_kyoto_20261210_1_2130204412937470062",
+      "timestamp": "2026-12-08T13:49:19.906Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-08T07:34:43.000Z",
+      "postText": "こんにちは！本日は材料の都合でおそらく２２時閉店になると思います🙇‍♂️ テイクアウト売り切れております。  今週10日木曜日はお休みいただきます。  年末の調整しているので、今月の予定もうちょっとお待ちください🙇‍♂️多分30日の昼までで、新年は2日からやります",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_kyoto_20261208_0_2130204412937470062",
+      "timestamp": "2026-12-08T13:49:16.901Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-08T07:34:43.000Z",
+      "postText": "こんにちは！本日は材料の都合でおそらく２２時閉店になると思います🙇‍♂️ テイクアウト売り切れております。  今週10日木曜日はお休みいただきます。  年末の調整しているので、今月の予定もうちょっとお待ちください🙇‍♂️多分30日の昼までで、新年は2日からやります",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 材料の都合",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [
+          [
+            17,
+            22
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [
+          [
+            17,
+            22
+          ]
+        ],
+        "reason": "材料の都合"
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261209_0_2130220003937165654",
+      "timestamp": "2026-12-08T13:49:02.770Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-08T08:36:41.000Z",
+      "postText": "池袋店です。 少しだけ早仕舞いの告知になります。  ⚠️12月9日(水)10日(木)の２日間  ⚠️17時〜20時45分迄⚠️ の営業となりますので、 ご迷惑お掛けしますがお間違えのないようにお越し下さい。  宜しくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-10",
+        "hours": [
+          [
+            17,
+            20.75
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-10",
+        "hours": [
+          [
+            17,
+            20.75
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_koiwa_20261208_0_2130065953438515348",
+      "timestamp": "2026-12-08T13:49:02.768Z",
+      "shopId": "koiwa",
+      "shopName": "小岩店",
+      "postDate": "2026-12-07T22:24:32.000Z",
+      "postText": "【臨時休業】  本日12/8(火)は都合により臨時休業いたします。  小岩二郎",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [],
+        "reason": "都合により"
+      }
+    },
+    {
       "id": "sns_post_hitachinaka_20261230_0_2129343899089195328",
       "timestamp": "2026-12-07T15:32:15.393Z",
       "shopId": "hitachinaka",
@@ -3725,11 +3849,26 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 137,
+      "correct": 141,
       "unnecessary": 0,
       "incorrect": 1
     },
     "byShop": {
+      "kyoto": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "ikebukuro": {
+        "correct": 3,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "koiwa": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 1
+      },
       "hitachinaka": {
         "correct": 8,
         "unnecessary": 0,
@@ -3754,11 +3893,6 @@
         "correct": 3,
         "unnecessary": 0,
         "incorrect": 0
-      },
-      "koiwa": {
-        "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 1
       },
       "mejirodai": {
         "correct": 6,
@@ -3800,11 +3934,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "ikebukuro": {
-        "correct": 2,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "nishidai": {
         "correct": 3,
         "unnecessary": 0,
@@ -3817,11 +3946,6 @@
       },
       "senjuohashi": {
         "correct": 2,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "kyoto": {
-        "correct": 4,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -3881,6 +4005,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-07T15:32:15.394Z"
+    "updatedAt": "2026-12-08T13:49:19.906Z"
   }
 }
