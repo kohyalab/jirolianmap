@@ -57605,5 +57605,73 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の営業案内および限定トッピングの告知であり、臨時休業や営業時間変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2130206034245603410",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2130206034245603410",
+    "postedAt": "2026-12-08T07:41:10.000Z",
+    "postText": "今年もブッシュドノエルの季節になりました🎄 https://t.co/Teb1tPW6Lt",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-v9MYfl7CarVz3YUbmgXwKG1-ILD_j4RVLnKIEgefd8yepZoX4BfnHJ0WMSPcZkrtZkQ2FJOS5n0dtZxWtSA3CcQlufOowGAQj5XjXeIBlasNZDwqeO7nzC6wLr_4t96SXvjZaQbbS1v2psOB4GJlDw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_kyoto_20261208_0_2130204412937470062",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2130204412937470062",
+    "postedAt": "2026-12-08T07:34:43.000Z",
+    "postText": "こんにちは！本日は材料の都合でおそらく２２時閉店になると思います🙇‍♂️ テイクアウト売り切れております。  今週10日木曜日はお休みいただきます。  年末の調整しているので、今月の予定もうちょっとお待ちください🙇‍♂️多分30日の昼までで、新年は2日からやります",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "hours": [
+        [
+          17,
+          22
+        ]
+      ],
+      "reason": "材料の都合",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 材料の都合"
+  },
+  {
+    "id": "sns_post_kyoto_20261210_1_2130204412937470062",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2130204412937470062",
+    "postedAt": "2026-12-08T07:34:43.000Z",
+    "postText": "こんにちは！本日は材料の都合でおそらく２２時閉店になると思います🙇‍♂️ テイクアウト売り切れております。  今週10日木曜日はお休みいただきます。  年末の調整しているので、今月の予定もうちょっとお待ちください🙇‍♂️多分30日の昼までで、新年は2日からやります",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
