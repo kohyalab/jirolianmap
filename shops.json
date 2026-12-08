@@ -1024,6 +1024,20 @@
         "sourceUrl": "https://x.com/ikejikabuji/status/2128392644166668449",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-03T08:00:52.612Z"
+      },
+      {
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-10",
+        "hours": [
+          [
+            17,
+            20.75
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2130220003937165654",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-08T09:00:55.973Z"
       }
     ],
     "holidaySpecialShifts": [
