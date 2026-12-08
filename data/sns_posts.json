@@ -57469,5 +57469,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューおよびテイクアウト販売の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2130109649307496852",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2130109649307496852",
+    "postedAt": "2026-12-08T01:18:10.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00  引き続きスタッフさん募集中です。 よろしくお願いいたします。 https://t.co/Cj490Yl7zF",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZutjrV15AubZFsa9plv1xEQlTKqkOt5yM9554-NWyrvGO4DMV_Gm2Yqk04--ihcHAWs7hA-PHxDwnP4OZzqUd64BuCRlTv8cCVF4XeYrKUxE2haiva7dRd64iH9w46YEKAqBRP5O9Lyd8fkcoLNXQw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の案内であり、営業時間の変更はありません。"
   }
 ]
