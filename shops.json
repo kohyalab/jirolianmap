@@ -6548,6 +6548,27 @@
         "sourceUrl": "https://x.com/jiro_kyoto/status/2127725500114280630",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-01T11:32:03.517Z"
+      },
+      {
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-08",
+        "hours": [
+          [
+            17,
+            22
+          ]
+        ],
+        "reason": "材料の都合",
+        "sourceUrl": "https://x.com/jiro_kyoto/status/2130204412937470062",
+        "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_kyoto/status/2130204412937470062",
+        "_isAiImported": true
       }
     ],
     "shiftsByDay": {
