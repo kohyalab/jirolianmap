@@ -57380,5 +57380,94 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2130100925876625820",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2130100925876625820",
+    "postedAt": "2026-12-08T00:43:30.000Z",
+    "postText": "12/8(火)、特別営業でも売切れ無し！ 昼11:00-14:30 夜17:00-21:30  ・味噌(冬仕様) 　今回は味噌汁なし限定！  　絶対合うおススメしょうがを、 　特価50円♪  ・太、えらべる 　#14 極太麺を昼の部から使用。 　夜の部は通常麺と、時間帯で 　麺が選べます。 　　※余ったら夜の頭も極太 https://t.co/EM2NApO5e3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BYoW2iL79HXdDrEdhfD5A81iY7pBElss0wqh2QO0BXDcDEz3JIh3LpIwUxW0VWVGI90JJIE7NIy0v0r7LyZy8Ct1yqftTd5ubgUCgr1Xp4EYUPViYnC1c4wQnLZawT7FdSCjf5UZ9wSZU5x7ocXfcw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/8(火)は通常通りの営業時間での営業であり、限定メニューや麺の変更に関する案内です。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261208_0_2130102237196431471",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2130102237196431471",
+    "postedAt": "2026-12-08T00:48:43.000Z",
+    "postText": "本日もやります！  ◇12/8火 【昼の部のみ営業】 ご申告制🈸 【テイクアウト割り🈹】  →こちらをご覧のお客様限定→［テイクアウト割🈹］やっております！食券にて。  着席時に『テイクアウト割りお願いします。』と従業員にお申し付けください。各サービス🈂️致します！ ※店内お食事の方のみです。 https://t.co/zTwt1P3IRx",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-4ySBPJkmmOGEiQSEIZ7CSiA4PeLJRSI5_LxWfH_EEHXsuPOIQImeB1wTilWKhQnbWqr_VpBdF4JmZpNBkRve9REghRyAqDoeSafAuB7naNDFz3Pvtl40Gh9mufTpNK2MNxqN1xiMae6EzlUbotzikg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sapporo_20261209_0_2130103859381195151",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2130103859381195151",
+    "postedAt": "2026-12-08T00:55:10.000Z",
+    "postText": "8日(火)通常営業です🍜 先日告知通り、明日9日(水)は終日休業になります。 生憎の雪模様ですね、ロケットナウもやってます🚀",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2130101217208758484",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2130101217208758484",
+    "postedAt": "2026-12-08T00:44:40.000Z",
+    "postText": "本日「ごま玉 麻辣ver.」あります🔴 途中で混ぜるとスープが胡麻味噌麻辣湯ぽくなります。 少しビリビリしますが一般的なキムチくらいの辛さです。 100円玉多めにご用意ください！  お持ち帰りチャーシューもあります。 ニンニクジャン(+100円)つけれます！ https://t.co/qHLSEGZxPx",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9GgrKQDFh-HahyPAfG2GCE8ncoqVQ8MQDU3LfuQdvgtTl2QpU09G2vu7JUS1mjMO44Dc-rB70_yioFfTDd27XM6KFgiTE1wSJwOF5S5hv8VNdxixuf6kn1jxLZ3PBsyc1R05yjTS1MqAmq1oBaw6Tw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-19lU0cp5jhHkzG3-nmkLHKRO0hMP_M01FbufWe7jm0-YhfHEdVPQq4JM5cd0bApTpP25Oj_49k6cOhQ479s2BedG-VVImN0ZckKfIvhGOEpQsRlL7xdWvODtHFD7Jv79cmbx_X4Jhp8ZM1o-RLkZJw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GTBK1gzBWPw40RfpFBUP3NjA-fgFN2dGBZYY0AkGWUelf-JBY1XqaaUXD0LNpnT3sj5YZueMMWjMsEstPMTm6ZwVHJlM0UhjbFV43JTYBx5Ya5q_3mdellVx_o4SA5shAfuCmtFJGBK9ynG2QCFxlw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューおよびテイクアウト販売の案内であり、営業時間の変更はありません。"
   }
 ]
