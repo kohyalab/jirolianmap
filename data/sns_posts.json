@@ -57516,5 +57516,77 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日昼の部の終了宣告に関する投稿であり、夜の部は通常通り営業予定のため営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_sengawa_20261213_0_2130184588496699815",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2130184588496699815",
+    "postedAt": "2026-12-08T06:15:57.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/FCPeoqngts",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YKZx1drl8_57ApZhseUwuKVoIcWqfW2ldBk2bR0zEeNJ3r5ehLdon3P98KewHoqbz4RuO-Y7NSvIqraxr5LFFAxUcJCJeRYpZ0mdin-95qXZqYTfsIaJJj-xN63x0OMsbQSSIRx11K6PCR4SNN_IJA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zhcZSOXjq3AGT5AaGbNaDof3V-JlURo0qwQ7ELwbl2CSu1a3n4WEfzU4mNrY-kJ-NtvsOLARMsj8X67-l279zNZaD7lW7tVW6TP3ft05gCz1oI_N0n-c2jQKs8cPQg-pem4JipCT6ITEYr-MWcL-yw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sengawa_20261214_1_2130184588496699815",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2130184588496699815",
+    "postedAt": "2026-12-08T06:15:57.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/FCPeoqngts",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YKZx1drl8_57ApZhseUwuKVoIcWqfW2ldBk2bR0zEeNJ3r5ehLdon3P98KewHoqbz4RuO-Y7NSvIqraxr5LFFAxUcJCJeRYpZ0mdin-95qXZqYTfsIaJJj-xN63x0OMsbQSSIRx11K6PCR4SNN_IJA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zhcZSOXjq3AGT5AaGbNaDof3V-JlURo0qwQ7ELwbl2CSu1a3n4WEfzU4mNrY-kJ-NtvsOLARMsj8X67-l279zNZaD7lW7tVW6TP3ft05gCz1oI_N0n-c2jQKs8cPQg-pem4JipCT6ITEYr-MWcL-yw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2130186915991388556",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2130186915991388556",
+    "postedAt": "2026-12-08T06:25:12.000Z",
+    "postText": "こんにちは。 本日、8日、夜の部 煮込みFZ味付き切り落とし ¥1000×4  あります。 https://t.co/1DhFJCMhQw",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cNKVUyg-N4I71yLJGnyIqtpnHCIFalvDNLnAdb1b602YHV5AMaAndSHxKr06lVF_24vZ2w9b2Qb6Tm1fxoF9Q-B8h07HfT6S5tOUgy86x58qgI80vA2wlHZSBiM516o9pbRzsCPB2bfPpnvD7RIr6Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bwmCrFB4wnyF33DdTnG5JR7LPltHZknINxumxA_rD4P2UETlTGL95WA2XUlI9PDGeNVed1uPWeiBSjPy-3_qu_ryZn2-UYgxmmbZMrD29iRwrmIbbD7gmatF4zUlW_bVG321WDicg3Gemim3w3e_1Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GJkUmKWK8Kkm-_StXXbZDQtAPQkc_X9ITDe2AnyxCzQslmnIYeYJaWZzgDN3iOSCP3l5djq2N3y5AN6ZVO1OrzRpS5DtIal04vtqEwRbh8801Wey_wAliZselmyl-QTQIpLIhFcRjT4ggCIo6xbHfw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-B-W4H-ZLtNOMCcRX_OIVvdVyRYIsy4PFmAslPyfOKWx6_8usztI65fTuZEnfqUfnRVrp2NXxyCW0l-j2Ln3oae79X1aqNYwSMKeFBC7BibCYIVW4aBZirLdm9S_howeYG57PodxOH5zv6WrqPhrgLg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業および限定メニュー・追加トッピングの案内であり、営業時間変更や臨時休業はありません。"
   }
 ]
