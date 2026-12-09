@@ -57933,5 +57933,38 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、臨時休業や営業時間変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_sagamiohno_2130451907596767736",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2130451907596767736",
+    "postedAt": "2026-12-08T23:58:11.000Z",
+    "postText": "［周年福袋］ もう少しございます！ どうぞー！  ［年末予約］は まだまだ受付中です♪ https://t.co/phA04VflMi",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2130452127210447182",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2130452127210447182",
+    "postedAt": "2026-12-08T23:59:03.000Z",
+    "postText": "おはようございます。  12月9日(水)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  生卵、汁なし、注文の方 新潟妙高より 生かんずりサービス🌈 食券見せる時お伝えください。 張り紙などしてません。 https://t.co/aOUOUfZiwW",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BbtQ5XVXy14momAaJrRI9dQvLfoBNq2Fpy7xlnTS1k2SPec4jVdmEnDmnyUovRaKoRmhM1jrEAVuqStRBNK2WI4MFVSAowTIDbc-R2oADqqVqjbpLAMAOxn5_tyeFJxnw0OfTIv6DWfvuQwnW5l34g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-arOoDpYgWoJ6G_DcVhiWCamLkv9WT_24FMddWp7_l5-njTmA5IkOEjvEXAYo9-j-RCUWdJ65BwSUlcz98baysOYhCtPd7XghXfbOorkz6Lt-2hPtUyhJpkJovPreB10EUjfMfwCxKQLFcRJd5qlXGg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングおよびサービス提供の告知であり、営業時間の変更はありません。"
   }
 ]
