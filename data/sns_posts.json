@@ -58290,5 +58290,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみのため、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2130666267757650245",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2130666267757650245",
+    "postedAt": "2026-12-09T14:09:58.000Z",
+    "postText": "店主の実年齢41歳なので割といいとこついてますね✨  好きなアニソンから、アニソン年齢がわかりました。 私のアニソン年齢は「39歳」 #SynchroNote #音楽年齢 https://t.co/gJBUuEsTuD https://t.co/tK10v8t3Cj",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q4nqEeVhvPDAoOm3GQqSYFyxZ9UW2ZvVKHd_bfusAnSm1Vq8Gsqn04-vrbSRDMSJTka88auf6HZhixbhPz85AwlU6HDUx2K5SXPJZTlwlD2qeEDh5HYq314CyKlRYoFc17sQdgdS9bQQjf4KGVohrw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報に関する言及はありません。"
   }
 ]
