@@ -4119,6 +4119,20 @@
         "_isAiImported": true
       },
       {
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-09",
+        "hours": [
+          [
+            10.416666666666666,
+            13.75
+          ]
+        ],
+        "reason": "雨のため",
+        "sourceUrl": "https://x.com/jiro_nishidai/status/2130462126242504813",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-09T01:01:52.941Z"
+      },
+      {
         "startDate": "2026-12-12",
         "endDate": "2026-12-12",
         "hours": [],
