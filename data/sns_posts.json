@@ -58060,5 +58060,54 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの昼の部終了告知のため、営業スケジュールの変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2130527279055098121",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2130527279055098121",
+    "postedAt": "2026-12-09T04:57:41.000Z",
+    "postText": "ただいまお並びのお客様をもちまして本日の営業は終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2130524573376630964",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2130524573376630964",
+    "postedAt": "2026-12-09T04:46:56.000Z",
+    "postText": "現在外並び28名。  まもなく終了宣告が出る見込みです。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの混雑状況および終了宣告の見込みに関する投稿であり、営業時間の変更ではないため対象外。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2130523224547213376",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2130523224547213376",
+    "postedAt": "2026-12-09T04:41:34.000Z",
+    "postText": "列切れたのでよろしかったらどうぞー！！！ ロケットナウも宜しくお願いいたします！ https://t.co/Yv8jVhUCNO",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-x-E0RaXMUNLmDzE_ZkGeQgQwka_YRtuGQj81NpK_YWEUBGjRX9v2nnFKBffbHb8RaDa9XlhPjeXIoIDbv2RzK4GH53RGXJFhD9lT98fODqR4THxegIiVwRTIhcIC3pgYE8-HEey_pQ6Imvw-WplcTA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pWZVzboRoxGKudanMHlq4Q7xFHatt5LkrBnIEVhpNot46tTiVgCty6b7JJS_Jsn2V83-G3L10TlghhPr06jB_9g9vBA5rdcoFst20Z3LPQud1EkE8BJRmlgApkHZV0N1P8KcTNgTdjSzYcnHJylJLA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wam8BVVZiD1ysDGXFD7FV3BoWXoVy-wYFr1clqdJu01USpdSCmf5aoe2ozkQ76GnpvPrM_ONz9TYJUh5t-Vkj4_NbEeodcCqGBBvmiu963lu0YYKSkiIjnm92CrEj_txgtY0t2x9wFqcOLVdW7sz0w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な営業案内であり、臨時休業や営業時間変更の告知は含まれていません。"
   }
 ]
