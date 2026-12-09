@@ -58215,5 +58215,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "トイレの故障に関する報告であり、営業時間の変更や臨時休業の告知ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2130553020182311081",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2130553020182311081",
+    "postedAt": "2026-12-09T06:39:58.000Z",
+    "postText": "毎度ありがとうございます！ ラーメン二郎越谷店です！  夜の部「塩つけ麺」やります！ 塩ラーメンはお休みします。 ご来店お待ちしております🙇 https://t.co/0wiKmPYb54",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの案内のみであり、営業時間の変更はありません。"
   }
 ]
