@@ -58307,5 +58307,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業情報に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2130672353554423832",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2130672353554423832",
+    "postedAt": "2026-12-09T14:34:09.000Z",
+    "postText": "こんばんは。 この度は連休ありがとうございました。 おかげさまで厨房内も大掃除出来ました。 今年も残りわずかですが 明日からしばらく トロロです。  明日も皆さん笑顔で 良き一日を！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容に臨時休業や営業時間変更に関する具体的な言及はありません。"
   }
 ]
