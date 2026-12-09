@@ -58355,5 +58355,98 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261210_0_2130786764738662630",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2130786764738662630",
+    "postedAt": "2026-12-09T22:08:47.000Z",
+    "postText": "本日 ◇12/10木 【昼の部のみ営業】 10:20から14:00迄に ご来店ご到着お並びのお客様まで営業致します🈺  →［相撲部屋のしょうがダレ］只今仕込み分にて年内最後となります。  【感謝の３日間！】 本日最終日！  よろしくお願い致します。 https://t.co/oi3odKODyU",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_q8o2AXWXbcQ6jRNzfuRAXxY3xOZ2DKCW0ijGyh0bP2PSPZqK8tJRErW94Mxk94MTnCKfqfYTvg7tp2x9QXjPSbhuF4CviddJUunqhl3DTYXSBwloVJYdpgaOeyieU8l9vAdneJAVWl08GhJGeB7Zw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-m5x1GGxxcDmo24eMljLQ5omTylEvxdOSQEQq8aMo5FSoEhVy8IqxWJnYsmQReYvFryEmwkdhZCLg71b9AwTFzywywD7FvxuLcN5CFAU73lTpGqQRej1OZSOP-h6hQnqzqusyGR90q2AaKosWLIe5Gg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CMGOxGDBcLt6I-6JEvrhwY6MEk8XV_GPUiq-tDZdQauryR7x9Y_e0W50ubO3nhpqgG2DjtlcacMMK1VoT9sinFQQ1UkCKWV7RnL1DZYq4dHt3xiPg2CnSs6rlXVubfpVcAwudILjc2VTFOc_SB5qmg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gCBydpq7CRB4xV5tmZv0RqjFmx9eBlatnFwUFqPu8LrAsXFdA2Z33XT2lwhqSBecAh1t5cfCEZkr9eLBowJPNh_8oWm5MbGIFFWMCP_Cl9Gf1QHp7lW0etX6kh1Q4abDwYHZHMprgBUbtfu12U1stg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_nHTZgR218kSm3_bY7y7GHEQzz641YnR1PaY96Wg5vFpNdWs0qoonwqG_vi_W_J9QUynHAZzBzzoN4NrrpRyMnVzZRv8w1zIunMsOczpV6dqDf1knaBxi4j5eqZvD0KUoH3hv6VSnO2aUyqWOYxlmQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_RDuRTzlRymCy3W7I2KvYzI9XAsUB8GRfPuxuoEnsBKxsUIT4g_o3FviugPH5u4yuGitf89OZsCtJ6wJGlE_b8REA3_MUEL9bgKTNfaxG6orzmxRQeo-wlIRMe8lFu9feeoVSIJUMM7oA8w9v-ymiQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2130785496490258728",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2130785496490258728",
+    "postedAt": "2026-12-09T22:03:45.000Z",
+    "postText": "大泣きもやります！ わさび増量です！  ＋1  100円 ＋2 200円です！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2130785398813294880",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2130785398813294880",
+    "postedAt": "2026-12-09T22:03:21.000Z",
+    "postText": "なみだラーメン(+200円)もやります！  麺の量と一緒に わさびでって言ってください！ ラーメンのひとはいつものでって言ってくれるとわかりやすいです！  麺の量を聞かれた時に じぶんから言ってください！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_shndaita_20261210_0_2130785320509771975",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2130785320509771975",
+    "postedAt": "2026-12-09T22:03:03.000Z",
+    "postText": "2026年12月10日(木)  ⚠️短縮営業です！⚠️ 11:00～15:00くらいです！  よろしくお願いします！  ※住宅地なのでおしゃべりしないで待っててください",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
