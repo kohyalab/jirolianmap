@@ -58124,5 +58124,96 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_sengawa_20261213_0_2130547100375224489",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2130547100375224489",
+    "postedAt": "2026-12-09T06:16:27.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/fwTPBAtTn9",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SM0VYbY8jWpScaqjMv3VOpFXp8j-_fyUoO5E3n1XSC85UklqkCm8L5d1ys9rw8VFmQcFZkwcX22DGw1HNbiMe_3f6EeEidEJkYNq50E7SUHRgMJ1nnblH3tYAoi9lPCrSzYiCvvKgvhL_sf2UYRstg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_VcBTqZzm6VJuA-mxptmI0_cmBG1udQoByvFmBKXq1JolB4p9ab7CiFmcDb76gGMjSv0TV9y0SV25SmO4RNFCyteDJ6eHKf16PuGeaH0LgjPq34zqQ7iseY9CAeukIY7Gaq4tAj6AuFm3x_XsaplAw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UzUxAUIJM3ANRWtxuAt4-0Y_1S2-9cUhRb_WuOMTKrhXIJM4QYmTE6qfxunxDBwW6LrhnEska8xByGA1sXpcnLa_F23LMqZqJXPDCdKQH_5WXt6-vGRUXARGIdvdlbVZjxyBJ3FDzqpPNJbCnr-0-g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-d8gt_6tXMsgNb6YKoqmF2TWO4M1kpf1Cb5KQdbOoHsnBetCBa9EkUEQfDgxSobny4aH30ytRheD1H_1qUktAyP3XFVb8o5QNC7cgyBjeiWE_1xn6knMPVI7AivK1aSL0TYQ8mzJbPrMCkzn2-_OMvA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sengawa_20261214_1_2130547100375224489",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2130547100375224489",
+    "postedAt": "2026-12-09T06:16:27.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/fwTPBAtTn9",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SM0VYbY8jWpScaqjMv3VOpFXp8j-_fyUoO5E3n1XSC85UklqkCm8L5d1ys9rw8VFmQcFZkwcX22DGw1HNbiMe_3f6EeEidEJkYNq50E7SUHRgMJ1nnblH3tYAoi9lPCrSzYiCvvKgvhL_sf2UYRstg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_VcBTqZzm6VJuA-mxptmI0_cmBG1udQoByvFmBKXq1JolB4p9ab7CiFmcDb76gGMjSv0TV9y0SV25SmO4RNFCyteDJ6eHKf16PuGeaH0LgjPq34zqQ7iseY9CAeukIY7Gaq4tAj6AuFm3x_XsaplAw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UzUxAUIJM3ANRWtxuAt4-0Y_1S2-9cUhRb_WuOMTKrhXIJM4QYmTE6qfxunxDBwW6LrhnEska8xByGA1sXpcnLa_F23LMqZqJXPDCdKQH_5WXt6-vGRUXARGIdvdlbVZjxyBJ3FDzqpPNJbCnr-0-g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-d8gt_6tXMsgNb6YKoqmF2TWO4M1kpf1Cb5KQdbOoHsnBetCBa9EkUEQfDgxSobny4aH30ytRheD1H_1qUktAyP3XFVb8o5QNC7cgyBjeiWE_1xn6knMPVI7AivK1aSL0TYQ8mzJbPrMCkzn2-_OMvA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2130550132773097762",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2130550132773097762",
+    "postedAt": "2026-12-09T06:28:30.000Z",
+    "postText": "この後！夜の部も！ 感謝の３日間🎵 ◇12/9水 【夜の部】 17:00〜20:30迄に ご来店ご到着お並びの お客様まで営業しております🈺  →［相撲部屋のしょうがダレ］そろそろ終了☑️です♪ →［ニンニククタクタ煮🧄］ →［うずらの玉子］ 販売中！  よろしくお願い致します。 https://t.co/uclRaerfoX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uF4S4D9VYcdgTNvv0cV8gBZNCt_UQMiJwGUfw7IQScPlucXMAdAgr6VIvwrtgBo33POYaG5Dkdibtmr00B7009IkFvcypFFR635O45FIDINo8rxGUUOOI25UDf3HS5vkf4RYzchXwOjlOG3_ecu-eQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-PNELc70CCaF1c-Ma0u2ycdptileNjoKoLasJ5tbV9StWNcFgpEDRZnYFRGTWAubSC5HpvzmEVnCNID3pMr6BiPZq26PMp1P3pkxCCBJ9mmHAAEAW7Ov6uIzJAyDKZUGUHpsHOLnW_km7qoHtggA4EQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AD-Pdi1WCFxL9EB72tiSx_Yfds0wASSYoCW9kTZEarj0e13CC9DyOlr2RztYT59JI6Sjb9aBvPMk5yONiga_gkwlM3qty05qxhvI5kxDox5jU4l5axrMhu_XiJK1-etBNLw2-5uIIz-MPjNmUjan_w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-a9_2pEhkXeHNoUYu-5jo3WyLR05KCZGAGs8Gw6LxZFDTvLvgqdNGqXXVNkm0V0zTQbw-ozSySxyyD69M7rveTzbmFJSRglhve0ksAL3rHl5g1TnvZRPVvjuy2FE5ZZ6f9NFHICmIgaOdyO6_nrmMZg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日は通常営業です。"
+  },
+  {
+    "id": "sns_post_routine_kawagoe_2130546301410710010",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2130546301410710010",
+    "postedAt": "2026-12-09T06:13:16.000Z",
+    "postText": "トイレがまた詰まりました。  本日は、利用出来ません。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "トイレの故障に関する報告であり、営業時間の変更や臨時休業の告知ではないため変更なし。"
   }
 ]
