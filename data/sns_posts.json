@@ -58448,5 +58448,28 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261210_0_2130796850362105923",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2130796850362105923",
+    "postedAt": "2026-12-09T22:48:52.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 機材トラブルにより、本日お休みさせていただきます。 大変申し訳ございません。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "hours": [],
+      "reason": "機材トラブルのため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-09T23:02:42.501Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 機材トラブルのため"
   }
 ]

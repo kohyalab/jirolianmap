@@ -9133,6 +9133,15 @@
         "sourceUrl": "https://x.com/jiro_NGY/status/2128618102275584283",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-03T22:32:38.964Z"
+      },
+      {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "reason": "機材トラブルのため",
+        "sourceUrl": "https://x.com/jiro_NGY/status/2130796850362105923",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-09T23:02:42.501Z"
       }
     ],
     "shiftsByDay": {
