@@ -58011,5 +58011,39 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の報告のみであり、臨時休業や営業時間変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2130476038425821441",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2130476038425821441",
+    "postedAt": "2026-12-09T01:34:04.000Z",
+    "postText": "12/9(水)昼・夜とも時間内売切れなし。  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/qDxI7JEwyt",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cF2auNIq0W3LHa4CG4iI6XuVu9jI7z9D1h76jE5hnBnWtaosQs4HN7bfhQr3-GtvIYaj9WQEgSe04uiGjbIxKIam4DAiIrrFOKyHaALuTlHS8Jo2S1JJTyPSiiSTPdn1CWe5XjdQS0xJD1QrTTMbEQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびメニュー変更の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2130478217337405555",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2130478217337405555",
+    "postedAt": "2026-12-09T01:42:44.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00  引き続きスタッフさん募集中です。 年明けからの出勤でも大丈夫です！ よろしくお願いいたします。 https://t.co/VUYucrA1qY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Z6uCBt2ZsTi_farcJxenXjFr5JnoMBqHOyQ_CoBkzWvPlTfRW9v_CMzXhrdMDrt5Y3ce3qffFGevdbyemnwFIlyViet7xrNHsjU3AQgKzl5tUPlxd_0OOjR_PwrRCvLAWAc8UiR_7AMunPeyhgeh1g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびスタッフ募集の告知であり、営業時間の変更はありません。"
   }
 ]
