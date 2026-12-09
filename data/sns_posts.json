@@ -58045,5 +58045,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内およびスタッフ募集の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2130519548298494048",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2130519548298494048",
+    "postedAt": "2026-12-09T04:26:58.000Z",
+    "postText": "ラーメン二郎名古屋大曽根店です。 只今の時間、並びをもちまして本日の昼の営業は終了とさせていただきます。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの昼の部終了告知のため、営業スケジュールの変更には該当しません。"
   }
 ]
