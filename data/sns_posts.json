@@ -58585,5 +58585,77 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2130842039948620070",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2130842039948620070",
+    "postedAt": "2026-12-10T01:48:26.000Z",
+    "postText": "お世話になってます。本日も小雨がパラパラ降って寒さも本格的な冬になってきました⛄️ラーメン食べて心も体も温まるのはいかがでしょうか？✨皆さんのご来店お待ちしております！ https://t.co/tza1ZbnA0S",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lBkpYh51GVSXB-fZMjQq34Yc4bonBfQORi_H9Vw6VfQfZhHs2mNbxDTkxxmeLkpx5X6PAPRMRjqQs5GiSaOHy5ikDjbtqFkzDBFv27CS1hUWkiWDWq8Uf3XY-XIYDywq_vKbCLc_D-PIup-XldAsMQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な営業案内であり、臨時休業や営業時間変更の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2130843401088311298",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2130843401088311298",
+    "postedAt": "2026-12-10T01:53:50.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  トロロ用意しています。赤の食券でお買い求めください。 スライスチーズも引き続き紫の食券でお買い求めください。  やっと冬の寒さがやってきたような気がしています。皆様も体調管理にお気をつけください。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内"
+  },
+  {
+    "id": "sns_post_tochigikaido_20261210_0_2130839345422848465",
+    "shopId": "tochigikaido",
+    "shopName": "栃木街道店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Tochigikaidoten/status/2130839345422848465",
+    "postedAt": "2026-12-10T01:37:43.000Z",
+    "postText": "おはようございます。 10日(木)、店主通院の為お休みをいただきます。また明日から宜しくお願い致します。 https://t.co/PfOc7YKCh8",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-X5PdSdwT5-VEnVUYWC9bwd6Aa7X-Ff-VSHXMXr751LlqlrAv-JqQMbxvTSWW9lMseg-Q6PUXt97ULF2t-X1rIjox_nt0SbVL2m02kIAYjJPhPn_NrvrrkerYkt90uedzpKedieN5E9-OcuQGR-jMtQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "hours": [],
+      "reason": "店主通院のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-10T02:01:53.684Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 店主通院のため"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2130840410499281112",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2130840410499281112",
+    "postedAt": "2026-12-10T01:41:57.000Z",
+    "postText": "本日通常営業！ ネギあります！ よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告のみであり、臨時休業や営業時間変更はありません。"
   }
 ]

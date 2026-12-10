@@ -3163,6 +3163,15 @@
         "reason": "",
         "sourceUrl": "https://x.com/Tochigikaidoten/status/2121929161342329250",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "reason": "店主通院のため",
+        "sourceUrl": "https://x.com/Tochigikaidoten/status/2130839345422848465",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-10T02:01:53.684Z"
       }
     ],
     "shiftsByDay": {
