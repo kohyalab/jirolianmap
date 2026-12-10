@@ -58798,5 +58798,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2130976327125901818",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2130976327125901818",
+    "postedAt": "2026-12-10T10:42:02.000Z",
+    "postText": "本日、10日は 只今、25人待ちにて 終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日10日は終了した旨の投稿であり、営業時間変更や臨時休業の予定はありません。"
   }
 ]
