@@ -58879,5 +58879,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_daily_kameido_2131004009943281897",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2131004009943281897",
+    "postedAt": "2026-12-10T12:32:02.000Z",
+    "postText": "お店のこのアイコンの亀を描いていただいたりコミケでもいつもお世話になってるPEKOさんいつもながら強すぎる笑 https://t.co/jNfTMeab8d",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
