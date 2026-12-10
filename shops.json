@@ -9178,6 +9178,34 @@
         "sourceUrl": "https://x.com/jiro_NGY/status/2130796850362105923",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-09T23:02:42.501Z"
+      },
+      {
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_NGY/status/2130995395669135390",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-10T12:02:57.517Z"
+      },
+      {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_NGY/status/2130995395669135390",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-10T12:02:57.649Z"
       }
     ],
     "shiftsByDay": {
