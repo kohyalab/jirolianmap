@@ -58894,5 +58894,30 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_nakayamaekimae_20261213_0_2131036313499619446",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2131036313499619446",
+    "postedAt": "2026-12-10T14:40:24.000Z",
+    "postText": "夜分遅くにすみません、 明日、明後日11日(金)、12日(土)と限定トッピングやります。 よろしくお願いします。 尚、13日(日)は終日休業となります、 重ねて、よろしくお願いします。 m(._.)mm(_ _)m https://t.co/0rHplepyIA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QjcKlRqQ3s2DAE3pdJ2Gfd10THD9hSkyHLI-u3o4kiC_ORB57mCIWxGFewneUtHPz8tUsz5PByeQ4vgvcHFI_WURkMAZI_g8g-UsBohEy3j4KfG3B0DQGRVswS1FF2zL7SyS6UD609gto8-fYuSYZA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-10T15:02:09.604Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]

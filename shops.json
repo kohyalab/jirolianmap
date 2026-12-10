@@ -4282,6 +4282,15 @@
         "reason": "都合により",
         "sourceUrl": "https://x.com/NKYMJIRO/status/2105838896601055454",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/NKYMJIRO/status/2131036313499619446",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-10T15:02:09.604Z"
       }
     ],
     "shiftsByDay": {
