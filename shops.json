@@ -1486,6 +1486,11 @@
         "hours": []
       },
       {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": []
+      },
+      {
         "startDate": "2026-12-26",
         "endDate": "2026-12-26",
         "hours": [
@@ -5547,13 +5552,12 @@
         "hours": [
           [
             11,
-            16
+            15
           ]
         ],
         "reason": "",
-        "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-05T06:32:09.784Z"
+        "sourceUrl": "https://x.com/26shinshindaita/status/2130785320509771975",
+        "_isAiImported": true
       },
       {
         "startDate": "2026-12-11",
