@@ -2,6 +2,192 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_shndaita_20261210_0_2130785320509771975",
+      "timestamp": "2026-12-10T11:59:16.483Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-09T22:03:03.000Z",
+      "postText": "2026年12月10日(木)  ⚠️短縮営業です！⚠️ 11:00～15:00くらいです！  よろしくお願いします！  ※住宅地なのでおしゃべりしないで待っててください",
+      "aiStatus": "match",
+      "aiReason": "既に登録済みの臨時スケジュールと一致",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_nishidai_20261209_0_2130462126242504813",
+      "timestamp": "2026-12-10T11:59:12.598Z",
+      "shopId": "nishidai",
+      "shopName": "西台駅前店",
+      "postDate": "2026-12-09T00:38:47.000Z",
+      "postText": "おはようございます。 本日、9日、雨なのでゆったりと 13:45頃まで営業します。 https://t.co/qVJJajcxiG",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 雨のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-09",
+        "hours": [
+          [
+            10.416666666666666,
+            13.75
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-09",
+        "hours": [
+          [
+            10.416666666666666,
+            13.75
+          ]
+        ],
+        "reason": "雨のため"
+      }
+    },
+    {
+      "id": "sns_post_nagoyaosone_20261210_0_2130796850362105923",
+      "timestamp": "2026-12-10T11:59:06.809Z",
+      "shopId": "nagoyaosone",
+      "shopName": "名古屋大曽根店",
+      "postDate": "2026-12-09T22:48:52.000Z",
+      "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 機材トラブルにより、本日お休みさせていただきます。 大変申し訳ございません。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 機材トラブルのため",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "reason": "機材トラブルのため"
+      }
+    },
+    {
+      "id": "sns_post_tochigikaido_20261210_0_2130839345422848465",
+      "timestamp": "2026-12-10T11:59:04.125Z",
+      "shopId": "tochigikaido",
+      "shopName": "栃木街道店",
+      "postDate": "2026-12-10T01:37:43.000Z",
+      "postText": "おはようございます。 10日(木)、店主通院の為お休みをいただきます。また明日から宜しくお願い致します。 https://t.co/PfOc7YKCh8",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 店主通院のため",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "reason": "店主通院のため"
+      }
+    },
+    {
+      "id": "sns_post_kashiwa_20261213_0_2130893965771800840",
+      "timestamp": "2026-12-10T11:58:55.952Z",
+      "shopId": "kashiwa",
+      "shopName": "柏店",
+      "postDate": "2026-12-10T05:14:46.000Z",
+      "postText": "毎度お世話になっております。 ラーメン二郎柏店です。  12月13日（日）は都合により営業いたします。 11時〜16時までとなり、 つけ麺販売はなし、ラーメンのみとなります。  どうぞよろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "reason": "都合により"
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261210_0_2130864085625655673",
+      "timestamp": "2026-12-10T11:58:53.439Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-10T03:16:02.000Z",
+      "postText": "池袋店です‼️  本日12月10日(木)ですが、店主体調不良の為お休みとさせて頂きます。 明日以降につきましては又ご報告させて頂きます。  ご迷惑お掛けしますが宜しくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 店主体調不良のため",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "reason": "店主体調不良のため"
+      }
+    },
+    {
       "id": "sns_post_kyoto_20261210_1_2130204412937470062",
       "timestamp": "2026-12-08T13:49:19.906Z",
       "shopId": "kyoto",
@@ -3849,18 +4035,43 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 141,
+      "correct": 147,
       "unnecessary": 0,
       "incorrect": 1
     },
     "byShop": {
-      "kyoto": {
+      "shndaita": {
+        "correct": 21,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "nishidai": {
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "nagoyaosone": {
         "correct": 6,
         "unnecessary": 0,
         "incorrect": 0
       },
+      "tochigikaido": {
+        "correct": 1,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kashiwa": {
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "ikebukuro": {
-        "correct": 3,
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kyoto": {
+        "correct": 6,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -3899,11 +4110,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "shndaita": {
-        "correct": 20,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "sagamiohno": {
         "correct": 5,
         "unnecessary": 0,
@@ -3914,11 +4120,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "nagoyaosone": {
-        "correct": 5,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "ogikubo": {
         "correct": 5,
         "unnecessary": 0,
@@ -3926,16 +4127,6 @@
       },
       "omiyakoenekimae": {
         "correct": 5,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "kashiwa": {
-        "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "nishidai": {
-        "correct": 3,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -4005,6 +4196,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-08T13:49:19.906Z"
+    "updatedAt": "2026-12-10T11:59:16.483Z"
   }
 }
