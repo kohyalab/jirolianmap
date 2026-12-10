@@ -1038,6 +1038,15 @@
         "sourceUrl": "https://x.com/ikejikabuji/status/2130220003937165654",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-08T09:00:55.973Z"
+      },
+      {
+        "startDate": "2026-12-10",
+        "endDate": "2026-12-10",
+        "hours": [],
+        "reason": "店主体調不良のため",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2130864085625655673",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-10T03:31:27.268Z"
       }
     ],
     "holidaySpecialShifts": [

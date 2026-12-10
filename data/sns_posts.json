@@ -58717,5 +58717,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な営業報告であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_ikebukuro_20261210_0_2130864085625655673",
+    "shopId": "ikebukuro",
+    "shopName": "池袋東口店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikejikabuji/status/2130864085625655673",
+    "postedAt": "2026-12-10T03:16:02.000Z",
+    "postText": "池袋店です‼️  本日12月10日(木)ですが、店主体調不良の為お休みとさせて頂きます。 明日以降につきましては又ご報告させて頂きます。  ご迷惑お掛けしますが宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "hours": [],
+      "reason": "店主体調不良のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-10T03:31:27.268Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 店主体調不良のため"
   }
 ]
