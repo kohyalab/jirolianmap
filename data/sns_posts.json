@@ -58566,5 +58566,24 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニュー「発汗」の提供に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2130835784882430192",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2130835784882430192",
+    "postedAt": "2026-12-10T01:23:34.000Z",
+    "postText": "いつも仲良くしていただいているアサウラさん＠asaura_seizon からちいかわのクリスマスマーケットのお土産いただきました🎄ありがとうございます！ちいかわクリニックのこのステッカー最高だなぁ笑 https://t.co/LZ899lTKAr",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ytAmzrVc_kW7Nap87xnfhI1M3ucwMVYp1IWlJoL5eBa4WIV3CCVh2sSJEsxLMXD890VCkRpPmfGLVjuKLOukAbeIXRIf8UxmKJqjivCdDOoAp21kW3_6JzM9uSlRPIH7PfWU0ShKaGuKnCr-KdBBqg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3zd8HewV3FeCyGu3Nr7BGMT1KUyyd-1LeXoBrZSAN6_aZOtnMroiyAo-lo7qnV-V_3UdYXGyhhEfXgCj_B2BKQV4mGPE2Ky0HmxGEYI0rFKY24B16shRbJtiJsY6v9VQyxI9YHFnUxPuBh5uQuSXxg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7UweloRQkG-paC4UKQYk8KWSauYnapQqsnWqFmx1Q6Fb3gcIDSa4fBll5GwvOh1rkfogGD7QrQQtpT7pCo4_Qtm7dxnDrKil1FD9PF33of6JGvGO6NH78_sYWH5Aj9TxGKFR6PvVtBlMfpo_dJS27g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する言及はありません。"
   }
 ]
