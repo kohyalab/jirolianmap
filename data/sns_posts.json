@@ -59927,5 +59927,22 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2131453026284269653",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2131453026284269653",
+    "postedAt": "2026-12-11T18:16:16.000Z",
+    "postText": "【5周年のご挨拶】  本日で開店5周年を迎える事が出来ました。  お客様・お取引先様・従業員の 支えがあったからの本日であり 只々 感謝しかありません。  ありがとうございます。  いつまでも若くないので、(現在47歳) 無理なく末永くやれたらと思います。 6年目もよろしくお願いします。 https://t.co/3xFsD7CwEN",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7KuyVlI3g_VBu_7LeCGhawOy0DIo9uFYO8YNirZlLbkLv5rbWANgTS3DR4oASZJAK0Weac4y1Cmj5dZ1YNDVX_RTUzinQ-p0920QyFCdK75j7X1ATQy8NkVcMzGb6Gev0eTWy3bMN1H4qLQQxI8blw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "開店5周年記念の挨拶投稿であり、営業情報の変更に関する記載はありません。"
   }
 ]
