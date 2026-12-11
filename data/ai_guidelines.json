@@ -2,6 +2,234 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_sagamiohno_20261225_1_2131209112520433873",
+      "timestamp": "2026-12-11T10:12:09.481Z",
+      "shopId": "sagamiohno",
+      "shopName": "相模大野店",
+      "postDate": "2026-12-11T02:07:03.000Z",
+      "postText": "本日 ［お椀でとろけるチーズ🧀］やります！ 🉐🈹！50円！ ※券売機50円設定中！ →［グッチーズカレー］✖️チーズ2倍🧀できます！ https://t.co/k08o7zyr7z https://t.co/VsKsxBszr8",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-25",
+        "endDate": "2026-12-25",
+        "hours": [
+          [
+            17,
+            20.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "skipped",
+      "evaluation": "incorrect",
+      "subReason": "false_positive_marked",
+      "finalDetails": null
+    },
+    {
+      "id": "sns_post_jimbocho_20261212_0_2131284980068454566",
+      "timestamp": "2026-12-11T10:11:54.742Z",
+      "shopId": "jimbocho",
+      "shopName": "神田神保町店",
+      "postDate": "2026-12-11T07:08:31.000Z",
+      "postText": "ただ今お並びのお客様までで、本日の営業終了となります。  なお、明日12月12日は都合によりお休みさせていただきます。  よろしくお願いします。 https://t.co/vzpAttLJVJ",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261221_2_2131239789043347575",
+      "timestamp": "2026-12-11T10:11:54.740Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-11T04:08:56.000Z",
+      "postText": "池袋店です。 12月11日(金)の告知になります。  ⚠️12月11日(金)12日(土)お休みさせて頂きます。 続いていて申し訳ありません。  ⚠️12月13日(日)より⚠️通常営業致します。  あと、⚠️12月19日(土)と21日(月)も都合によりお休みとなります。  ご迷惑お掛けしますが宜しくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "hours": [],
+        "reason": "都合により"
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261219_1_2131239789043347575",
+      "timestamp": "2026-12-11T10:11:54.738Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-11T04:08:56.000Z",
+      "postText": "池袋店です。 12月11日(金)の告知になります。  ⚠️12月11日(金)12日(土)お休みさせて頂きます。 続いていて申し訳ありません。  ⚠️12月13日(日)より⚠️通常営業致します。  あと、⚠️12月19日(土)と21日(月)も都合によりお休みとなります。  ご迷惑お掛けしますが宜しくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "hours": [],
+        "reason": "都合により"
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261211_0_2131239789043347575",
+      "timestamp": "2026-12-11T10:11:54.736Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-11T04:08:56.000Z",
+      "postText": "池袋店です。 12月11日(金)の告知になります。  ⚠️12月11日(金)12日(土)お休みさせて頂きます。 続いていて申し訳ありません。  ⚠️12月13日(日)より⚠️通常営業致します。  あと、⚠️12月19日(土)と21日(月)も都合によりお休みとなります。  ご迷惑お掛けしますが宜しくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-12",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-12",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_nakayamaekimae_20261213_0_2131036313499619446",
+      "timestamp": "2026-12-11T10:11:54.734Z",
+      "shopId": "nakayamaekimae",
+      "shopName": "中山駅前店",
+      "postDate": "2026-12-10T14:40:24.000Z",
+      "postText": "夜分遅くにすみません、 明日、明後日11日(金)、12日(土)と限定トッピングやります。 よろしくお願いします。 尚、13日(日)は終日休業となります、 重ねて、よろしくお願いします。 m(._.)mm(_ _)m https://t.co/0rHplepyIA",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_nagoyaosone_20261212_1_2130995395669135390",
+      "timestamp": "2026-12-11T10:11:54.732Z",
+      "shopId": "nagoyaosone",
+      "shopName": "名古屋大曽根店",
+      "postDate": "2026-12-10T11:57:48.000Z",
+      "postText": "こんばんは。 ラーメン二郎名古屋大曽根店です。  本日は急にお休みしてしまい、大変申し訳ございませんでした。 明日、明後日とお昼営業させていただきます。 よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_nagoyaosone_20261211_0_2130995395669135390",
+      "timestamp": "2026-12-11T10:11:54.729Z",
+      "shopId": "nagoyaosone",
+      "shopName": "名古屋大曽根店",
+      "postDate": "2026-12-10T11:57:48.000Z",
+      "postText": "こんばんは。 ラーメン二郎名古屋大曽根店です。  本日は急にお休みしてしまい、大変申し訳ございませんでした。 明日、明後日とお昼営業させていただきます。 よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
       "id": "sns_post_shndaita_20261210_0_2130785320509771975",
       "timestamp": "2026-12-10T11:59:16.483Z",
       "shopId": "shndaita",
@@ -4035,11 +4263,36 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 147,
+      "correct": 154,
       "unnecessary": 0,
-      "incorrect": 1
+      "incorrect": 2
     },
     "byShop": {
+      "sagamiohno": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 1
+      },
+      "jimbocho": {
+        "correct": 3,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "ikebukuro": {
+        "correct": 7,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "nakayamaekimae": {
+        "correct": 1,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "nagoyaosone": {
+        "correct": 8,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "shndaita": {
         "correct": 21,
         "unnecessary": 0,
@@ -4050,22 +4303,12 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "nagoyaosone": {
-        "correct": 6,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "tochigikaido": {
         "correct": 1,
         "unnecessary": 0,
         "incorrect": 0
       },
       "kashiwa": {
-        "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "ikebukuro": {
         "correct": 4,
         "unnecessary": 0,
         "incorrect": 0
@@ -4107,11 +4350,6 @@
       },
       "mejirodai": {
         "correct": 6,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "sagamiohno": {
-        "correct": 5,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -4185,17 +4423,12 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "jimbocho": {
-        "correct": 2,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "kawagoe": {
         "correct": 1,
         "unnecessary": 0,
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-10T11:59:16.483Z"
+    "updatedAt": "2026-12-11T10:12:09.481Z"
   }
 }
