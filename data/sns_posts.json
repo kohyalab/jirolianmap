@@ -59851,5 +59851,30 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了のリアルタイムアナウンスであり、営業時間の変更や臨時休業はありません。"
+  },
+  {
+    "id": "sns_post_nishidai_20261212_0_2131368466250936385",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2131368466250936385",
+    "postedAt": "2026-12-11T12:40:15.000Z",
+    "postText": "こんばんは。 明日、12日、通常営業はお休みです！ お気をつけください。 https://t.co/joZGLSImOI",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2w232uRE2WMxMyVoTPGYsckjHiZDn4UHOlO2gSl_ixi_8L5HFAtJ0gN4g3i93pl7KsZZ3wyZ7EIhaLm_yec00Zsn84wf6k_ZtO1e7Trg73gFlBKNCj7w6yaqwrTo_TDM6t08_0KrU-xfyT-jh9fqHQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
