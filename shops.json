@@ -1047,6 +1047,33 @@
         "sourceUrl": "https://x.com/ikejikabuji/status/2130864085625655673",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-10T03:31:27.268Z"
+      },
+      {
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-12",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-11T04:31:05.407Z"
+      },
+      {
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "hours": [],
+        "reason": "都合により",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-11T04:31:05.526Z"
+      },
+      {
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "hours": [],
+        "reason": "都合により",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-11T04:31:05.527Z"
       }
     ],
     "holidaySpecialShifts": [
