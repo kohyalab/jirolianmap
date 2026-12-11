@@ -59792,5 +59792,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "券売機不具合に伴うトッピングの現金対応に関する案内であり、営業時間の変更や臨時休業ではありません。"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2131318625227444228",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131318625227444228",
+    "postedAt": "2026-12-11T09:22:12.000Z",
+    "postText": "2026年12月12日（土） 材料揃えば味噌ラーメンの予定です！ （日）(月)お休みなので あした来れるひとよろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は限定メニューの告知であり、営業時間の変更や臨時休業の告知は含まれていないため変更なし。"
   }
 ]
