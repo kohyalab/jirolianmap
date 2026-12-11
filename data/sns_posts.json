@@ -59391,5 +59391,128 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261224_0_2131209112520433873",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131209112520433873",
+    "postedAt": "2026-12-11T02:07:03.000Z",
+    "postText": "本日 ［お椀でとろけるチーズ🧀］やります！ 🉐🈹！50円！ ※券売機50円設定中！ →［グッチーズカレー］✖️チーズ2倍🧀できます！ https://t.co/k08o7zyr7z https://t.co/VsKsxBszr8",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lcWO0vDKIAuOpG0ItSm3MXSNHlSu-TcP2AOZS2tG96Lpl2tAwnXtA1FB7W9hPGDeEjGOGY5iIODmzqEGI3Ft6WbPje0eO2SkV6fKmaW2U9aSU4KnMT2nXn3026KdNFxBokGYaX6TcpMhCBtsa8cHyA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-orhiONffdGZVqQMk18_v7FFOaI95tA_qyBqMKHt4yLgYXLmctGgdAu1Wlvet7iJbKEOnDPx7RfYjtiSpxBVuPxQ5sZzOHRLV2AGmt9YFFqcXAS01aGetDsdhU9-6y_5ZH_EA0-fQjF1Ool6_UNYYyA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-diPWYwe1U-S-6Umtj9fOeW8p0ZK-qbri0qMfHISngpWpwUWfiJ-snt11bxf93b1GJuVfaxTfp8p2uniHEoZf9k_2NQkSIYziuRU_Oyw9gVMcnYVFbTw2VDRDdp0m4E3AKT11bw8luAyQtnsMYh0Jew=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261225_1_2131209112520433873",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131209112520433873",
+    "postedAt": "2026-12-11T02:07:03.000Z",
+    "postText": "本日 ［お椀でとろけるチーズ🧀］やります！ 🉐🈹！50円！ ※券売機50円設定中！ →［グッチーズカレー］✖️チーズ2倍🧀できます！ https://t.co/k08o7zyr7z https://t.co/VsKsxBszr8",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lcWO0vDKIAuOpG0ItSm3MXSNHlSu-TcP2AOZS2tG96Lpl2tAwnXtA1FB7W9hPGDeEjGOGY5iIODmzqEGI3Ft6WbPje0eO2SkV6fKmaW2U9aSU4KnMT2nXn3026KdNFxBokGYaX6TcpMhCBtsa8cHyA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-orhiONffdGZVqQMk18_v7FFOaI95tA_qyBqMKHt4yLgYXLmctGgdAu1Wlvet7iJbKEOnDPx7RfYjtiSpxBVuPxQ5sZzOHRLV2AGmt9YFFqcXAS01aGetDsdhU9-6y_5ZH_EA0-fQjF1Ool6_UNYYyA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-diPWYwe1U-S-6Umtj9fOeW8p0ZK-qbri0qMfHISngpWpwUWfiJ-snt11bxf93b1GJuVfaxTfp8p2uniHEoZf9k_2NQkSIYziuRU_Oyw9gVMcnYVFbTw2VDRDdp0m4E3AKT11bw8luAyQtnsMYh0Jew=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-11T02:31:51.855Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261230_2_2131209112520433873",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131209112520433873",
+    "postedAt": "2026-12-11T02:07:03.000Z",
+    "postText": "本日 ［お椀でとろけるチーズ🧀］やります！ 🉐🈹！50円！ ※券売機50円設定中！ →［グッチーズカレー］✖️チーズ2倍🧀できます！ https://t.co/k08o7zyr7z https://t.co/VsKsxBszr8",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lcWO0vDKIAuOpG0ItSm3MXSNHlSu-TcP2AOZS2tG96Lpl2tAwnXtA1FB7W9hPGDeEjGOGY5iIODmzqEGI3Ft6WbPje0eO2SkV6fKmaW2U9aSU4KnMT2nXn3026KdNFxBokGYaX6TcpMhCBtsa8cHyA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-orhiONffdGZVqQMk18_v7FFOaI95tA_qyBqMKHt4yLgYXLmctGgdAu1Wlvet7iJbKEOnDPx7RfYjtiSpxBVuPxQ5sZzOHRLV2AGmt9YFFqcXAS01aGetDsdhU9-6y_5ZH_EA0-fQjF1Ool6_UNYYyA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-diPWYwe1U-S-6Umtj9fOeW8p0ZK-qbri0qMfHISngpWpwUWfiJ-snt11bxf93b1GJuVfaxTfp8p2uniHEoZf9k_2NQkSIYziuRU_Oyw9gVMcnYVFbTw2VDRDdp0m4E3AKT11bw8luAyQtnsMYh0Jew=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261231_3_2131209112520433873",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131209112520433873",
+    "postedAt": "2026-12-11T02:07:03.000Z",
+    "postText": "本日 ［お椀でとろけるチーズ🧀］やります！ 🉐🈹！50円！ ※券売機50円設定中！ →［グッチーズカレー］✖️チーズ2倍🧀できます！ https://t.co/k08o7zyr7z https://t.co/VsKsxBszr8",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lcWO0vDKIAuOpG0ItSm3MXSNHlSu-TcP2AOZS2tG96Lpl2tAwnXtA1FB7W9hPGDeEjGOGY5iIODmzqEGI3Ft6WbPje0eO2SkV6fKmaW2U9aSU4KnMT2nXn3026KdNFxBokGYaX6TcpMhCBtsa8cHyA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-orhiONffdGZVqQMk18_v7FFOaI95tA_qyBqMKHt4yLgYXLmctGgdAu1Wlvet7iJbKEOnDPx7RfYjtiSpxBVuPxQ5sZzOHRLV2AGmt9YFFqcXAS01aGetDsdhU9-6y_5ZH_EA0-fQjF1Ool6_UNYYyA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-diPWYwe1U-S-6Umtj9fOeW8p0ZK-qbri0qMfHISngpWpwUWfiJ-snt11bxf93b1GJuVfaxTfp8p2uniHEoZf9k_2NQkSIYziuRU_Oyw9gVMcnYVFbTw2VDRDdp0m4E3AKT11bw8luAyQtnsMYh0Jew=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
   }
 ]
