@@ -59094,5 +59094,97 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131176711098404909",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131176711098404909",
+    "postedAt": "2026-12-10T23:58:17.000Z",
+    "postText": "本日 ◇12/11金 【夜】 →こちらをご覧のお客様限定です！ ↓ ※お客様ご自身で→丸の🟥赤又は白🤍食券を１枚お取りになって席までお越しください。→食券は券売機の前の台の二段目に置いておきます。 ※必ず着席時にお出しください。 ※サービス中の目印は［黄色いハンカチ］ どうぞご利用下さい♪ https://t.co/YnZQkeWWc0 https://t.co/VsKsxBszr8",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-A1UAItZfLpfxWrX8DvXc4q3KwUwzGIibtPAN4hVnNZiQGzI8jZSkGPp-MJOa-JRGd33H8F74226LuJsNvzRWtgPXoQ7P4sfTPMFX21E1HDk2Xoumiz7HhNRAwOpBSf_QM5AuKi44yDQk0Y6BtC2_rQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QmwQi-5NVeC-5aaoPZaKSgSTETjoCl1aJTcGY8hUc3hC7e6iL2QlrBNJmitSDq7ZZxd0Rerqx5xcVVoYdXsM1CO31rqnQfL2e8FZXXJInUDrr5ZVynC_n6LnXuct_Gu6XmOhCWRVLk2kxVG9BufACg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nPJszwZTAqEzfAOm_NDuvpXYfU1jse_RqYZ2hig9DdbPbbwg8JmG41j6maAIotFPpiLbNfR2hLnojXfwqHp4FnjTaMQ-CJmpLakstTUFRQei8Y_atjbUWlHBftBKb-laI_WbWNRPX0G1wV9XhOqoUw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gPpDMyItJONZUSXkBIC73zYUQtcbW17EQxC6AvZ6RgR-d1ED81Qklh0OZAlYCoL0w36j-r0HNQ6D9DhyVD97WlGpJNTHMQMQ-nRGaLGZJjXK5XIxH94KuEIr6LEl3hK4qrPOO2GPdt0Kg5RCQJzjFA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KiPKTM3JcfzYhFKfnExCupP8YMcrRaMow83ydtdgljIcepkjEcA-5PRRE5px7OYZEVN8lzwNGk3e8MNo0rrj6pokFH9Uqr3bF_uPrY_du0VyXxHePO9DpbSF90Ut5mzf-wHlglP6Dsw49gCgf0XgFA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WFcEvbf2x2Wlr_o2sgHS7Pli2RUGDGmOuKJuaPT_cxRLu9jF-s55WJ-v1QUcw-FX914szY5CizbmtdeGwxjhpNHVQih7fC3Z1qhiYK6RgGcUppaM25X5rSYTqVYy6bRYjeSAvf1hh8WrTGv-cuv30g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（刻みしょうが）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131175774703198653",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131175774703198653",
+    "postedAt": "2026-12-10T23:54:34.000Z",
+    "postText": "【23周年ありがとうございました😊】 お祝いのご来店 ありがとうございました♪ 24年目も ［健康第一！］ ［休養第一！］で 頑張って参ります♪笑  まずは年末も 二郎喰って（二郎喰っても健康ってのが重要。我慢は心の不健康です笑） 乗り切って参りましょう‼️  食べ納めお待ち致しております🍜笑 https://t.co/oyPOCjZNm6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-XFobiRQ_QZFc4QGkoEzvbDJbZ6o2cpQ1PaqyYjiXyBbnrDfCji0LjdRmGdNRrvRHQdzrLzJvj02Bg9R6m5ASx-RwQmG2Q_iOJpyvmjbni1LxAKmSoqa-BE4lQfTVszvTWLT6H5GTDrwKqZ4dDYkGKw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "23周年のお礼と年末営業に向けた挨拶のみで、具体的な臨時休業や営業時間変更の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261211_0_2131171370294010011",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131171370294010011",
+    "postedAt": "2026-12-10T23:37:04.000Z",
+    "postText": "本日 ◇12/11金 【夜の部のみ🈺営業】 17:00から〜 20:30迄にご来店ご到着お並びのお客様まで営業致します。 →［グッチーズカレー］ →［相撲部屋のしょうがダレ］そろそろ終了☑️ →［ニンニククタクタ煮🧄］やっております♪  ◇12/12土 昼　10→14時 夜　16:30→20:30 ◇12/13日 10→15時 どうぞ！ https://t.co/5kCpUNQPzF",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cB3DLc_kg30Hky5RB2wF6T2-j8SLHb8kMi1tnZMjzJ6gS02fd2lvtvqDphDNWJt6AnyYTp7vnu2zduhQ8MhjeE4ePvckzVcK8OzDQHoGlfboJkEZNCCfynzA6_K0608vNeU7L_RMvnwND7XCtFTnag==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QrOK3qEm_3E2-B3IasaF-jA8wTaYSZj2rJap37CK7BoSbqE8WqFM8_HBahnf-0_BhLkWBH5DPGwT_AmZcc1oAvSnwE0XyueiRXU08qcO1qepJMj__rHmvLc1pA9wm6WLL3nG_zOvf4mihf6KCkQqtg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ETB2y7Qggs5GO4-AvS0_vOUbKybfy_hlVYzl1mfiKrheQLjMI0oRW53EiipQQAc7HW8Ao1aDmk1TlHlgCNEAECDT9JT8Dw0SjLcdpCOKjDl6XGbNgNLpQAGpKivqcHdo9vCvX2BiN1dfwZ5c_4PrLQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-l7EHz5rrEZT2DrlkN7vjRM0ugysTzIHyt6rtRfXrf1mrn75m02M6VE3gZfAxRSFdcc6pMwMduoUrYX0sXQTsz8BFGTFsFl9RNvqBjmSmpznnA31W3M-eKGiHnqNs1Jl3VQJ4E2rjqv3QZ58PL8_IeQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VYrii1eqWXbogHgm6Cu45GM3NuD3DA3BeXAmPUMHaA_HSW3rCYv9aTp-3eVW26VoqFYMVA1IPMxJl3OqYy85R-6YS5ND1bzadI-KEpEYXmjR8_2UTEp2VawJlkLsOiQUoyrHYGCbHsG2JjFTCqCYPA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-APRB2Zi3sH9FXjTYKA-frWYfM-J7hsIJp_Vkgg5NhabzpxQzMdVR1yOfo_C0yra3EndVkeHaw6ab9MtgjWZtZAFPMZtS4YmXuC4XeW48bLIM0eFQOp7EeN7BoPfJiTbLquZZXVxbi0h44a1IdElzzA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-MJv-lCKd5zP8Al5z3qYe6BnEK1dJKzTBO43BIcgNC1J0PkExSbb079O1hkujMdkGAYGo1-AV9PYe6fM9nFxec9RZLk3UToLzRNbArJONLGe11OU4SHMLXIUP1iD_g92B82UNNBTpwMWFpMZxPt5Vbw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "hours": [
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2131171251381219377",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2131171251381219377",
+    "postedAt": "2026-12-10T23:36:36.000Z",
+    "postText": "おはようございます。  12月11日(金)  しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  野山商店特製味噌青葱🌈  本日もよろしくお願いいたします。 https://t.co/KsT0cjevCq",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-LVeJpXBYNEHxFw3h6QLvK48h69_wtCMi-YQpgTeVHgDy6f6IuPAKBh0mgf95qC7G4FSlUz1NGX6ptLVaR_V1NzM0RVAHAf6iudFoMUoBP4lv7TyM-gSWSW2ZUa00IJsUI59ZTfSO3lY4dZqoZyEwaA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
   }
 ]
