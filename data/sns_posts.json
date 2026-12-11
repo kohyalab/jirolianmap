@@ -59661,5 +59661,61 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_sengawa_20261213_0_2131279614656004452",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2131279614656004452",
+    "postedAt": "2026-12-11T06:47:12.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/8W2ikkgneT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-B_W_0837ZKXgPyyXNl4zlqDjFUpCrjBXZWjvaHuedzPv3Y4Mm6TfXdGnZJUMC20MRAkvi0mxtmjtTh8HvvDz0sfNYRUzuwhI4Wb3UI9uUPsGojN3uPu6FzJhaWsFKFjgkvmsHtHcHLMAsIZfrdMUjw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yENWKExGMhukoXkBU9IUAfpLZz4rfPiMKH7djAT-sl163N46dCdhfEBg0dTLDIoJ34Im46FXG6qaqhrIymjRgZQ80liRTTu_WW5WetN6ySvWb7e6JMSerY3F1vY0Q5W1sNHaFsI2kHKoWdUj0CkDDg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-XJAiUxduiX2snAOyQ6mAymvh-lIHtz918gCRdOemeCEUf0TpBYj2r1KjSWg0M17g6Lxa8tf5faCT65Obju52ZXUeNnGnanr_fr3S9vaV8LbRAs3pHWSmp9MvQIGqn9FTtPMmz6TnxXfHeZo8Ug5Izg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mYbGUetCyoQbscuh-2e_kOlBW8tiYUN3UXaVfhnrS41-gt24t3yQgAqT70wkceJ2rVEanE95ARm7wIHGnUSiY9ZeXK5HSGZIGz9RHx0XRcH21W5SU5BTbvnSVKW2JaLkK3HS_JRdx3CH0Sgz2IQBKA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sengawa_20261214_1_2131279614656004452",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2131279614656004452",
+    "postedAt": "2026-12-11T06:47:12.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/8W2ikkgneT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-B_W_0837ZKXgPyyXNl4zlqDjFUpCrjBXZWjvaHuedzPv3Y4Mm6TfXdGnZJUMC20MRAkvi0mxtmjtTh8HvvDz0sfNYRUzuwhI4Wb3UI9uUPsGojN3uPu6FzJhaWsFKFjgkvmsHtHcHLMAsIZfrdMUjw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yENWKExGMhukoXkBU9IUAfpLZz4rfPiMKH7djAT-sl163N46dCdhfEBg0dTLDIoJ34Im46FXG6qaqhrIymjRgZQ80liRTTu_WW5WetN6ySvWb7e6JMSerY3F1vY0Q5W1sNHaFsI2kHKoWdUj0CkDDg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-XJAiUxduiX2snAOyQ6mAymvh-lIHtz918gCRdOemeCEUf0TpBYj2r1KjSWg0M17g6Lxa8tf5faCT65Obju52ZXUeNnGnanr_fr3S9vaV8LbRAs3pHWSmp9MvQIGqn9FTtPMmz6TnxXfHeZo8Ug5Izg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mYbGUetCyoQbscuh-2e_kOlBW8tiYUN3UXaVfhnrS41-gt24t3yQgAqT70wkceJ2rVEanE95ARm7wIHGnUSiY9ZeXK5HSGZIGz9RHx0XRcH21W5SU5BTbvnSVKW2JaLkK3HS_JRdx3CH0Sgz2IQBKA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
