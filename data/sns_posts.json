@@ -59912,5 +59912,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な投稿であり、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_kameido_2131423916753363406",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2131423916753363406",
+    "postedAt": "2026-12-11T16:20:36.000Z",
+    "postText": "楽しみぃ https://t.co/LXtYzwu3eI",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
