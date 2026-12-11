@@ -59203,5 +59203,84 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2131192300286156980",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2131192300286156980",
+    "postedAt": "2026-12-11T01:00:14.000Z",
+    "postText": "年末の「持ち帰り豚」販売のご案内。 (購入の方のみ生麺も)  12月14日(月)から12月19日(土)までの受付になります。 「持ち帰り豚」１本4000円になります。 受け渡し日は、12月28日(月)〜30日(水)の間。 引き換え券をお渡し致しますので、当日お持ち下さい。 https://t.co/fWVHlQLPH2",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gnMVWuglDPNAZi__B90lbmCO-Ams1bIf8fk1sCw3D26EZhZ8x8KcEtNtYgIu6DMj-jLsp95t8KQ_LvW-so242KF8Q4Kz1NEeLGoNboDmMEeOpoLZtQSpCxhXmXayq_4VrZ8Uv9hreJlXy-o4bCjdzQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、店舗の営業時間の変更ではないため対象外。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2131191875608691171",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2131191875608691171",
+    "postedAt": "2026-12-11T00:58:33.000Z",
+    "postText": "年末の「持ち帰り豚」販売のご案内。 (購入の方のみ生麺も)  12月14日(月)から12月19日(金)までの受付になります。 「持ち帰り豚」１本4000円になります。 受け渡し日は、12月28日(月)〜30日(水)の間。 引き換え券をお渡し致しますので、当日お持ち下さい。 https://t.co/Nmv4yAY33v",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gnMVWuglDPNAZi__B90lbmCO-Ams1bIf8fk1sCw3D26EZhZ8x8KcEtNtYgIu6DMj-jLsp95t8KQ_LvW-so242KF8Q4Kz1NEeLGoNboDmMEeOpoLZtQSpCxhXmXayq_4VrZ8Uv9hreJlXy-o4bCjdzQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年末の持ち帰り豚販売に関する告知であり、店舗の営業時間変更や臨時休業の案内は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_kawagoe_2131187565697069464",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2131187565697069464",
+    "postedAt": "2026-12-11T00:41:25.000Z",
+    "postText": "おはようございます！ 本日通し営業です☀️ ○11:00~20:00  🍜持ち帰りあります！  ウーバーイーツ始めました～🏍️  トイレ故障中仕様出来ません❗  無料トッピング｢紅生姜｣あります☺️ トッピング時に「アレ」で！  よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通し営業の案内および日常的なトッピング・テイクアウト等の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261212_0_2131191223759286734",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2131191223759286734",
+    "postedAt": "2026-12-11T00:55:58.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日の営業時間 11:00〜14:00  明日の営業時間は10:00〜14:00予定となります。  引き続きスタッフさん募集中です。 来年からの出勤でも可となります。 よろしくお願いいたします。 https://t.co/dEiQZh7npl",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-NCDgZdGiDBgbDmuZLGmNSi1_tj74XDjX6JLN_ccsJM5wjhTf0CStneQFd58W5uN4aEwhJt269FoOfyEzBDWQ5ZpbtKTwXnb7VdGwpRjaR5cHgex_pMgjXgVjB8LmN5H-RM0fdPQLmjGWZU3YB5IiSA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
