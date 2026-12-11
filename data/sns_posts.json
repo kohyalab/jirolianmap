@@ -59876,5 +59876,23 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2131382949790802422",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2131382949790802422",
+    "postedAt": "2026-12-11T13:37:49.000Z",
+    "postText": "🏆🏆うまいよゆうちゃんラーメン🏆🏆 https://t.co/kghyNKE3sX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zW9XTv_WzYDb1RgIglfCMD7vWdY0iq6lM4Bzp4YneSXshwI5vuFA_HFzpRErtZEyvUVvXa2axRkWsU4RwpnnB467i4smndV7uwbv-c1-2pQqOokCsyCWJHJkXpqhgxNwKn-zRojujA4410AM1ESNsA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-e4uVPKKQhblL-zpAKvwvO4vh0YXrN-nCZSGG00WLuaOw-95rpf2rf6FWe7TuXAdrXaH_VBylrvheWwzFtHsT9qAHtUqYzPvTCjZ1wqKgvpsufCvI12L2LxUVeVlaiACKm-qWgISdlvzbzPAsMdvK1g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的な食事の報告であり、営業情報の変更に関する言及はありません。"
   }
 ]
