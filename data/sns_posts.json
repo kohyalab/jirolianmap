@@ -60042,5 +60042,63 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の告知であり、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131520464002724179",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131520464002724179",
+    "postedAt": "2026-12-11T22:44:15.000Z",
+    "postText": "本日 ◇12/12土 【昼】 →こちらをご覧のお客様限定です！ ↓ ※お客様ご自身で→丸の🟥赤又は白🤍食券を１枚お取りになって席までお越しください。→食券は券売機の前の台の二段目に置いておきます。 ※必ず着席時にお出しください。 ※サービス中の目印は［黄色いハンカチ］ どうぞご利用下さい♪ https://t.co/52cH4diFVk https://t.co/q9gioS1LFT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ky459_B-UH5AQ_gwbELD2p7HxeM1rmqhc9eksGmLNyTeHx-zZ8fuVEaoPe7NMReqF2ivl4GyzxRS_cpZ99uSTKus1KrLE8sODaTb0I4Al8-lHlUsG3NW4fB0GpS21jPuNcAT-wrqcGqQkAi8VZ-6QQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-P3UvOdlQzzaTC_F_8lezyE7akj9l0diUCguXVkC64wBUworyFN2SWS84Pe9dbEAA2TOQB1k04ijJv1Mn2epGA51k7-hnQP1fhC1OMU4S6zDM0ll5lbPtmDiI0p9We0Nzj46BgZQheyoC8GHp0607Zg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-XQHiKfrQdzJ83ow-5qf-x9v5LE_QbdAeKOr1n3ZSsAA2eZA9uJqE6rk1EJc9GF3BcNOA49ql6dL8tHrwUymZc9fXPPSLkzwbhCCluMoWpwpS70S-JI-jci8tVznQATKhZOlDErWp-MO9rL19XzWTFg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OdqAbgR_Q4KiIkdOdlFSoFVDJIQdINx8S1aSdY6gwMlBRvCqkVYNUPqduwPpMSRwEsz-hNcit5Y09aewBM8gLq-hIGEAUMBUPPd3og_tCm6VSfBk7-lEjLgeuM3gqDUc2RYUoToXz1npph9y1nkvUQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-NECy5QZcI6QqRrYWit0fGslFE6wQ3udKQUuMZ7CsACqMH3Q64IhZVE357nrw5qUprbqTitM-2TiCvKZ1iCWFXcDOGCnpBzJsjjZ9aDep8PILh_wBT9ySQrlpR0vz8Wo7GnWm66aQE3aSmKYYF7uO8A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-311nUGantcPgROPz6ZZAlu3bzTdtvNqovZ4BGGd6ztvlTMYOGyAevIuZ9w-lF_F-CE4RJ2ALSAy7WKTNXFObndYR_q_xHwwl2e6jz1wRdtOG4sMKXNphReoSH76dQUiJSh0SNy_OlB246h6BglPZKw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（刻みしょうが）の提供に関する告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131517677663612951",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131517677663612951",
+    "postedAt": "2026-12-11T22:33:10.000Z",
+    "postText": "本日 ◇12/12土曜日 【昼の部】 10:00から14:00迄に ご来店ご到着お並びの お客様まで営業🈺 ◎グッチーズカレー  【夜の部】 16:30から20:00迄に ご来店ご到着お並びの お客様まで営業🈺 ◎グッチーズカレー  本日も ［お椀でとろけるチーズ］50円玉現金にて対応致します。 https://t.co/W6sMw7pWH9",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wRrGFq5VcZRXt60VgkkRj1tBDm4gxDiZmPxDGsSISIqTEhAFEOkxAyJETM3NYW1DenAkZoTQ9cFRSasxKIkIMZgCVTiyhqAoTDpuwwl-Am5qla4lMN-sGFievkIgsd6Aq4JZ6vSdpwO4zlKAAiPPyw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-F8HvDpCGVadUcGtZoB8pwBWMlC5TF_18dl-zL8I0mam6i4uQE5ZkxAO7nb4lJEVnUVMQnlDXai7Lb0mEUJCIUKjgMdJF921HbxBSzIrk6jNU2woLBbPmR71nndUgk7smodtCACHfDexHQgv4bQsnyw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3U9iLfGLT74bpA4q_aQxOT3tf_ivObUxhW4Le2lW7olNpQ_B-u3_9bdbpzOGYrFCsqFZuyw_FGG33vD77T5zyTb3FeOwOPipJV5s_kVXLgotOuLXVlkAQYO4tjjgkQvTFiei8ex8LXPkRqnWHIjeeQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-RBz6oLrXLuYK1Rxk_WB8aPxqyEUVQv5s5yNC7WhCW75NQ7Tul0fQvCD0X-UqjepNsG5o19B_KZO8Ep-b_tAHATcL1peWv5iSY1tlXaSj9fT18XIbW4KGv2xanXAkvMVIvOPYr0GYRisBpDU49lzSqw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kaoeSebRxL353v5bNUOMNBG1L7TkC_4vQHhAavLLGMbiZN-OD0IltWdfKtwhLn9vdBP94tb2eUHhRXHArSj25m5ir4AzifwkW8hGr4Q5SIZQReJXo97ovSxLjH77uvYtJAyGJ-cKoJ13bVevIa02Zg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2131519058088763641",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131519058088763641",
+    "postedAt": "2026-12-11T22:38:39.000Z",
+    "postText": "激辛もやります！ 多分ちゃんと辛いです！  1倍  100円 2倍 200円 3倍 300円です！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
