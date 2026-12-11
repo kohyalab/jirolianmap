@@ -59853,31 +59853,6 @@
     "aiReason": "本日の営業終了のリアルタイムアナウンスであり、営業時間の変更や臨時休業はありません。"
   },
   {
-    "id": "sns_post_nishidai_20261212_0_2131368466250936385",
-    "shopId": "nishidai",
-    "shopName": "西台駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/jiro_nishidai/status/2131368466250936385",
-    "postedAt": "2026-12-11T12:40:15.000Z",
-    "postText": "こんばんは。 明日、12日、通常営業はお休みです！ お気をつけください。 https://t.co/joZGLSImOI",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2w232uRE2WMxMyVoTPGYsckjHiZDn4UHOlO2gSl_ixi_8L5HFAtJ0gN4g3i93pl7KsZZ3wyZ7EIhaLm_yec00Zsn84wf6k_ZtO1e7Trg73gFlBKNCj7w6yaqwrTo_TDM6t08_0KrU-xfyT-jh9fqHQ=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12",
-      "hours": [],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
     "id": "sns_post_routine_fujisawa_2131382949790802422",
     "shopId": "fujisawa",
     "shopName": "湘南藤沢店",
@@ -59999,5 +59974,73 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_nishidai_20261212_0_2131512415485612219",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2131512415485612219",
+    "postedAt": "2026-12-11T22:12:16.000Z",
+    "postText": "本日、通常営業はお休みです。 https://t.co/UMW5v4GZrk",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2131512146517524798",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131512146517524798",
+    "postedAt": "2026-12-11T22:11:11.000Z",
+    "postText": "お持ち帰りの豚もあります！ 1本2000円です！  入れ物は無くて大丈夫です！  たべて買うひとは 最初に麺の量を聞かれた時に言ってください！  お持ち帰りだけのひとは ならばないで 入口から声をかけてください！  これが消えたら売り切れです！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売に関する案内のみであり、営業時間の変更や臨時休業の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2131512014690468160",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131512014690468160",
+    "postedAt": "2026-12-11T22:10:40.000Z",
+    "postText": "味噌ラーメン(+200円)もやります！  麺の量と一緒に みそでって言ってください！ ラーメンのひとはしょうゆでって言ってくれるとわかりやすいです！  麺の量を聞かれた時に じぶんから言ってください！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2131511572208242909",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131511572208242909",
+    "postedAt": "2026-12-11T22:08:55.000Z",
+    "postText": "2026年12月12日（土）  通常営業です！ 11:00～16:00くらいです！  よろしくお願いします！  ※住宅地なのでおしゃべりしないで待っててください",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の告知であり、変更なし。"
   }
 ]
