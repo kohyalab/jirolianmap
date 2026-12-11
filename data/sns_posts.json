@@ -59774,5 +59774,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の報告であり、臨時休業や営業時間変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131295519419044037",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131295519419044037",
+    "postedAt": "2026-12-11T07:50:24.000Z",
+    "postText": "緊急 【券売機不具合につき［お椀でとろけるチーズ🧀］現金50円玉にて受付致します。】 ※着席時に［とろけるチーズお願いします］  すいません💦 https://t.co/4DdCOTlLcd https://t.co/JARJUzVK4D",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-I3F6e6Gk5UygoBOUnR3dyoCBgHlG7x2PoyoT3WMpE5ukXLRfxR4Tg5ML2Q6fEG-IfZAAxHb3ZZb9scsa7HhNHbt1-cXcvlXxdCdYFxw4i16KKtZcJjX_aOGUUKaB0Q-Icvd4um7OYtaq7I4fl_Ne7w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-NxH66QIaK4H28s4HVTVRZn5Ac_OeSxXRuquSJHI7LiYuaT4qaDFUQyuNnqThl6yKdorPJxCVcIP84Wy2o3ifFQNG_SJ36GqiMNiLTo7qZW9SLG-L-8571XLHnqLgQGBYDo0ZfraVUvQEmH-9xIBGZg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "券売機不具合に伴うトッピングの現金対応に関する案内であり、営業時間の変更や臨時休業ではありません。"
   }
 ]
