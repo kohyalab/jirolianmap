@@ -59514,5 +59514,23 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131217254197215280",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131217254197215280",
+    "postedAt": "2026-12-11T02:39:24.000Z",
+    "postText": "【スタッフ募集】 欠員につき募集致します  よろしくお願い致します。 https://t.co/QGELVxJKxI",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jz78XfZfK9e_vVlBw_T_7ybp4O9jbkpU89gSk5asvf6rHulem0susyl8Kg_yDJ2FiyPcPdg6v8UfBe2ZVGHphwcZWiO0Y3rGN4aAiCle9X5VdEL0D014ZiQVbehpOOJsArvMly1Oqm5_Cgvt0eHKZw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FmftFGXi5_RWE2h0s6vsMV7rqUAhsroVhLMmWGMdrFRsfJeuSn546WVcHfwkphcEXCK6hQR9wk6CXCAvdVF0jrd4dBKBxBIo6TFbi5BaMRY6vK7-oAsAIXgPapejzybWg8RO0RPLaUXx5RA98k7v3A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "スタッフ募集に関する告知であり、営業時間の変更や臨時休業に関する情報はありません。"
   }
 ]
