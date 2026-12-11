@@ -2648,6 +2648,15 @@
         "reason": "都合のため",
         "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2122953506961416290",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2131284980068454566",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-11T07:31:32.057Z"
       }
     ],
     "shiftsByDay": {

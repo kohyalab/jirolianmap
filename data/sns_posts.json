@@ -59717,5 +59717,62 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_jimbocho_20261212_0_2131284980068454566",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2131284980068454566",
+    "postedAt": "2026-12-11T07:08:31.000Z",
+    "postText": "ただ今お並びのお客様までで、本日の営業終了となります。  なお、明日12月12日は都合によりお休みさせていただきます。  よろしくお願いします。 https://t.co/vzpAttLJVJ",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uryccNze6tMpU6s9JI3YpcjE4kf-Monf0BSbgAvqvMnyJ4o3bEzmEO7ptcnAjulqr8iF5ZQmDFfqWCJfdaxYsaAo6PgRmM4UYeagXwYw5mzLoihvOyPFHDfE710I-1413ZYisaGMvnsdoEfAAiZvNA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-11T07:31:32.057Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131283802953773435",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131283802953773435",
+    "postedAt": "2026-12-11T07:03:50.000Z",
+    "postText": "勘違いしておりました💦  【お願い】 両替に行けずに、10円硬貨が不足しております。  券売機ご利用の際に10円硬貨を使って頂けますと、大変助かります！  ご協力お願い致します🙇  ご迷惑お掛け致します💦すいません💦 https://t.co/AWUQlEhSsi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-T4KRpsDaSjEnNomWCsNT17Mn1mnACRP3p397rjlbVDrOM6hUSsiEw7PxIo6ojCbSVC3LE6nQR6B4_S5ecMm-n7nnJLFYRjL-FUQiiywsR1ptbBRzPVzo0_APWQPJx-kLhgIx8hzJ_-KgYk7Y4_lqYw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "両替用硬貨の協力依頼であり、営業時間の変更や臨時休業に関する情報はありません。"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2131288422656716854",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131288422656716854",
+    "postedAt": "2026-12-11T07:22:12.000Z",
+    "postText": "こんにちは！本日通常営業です！  テイクアウトあります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告であり、臨時休業や営業時間変更はありません。"
   }
 ]
