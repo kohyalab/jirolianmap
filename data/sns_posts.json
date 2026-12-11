@@ -59282,5 +59282,47 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_ikuta_20261211_0_2131193676160549306",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2131193676160549306",
+    "postedAt": "2026-12-11T01:05:42.000Z",
+    "postText": "おはようございます。告知済みになりますが、本日12月11日(金)はお休みになります。お気をつけください。  ※12日(土) ごま玉あります🟤 よろしくお願いします！ https://t.co/yq7QEWw5Ca",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KuiePqjiPmYBd1GUoHZUhJ18NKDfIYi-vQOL-xfTSEl1g0f0kZagMu5I-9qhEU_viZUjlfvXOOUmWnwrS7mmOiIlBLmfBNjYLgcfY58P2nnW3XZhpxjqzp58Cu_S1Hr9BZhqGPoL_KCvd7sqxCuEbA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EgiBMigRDuANCpffFzT9HDD6WLsSwUox97Y-lGIexmaen9PgW4iYzMeQQ9FIhO327DxTxrXQflckNIQCO_SD5tNbQcVa9cj2kxtjgdO1s3T7cxM5fRiv0C4uGrkbq43XOCXLvruqudUBKqhDr6iqSw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-m5_4u98mQcSeK6lX-Nych5kN65ijLe3xqjUJUbtHEzxE4i_OmkadCbLV8mxbqsZMcruEkd_XLoTCBhySke2XzrGlElMySobeM40bw5CgOEEsEYdzJhUXHESeCG02UsDqVt8_bck-Ei2SSH9_fYi8cQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2131198366302511128",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2131198366302511128",
+    "postedAt": "2026-12-11T01:24:20.000Z",
+    "postText": "本日通常営業！ ネギあります！ よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告"
   }
 ]
