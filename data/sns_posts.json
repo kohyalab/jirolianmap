@@ -59631,5 +59631,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "現在外並び18名というリアルタイムの混雑状況報告であり、営業時間の変更や臨時休業に関する情報ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2131267018037121123",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2131267018037121123",
+    "postedAt": "2026-12-11T05:57:08.000Z",
+    "postText": "本日はこの時間で終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了報告のため、スケジュール変更なし"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2131261511435948377",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131261511435948377",
+    "postedAt": "2026-12-11T05:35:15.000Z",
+    "postText": "いまいるひとでおわりです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
