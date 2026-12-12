@@ -61081,5 +61081,40 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウト営業の案内のみであり、店内営業の変更は含まれていないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131888847483293779",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131888847483293779",
+    "postedAt": "2026-12-12T23:08:04.000Z",
+    "postText": "本日 ◇12/13日 【日曜日営業🈺】 ［紅しょうがの刻みしょうが］20円にて販売となります。 ※券売機20円設定中！ https://t.co/oZ9QDm4Dmg https://t.co/8IfwP9rkL7",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sSanhc5MIpVE9dkx-n-J01zJegeinJh-rdlD2ItS5uctKW8i9k63qab0Lwz5jVjasyAvutZGTZB7q_T_KyMyktnqM1mQBI3lK48_IKbihoW2RLjDelxVkTzKr0uVJ84eBiRwwo7h9B7P-BklAG9wIA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131888574211780927",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131888574211780927",
+    "postedAt": "2026-12-12T23:06:59.000Z",
+    "postText": "本日も！ 12/13日 【日曜日営業🈺】 現金90円にて ［サントリー天然水］販売致します。 ※お釣り無し90円ピッタリのお客様限定です。 ※着席時に90円を出していただいて［天然水お願いします。］でお願い致します。  10円玉不足の為、ご協力ください🔟 https://t.co/JA7hcH5Cgn https://t.co/8IfwP9rkL7",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zCM_gWC89MXFriVTGwa2jpGDXTG_Q8-FwlxOwlzm9kpPdWWgJJD8hpqIKcLdFUaw7Si2W-_F2o5pNLUSfVtEmw15g24-nNBBCRHKPNxwaLtsH3nPpcmFb8rld4vVH6JvMj2huIROZkZyKQv_1xRD6g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OsYqAtJAzq9Vzpmy7pLpGoSraSeBbexRdHQ3vTjJUkwwCW0qXXzZIFfWA_od0aMZDeoJVhgnuCiYXx8UaBaKyv1_x62YpMNv7G0xeGk91BT3HQdxr5sdPmdRgfMSwmChwoXBBfIPRaUXAmvdwi6-6A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の営業告知および追加メニュー（天然水販売）の案内であり、営業時間の変更はありません。"
   }
 ]
