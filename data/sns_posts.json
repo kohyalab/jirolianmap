@@ -60746,5 +60746,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2131649481905201234",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131649481905201234",
+    "postedAt": "2026-12-12T07:16:55.000Z",
+    "postText": "本日夜の部は数量限定で「ユッケジャンラーメン」あります！ヤサイ抜きです。コールはニンニクのみ。 ご希望の方は100円の限定1の食券を追加でご購入ください！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知のみであり、営業時間の変更はありません。"
   }
 ]
