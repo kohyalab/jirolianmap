@@ -60731,5 +60731,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内および限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2131642697438187757",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2131642697438187757",
+    "postedAt": "2026-12-12T06:49:57.000Z",
+    "postText": "お世話になってます。本日夜の部「辛味噌ラーメン」やります！希望な方はラーメンの食券＋本日のトッピング¥100の食券を購入してください。無くなり次第終了です。汁なしとの組み合わせはできませんのでご了承ください、よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
