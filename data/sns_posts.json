@@ -60944,5 +60944,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更なし"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2131757556616069137",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2131757556616069137",
+    "postedAt": "2026-12-12T14:26:22.000Z",
+    "postText": "2026年12月13日 朝7:30～15:00 ✨テイクアウト、鍋二郎あります 並ばず買えます！  ドクロ 小➕100円です",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の範囲内であり、臨時休業や時間変更の告知は含まれていません。"
   }
 ]
