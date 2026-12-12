@@ -60197,5 +60197,226 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の告知および日常的な案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_ichinoe_2131556906414277016",
+    "shopId": "ichinoe",
+    "shopName": "環七一之江店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ichinoejiro/status/2131556906414277016",
+    "postedAt": "2026-12-12T01:09:03.000Z",
+    "postText": "普段小ラーメンで使用している左上のボタンが故障したため、小ラーメンは最上段の真ん中（青い食券）のボタンをお願いします。 https://t.co/xlEhhwNAKR",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jntVFmCnYlk2fXn2vEsSC61dwECOsgIaYvTHG3SvfEHmP6iyEYij45UkEYbz0oM9cxn50mDnaNI0V53MS-0fFRXiEGzxGNAwpeDQv8GuuClgbdQJ7hR9t_b_ULuDW36Z0xvQUfr9czzL4-EhJyfulQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "券売機のボタン故障に関する案内であり、営業時間の変更や臨時休業の告知ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2131560340701982976",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2131560340701982976",
+    "postedAt": "2026-12-12T01:22:42.000Z",
+    "postText": "12日(土) 「こくまろ辛味噌(醤油ベース)」やってます🔥  土曜日ですが、ロケットナウも少しやってます🚀",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_kyoto_20261229_0_2131561713178939777",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
+    "postedAt": "2026-12-12T01:28:09.000Z",
+    "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-g9rA6Mx1VyrEq37CvuS4VWMbJcMelZAbP6KJzbAOvTnh6m_FvUR0Xf8WshtqPUUmzW_Bw2Mc3FAw8EkoDtVspU7y0YwwsDAbD5fIW6u0kKWtormSvKTg0T22IRk90fsAt-4N5-hJTv2Zy-pLRln2eA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          14.5
+        ],
+        [
+          17.5,
+          21.5
+        ]
+      ],
+      "reason": "年末調整",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-12T01:32:29.369Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末調整"
+  },
+  {
+    "id": "sns_post_kyoto_20261230_1_2131561713178939777",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
+    "postedAt": "2026-12-12T01:28:09.000Z",
+    "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-g9rA6Mx1VyrEq37CvuS4VWMbJcMelZAbP6KJzbAOvTnh6m_FvUR0Xf8WshtqPUUmzW_Bw2Mc3FAw8EkoDtVspU7y0YwwsDAbD5fIW6u0kKWtormSvKTg0T22IRk90fsAt-4N5-hJTv2Zy-pLRln2eA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年末調整",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-12T01:32:29.388Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末調整"
+  },
+  {
+    "id": "sns_post_kyoto_20261231_2_2131561713178939777",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
+    "postedAt": "2026-12-12T01:28:09.000Z",
+    "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-g9rA6Mx1VyrEq37CvuS4VWMbJcMelZAbP6KJzbAOvTnh6m_FvUR0Xf8WshtqPUUmzW_Bw2Mc3FAw8EkoDtVspU7y0YwwsDAbD5fIW6u0kKWtormSvKTg0T22IRk90fsAt-4N5-hJTv2Zy-pLRln2eA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "年末調整",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-12T01:32:29.389Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末調整"
+  },
+  {
+    "id": "sns_post_kyoto_20270101_3_2131561713178939777",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
+    "postedAt": "2026-12-12T01:28:09.000Z",
+    "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-g9rA6Mx1VyrEq37CvuS4VWMbJcMelZAbP6KJzbAOvTnh6m_FvUR0Xf8WshtqPUUmzW_Bw2Mc3FAw8EkoDtVspU7y0YwwsDAbD5fIW6u0kKWtormSvKTg0T22IRk90fsAt-4N5-hJTv2Zy-pLRln2eA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "hours": [],
+      "reason": "年始休業",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_kyoto_20270102_4_2131561713178939777",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
+    "postedAt": "2026-12-12T01:28:09.000Z",
+    "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-g9rA6Mx1VyrEq37CvuS4VWMbJcMelZAbP6KJzbAOvTnh6m_FvUR0Xf8WshtqPUUmzW_Bw2Mc3FAw8EkoDtVspU7y0YwwsDAbD5fIW6u0kKWtormSvKTg0T22IRk90fsAt-4N5-hJTv2Zy-pLRln2eA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年始営業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-12T01:32:29.390Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年始営業"
+  },
+  {
+    "id": "sns_post_kyoto_20270103_5_2131561713178939777",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
+    "postedAt": "2026-12-12T01:28:09.000Z",
+    "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-g9rA6Mx1VyrEq37CvuS4VWMbJcMelZAbP6KJzbAOvTnh6m_FvUR0Xf8WshtqPUUmzW_Bw2Mc3FAw8EkoDtVspU7y0YwwsDAbD5fIW6u0kKWtormSvKTg0T22IRk90fsAt-4N5-hJTv2Zy-pLRln2eA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年始営業",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2131561241269383669",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2131561241269383669",
+    "postedAt": "2026-12-12T01:26:17.000Z",
+    "postText": "おはようございます！本日通常営業です！  テイクアウトあります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の告知のため変更なし"
   }
 ]
