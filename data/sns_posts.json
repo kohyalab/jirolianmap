@@ -60100,5 +60100,52 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2131539538098974918",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2131539538098974918",
+    "postedAt": "2026-12-12T00:00:02.000Z",
+    "postText": "おはようございます✨  本日のテイクアウトラーメン購入URLです⇩ https://t.co/Ef2Y1qmFEz  フォロワーのみなさま、リポストにて拡散のご協力をお願いいたします😄 https://t.co/pmFlYU2i0q",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TzhGA5c7jO-ydW_w9j9AS56ylXo0YLaevDzDXsk1hI06A5GLps7VF95g5K1glBf-G9KlmAarj1CAWGZvRzVRYSE14bDTy1H88vGxJ7Z2Q_RuMfB2vHwJQLQYIvHnWdUbkSVnMjTfxlbJLKGf8PnAMg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の案内であり、店舗の営業スケジュールに変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2131533993392922739",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2131533993392922739",
+    "postedAt": "2026-12-11T23:38:00.000Z",
+    "postText": "12月12日(土) 11:00～20:00 通し営業 ⭐テイクアウト、鍋二郎あります 並ばず買えます  ドクロ 小+100円です  15:00～煮干し",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12月12日(土)は通常営業です。"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2131533847942885798",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2131533847942885798",
+    "postedAt": "2026-12-11T23:37:25.000Z",
+    "postText": "12月12日(土) 11:00～20:00 通し営業 ⭐テイクアウト、鍋二郎あります 並ばず買えます  ドクロ 小+100円です",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
   }
 ]
