@@ -60147,5 +60147,40 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2131547103767953553",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2131547103767953553",
+    "postedAt": "2026-12-12T00:30:06.000Z",
+    "postText": "本日は15時30分前よりテイクアウト販売のみの営業となりますのでご注意をお願いいたします！  フォロワー限定🐖 味噌脂蕎麦🐖魚粉油そば🐖 生姜醤油脂🐖1010カレー脂🐖 BP塩油そば🐖豚１本🐖 https://t.co/J25JLESlPM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ihj0-4ncVdXWLKtsDzc7LVKsbixwSeq6LJMZyoSmeZtGX64rdWhFYEitaFALCnUEzKxM3X_jh5VZzG4hNMHc9RlPB004kNBZ7roDtRm9iiWr6TOzv4e7uB6tH-7AkYeOyPARlY5cOlQHD_CXRCM1VA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SWuCQRqP3ukUBZcqurTknuHkSItBvC7-hS9KO-1yOiIfyWxhI5F--iWiC9v9ibrOnbHxlYuGEYqssuX6vKMCtHO-OpfoY_vIhme17zbFtXXu0v6ephorryN6t1lgwIiT6UCAKKiGFf54QgNlW3WHOw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売のみの営業に関する告知のため、店内営業の変更としては判定しません。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2131546518482206968",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2131546518482206968",
+    "postedAt": "2026-12-12T00:27:46.000Z",
+    "postText": "おはようございます。  12月12日(土)  しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  野山商店特製味噌青葱🌈  野山商店グッズ🔥 お陰様で残りわずかになってきました。 よろしくお願いいたします。 https://t.co/Km6qIv2fvD",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6LCy-u7jBiezoFpQ85pfPNjJ_xkMpqzeeHEj8gJVNNTlWORxMyhn9EgZPhFmQKNHgZry4TGn_xqB0E4k80DiDCP_a9rwjb2WgGi4aIpeMDADGYGxKfqnggGPBuel33dKdVlASp6Ea-mjzgmOO4PRBw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業および限定トッピング・グッズ販売の告知であり、営業時間の変更はありません。"
   }
 ]
