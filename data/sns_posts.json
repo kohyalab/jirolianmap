@@ -60923,5 +60923,26 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了報告のみであり、臨時休業や営業時間変更の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131729133973717042",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131729133973717042",
+    "postedAt": "2026-12-12T12:33:25.000Z",
+    "postText": "明日 ◇12/13日曜日 【日曜日営業🈺】 10:00から15:00迄に ご来店ご到着お並びの お客様まで営業🈺致します。 ◎グッチーズカレー  明日も ［お椀でとろけるチーズ］50円玉現金にて対応致します。  ※10円玉不足です。 10円玉をご用意いただけますと助かります💦 ご協力お願い致します。 すいません💦 https://t.co/KGHou3YDhj",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zoUUDQj51CKppGzbQfi_jTWJ_-1Vxp3Foob18Is2IWbM_lVCUFhkexpSDdkAGOPqwEzilKdmBfCWa2XzSaLXGYMuZjDV766tDKSjjRcDD8eeC1kw5vxxJZ0LbyYCLp7arArfAtc0oCHtXeh15a06Fg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kMzbDv20yHxWg7IvUUKmRrvoMrXoISwL9JYjgowWwS1II-JPVGP5oUSocywkVVzzj43X_e6ElOxtmNGhPMvRO9aOuJpXDmrimtPonj3zlMus97xHOc1CA9w2CtmcW7ut7SzZtNP-Zyfx2Dvncn9DWg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-JIjVx-tyCZ4AFXXENC6SIM_l17OFX4XYsibr-ASPtRkb4B9yz5G_a2odRhx_LhxGrriwKnfNtnGzAHT8p4N3ew9WMeXHjfzYOGKy8U7ISRq1gwWjjFXIb0r4NL4Zi4uIdQAvSMbEErgLz9tpTK8gHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3cSeufD5K5eMdNojDxGhb56jEDq3YiIR_t0Vo7_fd5cw11G8fj9N1rK4RFTcm11twr76YqKrbEJGC_9-5G0fZgZn5TQ_IlYt7MMDbUN-9-Fqz5VIdb7RpZRNiiEeRLgqQdVNGX50XeP0ibJUmqEbIg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-D5w2e3uOefc_g90-bq9kkFz4eIq39kUH3_9Id6W73-VoCm1OaLNfht0tXXIDrSbJmovZ4V7eBhFgqqCijWWzA6rIoKrbAx-OyJTJ7BcWVssmNmO8YjfbsqFl60PVscAk8qtoKDr0YV1181x3GIz7iA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更なし"
   }
 ]
