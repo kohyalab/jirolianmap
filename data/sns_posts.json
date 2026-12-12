@@ -60761,5 +60761,94 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの告知のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2131659442236313936",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2131659442236313936",
+    "postedAt": "2026-12-12T07:56:30.000Z",
+    "postText": "こんにちは。 シビレなのですが 明日いっぱいで一度終了させて頂きます。 宜しくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー終了の告知であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_shndaita_20261213_0_2131658593196024126",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131658593196024126",
+    "postedAt": "2026-12-12T07:53:07.000Z",
+    "postText": "2026年12月12日(土) 解ってる範囲の営業予定です！  日 お休み 月 お休み 火 ○ 水 〇 木 〇 金 〇(15:00くらい) 土 〇 日 〇  11:00〜16:00くらい 味噌(＋200円)もやります！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_shndaita_20261214_1_2131658593196024126",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131658593196024126",
+    "postedAt": "2026-12-12T07:53:07.000Z",
+    "postText": "2026年12月12日(土) 解ってる範囲の営業予定です！  日 お休み 月 お休み 火 ○ 水 〇 木 〇 金 〇(15:00くらい) 土 〇 日 〇  11:00〜16:00くらい 味噌(＋200円)もやります！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_shndaita_20261218_2_2131658593196024126",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131658593196024126",
+    "postedAt": "2026-12-12T07:53:07.000Z",
+    "postText": "2026年12月12日(土) 解ってる範囲の営業予定です！  日 お休み 月 お休み 火 ○ 水 〇 木 〇 金 〇(15:00くらい) 土 〇 日 〇  11:00〜16:00くらい 味噌(＋200円)もやります！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-12T08:02:01.803Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]

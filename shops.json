@@ -5640,6 +5640,20 @@
         "sourceUrl": "https://x.com/26shinshindaita/status/2129100766472556732",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-05T06:32:09.785Z"
+      },
+      {
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-18",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2131658593196024126",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-12T08:02:01.803Z"
       }
     ],
     "shiftsByDay": {
