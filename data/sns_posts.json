@@ -60524,5 +60524,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "材料切れによるリアルタイムの営業終了告知のため、スケジュール変更なし。"
+  },
+  {
+    "id": "sns_post_daily_nakayamaekimae_2131621419285164434",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2131621419285164434",
+    "postedAt": "2026-12-12T05:25:24.000Z",
+    "postText": "バターもあります！m(_ _)m",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_daily_nakayamaekimae_2131621115625938977",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2131621115625938977",
+    "postedAt": "2026-12-12T05:24:12.000Z",
+    "postText": "すみません、マヨなくなりました。 m(_ _)m 以降タルタルになります。 よろしくお願いします。 m(._.)m",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
