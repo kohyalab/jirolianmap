@@ -61066,5 +61066,20 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2131872505594093859",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2131872505594093859",
+    "postedAt": "2026-12-12T22:03:08.000Z",
+    "postText": "【27日(日)テイクアウトのご案内③】 https://t.co/8HcNAkYqNZ",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト営業の案内のみであり、店内営業の変更は含まれていないため変更なし。"
   }
 ]
