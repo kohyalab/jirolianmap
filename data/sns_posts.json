@@ -60642,5 +60642,94 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウト販売の告知であり、営業時間の変更や臨時休業に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2131632302593847503",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2131632302593847503",
+    "postedAt": "2026-12-12T06:08:39.000Z",
+    "postText": "ラーメンセット、残りは4セットです🍜  https://t.co/brOS4Qh9T0  お早めにご購入ください🙇‍♀️⬆⬆ https://t.co/e8x0cpMI5i",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6zhEBizEvUa-0qAAwTjhgyAR76s7X_fSxw0AItwF3DB96vz8jNRUtvQE6fss0Jmm4sNp4Htp_emvncqRSmAqbLVi4lG4EwJ1TPz-tF6HfAzDfX4abzf2d_x3zodwJ-2lrlXq6GmZF_LGnqCdpC-K2g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、店舗の営業スケジュールに変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2131632998198214980",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2131632998198214980",
+    "postedAt": "2026-12-12T06:11:25.000Z",
+    "postText": "大変申し訳御座いませんが本日の販売は終了いたしました！  お持ち帰りして頂いた方へ！  脂の袋は立てて湯煎をし♨︎ 麺を茹でよーく湯切りをした熱熱の麺によーく混ぜ混ぜしてお召し上がり下さい🍜 （麺の茹で加減はお好みで！） https://t.co/fbzjNrtrvH",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AZHEwIe34vLkhEGPJIfRSDAGd5ktAqug4CMcCoN1K2wSgmwnfYmZE7rF915IQeWDdpIl6cZw0sT89-ldbb7pQDS-KuKoG3jbNQa42R8pgqrP3Emoa31WAUeNIZ9Ti3AN5oi7mPetCZB3-y7v9rb1RQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の販売終了報告であり、臨時休業や営業時間変更の告知ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131636456452149744",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131636456452149744",
+    "postedAt": "2026-12-12T06:25:09.000Z",
+    "postText": "この後！ 【夜の部】！ 12/12土曜日 現金90円にて ［サントリー天然水］販売致します。 ※お釣り無し90円ピッタリのお客様限定です。 ※着席時に90円を出していただいて［天然水お願いします。］でお願い致します。  10円玉不足の為、ご協力ください🔟 https://t.co/O14R5VLAAB https://t.co/1Hd3B5Hpre",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yjIN3Wmwh_idu3rDxET_emF__jK2cdTFrTjEaPtQvUtuv7ifdvtg8vmSLQjrctRlGFkWPCRDtJUhQDTjVAl0VKlN_GcvIgNdTUegfeU1yIAEQFSb80P-yqxhtEJZR00fsHt2ODiprmt11tHiwWOvDQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hYB8diZq4AzeWYIP8NRXRPsm8AklZh7Od_rcKHvwX-l6Z4ZXFTKUx8XxQCfB17UYK8dv3P3rMHCcIVrFLsjA1dR2j2KMKUs37AGFVMM_Qodwk4OV-R-W3Jf0VD9Ys3DSxVtO8xL0tzoUhiTlfpeZKQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "天然水の販売告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131635385902231866",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131635385902231866",
+    "postedAt": "2026-12-12T06:20:54.000Z",
+    "postText": "本日【夜の部】 ［紅しょうがの刻みしょうが］20円にて販売となります。 ※券売機20円設定中！ https://t.co/MRT1ZSBmAj https://t.co/1Hd3B5Hpre",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9xGaK5O9_iMjPPgEEK5UEYEfqkTWp6IK-2r2dMhn6XkRx7RrcHgyuAwRZ5Og-0chfWxRBYv9RhXNWZ2wtGP_5Z-kyzVOyFtU2NdYGyIWaDyiyyEKBq95CwTkCaVlW4GDoVRRlfWniS5A8EqBjt0hLg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uwQFLJy8ncFuMkXtMFZgG5PXnzdhQdOJz3P6VcSigPaxt4jxizVF6kDIj5I6nfsNFIFp9GxhR5QDrRn4nkdzUydxp5vWI2BL2p0ZmwzCFw5bTzsj34ZvUMLtz3WvgZ7zzLvZFEeZ-zdZQO0fewvwhg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングの販売告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2131634693720400095",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131634693720400095",
+    "postedAt": "2026-12-12T06:18:09.000Z",
+    "postText": "本日 ◇12/12土曜日 この後！ 【夜の部】 16:30から20:00迄に ご来店ご到着お並びの お客様まで営業🈺 ◎グッチーズカレー  本日も ［お椀でとろけるチーズ］50円玉現金にて対応致します。 https://t.co/M5XS33kpw6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--1CBS8pkNuB31PgKtyQEYnwTxLESuchkkoxxXnx4wRJ2JxD5DCvER0uawJ3A2ijIS5Z7WdPAOiT4IslYJ2BftPvPBt8E9RpufkoE1mMKIvmNzzmGOzHJj7uTZEdaCdrdiNKoKxt-Dlmz4Lq6COYhHg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xvmlEVFnMGt_7AFo7DqCpzGvMqIEWkx7N8bvN-Q0XyT4HElJ26cEFB3wDCH-b_srXel7-rkKliB_tdmAgEur1eMQQBc3PIHFs0M0qcqvLf1ToMKGGvbgMDTtlPuJHOPf7--M-n1ZXntTZWxyXUUB5Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5X9-InzpRf3n0Osiw6NBAKTl6b3Y5CV-HbMsXDsz1O3t-7i0ZU4VzIeIz94TFeMeKW6sGAPkx0a7yhuJKiYgvDy6BmUohRzkZVa5XbULG4xB2up2YA8LhxkpyswGxU1j_wLd2hz4eipOts5IKOLyJg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
