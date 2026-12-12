@@ -60418,5 +60418,38 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の告知のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2131565283915767861",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2131565283915767861",
+    "postedAt": "2026-12-12T01:42:20.000Z",
+    "postText": "本日のラーメンセット、残りは16セットです🍜  お店と同じ味を食卓で。  ご購入はこちらから👇 https://t.co/sLS0DaXw06",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、店舗の営業スケジュールに変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2131563272533156274",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2131563272533156274",
+    "postedAt": "2026-12-12T01:34:21.000Z",
+    "postText": "12/12(土)昼・夜とも時間内売切れなし。  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/SddnJjDmni",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-oNk10fXraxMLhmRQGgH6iBNSJCKBSHgwy6jO6VqCjp88jq5X3nKZ-m3AnLtOGEeig7ajBKD3xorwsH4r-nq_K7SAC92z6kcd9S1iwsG_8sy0r8haR_oGO5TeXecN3-gpBTCL9QGCjKo2rdJ4eZlcHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3LEPOJARFdHwcKCdKJNwufq8QLuScI5zouhp5-SPPd7REkpAULZeuLL79Z6Wv_XVTua1PslYnhni0oSh61kENnpxyywnb21-Co4wa-a1vHWvofP5ZQQFnUXuu_UYPGLkQwUCwlV66zxPREFaRyluTA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および限定メニュー・トッピング等の告知であり、営業時間の変更はありません。"
   }
 ]
