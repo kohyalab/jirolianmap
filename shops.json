@@ -7991,6 +7991,20 @@
         "autoAppliedAt": "2026-12-04T06:31:57.130Z"
       },
       {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            10,
+            16
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/26_hitachinaka/status/2131868872588624027",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-12T22:02:40.345Z"
+      },
+      {
         "startDate": "2026-12-30",
         "endDate": "2027-01-04",
         "hours": [],

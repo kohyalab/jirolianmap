@@ -60959,5 +60959,112 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の範囲内であり、臨時休業や時間変更の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2131872098297782630",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2131872098297782630",
+    "postedAt": "2026-12-12T22:01:31.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月13日(日) 12:00頃より鍋、豚、麺の販売(テイクアウト)をします。 下の注意事項をよく読みご来店ください。 現金にて商品購入の際はなるべくお釣りのないようにお願いします！ 大きいビニール袋のご用意もお願いします！ https://t.co/KjrirJl4UN",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WDxagv-4N6CUp_fGrvmWgmCpSau8MwcvuJlCZKnlxvdd0htazJBxmA-y5e4_84EQLgUqDyx2brVu2F8HE1PDL_ay-emy_meRjziPiTDbt51fpusYt0tKGUE4vJL0HfAaFgKo-S8uI_Jgb4OMMOe-NQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、店内営業の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2131871762749239310",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2131871762749239310",
+    "postedAt": "2026-12-12T22:00:11.000Z",
+    "postText": "【27日(日)テイクアウトのご案内②】 https://t.co/CKTZB3wSKC https://t.co/C1T4r2r8wu",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jadxnF4nRHhAXmPwLSBTAo6nNTKES-csrfWbRuYbl2DVcERplswsX27asui4LIEL0PpleKX6lkTzNnM9o3TZZnybAH-PafEWqdRhjjAaCj7Lf2KtZqAxC4GEoPjA8AoYSb28ET8sUPh14lbkmxZv1A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tu-lGiuXN8rvPQQpoVWl4aS9OATCEBjviyIaXiMvDqIMDEvTR4IuOhBdOtdeGsORlA3CdfGXXWKF2mAtCsSGwPWSYCmQlfC6QeUshpq9fV-EoKwUcIQgNctOtedi0EeO5cQAsD_HXbOrHKtNdJDE6Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-XKSHf__67MSBJUGKjU0cR70j2Jwt0prlHRafnYjrliOe2daZpSTIzL7yvfBFTtPgvj2PxWTcf4bbi439o6FHW0Rt3HTroOLCIHfrRE3ibl29lDR6LzbXW2sychWopR-IvPf5XrWW8BG4chamTfPLRw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tZQl7gkleAJ3NIkeDZko23x03_XIqQFDR6o0baPwWyRZorV0M73m-JYkW3WKtmnWwccWsbfltsk2p3fnVxBppq5G0zmFk2N1xPOtkpqvBAO0VOkaRCU7Jv_EXGDeFQs-BJ-CF9AzEsKImJZDeR-t6A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3vqessbGczJWF6s21wqv7zIgHoXllYZrunpUzlu1cNnckBev_Ia63a_kNUMqAgtJ-aBa2JLw7KO1cS422p6vcLMhFI_8nORqFLGUbOWT6_bWIu4di16X_GR05WpByNnnrajP58o3kKaxXGq_btE6aA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Q258kQf3PcONfHXWEYcnQyqCG93rEgblfX0EymAVzsgs4KtuCkKlaI1JJ_t-OzRgWILaGwqkjeF8iLtZxUDKVKS55Fm0e-74Plm_vyDkX6Jb1O2qDfOPYNQwVWQKoKWlNlDsB2Ph-e061tnuLYR-yQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QMMwy_lKs31pxiWBlpRulG8Lu9YCyDN7VIC-Cvr89GC1o4eoX0Pedy_e1vVaHrRRFBRTY6mdQcjbN5wiMgAwA6GrDfAT4SoreOrOR0VVYxxaZtTnYqRcss03ekLU600AhvFWV-Z41Cbz3cVOTz62Gg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の案内であり、店舗の通常営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261229_0_2131868872588624027",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2131868872588624027",
+    "postedAt": "2026-12-12T21:48:42.000Z",
+    "postText": "【年始までの営業時間のご案内】  29日(火)営業時間 変更あり  スタッフ募集中  基本ラストオーダー宣告ナシ 列が途切れたら閉店  テーブル席あり〼 利用者 限定 お子様連れ優先案内  複数名の方 ロットまたがない様にご案内し〼  割り箸・玉子の殻は丼の中で大丈夫  ペットボトルキャップ集めて〼 https://t.co/eqNq7P2gJr",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AqBKkuaCrK61dIYBHhrRGPY-mTGVC-FKAklQzJSY-8wOdNP6SpC4lFZLnLrb0VMqnoyYM-jspk463RHP4B2P8kWzhNYMyIOrsX0o1QO1n-VVSsgKfAlkTKAX7nyIkHlC9jYb4HOvnlZGgCa9r_KyPQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ssnfWBFw6j9ddtn4QhZijqBh_0A0UaBLEBubRQkEaAAfMFNMgSNhjp3LGp3i4lMNA1wWBBxem1GFrkV0b402xkjc4C_nsPAXnClGk9Bn9IT9ZMPO7WuWo079DmakfFg9rtdTSBJBDauVvCadKm8qPw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9ZWo45ZzuA4NdwWgvX1oLKerkHFFyX_K41j2cmjUg8N9zTeU7h1GMzpdDU3vCqsA3qyfDsxzvX9zHInBly62TDl5OVn6M2eP_BWpC68FanzSaHbzwTP8AbiEYRWpRXTzJ_D2noGqBt-b1tfRtxR9mA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3v9cJJXTXXuIUzLPSk7c73tC0rS5PM8dUi6J0ertBL-qr3LAUQo70KhWd9mJu53G56XvYNeQoJKwMHLm9RbUApGamtIdtGz2IlJ1hJbgnEmJ5brd9KffSR4ENI2Pi9lRhjsixFMoFZowD-RKUkxzTg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q-U0h9jy5QRPOX6DQ54tQ1Qpr4m74e6HlYMb9B3RnhrTv_vtfQLBMU5MRm-CfgtbaKJEL9TxqPdwIPAjOoIlpZ7hcS8yczD9thVVBQKYFdptqisy4ZWGhcV_mQy4mcFy_0OM1_SLdGIW51saWTk7ww==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-aA8tTupprkzLw0pO8DXbM0jy7xTXld3xkS2WFO1ys19L1zRAjBuza48JAQZCgCzdnfyrmmKyHajylp2-st5FrunW9-yZ5CYZElyKDajr0o2GyOR7SeK5QjkJYgfXLTT9fX_vHXD6otIeLXIXnjEBQQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zwHUYav8YCPeEmbtuklpol5jN6Wfhgcz5M4-PJeoYNc-K1HeLI5yBoQywQ9d-NJHgbd6UnsJyLpYkQ9bIffZL1Ajen_UC1G_WUSwHs6p7wmnQOO7Xat1_x2D_16bAg-g80wk-PaF-86OKFWk8i8b0g=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          10,
+          16
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-12T22:02:40.345Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261230_1_2131868872588624027",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2131868872588624027",
+    "postedAt": "2026-12-12T21:48:42.000Z",
+    "postText": "【年始までの営業時間のご案内】  29日(火)営業時間 変更あり  スタッフ募集中  基本ラストオーダー宣告ナシ 列が途切れたら閉店  テーブル席あり〼 利用者 限定 お子様連れ優先案内  複数名の方 ロットまたがない様にご案内し〼  割り箸・玉子の殻は丼の中で大丈夫  ペットボトルキャップ集めて〼 https://t.co/eqNq7P2gJr",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AqBKkuaCrK61dIYBHhrRGPY-mTGVC-FKAklQzJSY-8wOdNP6SpC4lFZLnLrb0VMqnoyYM-jspk463RHP4B2P8kWzhNYMyIOrsX0o1QO1n-VVSsgKfAlkTKAX7nyIkHlC9jYb4HOvnlZGgCa9r_KyPQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ssnfWBFw6j9ddtn4QhZijqBh_0A0UaBLEBubRQkEaAAfMFNMgSNhjp3LGp3i4lMNA1wWBBxem1GFrkV0b402xkjc4C_nsPAXnClGk9Bn9IT9ZMPO7WuWo079DmakfFg9rtdTSBJBDauVvCadKm8qPw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9ZWo45ZzuA4NdwWgvX1oLKerkHFFyX_K41j2cmjUg8N9zTeU7h1GMzpdDU3vCqsA3qyfDsxzvX9zHInBly62TDl5OVn6M2eP_BWpC68FanzSaHbzwTP8AbiEYRWpRXTzJ_D2noGqBt-b1tfRtxR9mA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3v9cJJXTXXuIUzLPSk7c73tC0rS5PM8dUi6J0ertBL-qr3LAUQo70KhWd9mJu53G56XvYNeQoJKwMHLm9RbUApGamtIdtGz2IlJ1hJbgnEmJ5brd9KffSR4ENI2Pi9lRhjsixFMoFZowD-RKUkxzTg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q-U0h9jy5QRPOX6DQ54tQ1Qpr4m74e6HlYMb9B3RnhrTv_vtfQLBMU5MRm-CfgtbaKJEL9TxqPdwIPAjOoIlpZ7hcS8yczD9thVVBQKYFdptqisy4ZWGhcV_mQy4mcFy_0OM1_SLdGIW51saWTk7ww==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-aA8tTupprkzLw0pO8DXbM0jy7xTXld3xkS2WFO1ys19L1zRAjBuza48JAQZCgCzdnfyrmmKyHajylp2-st5FrunW9-yZ5CYZElyKDajr0o2GyOR7SeK5QjkJYgfXLTT9fX_vHXD6otIeLXIXnjEBQQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zwHUYav8YCPeEmbtuklpol5jN6Wfhgcz5M4-PJeoYNc-K1HeLI5yBoQywQ9d-NJHgbd6UnsJyLpYkQ9bIffZL1Ajen_UC1G_WUSwHs6p7wmnQOO7Xat1_x2D_16bAg-g80wk-PaF-86OKFWk8i8b0g=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
