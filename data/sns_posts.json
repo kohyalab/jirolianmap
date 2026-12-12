@@ -60451,5 +60451,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内および限定メニュー・トッピング等の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2131572469379260738",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2131572469379260738",
+    "postedAt": "2026-12-12T02:10:54.000Z",
+    "postText": "おやおや？ お休みはあしたからですよ？ https://t.co/szzrQv37kY",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的なやり取りであり、営業情報の変更に関する具体的な告知は含まれていません。"
   }
 ]
