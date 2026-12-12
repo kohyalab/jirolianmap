@@ -60850,5 +60850,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_daily_sendai2_2131668228875469262",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2131668228875469262",
+    "postedAt": "2026-12-12T08:31:24.000Z",
+    "postText": "列切れて1段落ナウなので、よろしかったらどうぞー！！！ ヒカペーカップルにニンニクアタックかましてきてください！ https://t.co/5gjHSJsyNN",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
