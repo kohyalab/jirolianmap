@@ -60554,5 +60554,93 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_sengawa_20261213_0_2131628373181124880",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2131628373181124880",
+    "postedAt": "2026-12-12T05:53:02.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。１４日臨時休業です。 https://t.co/TwVbxxYap6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0nlekJ5WcKSi2jV6x7JH5UNNUqJ93sUToajLQpbR2vK3EeLW6YvSoA93K2-1gUal1djc457NVwYLvXjPJh5XfvYN9i18MSMmcyh7Gqcw6hmHIbWTJkBWrbKnPEa9T8H9ogHm_fiGdK8WylwU2mPobw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BQP-n3LUar0oBQrJG_mmiY3SQHORvZFF7RgjdBJ1NZuAPRwbBMILTAt14vLa6nHTl7ND_U_twxohz4BupDmvQlGBLFVyvMr4JQj55Q58qItXDyuNZZJufExZo-c4dLBbk0CfsjR6SVnbsYvnFb_o-A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lKadw8bth7q4DqpVMQhfiykRwlj8vhClhmWlrP49jCpKiobuvX-ddJvtpauj6ianLlViRSDf-MqN1wwPGkZ9ulXqllP_6Ln27d89BDPDlILk2A6bXd3Uxwg-CBM8nsXpjak6-lu9wyQjnSkZXcPBZw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pS1sD9gYyFC8fGGQBs8RcXyZkqHigSMld9OvDGPG3RJGhWvKJmSxNUydqEkOMC16pex0_LDPf3fMT8Cx2FVv7rWkrn-6ff2pM7D25NEom_-spXkIcvnpQc4k5vL9K_P8h4dbsI2Ug7PTyanmOzdH1g=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sengawa_20261214_1_2131628373181124880",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2131628373181124880",
+    "postedAt": "2026-12-12T05:53:02.000Z",
+    "postText": "本日１７時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。１４日臨時休業です。 https://t.co/TwVbxxYap6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0nlekJ5WcKSi2jV6x7JH5UNNUqJ93sUToajLQpbR2vK3EeLW6YvSoA93K2-1gUal1djc457NVwYLvXjPJh5XfvYN9i18MSMmcyh7Gqcw6hmHIbWTJkBWrbKnPEa9T8H9ogHm_fiGdK8WylwU2mPobw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BQP-n3LUar0oBQrJG_mmiY3SQHORvZFF7RgjdBJ1NZuAPRwbBMILTAt14vLa6nHTl7ND_U_twxohz4BupDmvQlGBLFVyvMr4JQj55Q58qItXDyuNZZJufExZo-c4dLBbk0CfsjR6SVnbsYvnFb_o-A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lKadw8bth7q4DqpVMQhfiykRwlj8vhClhmWlrP49jCpKiobuvX-ddJvtpauj6ianLlViRSDf-MqN1wwPGkZ9ulXqllP_6Ln27d89BDPDlILk2A6bXd3Uxwg-CBM8nsXpjak6-lu9wyQjnSkZXcPBZw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pS1sD9gYyFC8fGGQBs8RcXyZkqHigSMld9OvDGPG3RJGhWvKJmSxNUydqEkOMC16pex0_LDPf3fMT8Cx2FVv7rWkrn-6ff2pM7D25NEom_-spXkIcvnpQc4k5vL9K_P8h4dbsI2Ug7PTyanmOzdH1g=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2131623855953461250",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2131623855953461250",
+    "postedAt": "2026-12-12T05:35:05.000Z",
+    "postText": "12/12の追加メニュー  🐷豚ハーフ 🐽くずれ豚 📍生麺 📍汁なしの素 📍味付き脂  個数制限無し  ※くずれ豚は2個以上ご購入で１個あたり800円→700円にお値下げします。  追加メニューだけのご購入も大歓迎です。  ※つけ麺の素はしばらく販売停止します😭",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "追加メニューの案内のみであり、営業時間の変更や臨時休業の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2131630138379088069",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2131630138379088069",
+    "postedAt": "2026-12-12T06:00:03.000Z",
+    "postText": "只今の時間より🍜  SH脂蕎麦セット 2人前1セット  1500円 （麺1玉2袋、豚入脂パック2つ）  ノーマル1つとPlus  ラー油🐖or魚粉油そば🐟 味噌脂🐖or1010カレー🐖 生姜醤油脂🫚復刻BP塩油そば🐖 よりお1つお選び下さい！  お1人様  2セットまで！  豚1本1500円🐷 https://t.co/D1FKfJ6ii7",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uzeLB1ba7h_I07udQzHSpVAI6_nl9OOilL_i74-DG3987Ik4bbtaxR7b9s_q0a4rHgPCAuh41KZKl977v7O3d2r-HhVJV6R65mFogA5VOxAP7tiyfeuESjUdCxRCHOxPq1JDgpu-Maii4IhBCulvNQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、営業時間の変更や臨時休業に関する言及はありません。"
   }
 ]
