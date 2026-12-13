@@ -61597,5 +61597,28 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_koshigaya_20261214_0_2132228871319965817",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2132228871319965817",
+    "postedAt": "2026-12-13T21:39:12.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  先日よりお知らせしていましたが、本日12月14日(月)お休みします。 ご来店予定だったお客様大変申し訳ございません🙇",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
