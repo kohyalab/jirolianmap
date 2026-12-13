@@ -61265,5 +61265,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の食事報告投稿であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2131922929667735752",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2131922929667735752",
+    "postedAt": "2026-12-13T01:23:30.000Z",
+    "postText": "12/13(日)昼・夜とも時間内売切れなし。  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/0sKkQDjWMe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-L-Wlp394ozzr7beaaLckGaQz4WaZ8agcrbuYxy_Mq0axCRtEPO8fm8a4U6DLdtVuu7Me_smTAk-3rSpPrpHNtvfYlVqmx4vr8S-ORa6kMmE0ve4i1FOUCa4mMkGOEtVIwJta8y216E7Lw299AbWr5g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VXbZjBt4Zgy6swxb0C_o_WtW_03Jg5Xe5vTfCYy3QXXPb7cH4zil_F1ifn4HY4l6nSsnhQybk9CzRFIjTcwbSE752e9wq8ZydaUcuX_xCpnS4RZvnLQbnTNUUUDn5AdhSw1-G5S8BDQjiHfT4ZKqtQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
   }
 ]
