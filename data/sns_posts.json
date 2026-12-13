@@ -61512,5 +61512,39 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_kameido_2132097287308685397",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132097287308685397",
+    "postedAt": "2026-12-13T12:56:20.000Z",
+    "postText": "当店のニンニクちゃんとマシマシちゃんを生み出してくれたヘギラボさん@Heggy_E と約6年の時を経てついにお会いすることができました笑 いつもお世話になってます！そしてこれからもよろしくお願いします🙇‍♂️ https://t.co/sYI0IdKyJx https://t.co/NUdMgmquBe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SLCgFVcyp2ovjxhniS3hwdg6IQLw_5SXC5xxIeMdT-pyWRe2GUeLH8ueyvlbqrKYsRCKYUBtua2sFYctmUdtYM5zwlju4uuCALC9FZnxASffgZkPi7dgxzNfgylqHl4xCXoY57SAxqa2--H-UOkOyA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な交流に関する投稿であり、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2132097186653720954",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132097186653720954",
+    "postedAt": "2026-12-13T12:55:56.000Z",
+    "postText": "当店のニンニクちゃんとマシマシちゃんを生み出してくれたヘギラボさん@Heggy_E と役6年の時を経てついにお会いすることができました笑 いつもお世話になってます！そしてこれからもよろしくお願いします🙇‍♂️ https://t.co/ozyZ1qhrRc https://t.co/NUdMgmquBe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SLCgFVcyp2ovjxhniS3hwdg6IQLw_5SXC5xxIeMdT-pyWRe2GUeLH8ueyvlbqrKYsRCKYUBtua2sFYctmUdtYM5zwlju4uuCALC9FZnxASffgZkPi7dgxzNfgylqHl4xCXoY57SAxqa2--H-UOkOyA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な交流に関する投稿であり、営業情報の変更は含まれていません。"
   }
 ]
