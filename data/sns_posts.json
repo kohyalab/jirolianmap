@@ -61116,5 +61116,78 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の営業告知および追加メニュー（天然水販売）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_sagamiohno_2131900697428004906",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2131900697428004906",
+    "postedAt": "2026-12-12T23:55:09.000Z",
+    "postText": "【スタッフ募集】  お問い合わせ多数につき募集を一時中断と致します。  お問い合わせ、拡散、心からの応援ありがとうございました。  ラーメン二郎 相模大野店",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2131900577210941763",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2131900577210941763",
+    "postedAt": "2026-12-12T23:54:41.000Z",
+    "postText": "おはようございます。  12月13日(日)  しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  生かんずりタマネギ🧅 新潟妙高より 生は風味抜群です🔥  本日もよろしくお願いいたします。 https://t.co/NTRQ9wj0Lj",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xQCPy4KvZ286G35sibyschMNW-c805I6kODy-mkqfyUHwAv1VDL2Y1iqAQ3tsiYOq5JTopOxY7wgt_ykXim6DQj_7b9O2fsNHAahw-p634jza1Mu8XqLmk4RtT6BefPV5AbYP4BwXZJeHdoaJNOdsQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--IuGZPyW3T1E1RdbOgChsa08OOnIss5H6pgMv-zAaUBmnqIVja6lA9T70LzY8RxjY5Vc-wdS4t3sYpafXoiKNAE2BtsimCwBzk56szSbOnoHTcy5cLZ39HpdNUVmzohH1mcNOs6CWIS6r2ZU9YFp6w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_nakayamaekimae_20261213_0_2131895390308114520",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2131895390308114520",
+    "postedAt": "2026-12-12T23:34:04.000Z",
+    "postText": "おはようございます、ラーメン二郎中山駅前店です。 2日間ありがとうございました、本当励みになります！！  また、お知らせした通り本日は終日休業となりますので重ねて、よろしくお願い致します。m(._.)mm(_ _)m",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_mejirodai_2131899371369513467",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2131899371369513467",
+    "postedAt": "2026-12-12T23:49:53.000Z",
+    "postText": "毎度ありがとうございます 本日13日(日)の営業時間は11〜15時となります なおアルバイト募集中ですのでXのDMの方までご連絡お待ちしてます よろしくお願いします🙇 https://t.co/A69aPJnOhw",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7eONJUFr8nfnNFo3sEKqX59ADZx-UXIPM0Jz4pDcgPPCz1a4o9-sJjDElmgpcQObfhq26j8Wyyrpor7lfmMGTF7ie5MekT3Ukpf9pE6PpgGzZ-VKrSsgdlGbe7CQ6XkzPu5OWF8L69vszyCdZN_TxQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12/13(日)の営業時間は通常通り（11:00〜15:00）であり、変更はありません。添付画像はアルバイト募集の案内です。"
   }
 ]
