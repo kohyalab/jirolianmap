@@ -9770,6 +9770,65 @@
         "sourceUrl": "https://x.com/okinawa_jiro/status/2129786945891115400",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-07T04:02:52.542Z"
+      },
+      {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-13T23:02:52.508Z"
+      },
+      {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-13T23:02:52.588Z"
+      },
+      {
+        "startDate": "2026-12-25",
+        "endDate": "2026-12-25",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-13T23:02:52.589Z"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17,
+            20
+          ]
+        ],
+        "reason": "年末年始特別営業",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-13T23:02:52.590Z"
+      },
+      {
+        "startDate": "2027-01-03",
+        "endDate": "2027-01-07",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-13T23:02:52.590Z"
       }
     ],
     "holidaySpecialShifts": [

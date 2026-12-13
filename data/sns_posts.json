@@ -61620,5 +61620,161 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2132242459283587318",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2132242459283587318",
+    "postedAt": "2026-12-13T22:33:12.000Z",
+    "postText": "ラー油あります！  ※営業時間10時30分〜 15時30分ラストオーダー！ ※店内最終営業日は25日です！ https://t.co/nWqV6kBMPo",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CkTpCIlIM8PvSUu_DkVsiGTyObYIjcRjo07vh17NKuTflu57V6YXX1p55j51-ejWVEIV05EYHamgWT5uO3G2U1L3QZdQatzXHeusqKxDrst26CozA7vD9ivg3Una5Yqgj3LDk3kiuy7zcH4kdOHobQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は通常営業の案内および店内最終営業日の告知であり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_okinawa_20261217_0_2132247696262226322",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+    "postedAt": "2026-12-13T22:54:00.000Z",
+    "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lBPhUfjG1Vo5sxNZqpgYE5TO1VB3fFTQNa2BHgMjI1qCnlvYRFFUB6rARtjJhYnOfA8x2f9oe6F4EQC_WTD4MJefxQBV8BoUGpi4nsvwRZJhrgr8FBZlpX9XVyAtAog3BigZd6GB-pCQ0hmFbfg-cA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-13T23:02:52.508Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_okinawa_20261220_1_2132247696262226322",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+    "postedAt": "2026-12-13T22:54:00.000Z",
+    "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lBPhUfjG1Vo5sxNZqpgYE5TO1VB3fFTQNa2BHgMjI1qCnlvYRFFUB6rARtjJhYnOfA8x2f9oe6F4EQC_WTD4MJefxQBV8BoUGpi4nsvwRZJhrgr8FBZlpX9XVyAtAog3BigZd6GB-pCQ0hmFbfg-cA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-13T23:02:52.588Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_okinawa_20261225_2_2132247696262226322",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+    "postedAt": "2026-12-13T22:54:00.000Z",
+    "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lBPhUfjG1Vo5sxNZqpgYE5TO1VB3fFTQNa2BHgMjI1qCnlvYRFFUB6rARtjJhYnOfA8x2f9oe6F4EQC_WTD4MJefxQBV8BoUGpi4nsvwRZJhrgr8FBZlpX9XVyAtAog3BigZd6GB-pCQ0hmFbfg-cA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-13T23:02:52.589Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_okinawa_20261230_3_2132247696262226322",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+    "postedAt": "2026-12-13T22:54:00.000Z",
+    "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lBPhUfjG1Vo5sxNZqpgYE5TO1VB3fFTQNa2BHgMjI1qCnlvYRFFUB6rARtjJhYnOfA8x2f9oe6F4EQC_WTD4MJefxQBV8BoUGpi4nsvwRZJhrgr8FBZlpX9XVyAtAog3BigZd6GB-pCQ0hmFbfg-cA=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          20
+        ]
+      ],
+      "reason": "年末年始特別営業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-13T23:02:52.590Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始特別営業"
+  },
+  {
+    "id": "sns_post_okinawa_20270103_4_2132247696262226322",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
+    "postedAt": "2026-12-13T22:54:00.000Z",
+    "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lBPhUfjG1Vo5sxNZqpgYE5TO1VB3fFTQNa2BHgMjI1qCnlvYRFFUB6rARtjJhYnOfA8x2f9oe6F4EQC_WTD4MJefxQBV8BoUGpi4nsvwRZJhrgr8FBZlpX9XVyAtAog3BigZd6GB-pCQ0hmFbfg-cA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-07",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-13T23:02:52.590Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
