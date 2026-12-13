@@ -61776,5 +61776,194 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261215_0_2132256907650027844",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132256907650027844",
+    "postedAt": "2026-12-13T23:30:36.000Z",
+    "postText": "今週もよろしくお願い致します！  ◆12/14【定休日】  ◇12/15火［昼のみ］ ※グッチーズ ◇12/16水［昼&夜］ ※グッチーズ ◇12/17木［昼のみ］ ※グッチーズ  ◇12/18金［夜のみ］ ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】 https://t.co/ohVBYgbJRM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5UAmlHFuK7_Xr3hrsBzglB5neCOxVGMt3tZDW_l7HPAWCg-ZlldbwaV07_avGTq66HQH-ZukLPPZ8gyFQtK4Dep3oZ_XBic6iQOkUoi2-yHqcZyCV0XY33CHerI_-S5zdVBVFklXBj1rxAVtweePgw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-p231y1e8fbfxLgBlWPO24pGtCyaI072q_O9mo9gFoQS96Uht-ei9FNxgjiJAtQZrrRr_GQzqYFizN4WVhotMTHxMeo6x5kMwu5BPgDZ9PxoAYZLuu6YzcaNi6D5Anev7x-Epy6q1JI6i8a_SBjR3gA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261216_1_2132256907650027844",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132256907650027844",
+    "postedAt": "2026-12-13T23:30:36.000Z",
+    "postText": "今週もよろしくお願い致します！  ◆12/14【定休日】  ◇12/15火［昼のみ］ ※グッチーズ ◇12/16水［昼&夜］ ※グッチーズ ◇12/17木［昼のみ］ ※グッチーズ  ◇12/18金［夜のみ］ ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】 https://t.co/ohVBYgbJRM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5UAmlHFuK7_Xr3hrsBzglB5neCOxVGMt3tZDW_l7HPAWCg-ZlldbwaV07_avGTq66HQH-ZukLPPZ8gyFQtK4Dep3oZ_XBic6iQOkUoi2-yHqcZyCV0XY33CHerI_-S5zdVBVFklXBj1rxAVtweePgw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-p231y1e8fbfxLgBlWPO24pGtCyaI072q_O9mo9gFoQS96Uht-ei9FNxgjiJAtQZrrRr_GQzqYFizN4WVhotMTHxMeo6x5kMwu5BPgDZ9PxoAYZLuu6YzcaNi6D5Anev7x-Epy6q1JI6i8a_SBjR3gA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ],
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261217_2_2132256907650027844",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132256907650027844",
+    "postedAt": "2026-12-13T23:30:36.000Z",
+    "postText": "今週もよろしくお願い致します！  ◆12/14【定休日】  ◇12/15火［昼のみ］ ※グッチーズ ◇12/16水［昼&夜］ ※グッチーズ ◇12/17木［昼のみ］ ※グッチーズ  ◇12/18金［夜のみ］ ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】 https://t.co/ohVBYgbJRM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5UAmlHFuK7_Xr3hrsBzglB5neCOxVGMt3tZDW_l7HPAWCg-ZlldbwaV07_avGTq66HQH-ZukLPPZ8gyFQtK4Dep3oZ_XBic6iQOkUoi2-yHqcZyCV0XY33CHerI_-S5zdVBVFklXBj1rxAVtweePgw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-p231y1e8fbfxLgBlWPO24pGtCyaI072q_O9mo9gFoQS96Uht-ei9FNxgjiJAtQZrrRr_GQzqYFizN4WVhotMTHxMeo6x5kMwu5BPgDZ9PxoAYZLuu6YzcaNi6D5Anev7x-Epy6q1JI6i8a_SBjR3gA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261218_3_2132256907650027844",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132256907650027844",
+    "postedAt": "2026-12-13T23:30:36.000Z",
+    "postText": "今週もよろしくお願い致します！  ◆12/14【定休日】  ◇12/15火［昼のみ］ ※グッチーズ ◇12/16水［昼&夜］ ※グッチーズ ◇12/17木［昼のみ］ ※グッチーズ  ◇12/18金［夜のみ］ ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】 https://t.co/ohVBYgbJRM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5UAmlHFuK7_Xr3hrsBzglB5neCOxVGMt3tZDW_l7HPAWCg-ZlldbwaV07_avGTq66HQH-ZukLPPZ8gyFQtK4Dep3oZ_XBic6iQOkUoi2-yHqcZyCV0XY33CHerI_-S5zdVBVFklXBj1rxAVtweePgw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-p231y1e8fbfxLgBlWPO24pGtCyaI072q_O9mo9gFoQS96Uht-ei9FNxgjiJAtQZrrRr_GQzqYFizN4WVhotMTHxMeo6x5kMwu5BPgDZ9PxoAYZLuu6YzcaNi6D5Anev7x-Epy6q1JI6i8a_SBjR3gA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "hours": [
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261219_4_2132256907650027844",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132256907650027844",
+    "postedAt": "2026-12-13T23:30:36.000Z",
+    "postText": "今週もよろしくお願い致します！  ◆12/14【定休日】  ◇12/15火［昼のみ］ ※グッチーズ ◇12/16水［昼&夜］ ※グッチーズ ◇12/17木［昼のみ］ ※グッチーズ  ◇12/18金［夜のみ］ ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】 https://t.co/ohVBYgbJRM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5UAmlHFuK7_Xr3hrsBzglB5neCOxVGMt3tZDW_l7HPAWCg-ZlldbwaV07_avGTq66HQH-ZukLPPZ8gyFQtK4Dep3oZ_XBic6iQOkUoi2-yHqcZyCV0XY33CHerI_-S5zdVBVFklXBj1rxAVtweePgw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-p231y1e8fbfxLgBlWPO24pGtCyaI072q_O9mo9gFoQS96Uht-ei9FNxgjiJAtQZrrRr_GQzqYFizN4WVhotMTHxMeo6x5kMwu5BPgDZ9PxoAYZLuu6YzcaNi6D5Anev7x-Epy6q1JI6i8a_SBjR3gA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "hours": [
+        [
+          10,
+          14
+        ],
+        [
+          16.5,
+          20
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261220_5_2132256907650027844",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132256907650027844",
+    "postedAt": "2026-12-13T23:30:36.000Z",
+    "postText": "今週もよろしくお願い致します！  ◆12/14【定休日】  ◇12/15火［昼のみ］ ※グッチーズ ◇12/16水［昼&夜］ ※グッチーズ ◇12/17木［昼のみ］ ※グッチーズ  ◇12/18金［夜のみ］ ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】 https://t.co/ohVBYgbJRM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5UAmlHFuK7_Xr3hrsBzglB5neCOxVGMt3tZDW_l7HPAWCg-ZlldbwaV07_avGTq66HQH-ZukLPPZ8gyFQtK4Dep3oZ_XBic6iQOkUoi2-yHqcZyCV0XY33CHerI_-S5zdVBVFklXBj1rxAVtweePgw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-p231y1e8fbfxLgBlWPO24pGtCyaI072q_O9mo9gFoQS96Uht-ei9FNxgjiJAtQZrrRr_GQzqYFizN4WVhotMTHxMeo6x5kMwu5BPgDZ9PxoAYZLuu6YzcaNi6D5Anev7x-Epy6q1JI6i8a_SBjR3gA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-13T23:31:11.566Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
