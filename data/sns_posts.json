@@ -61546,5 +61546,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な交流に関する投稿であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2132101926695354693",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132101926695354693",
+    "postedAt": "2026-12-13T13:14:46.000Z",
+    "postText": "奥の部屋へどうぞー https://t.co/VZBO3oXoBM",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため変更なし"
   }
 ]
