@@ -2,6 +2,318 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_kyoto_20270103_5_2131561713178939777",
+      "timestamp": "2026-12-13T00:09:19.223Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-12T01:28:09.000Z",
+      "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+      "aiStatus": "match",
+      "aiReason": "既に登録済みの臨時スケジュールと一致",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2027-01-03",
+        "endDate": "2027-01-03",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2027-01-03",
+        "endDate": "2027-01-03",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年始営業"
+      }
+    },
+    {
+      "id": "sns_post_kyoto_20270101_3_2131561713178939777",
+      "timestamp": "2026-12-13T00:09:18.014Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-12T01:28:09.000Z",
+      "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+      "aiStatus": "match",
+      "aiReason": "既に登録済みの臨時スケジュールと一致",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "hours": [],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "hours": [],
+        "reason": "年始休業"
+      }
+    },
+    {
+      "id": "sns_post_hitachinaka_20261229_0_2131868872588624027",
+      "timestamp": "2026-12-13T00:09:15.877Z",
+      "shopId": "hitachinaka",
+      "shopName": "ひたちなか店",
+      "postDate": "2026-12-12T21:48:42.000Z",
+      "postText": "【年始までの営業時間のご案内】  29日(火)営業時間 変更あり  スタッフ募集中  基本ラストオーダー宣告ナシ 列が途切れたら閉店  テーブル席あり〼 利用者 限定 お子様連れ優先案内  複数名の方 ロットまたがない様にご案内し〼  割り箸・玉子の殻は丼の中で大丈夫  ペットボトルキャップ集めて〼 https://t.co/eqNq7P2gJr",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            10,
+            16
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            10,
+            16
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261218_2_2131658593196024126",
+      "timestamp": "2026-12-13T00:09:15.874Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-12T07:53:07.000Z",
+      "postText": "2026年12月12日(土) 解ってる範囲の営業予定です！  日 お休み 月 お休み 火 ○ 水 〇 木 〇 金 〇(15:00くらい) 土 〇 日 〇  11:00〜16:00くらい 味噌(＋200円)もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-18",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-18",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_asakuragaido_20261212_0_2131583089382199325",
+      "timestamp": "2026-12-13T00:09:15.872Z",
+      "shopId": "asakuragaido",
+      "shopName": "朝倉街道駅前店",
+      "postDate": "2026-12-12T02:53:06.000Z",
+      "postText": "本日12:00-15:00営業いたします。 西鉄ストア様、西日本シティ銀行様、他店舗病院等駐車禁止 空いていても一般的なコインパーキングをご利用下さい。 グループの方は歩道を塞がずお静かにお願いします。 代表待ち、割込み、飲酒喫煙禁止 朝倉街道駅徒歩1分、天拝山駅7分",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            12,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "hours": [
+          [
+            12,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_kyoto_20270102_4_2131561713178939777",
+      "timestamp": "2026-12-13T00:09:15.870Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-12T01:28:09.000Z",
+      "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年始営業",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年始営業"
+      }
+    },
+    {
+      "id": "sns_post_kyoto_20261231_2_2131561713178939777",
+      "timestamp": "2026-12-13T00:09:15.867Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-12T01:28:09.000Z",
+      "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末調整",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-31",
+        "endDate": "2026-12-31",
+        "hours": [],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-31",
+        "endDate": "2026-12-31",
+        "hours": [],
+        "reason": "年末調整"
+      }
+    },
+    {
+      "id": "sns_post_kyoto_20261230_1_2131561713178939777",
+      "timestamp": "2026-12-13T00:09:15.865Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-12T01:28:09.000Z",
+      "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末調整",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年末調整"
+      }
+    },
+    {
+      "id": "sns_post_kyoto_20261229_0_2131561713178939777",
+      "timestamp": "2026-12-13T00:09:15.862Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-12T01:28:09.000Z",
+      "postText": "遅くなりましたが今月の予定です。 年末 28日通常営業 29日昼夜営業 30日昼営業 31日休み 年始 1日休み 2日昼営業 3日昼営業 4日通常営業 の予定です！ https://t.co/qJxMF6pWoM",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末調整",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17.5,
+            21.5
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17.5,
+            21.5
+          ]
+        ],
+        "reason": "年末調整"
+      }
+    },
+    {
       "id": "sns_post_sagamiohno_20261225_1_2131209112520433873",
       "timestamp": "2026-12-11T10:12:09.481Z",
       "shopId": "sagamiohno",
@@ -4263,11 +4575,31 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 154,
+      "correct": 163,
       "unnecessary": 0,
       "incorrect": 2
     },
     "byShop": {
+      "kyoto": {
+        "correct": 12,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "hitachinaka": {
+        "correct": 9,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "shndaita": {
+        "correct": 22,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "asakuragaido": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "sagamiohno": {
         "correct": 5,
         "unnecessary": 0,
@@ -4293,11 +4625,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "shndaita": {
-        "correct": 21,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "nishidai": {
         "correct": 4,
         "unnecessary": 0,
@@ -4313,20 +4640,10 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "kyoto": {
-        "correct": 6,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "koiwa": {
         "correct": 5,
         "unnecessary": 0,
         "incorrect": 1
-      },
-      "hitachinaka": {
-        "correct": 8,
-        "unnecessary": 0,
-        "incorrect": 0
       },
       "hitotsubashi": {
         "correct": 3,
@@ -4350,11 +4667,6 @@
       },
       "mejirodai": {
         "correct": 6,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "asakuragaido": {
-        "correct": 4,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -4429,6 +4741,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-11T10:12:09.481Z"
+    "updatedAt": "2026-12-13T00:09:19.223Z"
   }
 }
