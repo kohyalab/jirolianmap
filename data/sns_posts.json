@@ -61369,5 +61369,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2131974231625810185",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2131974231625810185",
+    "postedAt": "2026-12-13T04:47:21.000Z",
+    "postText": "すみません、豚売り切れました！ 鍋、麺はまだまだあります🙆 https://t.co/7vsRH8ANcV",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "豚の売り切れ報告のみであり、営業時間の変更や臨時休業の告知は含まれていません。"
   }
 ]
