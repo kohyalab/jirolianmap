@@ -61561,5 +61561,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常投稿のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_kameido_2132117934046863463",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132117934046863463",
+    "postedAt": "2026-12-13T14:18:22.000Z",
+    "postText": "本日コミティアへ一般で参加してきました。いつもご挨拶してる方、初めてお会いする方、約6年越しにお会いできた方、色んな方々にお会いできて楽しかったです✨そして戦利品のシールで当店の券売機やトイレがまた賑やかになるのです… https://t.co/C4RhrSFhHO",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kkk2kLjCsx-6JJs0-crm_bJ-53M6Rt3qSCb-cSiKu1OtwxvuZ0WfECzaZBWhNLEazkV72K-rcr7inmy3yNJoN60vq_KNePIjow_aM3PFTbfEi_ilf6lt2Bg44Cz7TCYRNdYfe6Q7teB3D5RN20gKWw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常の報告であり、営業時間の変更に関する言及はありません。添付画像のカレンダーも過去の日付（12月）を示しており、現在の営業スケジュールに変更を加えるものではありません。"
   }
 ]
