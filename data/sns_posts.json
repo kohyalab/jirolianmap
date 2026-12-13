@@ -61384,5 +61384,56 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "豚の売り切れ報告のみであり、営業時間の変更や臨時休業の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_kannai_20261213_0_2131978606796853738",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2131978606796853738",
+    "postedAt": "2026-12-13T05:04:44.000Z",
+    "postText": "こんにちは。 大変申し訳ないのですが 本日13(日)夜の部は休業とさせて頂きます。 年の瀬に予期せぬ事が重なってしまい申し訳ないかぎりです。 ご迷惑をおかけしますが 宜しくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-13T05:30:53.772Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_koshigaya_20261214_0_2131985104616476783",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2131985104616476783",
+    "postedAt": "2026-12-13T05:30:33.000Z",
+    "postText": "テイクアウト終了します！ ありがとうございました！  明日、12月14日(月)は告知通りお休みします！！ よろしくお願いします🙇 https://t.co/7vsRH8ANcV",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]

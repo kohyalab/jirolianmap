@@ -2473,6 +2473,20 @@
         "sourceUrl": "https://x.com/kannaijiro/status/2129838705599029398",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-07T07:31:18.716Z"
+      },
+      {
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/kannaijiro/status/2131978606796853738",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-13T05:30:53.772Z"
       }
     ],
     "shiftsByDay": {
