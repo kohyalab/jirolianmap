@@ -2,6 +2,86 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_kameido_20261213_0_2132010981840843186",
+      "timestamp": "2026-12-13T14:37:23.609Z",
+      "shopId": "kameido",
+      "shopName": "亀戸店",
+      "postDate": "2026-12-13T07:13:23.000Z",
+      "postText": "お世話になってます。本日昼の部の営業を引っ張り過ぎてしまい休憩中の仕込み押してしまったため本日の夜の部は17時30分から開始とさせていただきます。ご迷惑をおかけして申し訳ありません、よろしくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 仕込みの遅れのため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17.5,
+            21
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17.5,
+            21
+          ]
+        ],
+        "reason": "仕込みの遅れのため"
+      }
+    },
+    {
+      "id": "sns_post_kannai_20261213_0_2131978606796853738",
+      "timestamp": "2026-12-13T14:37:23.605Z",
+      "shopId": "kannai",
+      "shopName": "横浜関内店",
+      "postDate": "2026-12-13T05:04:44.000Z",
+      "postText": "こんにちは。 大変申し訳ないのですが 本日13(日)夜の部は休業とさせて頂きます。 年の瀬に予期せぬ事が重なってしまい申し訳ないかぎりです。 ご迷惑をおかけしますが 宜しくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
       "id": "sns_post_kyoto_20270103_5_2131561713178939777",
       "timestamp": "2026-12-13T00:09:19.223Z",
       "shopId": "kyoto",
@@ -4575,11 +4655,21 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 163,
+      "correct": 165,
       "unnecessary": 0,
       "incorrect": 2
     },
     "byShop": {
+      "kameido": {
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kannai": {
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "kyoto": {
         "correct": 12,
         "unnecessary": 0,
@@ -4650,18 +4740,8 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "kannai": {
-        "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "okinawa": {
         "correct": 6,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "kameido": {
-        "correct": 3,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -4741,6 +4821,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-13T00:09:19.223Z"
+    "updatedAt": "2026-12-13T14:37:23.609Z"
   }
 }
