@@ -61582,5 +61582,20 @@
     "processedAt": "2026-12-13T14:40:40.937Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常の報告であり、営業時間の変更に関する言及はありません。添付画像のカレンダーも過去の日付（12月）を示しており、現在の営業スケジュールに変更を加えるものではありません。"
+  },
+  {
+    "id": "sns_post_mention_kameido_2132134556908274070",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132134556908274070",
+    "postedAt": "2026-12-13T15:24:26.000Z",
+    "postText": "@otaso_ おめでとうございます✨",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
