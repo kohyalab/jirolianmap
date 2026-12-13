@@ -6707,6 +6707,14 @@
         "autoAppliedAt": "2026-12-12T01:32:29.389Z"
       },
       {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "hours": [],
+        "reason": "年始休業",
+        "sourceUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
+        "_isAiImported": true
+      },
+      {
         "startDate": "2027-01-02",
         "endDate": "2027-01-02",
         "hours": [
@@ -6719,6 +6727,19 @@
         "sourceUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-12T01:32:29.390Z"
+      },
+      {
+        "startDate": "2027-01-03",
+        "endDate": "2027-01-03",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年始営業",
+        "sourceUrl": "https://x.com/jiro_kyoto/status/2131561713178939777",
+        "_isAiImported": true
       }
     ],
     "shiftsByDay": {
