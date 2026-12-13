@@ -61482,5 +61482,35 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 仕込みの遅れのため"
+  },
+  {
+    "id": "sns_post_routine_ikebukuro_2132018340709441964",
+    "shopId": "ikebukuro",
+    "shopName": "池袋東口店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikejikabuji/status/2132018340709441964",
+    "postedAt": "2026-12-13T07:42:38.000Z",
+    "postText": "池袋店です‼️ 本日12月13日から通常営業となります。 よろしくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12月13日より通常営業再開の告知であり、臨時休業や時間変更の対象ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2132021102063079598",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2132021102063079598",
+    "postedAt": "2026-12-13T07:53:36.000Z",
+    "postText": "@love_la_style そんな事言っていただけて嬉しいです！！ 褒め言葉は真に受けるタイプですので、そのお言葉有り難く頂戴いたします！！  ラーメン作り頑張れます！！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
