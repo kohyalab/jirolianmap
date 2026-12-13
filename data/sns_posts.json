@@ -61203,5 +61203,20 @@
     "processedAt": "2026-12-13T00:10:48.611Z",
     "aiStatus": "no_change",
     "aiReason": "本日12/13(日)の営業時間は通常通り（11:00〜15:00）であり、変更はありません。添付画像はアルバイト募集の案内です。"
+  },
+  {
+    "id": "sns_post_routine_kashiwa_2131907826079642025",
+    "shopId": "kashiwa",
+    "shopName": "柏店",
+    "postSource": "x",
+    "postUrl": "https://x.com/genkimoriya/status/2131907826079642025",
+    "postedAt": "2026-12-13T00:23:29.000Z",
+    "postText": "毎度お世話になっております。 ラーメン二郎柏店です。  通常通りつけ麺もやります。 この後11時からの開店となります。  どうぞ宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
   }
 ]
