@@ -1,4 +1,4 @@
-process.env.TZ = 'Asia/Tokyo';
+﻿process.env.TZ = 'Asia/Tokyo';
 
 const fs = require('fs');
 const { chromium } = require('playwright');
@@ -26,7 +26,7 @@ async function run() {
     });
 
     await page.goto('https://app.jirolianmap.com/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-    await page.waitForSelector('#shop-grid', { timeout: 30000 });
+    await page.waitForSelector('#shop-grid', { state: 'attached', timeout: 30000 });
 
     // アプリの初期化完了および店舗データ読み込み待機
     await page.waitForFunction(() => typeof isAppInitialized !== 'undefined' && isAppInitialized && typeof shareFullGridImage === 'function');
@@ -64,6 +64,9 @@ async function run() {
         }
 
         // 2. 表示モード & ソート設定
+        if (typeof setPrimaryView === 'function') {
+            setPrimaryView('list');
+        }
         if (typeof setListSubMode === 'function') {
             setListSubMode(listMode);
         }

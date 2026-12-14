@@ -1935,6 +1935,14 @@
             <button type="button" class="modal-close-btn" style="padding: 2px 8px; background: none; border: none; color: #ccc; font-size: 1.2rem; cursor: pointer;" onclick="closeShareOptionsModal()" aria-label="閉じる">✕</button>
         </div>
         <div class="modal-body" style="padding: 16px; font-size: 0.88rem; display: flex; flex-direction: column; gap: 16px;">
+            <div id="share-opt-days-section" style="border-top: none; padding-top: 4px; display: none;">
+                <div style="font-weight: bold; margin-bottom: 6px; color: #ddd; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px;">画像に表示する日数（1〜28日）</div>
+                <div style="display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: #eee;">
+                    <input type="number" id="share-opt-days-input" min="1" max="28" value="28" style="background: #141414; color: var(--jiro-yellow); border: 1px solid #444; border-radius: 4px; padding: 4px 8px; font-size: 0.85rem; width: 70px; font-weight: bold; text-align: center;">
+                    <span>日間を表示</span>
+                </div>
+            </div>
+
             <div id="share-opt-conquest-section">
                 <div style="font-weight: bold; margin-bottom: 8px; color: #ddd; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px;">制覇状況の表示</div>
                 <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; color: #eee;">
@@ -1979,10 +1987,30 @@
                     </label>
                 </div>
             </div>
+
+            <div id="share-opt-split-section" style="border-top: 1px solid #333; padding-top: 12px; display: none;">
+                <div style="font-weight: bold; margin-bottom: 8px; color: #ddd; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px;">画像分割オプション</div>
+                <label id="share-opt-split-label" style="display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; color: #eee;">
+                    <input type="checkbox" id="share-opt-split" style="width: 16px; height: 16px; accent-color: var(--jiro-yellow);">
+                    <span>アスペクト比に合わせて画像を最適分割する</span>
+                </label>
+                <div id="share-opt-split-target-wrap" style="margin-top: 8px; margin-left: 24px; display: flex; gap: 16px; font-size: 0.8rem; color: #ccc;">
+                    <label style="display: flex; align-items: center; gap: 4px; cursor: pointer; user-select: none;">
+                        <input type="radio" name="share-opt-split-target" value="x" checked style="accent-color: var(--jiro-yellow);">
+                        <span>X (旧Twitter) 向け</span>
+                    </label>
+                    <label style="display: flex; align-items: center; gap: 4px; cursor: pointer; user-select: none;">
+                        <input type="radio" name="share-opt-split-target" value="instagram" style="accent-color: var(--jiro-yellow);">
+                        <span>Instagram 向け</span>
+                    </label>
+                </div>
+                <div id="share-opt-split-note" style="font-size: 0.72rem; color: #aaa; margin-top: 6px; margin-left: 24px; line-height: 1.3;"></div>
+            </div>
         </div>
-        <div class="modal-footer" style="display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px; border-top: 1px solid #333; background: #1a1a1a;">
+        <div class="modal-footer" style="display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px; border-top: 1px solid #333; background: #1a1a1a; flex-wrap: wrap;">
             <button type="button" class="modal-close-btn" style="padding: 6px 14px; background: #333; border: 1px solid #555; color: #ccc; border-radius: 4px; cursor: pointer;" onclick="closeShareOptionsModal()">キャンセル</button>
-            <button type="button" id="share-confirm-btn" style="padding: 6px 18px; background: var(--jiro-yellow); border: none; color: #000; font-weight: bold; border-radius: 4px; cursor: pointer;" onclick="executeImageShare()">画像を共有する</button>
+            <button type="button" id="share-download-btn" style="padding: 6px 14px; background: #2a2a2a; border: 1px solid #555; color: #fff; font-weight: bold; border-radius: 4px; cursor: pointer;" onclick="executeImageShare(true)">💾 画像をダウンロード</button>
+            <button type="button" id="share-confirm-btn" style="padding: 6px 18px; background: var(--jiro-yellow); border: none; color: #000; font-weight: bold; border-radius: 4px; cursor: pointer;" onclick="executeImageShare(false)">📤 画像を共有する</button>
         </div>
     </dialog>
 
@@ -2031,8 +2059,9 @@
         let currentPeriodMode = 'detailed';
         let selectedDateKey = getLocalDateKey(new Date());
 
+        let activePrimaryView = 'map';
         let isShowMap = true;
-        let isShowList = true;
+        let isShowList = false;
 
         let narrowViewMode = 'map';
 
@@ -2984,6 +3013,7 @@
                     const dStr = getLocalDateKey(d);
 
                     const dateLabel = `${d.getMonth() + 1}/${d.getDate()}`;
+                    const dayColorStyle = getDateDayColorStyle(d);
                     const tempStatus = getTemporaryStatus(shop, d);
                     const shifts = getTodayShifts(shop, d);
                     const isPreOpening = isPreOpen(shop, d) || (!shop.openedAt || !shop.openedAt.trim());
@@ -3003,9 +3033,9 @@
 
                     rowCellsHtml += `
                         <td style="padding: 0; vertical-align: top; width: 14.28%;">
-                            <div class="calendar-cell ${bgBorderClass}" style="padding: 2px 1px; height: ${cellMinHeight}px; min-height: ${cellMinHeight}px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+                            <div class="calendar-cell ${bgBorderClass}" style="padding: 2px 1px; height: ${cellMinHeight}px; min-height: ${cellMinHeight}px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; cursor: pointer;" title="${dateLabel} の日別表示を表示" onclick="switchToTodayView('${dStr}')">
                                 <div class="today-summary-card">
-                                    <div class="today-summary-name" style="font-size: 0.72rem; line-height: 1.1;">${dateLabel}</div>
+                                    <div class="today-summary-name" style="font-size: 0.72rem; line-height: 1.1; ${dayColorStyle}">${dateLabel}</div>
                                     <div class="today-hours-text ${textClass}" title="${plainText}">${hoursHtml}</div>
                                 </div>
                             </div>
@@ -3111,9 +3141,37 @@
                     html2canvasOpts.scrollY = 0;
                     html2canvasOpts.width = targetW;
                     html2canvasOpts.height = targetH;
-                    html2canvasOpts.windowWidth = targetW + 60;
-                    html2canvasOpts.windowHeight = targetH + 60;
+                    html2canvasOpts.windowWidth = Math.max(targetW + 60, 600);
+                    html2canvasOpts.windowHeight = Math.max(targetH + 60, 600);
                 }
+                html2canvasOpts.onclone = (clonedDoc) => {
+                    const clonedBody = clonedDoc.body;
+                    if (clonedBody) {
+                        clonedBody.style.width = (targetW + 40) + 'px';
+                        clonedBody.style.overflow = 'visible';
+                    }
+                    const firstClass = targetElement.className ? String(targetElement.className).trim().split(/\s+/)[0] : '';
+                    const clonedTarget = (targetElement.id ? clonedDoc.getElementById(targetElement.id) : null) || (firstClass ? clonedDoc.querySelector(`.${firstClass}`) : null);
+                    if (clonedTarget) {
+                        if (targetElement.style.width && targetElement.style.width !== '100%') {
+                            clonedTarget.style.width = targetElement.style.width;
+                        } else if (isWideTable) {
+                            clonedTarget.style.width = 'max-content';
+                        }
+                        clonedTarget.style.maxWidth = 'none';
+                        clonedTarget.style.overflow = 'visible';
+                        clonedTarget.style.height = 'auto';
+                        clonedTarget.style.minHeight = 'auto';
+
+                        let parent = clonedTarget.parentElement;
+                        while (parent && parent !== clonedDoc.body) {
+                            if (isWideTable) parent.style.width = 'max-content';
+                            parent.style.maxWidth = 'none';
+                            parent.style.overflow = 'visible';
+                            parent = parent.parentElement;
+                        }
+                    }
+                };
                 const origCanvas = await html2canvas(targetElement, html2canvasOpts);
 
                 hideElements.forEach(el => el.style.visibility = '');
@@ -3213,6 +3271,22 @@
             }
         }
 
+        function fallbackDownloadFile(fileOrBlob, fileName) {
+            try {
+                const blob = fileOrBlob instanceof Blob ? fileOrBlob : new Blob([fileOrBlob], { type: 'image/png' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = fileName || (fileOrBlob && fileOrBlob.name) || 'image.png';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 1000);
+            } catch (e) {
+                console.error('Download error:', e);
+            }
+        }
+
         function fallbackShareImage(blob, fileName, text) {
             try {
                 if (navigator.clipboard && window.ClipboardItem) {
@@ -3248,16 +3322,27 @@
             const modal = document.getElementById('share-options-modal');
             if (!modal) return;
 
+            const daysSection = document.getElementById('share-opt-days-section');
             const conquestSection = document.getElementById('share-opt-conquest-section');
             const statusSection = document.getElementById('share-opt-status-section');
             const metaSection = document.getElementById('share-opt-meta-section');
+            const splitSection = document.getElementById('share-opt-split-section');
 
-            if (conquestSection) conquestSection.style.display = (layoutType === 'calendar') ? 'none' : 'block';
-            if (statusSection) statusSection.style.display = (layoutType === 'popup_detail' || layoutType === 'minimal') ? 'block' : 'none';
+            if (daysSection) daysSection.style.display = (layoutType === 'matrix') ? 'block' : 'none';
+            const isConquestApplicable = (layoutType === 'minimal' || layoutType === 'popup_detail' || layoutType === 'today');
+            if (conquestSection) conquestSection.style.display = isConquestApplicable ? 'block' : 'none';
+            const isStatusApplicable = (layoutType === 'minimal' || layoutType === 'popup_detail');
+            if (statusSection) statusSection.style.display = isStatusApplicable ? 'block' : 'none';
             if (metaSection) {
-                metaSection.style.display = (layoutType === 'minimal') ? 'none' : 'block';
+                const isMetaApplicable = (layoutType === 'calendar' || layoutType === 'popup_detail');
+                metaSection.style.display = isMetaApplicable ? 'block' : 'none';
                 metaSection.style.borderTop = (layoutType === 'calendar') ? 'none' : '1px solid #333';
                 metaSection.style.paddingTop = (layoutType === 'calendar') ? '0' : '12px';
+            }
+
+            const daysInput = document.getElementById('share-opt-days-input');
+            if (daysInput && layoutType === 'matrix') {
+                daysInput.value = 28;
             }
 
             const isMinimal = (layoutType === 'minimal');
@@ -3294,6 +3379,93 @@
             radios.forEach(r => {
                 r.checked = (r.value === 'none');
             });
+
+            // 一覧（matrix）・最小（minimal）において画像分割オプションを有効化
+            const isMultiShopLayout = (layoutType === 'minimal' || layoutType === 'matrix');
+            if (splitSection) {
+                if (isMultiShopLayout && container) {
+                    splitSection.style.display = 'block';
+
+                    const updateSplitOptionState = () => {
+                        let w = container.scrollWidth || container.getBoundingClientRect().width || 600;
+                        let h = container.scrollHeight || container.getBoundingClientRect().height || 800;
+
+                        if (layoutType === 'matrix') {
+                            const rawDays = parseInt(document.getElementById('share-opt-days-input')?.value || '28', 10);
+                            const daysVal = Math.min(28, Math.max(1, Number.isFinite(rawDays) ? rawDays : 28));
+                            const rowCount = container.querySelectorAll('tbody tr').length || 44;
+                            h = 120 + rowCount * 30;
+                            w = 70 + (daysVal * 42);
+                        } else if (layoutType === 'minimal') {
+                            const shopCards = container.querySelectorAll('.shop-item');
+                            const rowCount = Math.ceil((shopCards.length || 44) / 6);
+                            h = 120 + rowCount * 56;
+                            w = 527;
+                        }
+
+                        const ratio = h / w;
+                        const splitCb = document.getElementById('share-opt-split');
+                        const splitNote = document.getElementById('share-opt-split-note');
+                        const targetVal = document.querySelector('input[name="share-opt-split-target"]:checked')?.value || 'x';
+
+                        if (splitCb) splitCb.disabled = false;
+
+                        let estimatedParts = 1;
+                        if (targetVal === 'x') {
+                            if (ratio > 4 / 3) {
+                                estimatedParts = Math.min(4, Math.max(2, Math.ceil(ratio / (4 / 3))));
+                            }
+                        } else {
+                            if (ratio > 1.0) {
+                                estimatedParts = Math.max(2, Math.ceil(ratio / 1.0));
+                            }
+                        }
+
+                        const isOverRatio = (targetVal === 'x' && ratio > 4 / 3) || (targetVal === 'instagram' && ratio > 1.0);
+
+                        if (splitCb && !splitCb.dataset.userTouched) {
+                            splitCb.checked = isOverRatio;
+                        }
+
+                        const isChecked = splitCb ? splitCb.checked : false;
+                        if (splitNote) {
+                            if (isChecked) {
+                                if (targetVal === 'x') {
+                                    splitNote.textContent = `※X向け基準(縦/横 ≦ 4/3)に合わせて、各画像の店舗数が均等になるよう自動分割(約${estimatedParts}枚)して出力します。`;
+                                } else {
+                                    splitNote.textContent = `※Instagram向け基準(縦/横 ≦ 1/1)に合わせて、各画像の店舗数が均等になるよう自動分割(約${estimatedParts}枚)して出力します。`;
+                                }
+                            } else {
+                                splitNote.textContent = `※分割せず、全店舗を1枚の画像として出力します。`;
+                            }
+                        }
+                    };
+
+                    const splitCb = document.getElementById('share-opt-split');
+                    if (splitCb) {
+                        delete splitCb.dataset.userTouched;
+                        splitCb.onchange = () => {
+                            splitCb.dataset.userTouched = 'true';
+                            updateSplitOptionState();
+                        };
+                    }
+
+                    updateSplitOptionState();
+                    const splitTargetRadios = document.querySelectorAll('input[name="share-opt-split-target"]');
+                    splitTargetRadios.forEach(radio => {
+                        radio.onchange = () => {
+                            if (splitCb) delete splitCb.dataset.userTouched;
+                            updateSplitOptionState();
+                        };
+                    });
+                    if (daysInput) {
+                        daysInput.oninput = updateSplitOptionState;
+                        daysInput.onchange = updateSplitOptionState;
+                    }
+                } else {
+                    splitSection.style.display = 'none';
+                }
+            }
 
             if (typeof modal.showModal === 'function') {
                 modal.showModal();
@@ -3340,29 +3512,37 @@
             } else if (listSubMode === 'matrix') {
                 fileName = `営業スケジュール（28日間_${dateYmd}）_${getTimestampStr()}`;
                 shareText = `【ラーメン二郎 28日間営業スケジュール】\nhttps://app.jirolianmap.com/\n#ラーメン二郎 #二郎 #営業情報 #ジロリアンマップ`;
-                currentShareTarget = { container: grid, shop: null, layoutType: 'matrix', fileName, shareText, btnElement: event ? event.currentTarget : null };
-                executeImageShare();
+                openShareOptionsModal(grid, null, 'matrix', fileName, shareText, event ? event.currentTarget : null);
             }
         }
 
-        async function executeImageShare() {
+        async function executeImageShare(isDownloadOnly = false) {
             const confirmBtn = document.getElementById('share-confirm-btn');
-            const originalBtnText = confirmBtn ? confirmBtn.innerHTML : '画像を共有する';
+            const downloadBtn = document.getElementById('share-download-btn');
+            const activeBtn = isDownloadOnly ? downloadBtn : confirmBtn;
+            const originalBtnText = confirmBtn ? confirmBtn.innerHTML : '📤 画像を共有する';
+            const origDownloadText = downloadBtn ? downloadBtn.innerHTML : '💾 画像をダウンロード';
 
-            if (confirmBtn) {
-                confirmBtn.innerHTML = '⏳ 画像を生成中...';
-                confirmBtn.disabled = true;
+            if (activeBtn) {
+                activeBtn.innerHTML = '⏳ 画像を生成中...';
             }
+            if (confirmBtn) confirmBtn.disabled = true;
+            if (downloadBtn) downloadBtn.disabled = true;
 
             await new Promise(resolve => setTimeout(resolve, 50));
 
             const { container, shop, layoutType, fileName, shareText, btnElement } = currentShareTarget;
             let finalShareText = shareText;
+            let finalFileName = fileName;
 
             if (!container) {
                 if (confirmBtn) {
                     confirmBtn.innerHTML = originalBtnText;
                     confirmBtn.disabled = false;
+                }
+                if (downloadBtn) {
+                    downloadBtn.innerHTML = origDownloadText;
+                    downloadBtn.disabled = false;
                 }
                 closeShareOptionsModal();
                 return;
@@ -3374,6 +3554,9 @@
 
             const modifiedElements = [];
             const origContainerStyle = {
+                display: container.style.display,
+                flexDirection: container.style.flexDirection,
+                padding: container.style.padding,
                 width: container.style.width,
                 maxWidth: container.style.maxWidth,
                 minWidth: container.style.minWidth,
@@ -3413,23 +3596,124 @@
                     container.style.justifyContent = 'center';
                     container.style.margin = '0 auto';
                 } else if (layoutType === 'matrix') {
-                    const wrapper = container.querySelector('.matrix-schedule-wrapper');
-                    if (wrapper) {
+                    const daysInput = document.getElementById('share-opt-days-input');
+                    const daysVal = daysInput ? Math.min(28, Math.max(1, parseInt(daysInput.value, 10) || 28)) : 28;
+
+                    const shopIdsInMatrix = Array.from(container.querySelectorAll('tbody tr')).map(row => {
+                        const el = row.querySelector('[onclick*="handleShopSelect"]');
+                        if (!el) return null;
+                        const match = el.getAttribute('onclick').match(/handleShopSelect\('([^']+)'\)/);
+                        return match ? match[1] : null;
+                    }).filter(Boolean);
+                    const matrixShops = shopIdsInMatrix.map(id => shops.find(s => s.id === id)).filter(Boolean);
+                    const displayShops = matrixShops.length > 0 ? matrixShops : shops;
+
+                    modifiedElements.push({
+                        el: container,
+                        origHtml: container.innerHTML
+                    });
+
+                    const activeDate = getEffectiveDisplayDate();
+                    container.innerHTML = renderMatrixScheduleTable(displayShops, activeDate, daysVal);
+
+                    const parentEl = container.parentElement;
+                    if (parentEl) {
                         modifiedElements.push({
-                            el: wrapper,
-                            origHeight: wrapper.style.height,
-                            origMinHeight: wrapper.style.maxHeight,
-                            origDisplay: wrapper.style.overflow
+                            el: parentEl,
+                            origWidth: parentEl.style.width,
+                            origMaxWidth: parentEl.style.maxWidth,
+                            origOverflow: parentEl.style.overflow
                         });
-                        wrapper.style.height = 'auto';
-                        wrapper.style.maxHeight = 'none';
-                        wrapper.style.overflow = 'visible';
-                        const table = wrapper.querySelector('table');
-                        const fullW = table ? Math.ceil(table.scrollWidth) : wrapper.scrollWidth;
-                        container.style.width = `${fullW + 16}px`;
-                        container.style.maxWidth = 'none';
-                        container.style.boxSizing = 'border-box';
+                        parentEl.style.width = 'max-content';
+                        parentEl.style.maxWidth = 'none';
+                        parentEl.style.overflow = 'visible';
                     }
+
+                    const wrapperEl = container.querySelector('.matrix-schedule-wrapper');
+                    if (wrapperEl) {
+                        modifiedElements.push({
+                            el: wrapperEl,
+                            origHeight: wrapperEl.style.height,
+                            origMaxHeight: wrapperEl.style.maxHeight,
+                            origOverflow: wrapperEl.style.overflow,
+                            origOverflowX: wrapperEl.style.overflowX,
+                            origOverflowY: wrapperEl.style.overflowY,
+                            origWidth: wrapperEl.style.width
+                        });
+                        wrapperEl.scrollTop = 0;
+                        wrapperEl.scrollLeft = 0;
+                        wrapperEl.style.height = 'auto';
+                        wrapperEl.style.maxHeight = 'none';
+                        wrapperEl.style.overflow = 'visible';
+                        wrapperEl.style.overflowX = 'visible';
+                        wrapperEl.style.overflowY = 'visible';
+                        wrapperEl.style.width = '100%';
+                    }
+
+                    modifiedElements.push({
+                        el: container,
+                        origDisplay: container.style.display,
+                        origFlexDir: container.style.flexDirection,
+                        origHeight: container.style.height,
+                        origMaxHeight: container.style.maxHeight,
+                        origOverflow: container.style.overflow,
+                        origWidth: container.style.width,
+                        origPadding: container.style.padding
+                    });
+                    container.scrollTop = 0;
+                    container.scrollLeft = 0;
+                    container.style.display = 'flex';
+                    container.style.flexDirection = 'column';
+                    container.style.height = 'auto';
+                    container.style.maxHeight = 'none';
+                    container.style.overflow = 'visible';
+                    container.style.width = 'max-content';
+                    container.style.maxWidth = 'none';
+                    container.style.padding = '8px';
+                    container.style.boxSizing = 'border-box';
+
+                    const tableEl = container.querySelector('table');
+                    if (tableEl) {
+                        modifiedElements.push({
+                            el: tableEl,
+                            origWidth: tableEl.style.width,
+                            origMinWidth: tableEl.style.minWidth
+                        });
+                        tableEl.style.width = 'max-content';
+                        tableEl.style.minWidth = 'max-content';
+                    }
+
+                    const dateCells = container.querySelectorAll('th:not(:first-child), td:not(:first-child)');
+                    dateCells.forEach(cell => {
+                        modifiedElements.push({
+                            el: cell,
+                            origWidth: cell.style.width,
+                            origMinWidth: cell.style.minWidth,
+                            origMaxWidth: cell.style.maxWidth
+                        });
+                        cell.style.width = '52px';
+                        cell.style.minWidth = '52px';
+                        cell.style.maxWidth = '52px';
+                    });
+
+                    const shopCells = container.querySelectorAll('th:first-child, td:first-child');
+                    shopCells.forEach(cell => {
+                        modifiedElements.push({
+                            el: cell,
+                            origWidth: cell.style.width,
+                            origMinWidth: cell.style.minWidth,
+                            origMaxWidth: cell.style.maxWidth
+                        });
+                        cell.style.width = '72px';
+                        cell.style.minWidth = '72px';
+                        cell.style.maxWidth = '72px';
+                    });
+
+                    const stickyEls = container.querySelectorAll('[style*="position: sticky"]');
+                    stickyEls.forEach(sticky => {
+                        modifiedElements.push({ el: sticky, origPosition: sticky.style.position });
+                        sticky.style.position = 'static';
+                    });
                 }
 
                 // 最小レイアウトにおけるステータス非表示時の表示調整（次回営業情報非表示 ＆ 枠線・背景色・文字色の書式解除）
@@ -3707,7 +3991,7 @@
                         if (showConquest && !showStatus) {
                             headerBlock.innerHTML = `
                                 <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; width:100%;">
-                                    <span style="font-weight:bold; color:var(--jiro-yellow);">${titleText}</span>
+                                    <span class="capture-header-title" style="font-weight:bold; color:var(--jiro-yellow);">${titleText}</span>
                                     ${conquestHtml}
                                 </div>
                             `;
@@ -3715,7 +3999,7 @@
                             const hasBorder = showConquest || showStatus;
                             headerBlock.innerHTML = `
                                 <div style="display:flex; justify-content:space-between; align-items:center; ${hasBorder ? 'border-bottom:1px solid #2a2a2a; padding-bottom:4px;' : ''}">
-                                    <span style="font-weight:bold; color:var(--jiro-yellow);">${titleText}</span>
+                                    <span class="capture-header-title" style="font-weight:bold; color:var(--jiro-yellow);">${titleText}</span>
                                 </div>
                                 ${statusHtml}
                                 ${conquestHtml}
@@ -3724,7 +4008,7 @@
                     } else if (layoutType === 'today') {
                         headerBlock.innerHTML = `
                             <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #2a2a2a; padding-bottom:4px;">
-                                <span style="font-weight:bold; color:var(--jiro-yellow);">ラーメン二郎 営業状況（${dateFormatted}）</span>
+                                <span class="capture-header-title" style="font-weight:bold; color:var(--jiro-yellow);">ラーメン二郎 営業状況（${dateFormatted}）</span>
                             </div>
                             <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
                                 <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; border-radius:2px; background:rgba(46,125,50,0.8); border:1px solid #4caf50;"></span> 営業日</span>
@@ -3733,9 +4017,19 @@
                             </div>
                         `;
                     } else if (layoutType === 'matrix') {
+                        const daysInput = document.getElementById('share-opt-days-input');
+                        const daysVal = daysInput ? Math.min(28, Math.max(1, parseInt(daysInput.value, 10) || 28)) : 28;
+                        const activeYyyy = activeDate.getFullYear();
+                        const activeMm = String(activeDate.getMonth() + 1).padStart(2, '0');
+                        const activeDd = String(activeDate.getDate()).padStart(2, '0');
+                        const activeDateYmd = `${activeYyyy}${activeMm}${activeDd}`;
+
+                        finalFileName = `営業スケジュール（${daysVal}日間_${activeDateYmd}）_${getTimestampStr()}`;
+                        finalShareText = `【ラーメン二郎 ${daysVal}日間営業スケジュール】\nhttps://app.jirolianmap.com/\n#ラーメン二郎 #二郎 #営業情報 #ジロリアンマップ`;
+
                         headerBlock.innerHTML = `
                             <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #2a2a2a; padding-bottom:4px;">
-                                <span style="font-weight:bold; color:var(--jiro-yellow);">ラーメン二郎 営業スケジュール一覧（${dateFormatted}〜28日間）</span>
+                                <span class="capture-header-title" style="font-weight:bold; color:var(--jiro-yellow);">ラーメン二郎 営業スケジュール（${dateFormatted}〜${daysVal}日間）</span>
                             </div>
                             <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
                                 <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; border-radius:2px; background:rgba(46,125,50,0.8); border:1px solid #4caf50;"></span> 営業日</span>
@@ -3743,6 +4037,13 @@
                                 <span style="color:#ff9f43; font-weight:normal; margin-left:auto; text-align:right;">臨時営業/休業</span>
                             </div>
                         `;
+                        const tableEl = container.querySelector('table');
+                        if (tableEl) {
+                            const tableW = Math.max(tableEl.scrollWidth || 0, tableEl.getBoundingClientRect().width || 0, 360);
+                            headerBlock.style.width = '100%';
+                            headerBlock.style.boxSizing = 'border-box';
+                            container.style.minWidth = tableW + 'px';
+                        }
                     }
 
                     container.prepend(headerBlock);
@@ -3751,9 +4052,113 @@
 
                 closeShareOptionsModal();
 
-                const paddedCanvas = await captureElementWithPadding(container, 16);
+                const shouldSplit = (layoutType === 'matrix' || layoutType === 'minimal') && document.getElementById('share-opt-split')?.checked && !document.getElementById('share-opt-split')?.disabled;
+                const splitTarget = document.querySelector('input[name="share-opt-split-target"]:checked')?.value || 'x';
+                const canvases = [];
+
+                if (shouldSplit) {
+                    if (layoutType === 'matrix') {
+                        const allRows = Array.from(container.querySelectorAll('tbody tr'));
+                        const totalRows = allRows.length;
+                        const w = Math.max(container.scrollWidth || 0, container.getBoundingClientRect().width || 0, 550);
+                        const rowHeight = 42;
+
+                        let numParts = 1;
+                        if (splitTarget === 'x') {
+                            const maxRows_98 = Math.max(1, Math.floor((w * (9 / 8) - 120) / rowHeight));
+                            const count_98 = Math.ceil(totalRows / maxRows_98);
+                            if (count_98 <= 2) {
+                                numParts = Math.max(1, count_98);
+                            } else {
+                                const maxRows_916 = Math.max(1, Math.floor((w * (9 / 16) - 120) / rowHeight));
+                                const count_916 = Math.ceil(totalRows / maxRows_916);
+                                numParts = count_916 >= 5 ? 4 : Math.max(1, count_916);
+                            }
+                        } else {
+                            const maxRows_11 = Math.max(1, Math.floor((w * 1.0 - 120) / rowHeight));
+                            numParts = Math.max(1, Math.ceil(totalRows / maxRows_11));
+                        }
+
+                        const maxRowsPerPart = Math.ceil(totalRows / numParts);
+                        let partIndex = 1;
+
+                        for (let i = 0; i < allRows.length; i += maxRowsPerPart) {
+                            const currentGroupRows = allRows.slice(i, i + maxRowsPerPart);
+                            allRows.forEach(row => {
+                                row.style.display = currentGroupRows.includes(row) ? '' : 'none';
+                            });
+
+                            if (numParts > 1 && container) {
+                                const titleEl = container.querySelector('.capture-header-title');
+                                if (titleEl) {
+                                    if (!titleEl.dataset.origTitle) titleEl.dataset.origTitle = titleEl.textContent;
+                                    titleEl.textContent = `${titleEl.dataset.origTitle} (${partIndex}/${numParts})`;
+                                }
+                            }
+                            partIndex++;
+
+                            const c = await captureElementWithPadding(container, 16);
+                            if (c) canvases.push(c);
+                        }
+                        allRows.forEach(row => { row.style.display = ''; });
+                    } else if (layoutType === 'minimal') {
+                        const allCards = Array.from(container.querySelectorAll('.shop-item'));
+                        const totalCards = allCards.length;
+                        const totalCardRows = Math.ceil(totalCards / 6);
+                        const w = 527;
+                        const cardRowHeight = 56;
+
+                        let numParts = 1;
+                        if (splitTarget === 'x') {
+                            const maxCardRows_98 = Math.max(1, Math.floor((w * (9 / 8) - 120) / cardRowHeight));
+                            const maxCards_98 = maxCardRows_98 * 6;
+                            const count_98 = Math.ceil(totalCards / maxCards_98);
+                            if (count_98 <= 2) {
+                                numParts = Math.max(1, count_98);
+                            } else {
+                                const maxCardRows_916 = Math.max(1, Math.floor((w * (9 / 16) - 120) / cardRowHeight));
+                                const count_916 = Math.ceil(totalCards / maxCardRows_916);
+                                numParts = count_916 >= 5 ? 4 : Math.max(1, count_916);
+                            }
+                        } else {
+                            const maxCardRows_11 = Math.max(1, Math.floor((w * 1.0 - 120) / cardRowHeight));
+                            const maxCards_11 = maxCardRows_11 * 6;
+                            numParts = Math.max(1, Math.ceil(totalCards / maxCards_11));
+                        }
+
+                        const rowsPerPart = Math.ceil(totalCardRows / numParts);
+                        const maxCardsPerPart = rowsPerPart * 6;
+                        let partIndex = 1;
+
+                        for (let i = 0; i < allCards.length; i += maxCardsPerPart) {
+                            const currentGroupCards = allCards.slice(i, i + maxCardsPerPart);
+                            allCards.forEach(card => {
+                                card.style.display = currentGroupCards.includes(card) ? '' : 'none';
+                            });
+
+                            if (numParts > 1 && container) {
+                                const titleEl = container.querySelector('.capture-header-title');
+                                if (titleEl) {
+                                    if (!titleEl.dataset.origTitle) titleEl.dataset.origTitle = titleEl.textContent;
+                                    titleEl.textContent = `${titleEl.dataset.origTitle} (${partIndex}/${numParts})`;
+                                }
+                            }
+                            partIndex++;
+
+                            const c = await captureElementWithPadding(container, 16);
+                            if (c) canvases.push(c);
+                        }
+                        allCards.forEach(card => { card.style.display = ''; });
+                    }
+                } else {
+                    const c = await captureElementWithPadding(container, 16);
+                    if (c) canvases.push(c);
+                }
 
                 // 復元処理
+                container.style.display = origContainerStyle.display;
+                container.style.flexDirection = origContainerStyle.flexDirection;
+                container.style.padding = origContainerStyle.padding;
                 container.style.width = origContainerStyle.width;
                 container.style.maxWidth = origContainerStyle.maxWidth;
                 container.style.minWidth = origContainerStyle.minWidth;
@@ -3783,48 +4188,80 @@
                         if (item.origBorderColor !== undefined) item.el.style.borderColor = item.origBorderColor;
                         if (item.origColor !== undefined) item.el.style.color = item.origColor;
                         if (item.origHeight !== undefined) item.el.style.height = item.origHeight;
-                        if (item.origMinHeight !== undefined) {
-                            if (item.el.classList && item.el.classList.contains('matrix-schedule-wrapper')) {
-                                item.el.style.maxHeight = item.origMinHeight;
-                                item.el.style.overflow = item.origDisplay || 'auto';
-                            } else {
-                                item.el.style.minHeight = item.origMinHeight;
-                            }
-                        }
+                        if (item.origMinHeight !== undefined) item.el.style.minHeight = item.origMinHeight;
+                        if (item.origMaxHeight !== undefined) item.el.style.maxHeight = item.origMaxHeight;
+                        if (item.origOverflow !== undefined) item.el.style.overflow = item.origOverflow;
+                        if (item.origOverflowX !== undefined) item.el.style.overflowX = item.origOverflowX;
+                        if (item.origOverflowY !== undefined) item.el.style.overflowY = item.origOverflowY;
+                        if (item.origWidth !== undefined) item.el.style.width = item.origWidth;
+                        if (item.origMinWidth !== undefined) item.el.style.minWidth = item.origMinWidth;
+                        if (item.origMaxWidth !== undefined) item.el.style.maxWidth = item.origMaxWidth;
+                        if (item.origPadding !== undefined) item.el.style.padding = item.origPadding;
+                        if (item.origPosition !== undefined) item.el.style.position = item.origPosition;
                         if (item.origAlignSelf !== undefined) item.el.style.alignSelf = item.origAlignSelf;
                     }
                 });
 
-                if (!paddedCanvas) {
+                if (canvases.length === 0) {
                     alert('画像の生成に失敗しました。');
                     return;
                 }
 
-                paddedCanvas.toBlob(async (blob) => {
-                    if (!blob) {
-                        alert('画像の生成に失敗しました。');
-                        return;
+                const blobs = [];
+                const files = [];
+                for (let i = 0; i < canvases.length; i++) {
+                    const blob = await new Promise(resolve => canvases[i].toBlob(resolve, 'image/png'));
+                    if (blob) {
+                        blobs.push(blob);
+                        const fullName = canvases.length > 1 ? `${finalFileName}_(${i + 1}_of_${canvases.length}).png` : `${finalFileName}.png`;
+                        files.push(new File([blob], fullName, { type: 'image/png' }));
                     }
-                    const fullName = `${fileName}.png`;
-                    const file = new File([blob], fullName, { type: 'image/png' });
-                    const shareData = { files: [file], title: fileName, text: finalShareText };
+                }
 
-                    if (navigator.canShare && navigator.canShare({ files: [file] })) {
-                        try {
-                            await navigator.share(shareData);
-                        } catch (shareErr) {
-                            if (shareErr.name !== 'AbortError') {
-                                fallbackShareImage(blob, fileName, finalShareText);
+                if (files.length === 0) {
+                    alert('画像の生成に失敗しました。');
+                    return;
+                }
+
+                if (isDownloadOnly) {
+                    for (let i = 0; i < files.length; i++) {
+                        fallbackDownloadFile(files[i]);
+                        await new Promise(r => setTimeout(r, 200));
+                    }
+                    if (files.length > 1) {
+                        alert(`${files.length}枚の画像をダウンロードしました。`);
+                    }
+                } else if (navigator.canShare && navigator.canShare({ files })) {
+                    try {
+                        await navigator.share({ files, title: finalFileName, text: finalShareText });
+                    } catch (shareErr) {
+                        if (shareErr.name !== 'AbortError') {
+                            if (blobs.length === 1) {
+                                fallbackShareImage(blobs[0], finalFileName, finalShareText);
+                            } else {
+                                for (let i = 0; i < files.length; i++) {
+                                    fallbackDownloadFile(files[i]);
+                                    await new Promise(r => setTimeout(r, 200));
+                                }
                             }
                         }
-                    } else {
-                        fallbackShareImage(blob, fileName, finalShareText);
                     }
-                }, 'image/png');
+                } else if (blobs.length === 1) {
+                    fallbackShareImage(blobs[0], finalFileName, finalShareText);
+                } else {
+                    for (let i = 0; i < files.length; i++) {
+                        fallbackDownloadFile(files[i]);
+                        await new Promise(r => setTimeout(r, 200));
+                    }
+                    alert(`${files.length}枚の画像をダウンロードしました。`);
+                }
 
             } catch (err) {
                 console.error('Image share execution error:', err);
                 alert('画像の生成に失敗しました。');
+                container.style.display = origContainerStyle.display;
+                container.style.flexDirection = origContainerStyle.flexDirection;
+                container.style.padding = origContainerStyle.padding;
                 container.style.width = origContainerStyle.width;
                 container.style.maxWidth = origContainerStyle.maxWidth;
                 container.style.minWidth = origContainerStyle.minWidth;
@@ -3853,14 +4290,16 @@
                         if (item.origBorderColor !== undefined) item.el.style.borderColor = item.origBorderColor;
                         if (item.origColor !== undefined) item.el.style.color = item.origColor;
                         if (item.origHeight !== undefined) item.el.style.height = item.origHeight;
-                        if (item.origMinHeight !== undefined) {
-                            if (item.el.classList && item.el.classList.contains('matrix-schedule-wrapper')) {
-                                item.el.style.maxHeight = item.origMinHeight;
-                                item.el.style.overflow = item.origDisplay || 'auto';
-                            } else {
-                                item.el.style.minHeight = item.origMinHeight;
-                            }
-                        }
+                        if (item.origMinHeight !== undefined) item.el.style.minHeight = item.origMinHeight;
+                        if (item.origMaxHeight !== undefined) item.el.style.maxHeight = item.origMaxHeight;
+                        if (item.origOverflow !== undefined) item.el.style.overflow = item.origOverflow;
+                        if (item.origOverflowX !== undefined) item.el.style.overflowX = item.origOverflowX;
+                        if (item.origOverflowY !== undefined) item.el.style.overflowY = item.origOverflowY;
+                        if (item.origWidth !== undefined) item.el.style.width = item.origWidth;
+                        if (item.origMinWidth !== undefined) item.el.style.minWidth = item.origMinWidth;
+                        if (item.origMaxWidth !== undefined) item.el.style.maxWidth = item.origMaxWidth;
+                        if (item.origPadding !== undefined) item.el.style.padding = item.origPadding;
+                        if (item.origPosition !== undefined) item.el.style.position = item.origPosition;
                         if (item.origAlignSelf !== undefined) item.el.style.alignSelf = item.origAlignSelf;
                     }
                 });
@@ -3868,6 +4307,10 @@
                 if (confirmBtn) {
                     confirmBtn.innerHTML = originalBtnText;
                     confirmBtn.disabled = false;
+                }
+                if (downloadBtn) {
+                    downloadBtn.innerHTML = origDownloadText;
+                    downloadBtn.disabled = false;
                 }
             }
         }
@@ -4176,8 +4619,18 @@
             }
         }
 
+        function setPrimaryView(mode) {
+            activePrimaryView = (mode === 'map') ? 'map' : 'list';
+            isShowMap = (activePrimaryView === 'map');
+            isShowList = (activePrimaryView === 'list');
+            narrowViewMode = activePrimaryView;
+            updateLayout();
+            render();
+        }
+
         function setListSubMode(mode) {
             if (mode === 'compact') mode = 'minimal';
+            if (mode === 'all') mode = 'matrix';
             listSubMode = mode;
 
             if (mode === 'minimal') {
@@ -4194,6 +4647,14 @@
             } else if (mode === 'matrix') {
                 currentMainViewMode = 'today';
                 currentPeriodMode = '28';
+            }
+
+            if (isAppInitialized && activePrimaryView !== 'list') {
+                activePrimaryView = 'list';
+                isShowMap = false;
+                isShowList = true;
+                narrowViewMode = 'list';
+                updateLayout();
             }
 
             updateModeSwitchButtons();
@@ -4221,7 +4682,7 @@
 
             const sidebar = document.getElementById('sidebar-container');
             if (sidebar) {
-                sidebar.style.minWidth = (mode === 'minimal') ? '280px' : '390px';
+                sidebar.style.minWidth = '0';
             }
 
             render();
@@ -4252,44 +4713,25 @@
         }
 
         function updateLayout() {
-            const isWide = window.innerWidth >= 900;
             const mapWrapper = document.getElementById('map-wrapper');
             const sidebar = document.getElementById('sidebar-container');
             const resizer = document.getElementById('drag-resizer');
             const container = document.getElementById('layout-switch-group');
 
-            sidebar.style.minWidth = (listSubMode === 'minimal') ? '280px' : '390px';
-
-            if (isWide) {
-                resizer.style.display = (isShowMap && isShowList) ? 'block' : 'none';
-                mapWrapper.style.display = isShowMap ? 'block' : 'none';
-                sidebar.style.display = isShowList ? 'flex' : 'none';
-
-                if (!isShowMap && isShowList) {
-                    sidebar.style.width = '100%';
-                } else if (isShowMap && isShowList) {
-                    if (sidebar.style.width === '100%') sidebar.style.width = '380px';
-                }
-
-                container.innerHTML = `
-            <button type="button" class="mode-switch-option ${isShowMap ? 'active' : ''}" onclick="toggleWideComponent('map')">地図</button>
-            <button type="button" class="mode-switch-option ${isShowList ? 'active' : ''}" onclick="toggleWideComponent('list')">リスト</button>
-        `;
-            } else {
-                resizer.style.display = 'none';
+            if (resizer) resizer.style.display = 'none';
+            if (sidebar) {
                 sidebar.style.width = '100%';
+                sidebar.style.minWidth = '0';
+                sidebar.style.display = (activePrimaryView === 'list') ? 'flex' : 'none';
+            }
+            if (mapWrapper) {
+                mapWrapper.style.display = (activePrimaryView === 'map') ? 'block' : 'none';
+            }
 
-                if (narrowViewMode === 'map') {
-                    mapWrapper.style.display = 'block';
-                    sidebar.style.display = 'none';
-                } else {
-                    mapWrapper.style.display = 'none';
-                    sidebar.style.display = 'flex';
-                }
-
+            if (container) {
                 container.innerHTML = `
-            <button type="button" class="mode-switch-option ${narrowViewMode === 'map' ? 'active' : ''}" onclick="setNarrowView('map')">地図</button>
-            <button type="button" class="mode-switch-option ${narrowViewMode === 'list' ? 'active' : ''}" onclick="setNarrowView('list')">リスト</button>
+            <button type="button" class="mode-switch-option ${activePrimaryView === 'map' ? 'active' : ''}" onclick="setPrimaryView('map')">地図</button>
+            <button type="button" class="mode-switch-option ${activePrimaryView === 'list' ? 'active' : ''}" onclick="setPrimaryView('list')">リスト</button>
         `;
             }
 
@@ -4299,21 +4741,11 @@
         }
 
         function toggleWideComponent(component) {
-            if (component === 'map') {
-                if (isShowMap && !isShowList) return;
-                isShowMap = !isShowMap;
-            } else if (component === 'list') {
-                if (isShowList && !isShowMap) return;
-                isShowList = !isShowList;
-            }
-            updateLayout();
-            render();
+            setPrimaryView(component === 'map' ? 'map' : 'list');
         }
 
         function setNarrowView(mode) {
-            narrowViewMode = mode;
-            updateLayout();
-            render();
+            setPrimaryView(mode === 'map' ? 'map' : 'list');
         }
 
         function updateSortDropdownOptions() {
@@ -4333,7 +4765,7 @@
             const distCenterOpt = sortSelect.querySelector('option[value="distance_center"]');
 
             if (distUserOpt) distUserOpt.disabled = !userCoords;
-            if (distCenterOpt) distCenterOpt.disabled = !isShowMap && (window.innerWidth >= 900 ? !isShowMap : narrowViewMode !== 'map');
+            if (distCenterOpt) distCenterOpt.disabled = false;
         }
 
         function onSortChange() {
@@ -4429,7 +4861,7 @@
         }
 
         function handleShopSelect(shopId) {
-            const isMapVisible = isShowMap && (window.innerWidth >= 900 || narrowViewMode === 'map');
+            const isMapVisible = (activePrimaryView === 'map');
 
             if (!isMapVisible) {
                 showGridShopPopup(shopId);
@@ -4745,7 +5177,7 @@
                     const currentStatus = getBusinessStatus(shop, new Date());
                     item.className = `shop-item ${isVisited ? 'visited' : ''} current-${currentStatus.type}`;
                     
-                    const calendarHtml = render28DaysCalendarTable(shop, new Date());
+                    const calendarHtml = render28DaysCalendarTable(shop, activeDate);
 
                     // 並べ替え選択に応じた追加表示テキスト
                     let sortMetaHtml = '';
@@ -5263,6 +5695,7 @@
             window.visitedState = visitedState;
             window.openShareOptionsModal = openShareOptionsModal;
             window.closeShareOptionsModal = closeShareOptionsModal;
+            window.setPrimaryView = setPrimaryView;
             window.setListSubMode = setListSubMode;
             window.setMainViewMode = setMainViewMode;
             window.setPeriodMode = setPeriodMode;
