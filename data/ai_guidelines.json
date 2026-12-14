@@ -2,6 +2,190 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_sagamiohno_20261220_5_2132256907650027844",
+      "timestamp": "2026-12-14T01:58:56.995Z",
+      "shopId": "sagamiohno",
+      "shopName": "相模大野店",
+      "postDate": "2026-12-13T23:30:36.000Z",
+      "postText": "今週もよろしくお願い致します！  ◆12/14【定休日】  ◇12/15火［昼のみ］ ※グッチーズ ◇12/16水［昼&夜］ ※グッチーズ ◇12/17木［昼のみ］ ※グッチーズ  ◇12/18金［夜のみ］ ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】 https://t.co/ohVBYgbJRM",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20270103_4_2132247696262226322",
+      "timestamp": "2026-12-14T01:58:56.992Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-13T22:54:00.000Z",
+      "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始休業",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2027-01-03",
+        "endDate": "2027-01-07",
+        "hours": [],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-03",
+        "endDate": "2027-01-07",
+        "hours": [],
+        "reason": "年末年始休業"
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20261230_3_2132247696262226322",
+      "timestamp": "2026-12-14T01:58:56.989Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-13T22:54:00.000Z",
+      "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始特別営業",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17,
+            20
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17,
+            20
+          ]
+        ],
+        "reason": "年末年始特別営業"
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20261225_2_2132247696262226322",
+      "timestamp": "2026-12-14T01:58:56.985Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-13T22:54:00.000Z",
+      "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-25",
+        "endDate": "2026-12-25",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-25",
+        "endDate": "2026-12-25",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20261220_1_2132247696262226322",
+      "timestamp": "2026-12-14T01:58:56.981Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-13T22:54:00.000Z",
+      "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20261217_0_2132247696262226322",
+      "timestamp": "2026-12-14T01:58:56.976Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-13T22:54:00.000Z",
+      "postText": "【12月の営業予定】 ・17日（木）　休業 ・20日（日）　休業 ・25日（金）　昼営業のみ  年末年始は30〜2日まで営業いたします。 3日から7日までお休みの予定です。 https://t.co/zLfBbAlQUL",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
       "id": "sns_post_kameido_20261213_0_2132010981840843186",
       "timestamp": "2026-12-13T14:37:23.609Z",
       "shopId": "kameido",
@@ -4655,11 +4839,21 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 165,
+      "correct": 171,
       "unnecessary": 0,
       "incorrect": 2
     },
     "byShop": {
+      "sagamiohno": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 1
+      },
+      "okinawa": {
+        "correct": 11,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "kameido": {
         "correct": 4,
         "unnecessary": 0,
@@ -4689,11 +4883,6 @@
         "correct": 5,
         "unnecessary": 0,
         "incorrect": 0
-      },
-      "sagamiohno": {
-        "correct": 5,
-        "unnecessary": 0,
-        "incorrect": 1
       },
       "jimbocho": {
         "correct": 3,
@@ -4737,11 +4926,6 @@
       },
       "hitotsubashi": {
         "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "okinawa": {
-        "correct": 6,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -4821,6 +5005,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-13T14:37:23.609Z"
+    "updatedAt": "2026-12-14T01:58:56.995Z"
   }
 }
