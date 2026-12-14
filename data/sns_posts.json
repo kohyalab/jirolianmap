@@ -62369,8 +62369,8 @@
     "postText": "ラーメン二郎名古屋大曽根店です。 只今の時間、並びをもちまして本日の営業は終了とさせていただきます。 よろしくお願いいたします。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-14T12:15:37.382Z",
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、スケジュール変更なし"
   },
@@ -62404,7 +62404,9 @@
     "processedAt": "2026-12-14T11:01:20.500Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 雪のため"
+    "aiReason": "営業変更検出: 雪のため",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-14T12:05:44.338Z"
   },
   {
     "id": "sns_post_routine_ikebukuro_2132441237881778470",
@@ -62416,8 +62418,8 @@
     "postText": "池袋店です‼️ 本日21時をもちまして営業終了となります。 よろしくお願い致します。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-14T12:15:37.382Z",
     "aiStatus": "no_change",
     "aiReason": "本日21時までの営業終了告知（通常営業時間内）"
   }
