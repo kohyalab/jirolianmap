@@ -62467,5 +62467,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "スタッフ募集に関する告知であり、営業時間の変更や臨時休業に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2132459470181859386",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132459470181859386",
+    "postedAt": "2026-12-14T12:55:31.000Z",
+    "postText": "茶色いぽんぽんだな https://t.co/Dzktyre5TB",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-PMP571FybmocW-4E6QxXrnPiuAujOQNgtrGoE70wPOZ37V-3qVp4-4oludchP1_m21UGNrH0SQvgHovAETiVcQ4DP3On0DI11Gg8XrXUXnv0KbXdDm0Jb80ncFmAatXJL7A2Bfp1JyLtaUW8wVCB6A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため、営業情報の変更はありません。"
   }
 ]
