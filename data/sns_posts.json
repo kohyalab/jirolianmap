@@ -62405,5 +62405,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 雪のため"
+  },
+  {
+    "id": "sns_post_routine_ikebukuro_2132441237881778470",
+    "shopId": "ikebukuro",
+    "shopName": "池袋東口店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikejikabuji/status/2132441237881778470",
+    "postedAt": "2026-12-14T11:43:04.000Z",
+    "postText": "池袋店です‼️ 本日21時をもちまして営業終了となります。 よろしくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日21時までの営業終了告知（通常営業時間内）"
   }
 ]
