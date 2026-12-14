@@ -61965,5 +61965,32 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_ikuta_20261215_0_2132257849543975022",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2132257849543975022",
+    "postedAt": "2026-12-13T23:34:21.000Z",
+    "postText": "本日「ごま玉 麻辣ver.」あります🔴 溶かすと胡麻味噌麻辣湯ぽくなります。 少しビリビリしますがキムチが食べれれば大丈夫な辛さです。  お持ち帰りチャーシューもあります！ ニンニクジャン(+100円)もつけれます！  告知済みですが、明日15日(火)はお休みになります。  よろしくお願いします。 https://t.co/Moblup1bcw",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-83pMVXHFGYwFXw7GJXG1kLTnddmWG_pXDEuGg9GjX0r6T9pXDOX6CN4bRYdUo_QW2waZNs4YHalBqMTT-6lhmoc3_PpMldq-WpFQXyRCeuPF71-qWZvnxRGevVwmKG5oS7orfGTKj1gNqQ8zhfFjyw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6WQ4mRmDSUnbrWIRNL6F49WIWOb_D-P1u2vDLaNmcxNq4YuXPYzPBY9_cy8qv7XT9IS26bJBRt7mdvVd5bOtDrpqC5jl982j-93mSPNxySPjppiN9pqbNwPHQL3r4icvfURiAtrviH3AWuGZMv3wgQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SWM_GNTqW49v1Q4FAxrp2CP3bKn24bWwuHKaLbclSKhpAAoxeGBONwUZyzUxCnZB50LanrtE8QTTRTWs5aBnPlOR6VCov-6RWGl0O_VfITEw-x2-gsHWGEquW0O8GbISAdP2dAVrSsFEq-zwlWc8YQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
