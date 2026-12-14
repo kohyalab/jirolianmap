@@ -62134,5 +62134,89 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの昼の部終了告知のため、営業時間の変更なし。"
+  },
+  {
+    "id": "sns_post_sapporo_20261223_0_2132350787619869075",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075",
+    "postedAt": "2026-12-14T05:43:39.000Z",
+    "postText": "生憎の☃️模様ですね😢 14日(月)夜の部 「ジロリアン陸」 ボタン¥150で「食べる辛カリカリほぐし豚ラー油」やります。 「ざく切り白髪ねぎ」と相性バッチリ👌  予定休業変更のお知らせ  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み  12月30日(水)昼営業10:30〜14:30",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261224_1_2132350787619869075",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075",
+    "postedAt": "2026-12-14T05:43:39.000Z",
+    "postText": "生憎の☃️模様ですね😢 14日(月)夜の部 「ジロリアン陸」 ボタン¥150で「食べる辛カリカリほぐし豚ラー油」やります。 「ざく切り白髪ねぎ」と相性バッチリ👌  予定休業変更のお知らせ  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み  12月30日(水)昼営業10:30〜14:30",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-14T06:01:20.659Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261230_2_2132350787619869075",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075",
+    "postedAt": "2026-12-14T05:43:39.000Z",
+    "postText": "生憎の☃️模様ですね😢 14日(月)夜の部 「ジロリアン陸」 ボタン¥150で「食べる辛カリカリほぐし豚ラー油」やります。 「ざく切り白髪ねぎ」と相性バッチリ👌  予定休業変更のお知らせ  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み  12月30日(水)昼営業10:30〜14:30",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10.5,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-14T06:01:20.674Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
