@@ -2,6 +2,158 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_sapporo_20261223_0_2132350787619869075",
+      "timestamp": "2026-12-14T09:30:45.409Z",
+      "shopId": "sapporo",
+      "shopName": "札幌店",
+      "postDate": "2026-12-14T05:43:39.000Z",
+      "postText": "生憎の☃️模様ですね😢 14日(月)夜の部 「ジロリアン陸」 ボタン¥150で「食べる辛カリカリほぐし豚ラー油」やります。 「ざく切り白髪ねぎ」と相性バッチリ👌  予定休業変更のお知らせ  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み  12月30日(水)昼営業10:30〜14:30",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-23",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-23",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_hibarigaoka_20261214_0_2132388655033381303",
+      "timestamp": "2026-12-14T09:30:32.410Z",
+      "shopId": "hibarigaoka",
+      "shopName": "ひばりヶ丘駅前店",
+      "postDate": "2026-12-14T08:14:07.000Z",
+      "postText": "本日12月14日(月)夜の部、午後８時頃の閉店になります。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_sapporo_20261230_2_2132350787619869075",
+      "timestamp": "2026-12-14T09:30:32.408Z",
+      "shopId": "sapporo",
+      "shopName": "札幌店",
+      "postDate": "2026-12-14T05:43:39.000Z",
+      "postText": "生憎の☃️模様ですね😢 14日(月)夜の部 「ジロリアン陸」 ボタン¥150で「食べる辛カリカリほぐし豚ラー油」やります。 「ざく切り白髪ねぎ」と相性バッチリ👌  予定休業変更のお知らせ  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み  12月30日(水)昼営業10:30〜14:30",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            10.5,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            10.5,
+            14.5
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_sapporo_20261224_1_2132350787619869075",
+      "timestamp": "2026-12-14T09:30:32.405Z",
+      "shopId": "sapporo",
+      "shopName": "札幌店",
+      "postDate": "2026-12-14T05:43:39.000Z",
+      "postText": "生憎の☃️模様ですね😢 14日(月)夜の部 「ジロリアン陸」 ボタン¥150で「食べる辛カリカリほぐし豚ラー油」やります。 「ざく切り白髪ねぎ」と相性バッチリ👌  予定休業変更のお知らせ  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み  12月30日(水)昼営業10:30〜14:30",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-24",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-24",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
       "id": "sns_post_sagamiohno_20261220_5_2132256907650027844",
       "timestamp": "2026-12-14T01:58:56.995Z",
       "shopId": "sagamiohno",
@@ -4839,11 +4991,21 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 171,
+      "correct": 175,
       "unnecessary": 0,
       "incorrect": 2
     },
     "byShop": {
+      "sapporo": {
+        "correct": 14,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "hibarigaoka": {
+        "correct": 1,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "sagamiohno": {
         "correct": 6,
         "unnecessary": 0,
@@ -4954,11 +5116,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "sapporo": {
-        "correct": 11,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "ikuta": {
         "correct": 6,
         "unnecessary": 0,
@@ -5005,6 +5162,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-14T01:58:56.995Z"
+    "updatedAt": "2026-12-14T09:30:45.409Z"
   }
 }
