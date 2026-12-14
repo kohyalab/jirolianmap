@@ -62484,5 +62484,20 @@
     "processedAt": "2026-12-14T13:26:05.732Z",
     "aiStatus": "no_change",
     "aiReason": "日常投稿のため、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_mention_kameido_2132490303252873553",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132490303252873553",
+    "postedAt": "2026-12-14T14:58:02.000Z",
+    "postText": "@jun_suzuki 貼らせていただきました🚗笑",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
