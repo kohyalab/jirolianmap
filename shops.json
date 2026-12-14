@@ -4970,11 +4970,15 @@
       {
         "startDate": "2026-12-23",
         "endDate": "2026-12-23",
-        "hours": [],
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
         "reason": "",
-        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-30T07:02:22.974Z"
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075",
+        "_isAiImported": true
       },
       {
         "startDate": "2026-12-24",
