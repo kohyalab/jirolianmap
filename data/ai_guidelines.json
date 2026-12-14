@@ -2,6 +2,75 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_routine_ikebukuro_2132441237881778470",
+      "timestamp": "2026-12-14T12:06:01.492Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-14T11:43:04.000Z",
+      "postText": "池袋店です‼️ 本日21時をもちまして営業終了となります。 よろしくお願い致します。",
+      "aiStatus": "no_change",
+      "aiReason": "本日21時までの営業終了告知（通常営業時間内）",
+      "aiProposal": null,
+      "humanAction": "applied",
+      "evaluation": "incorrect",
+      "subReason": "manual_override_apply",
+      "finalDetails": {
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "hours": [
+          [
+            17,
+            21
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_sapporo_20261214_0_2132427652598575545",
+      "timestamp": "2026-12-14T12:05:44.338Z",
+      "shopId": "sapporo",
+      "shopName": "札幌店",
+      "postDate": "2026-12-14T10:49:05.000Z",
+      "postText": "雪の為、20時くらいで営業終了致しますm(_ _)m",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 雪のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17,
+            20
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17,
+            20
+          ]
+        ],
+        "reason": "雪のため"
+      }
+    },
+    {
       "id": "sns_post_sapporo_20261223_0_2132350787619869075",
       "timestamp": "2026-12-14T09:30:45.409Z",
       "shopId": "sapporo",
@@ -4991,13 +5060,18 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 175,
+      "correct": 176,
       "unnecessary": 0,
-      "incorrect": 2
+      "incorrect": 3
     },
     "byShop": {
+      "ikebukuro": {
+        "correct": 7,
+        "unnecessary": 0,
+        "incorrect": 1
+      },
       "sapporo": {
-        "correct": 14,
+        "correct": 15,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -5048,11 +5122,6 @@
       },
       "jimbocho": {
         "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "ikebukuro": {
-        "correct": 7,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -5162,6 +5231,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-14T09:30:45.409Z"
+    "updatedAt": "2026-12-14T12:06:01.492Z"
   }
 }
