@@ -62040,5 +62040,57 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日通常営業の報告であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2132285419316519235",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132285419316519235",
+    "postedAt": "2026-12-14T01:23:54.000Z",
+    "postText": "お世話になってます。本日昼の部も「辛味噌ラーメン」やります！希望の方はラーメン＋本日のトッピング¥100の食券を購入してください。無くなり次第終了です。よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2132282115660349657",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2132282115660349657",
+    "postedAt": "2026-12-14T01:10:46.000Z",
+    "postText": "12/14(月)昼・夜とも時間内売切れなし。 明日は定休火曜でお休みです！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/BZk9U2wFnL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7WwjXMMrRHJttE0w-OiNNJ4FWcqMcckU6AD54v1RICODgjJnwCLKufsALr8Ko8iiF788gKv3USGyTOTv6IJCGUS7w2ZfGFdsZ_RtoFe0EJ_3Oau7bDzUR6fcDW0VFhtCZ93PW3eLo5E1ZzsR5Wc6tA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EkmnwdiVVos4IfV-Uwn1EyncBz8C1C-FJneskR1v966si5uS1whnAO9Pc8gc1FjbK2ylteOcn6_Tu8hfbO2vD18jvXaIy_m8PXAo6YUzze9GPJ7sjIw8zHaIs75lSOVSQIgbqNiDh3u6hltzuBFQnQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BB-zCT1FbV-oBGJalWUdvJI-lX1Tm6HhPwglNIoIkeHCWTL2IRwMo6vDz7QB7CHr3hJciBOlARwCUfgYonGVIEHDlSb3IFJhktll6AYN4xCU1EiKUDKiZzMKmxdvdWEmKtrufG0gLkGQOCh5LI3cvA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-E2bY-0eY2JXLYl9b6d5Axslc2F4qTDSHkW9yjq7RTy9tkk6s1EF5Mr8gVUduIDPqF28qKtHD6PpMHfhBxy6GsjR3XHMUuTrgOanyxCWWSwZNnK6b8M9XXc-8fAQ9gxeUN0wejzrCNoKRp-vVvsRhVQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の報告であり、臨時休業や時間変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2132286941823635837",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2132286941823635837",
+    "postedAt": "2026-12-14T01:29:57.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00  引き続きスタッフさん募集中です。 よろしくお願いいたします。 https://t.co/yId0I8HRb0",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-72Q5f7Qwz3Jl0Xsnt4rh--RAJQenpMj93la1DW8xE7YnuLFZjvuVwQFenuuaR6cK8A7x5qLhRMjCHJbW980LbEF5RND_8k8k0-q19pQU1FGNcijxCH1bAufVSwwNFr1PX-RJYwGZL-DC-0S_0lUbgw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
   }
 ]
