@@ -62499,5 +62499,20 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_kannai_2132499526808481956",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2132499526808481956",
+    "postedAt": "2026-12-14T15:34:41.000Z",
+    "postText": "夜分にごめんなさい。 もう本日となりますが 煮干しの波動からのトロロと 用意出来そうです。 辣油もまだまだありますので ご希望の方は「アレ」でお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿および限定メニューの案内であり、営業時間の変更はありません。"
   }
 ]
