@@ -62104,5 +62104,20 @@
     "processedAt": "2026-12-14T01:59:25.011Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2132288626734350616",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2132288626734350616",
+    "postedAt": "2026-12-14T01:36:39.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  昨日の夜は急なお休みで申し訳ございませんでした。今日からまた元気に営業致します。  シビレ汁なしは終了しました。 トロロ、スライスチーズは券売機でお買い求めください。(エビッチョラー油はありませんでした)  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日より通常営業を再開する旨の報告であり、臨時休業や営業時間変更の告知は含まれていません。"
   }
 ]
