@@ -62329,5 +62329,28 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_ikuta_20261215_0_2132395442268995649",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2132395442268995649",
+    "postedAt": "2026-12-14T08:41:06.000Z",
+    "postText": "ごま玉麻辣ver.なくなり次第、普通のごま玉になります。  明日15日(火)はお休みなので気をつけてください！ https://t.co/CdgzOouAAY",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
