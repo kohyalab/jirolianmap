@@ -61992,5 +61992,53 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2132277307704582386",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2132277307704582386",
+    "postedAt": "2026-12-14T00:51:40.000Z",
+    "postText": "おはようございます。  12月14日(月)  しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  生かんずりタマネギ🧅 新潟妙高より 生は風味抜群です🔥  あいにくの天気ですが本日もよろしくお願いいたします。 https://t.co/oUbFqHREAy",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6G7VbH-grEC82KaDsGQbrAj8wZ6bB0cn43gmvO9hOSvV7UoLnEYgO-dO0QccKrr6vOixz66DJ6q5Voqat6LNo2VnhEaktqUbKUj6QPIPaN2CT48XOsk9tafXy2PWA0vd1WMzjAl_gwkjAfZpikNnQw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mg8AWVomx7ax-czhv38U1I-Jtc01fGjt13pq47b7CXlRSuQo-0TxfhpuhX6k_4UENyIdlUemNd7x81Eu4uUIQSLPSd39vNHi461PldolQO64TjQdUqCZlqNyDoQb3IfHswxSbzU8jGjjzTSiuQT34A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング等の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2132275417172369458",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2132275417172369458",
+    "postedAt": "2026-12-14T00:44:09.000Z",
+    "postText": "14日(月)通常営業です🍜 12:30〜14:00 「サブ塩ラーメン(ニンニク有無のみ)」 対応します。ラーメン食券＋現金100円 必ず、スタッフ確認時に申告して下さい。  サブスープのデフォルトをお楽しみ下さい🍜  本日より19日(土)まで年末の「持ち帰り豚(生麺)受付開始、何本、何麺でも🆗",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12/14(月)は通常営業であり、限定メニューおよびテイクアウト受付の案内のみのため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2132277627755069725",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2132277627755069725",
+    "postedAt": "2026-12-14T00:52:56.000Z",
+    "postText": "本日通常営業！ ネギあります！ よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告であり、営業時間の変更はありません。"
   }
 ]
