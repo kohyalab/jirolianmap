@@ -62422,5 +62422,50 @@
     "processedAt": "2026-12-14T12:15:37.382Z",
     "aiStatus": "no_change",
     "aiReason": "本日21時までの営業終了告知（通常営業時間内）"
+  },
+  {
+    "id": "sns_post_mention_kameido_2132452691209326940",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132452691209326940",
+    "postedAt": "2026-12-14T12:28:35.000Z",
+    "postText": "@anagono_oishii @Ogawa_Etsushi @ori_cos718 楽しみにしてます！笑",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_kameido_2132446784320623081",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132446784320623081",
+    "postedAt": "2026-12-14T12:05:06.000Z",
+    "postText": "@Ogawa_Etsushi @anagono_oishii @ori_cos718 お待ちしてます！笑",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2132448889244676126",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2132448889244676126",
+    "postedAt": "2026-12-14T12:13:28.000Z",
+    "postText": "いつもありがとうございます。  スタッフ募集お知らせです。 夜の部主に 18歳以上 詳しくはDM.スタッフにまで、 よろしくお願いいたします。  長い事勤めてくれた大学生スタッフ 就職内定、卒業となりました。 とても嬉しく、すごく寂しいです。 成長見守れて幸せです🌈",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "スタッフ募集に関する告知であり、営業時間の変更や臨時休業に関する記載はありません。"
   }
 ]
