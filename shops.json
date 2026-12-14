@@ -4945,6 +4945,24 @@
         "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078"
       },
       {
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17,
+            20
+          ]
+        ],
+        "reason": "雪のため",
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2132427652598575545",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-14T11:01:20.500Z"
+      },
+      {
         "startDate": "2026-12-16",
         "endDate": "2026-12-16",
         "hours": [],

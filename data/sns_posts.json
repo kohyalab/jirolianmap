@@ -62373,5 +62373,37 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、スケジュール変更なし"
+  },
+  {
+    "id": "sns_post_sapporo_20261214_0_2132427652598575545",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2132427652598575545",
+    "postedAt": "2026-12-14T10:49:05.000Z",
+    "postText": "雪の為、20時くらいで営業終了致しますm(_ _)m",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          20
+        ]
+      ],
+      "reason": "雪のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-14T11:01:20.500Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 雪のため"
   }
 ]
