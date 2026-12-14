@@ -4847,7 +4847,6 @@
             14
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/jiro_sapporo_/status/2118581201892200785",
         "_isAiImported": true
       },
@@ -4860,7 +4859,6 @@
             14
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/jiro_sapporo_/status/2120318565564002785",
         "_isAiImported": true
       },
@@ -4912,10 +4910,7 @@
             20
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/jiro_sapporo_/status/2125027470223315145",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-24T01:01:55.742Z"
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2125027470223315145"
       },
       {
         "startDate": "2026-11-25",
@@ -4935,37 +4930,25 @@
             20
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127567132070478277",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-01T01:02:37.277Z"
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127567132070478277"
       },
       {
         "startDate": "2026-12-02",
         "endDate": "2026-12-02",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-30T07:02:22.953Z"
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078"
       },
       {
         "startDate": "2026-12-09",
         "endDate": "2026-12-09",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-30T07:02:22.972Z"
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078"
       },
       {
         "startDate": "2026-12-16",
         "endDate": "2026-12-16",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-30T07:02:22.973Z"
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2127293219520324078"
       },
       {
         "startDate": "2026-12-23",
@@ -4976,7 +4959,6 @@
             14
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075",
         "_isAiImported": true
       },
@@ -4989,10 +4971,7 @@
             14
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-14T06:01:20.659Z"
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075"
       },
       {
         "startDate": "2026-12-30",
@@ -5003,10 +4982,12 @@
             14.5
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-14T06:01:20.674Z"
+        "sourceUrl": "https://x.com/jiro_sapporo_/status/2132350787619869075"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-03",
+        "hours": []
       }
     ],
     "shiftsByDay": {
