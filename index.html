@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ja">
 
 <head>
@@ -119,27 +119,18 @@
                     <!-- メインビュー機能（目的別切替） -->
                     <div class="mode-switch" role="group" aria-label="目的ビュー" id="main-view-control-wrapper">
                         <button type="button" class="mode-switch-option active" id="opt-realtime"
-                            onclick="setMainViewMode('realtime')">店舗情報</button>
+                            onclick="setMainViewMode('realtime')">現在の営業状況</button>
                         <button type="button" class="mode-switch-option" id="opt-today"
                             onclick="setMainViewMode('today')">営業情報</button>
                     </div>
 
-                    <!-- 期間プルダウン（営業情報時のみ表示） -->
+                    <!-- サブモードプルダウン（営業情報時のみ表示） -->
                     <select id="period-select" class="sort-select" onchange="setPeriodMode(this.value)" style="display: none;">
+                        <option value="detailed" selected>詳細</option>
                         <option value="1">日別</option>
                         <option value="28shop">店舗別</option>
                         <option value="28">一覧</option>
                     </select>
-
-                    <!-- 表示密度切替（店舗情報時のみ表示） -->
-                    <div class="mode-switch" role="group" aria-label="表示密度" id="density-control-wrapper">
-                        <button type="button" class="mode-switch-option" id="opt-minimal"
-                            onclick="setDensityMode('minimal')" title="スマホ向け: 1画面で全店舗を俯瞰">コンパクト</button>
-                        <button type="button" class="mode-switch-option" id="opt-compact"
-                            onclick="setDensityMode('compact')" title="PC・タブレット向け: 1画面で全店舗を俯瞰">標準</button>
-                        <button type="button" class="mode-switch-option active" id="opt-detailed"
-                            onclick="setDensityMode('detailed')">詳細</button>
-                    </div>
 
                     <!-- 日付選択バー（営業情報時のみ表示） -->
                     <div class="date-selector-area" id="date-selector-area" style="display: none; align-items: center; gap: 4px; position: relative; margin: 0; padding: 0; border: none; background: transparent;">

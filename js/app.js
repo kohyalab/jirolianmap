@@ -71,7 +71,7 @@
         })();
 
         let isMapActive = true;
-        let listSubMode = 'detailed';
+        let listSubMode = 'minimal';
         let selectedDateKey = getLocalDateKey(new Date());
 
         let isShowMap = true;
@@ -126,14 +126,7 @@
                 dateInput.min = minDate;
                 dateInput.value = safeDate;
             }
-            currentMainViewMode = 'today';
-            const mainViewModeOptions = document.querySelectorAll('input[name="main-view-mode"]');
-            mainViewModeOptions.forEach(opt => {
-                opt.checked = (opt.value === 'today');
-            });
-            currentPeriodMode = '1';
-            updateModeSwitchButtons();
-            render();
+            setPeriodMode('1');
         }
 
         function formatShiftList(shifts) {
@@ -806,9 +799,9 @@
             }
         }
 
-        let currentMainViewMode = 'realtime'; // 'realtime' | 'today'
-        let currentPeriodMode = '1';         // '1', '28shop', '28'
-        let currentDensityMode = 'detailed';   // 'minimal', 'compact', 'detailed'
+        let currentMainViewMode = 'realtime'; // 'realtime' (現在の営業状況:最小) | 'today' (営業情報)
+        let currentPeriodMode = 'detailed';   // 'detailed'(詳細), '1'(日別), '28shop'(店舗別/カレンダー), '28'(一覧)
+        let currentDensityMode = 'minimal';   // 互換用（現在の営業状況は最小固定）
         window.currentMainViewMode = currentMainViewMode;
         window.currentPeriodMode = currentPeriodMode;
         window.currentDensityMode = currentDensityMode;
@@ -819,7 +812,7 @@
             if (viewMode === 'today') {
                 applyPeriodMode(currentPeriodMode);
             } else {
-                setListSubMode(currentDensityMode);
+                setListSubMode('minimal');
             }
         }
 
@@ -832,21 +825,27 @@
         }
 
         function applyPeriodMode(period) {
-            if (period === '28shop') {
+            if (period === 'detailed') {
+                setListSubMode('detailed');
+            } else if (period === '28shop') {
                 setListSubMode('calendar');
             } else if (period === '1') {
-                setListSubMode('minimal'); // 1日の時はコンパクト(minimal)指定
-            } else {
                 setListSubMode('today');
+            } else {
+                setListSubMode('matrix');
             }
         }
 
         function setDensityMode(density) {
-            currentDensityMode = density;
-            window.currentDensityMode = density;
-            currentMainViewMode = 'realtime';
-            window.currentMainViewMode = 'realtime';
-            setListSubMode(density);
+            if (density === 'detailed') {
+                setPeriodMode('detailed');
+            } else {
+                currentDensityMode = 'minimal';
+                window.currentDensityMode = 'minimal';
+                currentMainViewMode = 'realtime';
+                window.currentMainViewMode = 'realtime';
+                setListSubMode('minimal');
+            }
         }
 
         function updateModeSwitchButtons() {
@@ -860,58 +859,51 @@
             if (optRealtime) optRealtime.classList.toggle('active', currentMainViewMode === 'realtime');
             if (optToday) optToday.classList.toggle('active', currentMainViewMode === 'today');
 
-            // 期間プルダウンの表示・値の同期
+            // サブモードプルダウンの表示・値の同期（営業情報時のみ表示）
             const periodSelect = document.getElementById('period-select');
             if (periodSelect) {
                 periodSelect.style.display = (currentMainViewMode === 'today') ? 'inline-block' : 'none';
                 periodSelect.value = currentPeriodMode;
             }
-
-            // 表示密度ボタンのアクティブ切り替え
-            const optMinimal = document.getElementById('opt-minimal');
-            const optCompact = document.getElementById('opt-compact');
-            const optDetailed = document.getElementById('opt-detailed');
-
-            if (optMinimal) optMinimal.classList.toggle('active', currentDensityMode === 'minimal');
-            if (optCompact) optCompact.classList.toggle('active', currentDensityMode === 'compact');
-            if (optDetailed) optDetailed.classList.toggle('active', currentDensityMode === 'detailed');
-
-            // 表示密度コントロール群の表示/非表示（店舗情報時のみ表示）
-            const densityWrapper = document.getElementById('density-control-wrapper');
-            if (densityWrapper) {
-                densityWrapper.style.display = (currentMainViewMode === 'realtime') ? 'inline-flex' : 'none';
-            }
         }
 
         function setListSubMode(mode) {
+            if (mode === 'compact') mode = 'minimal';
             listSubMode = mode;
 
-            if (mode === 'calendar') {
+            if (mode === 'minimal') {
+                currentMainViewMode = 'realtime';
+                currentDensityMode = 'minimal';
+            } else if (mode === 'detailed') {
                 currentMainViewMode = 'today';
-                currentPeriodMode = '28shop';
+                currentPeriodMode = 'detailed';
             } else if (mode === 'today') {
                 currentMainViewMode = 'today';
-            } else if (mode === 'minimal' || mode === 'compact' || mode === 'detailed') {
-                if (currentMainViewMode !== 'today') {
-                    currentMainViewMode = 'realtime';
-                    currentDensityMode = mode;
+                currentPeriodMode = '1';
+            } else if (mode === 'calendar') {
+                currentMainViewMode = 'today';
+                currentPeriodMode = '28shop';
+            } else if (mode === 'matrix') {
+                currentMainViewMode = 'today';
+                if (!['7', '14', '21', '28'].includes(currentPeriodMode)) {
+                    currentPeriodMode = '28';
                 }
             }
 
             updateModeSwitchButtons();
 
+            const showDateControls = (currentMainViewMode === 'today' && currentPeriodMode !== 'detailed');
             const dateArea = document.getElementById('date-selector-area');
             if (dateArea) {
-                dateArea.style.display = (currentMainViewMode === 'today') ? 'inline-flex' : 'none';
+                dateArea.style.display = showDateControls ? 'inline-flex' : 'none';
             }
 
             const todayFilterRow = document.getElementById('today-filter-row');
             if (todayFilterRow) {
-                if (currentMainViewMode === 'today') {
+                if (showDateControls) {
                     todayFilterRow.style.display = 'block';
                 } else {
                     todayFilterRow.style.display = 'none';
-                    // 日別以外のレイアウトになったら、日付指定の営業/休業フィルタを全てONにリセットする
                     const checkboxes = document.querySelectorAll('input[name="today-open-filter"]');
                     checkboxes.forEach(cb => cb.checked = true);
                 }
@@ -920,22 +912,20 @@
             const grid = document.getElementById('shop-grid');
             if (grid) {
                 grid.classList.remove('view-mode-minimal', 'view-mode-compact', 'view-mode-detailed', 'view-mode-today', 'view-mode-calendar');
-                if (currentMainViewMode === 'today' && currentPeriodMode === '28shop') {
-                    grid.classList.add('view-mode-calendar');
-                } else if (currentMainViewMode === 'today') {
-                    if (currentPeriodMode === '1') {
-                        grid.classList.add('view-mode-minimal');
-                    } else {
-                        grid.classList.add('view-mode-calendar');
-                    }
+                if (currentMainViewMode === 'realtime') {
+                    grid.classList.add('view-mode-minimal');
+                } else if (currentPeriodMode === 'detailed') {
+                    grid.classList.add('view-mode-detailed');
+                } else if (currentPeriodMode === '1') {
+                    grid.classList.add('view-mode-today');
                 } else {
-                    grid.classList.add('view-mode-' + currentDensityMode);
+                    grid.classList.add('view-mode-calendar');
                 }
             }
 
             const sidebar = document.getElementById('sidebar-container');
             if (sidebar) {
-                sidebar.style.minWidth = (listSubMode === 'minimal' || (currentMainViewMode === 'realtime' && currentDensityMode === 'minimal')) ? '280px' : '390px';
+                sidebar.style.minWidth = (currentMainViewMode === 'realtime') ? '280px' : '390px';
             }
 
             updateLayout();
@@ -953,9 +943,9 @@
         function setLayoutViewMode(mode) {
             window.layoutViewMode = mode;
             if (mode === 'grid') {
-                setListSubMode('minimal');
+                setMainViewMode('realtime');
             } else if (mode === 'list') {
-                setListSubMode('compact');
+                setPeriodMode('detailed');
             }
             updateLayout();
         }
@@ -1309,22 +1299,20 @@
             const grid = document.getElementById('shop-grid');
 
             grid.className = 'shop-grid';
-            if (currentMainViewMode === 'today') {
-                if (currentPeriodMode === '1') {
-                    grid.classList.add('view-mode-today');
-                } else {
-                    grid.classList.add('view-mode-calendar');
-                }
+            if (currentMainViewMode === 'realtime') {
+                grid.classList.add('view-mode-minimal');
+            } else if (currentPeriodMode === 'detailed') {
+                grid.classList.add('view-mode-detailed');
+            } else if (currentPeriodMode === '1') {
+                grid.classList.add('view-mode-today');
             } else {
-                grid.classList.add('view-mode-' + currentDensityMode);
+                grid.classList.add('view-mode-calendar');
             }
 
             const fullGridShareBtn = document.getElementById('full-grid-share-btn');
             if (fullGridShareBtn) {
                 let showFullShare = true;
-                if (currentMainViewMode === 'today' && currentPeriodMode === '28shop') {
-                    showFullShare = false;
-                } else if (currentMainViewMode === 'realtime' && (currentDensityMode === 'compact' || currentDensityMode === 'detailed')) {
+                if (currentMainViewMode === 'today' && (currentPeriodMode === 'detailed' || currentPeriodMode === '28shop')) {
                     showFullShare = false;
                 }
                 fullGridShareBtn.style.display = showFullShare ? 'inline-flex' : 'none';
@@ -1346,7 +1334,7 @@
             const selectedVisit = Array.from(document.querySelectorAll('input[name="visit-filter"]:checked')).map(cb => cb.value);
 
             const sortSelect = document.getElementById('sort-select');
-            const sortType = sortSelect ? sortSelect.value : 'distance_center';
+            const sortType = sortSelect ? sortSelect.value : 'pref';
 
             grid.innerHTML = '';
             let displayShops = shops.filter(s => s.lat !== undefined && s.lng !== undefined && !isClosedShopExpired(s));
@@ -1471,7 +1459,7 @@
                     return;
                 }
 
-                if (listSubMode === 'today' || currentMainViewMode === 'today') {
+                if (currentMainViewMode === 'today' && currentPeriodMode !== 'detailed') {
                     const selectedTodayOpen = Array.from(document.querySelectorAll('input[name="today-open-filter"]:checked')).map(cb => cb.value);
                     const shifts = getTodayShifts(shop, activeDate);
                     const isShopOpenOnDay = Array.isArray(shifts) && shifts.length > 0;
@@ -1524,9 +1512,11 @@
                     const isDayOpen = !!(Array.isArray(shifts) && shifts.length > 0 && !isPreOpening);
                     item.className = `shop-item ${isVisited ? 'visited' : ''} ${isDayOpen ? 'today-open' : 'today-closed'}`;
 
+                    const isUndecided = shifts === '未定';
                     const todayHoursData = (() => {
                         if (isPreOpening) return { html: `<span>${formatShiftTimeText('オープン前', 'today')}</span>`, text: 'オープン前' };
-                        if (!shifts || shifts.length === 0) return { html: `<span>${formatShiftTimeText('休業', 'today')}</span>`, text: '休業' };
+                        if (isUndecided) return { html: `<span>${formatShiftTimeText('未定', 'today')}</span>`, text: '未定' };
+                        if (!Array.isArray(shifts) || shifts.length === 0) return { html: `<span>${formatShiftTimeText('休業', 'today')}</span>`, text: '休業' };
                         const plainText = shifts.map(([start, end]) => `${formatTime(start)}-${formatTime(end)}`).join(' / ');
                         const htmlContent = shifts.map(([start, end]) => {
                             return `<span>${formatShiftTimeText(`${formatTime(start)}-${formatTime(end)}`, 'today')}</span>`;
@@ -1715,7 +1705,7 @@
                 let maxShiftsInShopRow = 2;
                 dates.forEach(d => {
                     const shifts = getTodayShifts(shop, d.dateObj);
-                    if (shifts && shifts.length > maxShiftsInShopRow) {
+                    if (Array.isArray(shifts) && shifts.length > maxShiftsInShopRow) {
                         maxShiftsInShopRow = shifts.length;
                     }
                 });
@@ -1726,11 +1716,12 @@
                     const tempStatus = getTemporaryStatus(shop, d.dateObj);
                     const shifts = getTodayShifts(shop, d.dateObj);
                     const isPreOpening = isPreOpen(shop, d.dateObj) || (!shop.openedAt || !shop.openedAt.trim());
-                    const isShopOpenOnDay = !!(shifts && shifts.length > 0 && !isPreOpening);
+                    const isUndecided = shifts === '未定';
+                    const isShopOpenOnDay = !!(Array.isArray(shifts) && shifts.length > 0 && !isPreOpening);
                     
                     let hoursHtml = '';
-                    let plainText = isPreOpening ? 'オープン前' : '休業';
-                    if (!shifts || shifts.length === 0) {
+                    let plainText = isPreOpening ? 'オープン前' : (isUndecided ? '未定' : '休業');
+                    if (!Array.isArray(shifts) || shifts.length === 0) {
                         hoursHtml = `<span style="white-space: nowrap; line-height: 1.05; display: inline-block;">${formatShiftTimeText(plainText, 'calendar')}</span>`;
                     } else {
                         plainText = shifts.map(([s, e]) => `${formatTime(s)}-${formatTime(e)}`).join(' / ');

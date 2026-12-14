@@ -1,4 +1,4 @@
-/**
+﻿/**
  * JiroAppShare - 画像生成・SNS共有モジュール
  * 依存: html2canvas, js/common/utils.js, js/common/business-hours.js
  */
@@ -357,17 +357,10 @@
         let period = typeof global.currentPeriodMode !== 'undefined' ? global.currentPeriodMode : null;
         if (!period) {
             const periodSelect = document.getElementById('period-select');
-            period = periodSelect && periodSelect.value ? periodSelect.value : '1';
+            period = periodSelect && periodSelect.value ? periodSelect.value : 'detailed';
         }
 
-        let density = typeof global.currentDensityMode !== 'undefined' ? global.currentDensityMode : null;
-        if (!density) {
-            const optMinimal = document.getElementById('opt-minimal');
-            const optCompact = document.getElementById('opt-compact');
-            if (optMinimal && optMinimal.classList.contains('active')) density = 'minimal';
-            else if (optCompact && optCompact.classList.contains('active')) density = 'compact';
-            else density = 'detailed';
-        }
+        let density = typeof global.currentDensityMode !== 'undefined' ? global.currentDensityMode : 'minimal';
 
         return { mainView, period, density };
     }
