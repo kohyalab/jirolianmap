@@ -62576,5 +62576,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の報告のため、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2132607447907160552",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2132607447907160552",
+    "postedAt": "2026-12-14T22:43:32.000Z",
+    "postText": "ラー油あります！  ※営業時間10時30分〜 15時30分ラストオーダー！ https://t.co/bhii0dgKFE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Df0rBV69tTOhI-VJ1mfGy14kbfhuDek5GpzCUd2uWHpI46v0oWsGoNm6dsMKXWWVoxpUqTTFJZf0KCOnShp6L_liz2UvyxW2eTsYYHWhz5sPwGjXhlzxNXhgsA35Q1DK6N7GZyJK4FjqoVxGWq-NYQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業時間の案内であり、変更はありません。"
   }
 ]
