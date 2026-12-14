@@ -1741,25 +1741,25 @@
             <div class="resizer" id="drag-resizer" style="display:none;"></div>
             <div class="sidebar-container" id="sidebar-container">
                 <div class="list-header-controls" id="list-header-controls">
-                    <div class="mode-switch" role="group" aria-label="リスト表示モード" id="view-mode-control-wrapper">
-                        <button type="button" class="mode-switch-option" id="opt-minimal"
-                            onclick="setListSubMode('minimal')">最小</button>
-                        <button type="button" class="mode-switch-option active" id="opt-compact"
-                            onclick="setListSubMode('compact')">コンパクト</button>
-                        <button type="button" class="mode-switch-option" id="opt-detailed"
-                            onclick="setListSubMode('detailed')">詳細</button>
+                    <div class="mode-switch" role="group" aria-label="目的ビュー" id="main-view-control-wrapper">
+                        <button type="button" class="mode-switch-option active" id="opt-realtime"
+                            onclick="setMainViewMode('realtime')">現在の営業状況</button>
                         <button type="button" class="mode-switch-option" id="opt-today"
-                            onclick="setListSubMode('today')">日別</button>
-                        <button type="button" class="mode-switch-option" id="opt-calendar"
-                            onclick="setListSubMode('calendar')">カレンダー</button>
+                            onclick="setMainViewMode('today')">営業情報</button>
                     </div>
+                    <select id="period-select" class="sort-select" onchange="setPeriodMode(this.value)" style="display: none;">
+                        <option value="detailed" selected>詳細</option>
+                        <option value="1">日別</option>
+                        <option value="28shop">店舗別</option>
+                        <option value="28">一覧</option>
+                    </select>
                     <div id="sort-control-wrapper"
                         style="display: flex; align-items: center; gap: 6px; margin-left: auto;">
                         <button type="button" class="sns-share-btn" id="full-grid-share-btn" onclick="shareFullGridImage(event)" aria-label="全店舗の営業状況を共有" title="全店舗の営業状況を共有" style="display:none; padding: 3px 6px; border: 1px solid var(--border-color); border-radius: 4px; background: #141414;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg></button>
                         <select id="sort-select" class="sort-select" onchange="onSortChange()">
-                            <option value="distance_user" disabled">距離順（現在地）</option>
+                            <option value="distance_user" disabled>距離順（現在地）</option>
                             <option value="distance_center">距離順（地図中心）</option>
-                            <option value="pref">都道府県順</option>
+                            <option value="pref" selected>都道府県順</option>
                             <option value="opened">開店日順</option>
                             <option value="hours">営業時間順</option>
                             <option value="name">50音順</option>
@@ -1780,7 +1780,8 @@
                                 <line x1="3" y1="10" x2="21" y2="10"></line>
                             </svg></span>
                     </div>
-                    <span style="font-size: 0.8rem; color: #ccc;">の営業状況</span>
+                    <button type="button" onclick="setSelectedDate(getLocalDateKey(new Date()))" title="今日の日付を選択" style="padding: 2px 6px; font-size: 0.72rem; height: 24px; border-radius: 4px; background: #141414; border: 1px solid var(--border-color); color: var(--jiro-yellow); cursor: pointer; white-space: nowrap;">今日</button>
+                    <span id="date-selector-suffix" style="font-size: 0.8rem; color: #ccc;">の営業状況</span>
                 </div>
                 <div class="container">
                     <div class="shop-grid" id="shop-grid"></div>
@@ -2025,7 +2026,9 @@
             return {};
         })();
 
-        let listSubMode = 'compact';
+        let listSubMode = 'minimal';
+        let currentMainViewMode = 'realtime';
+        let currentPeriodMode = 'detailed';
         let selectedDateKey = getLocalDateKey(new Date());
 
         let isShowMap = true;
@@ -2179,8 +2182,21 @@
             return shifts.map(([start, end]) => `${formatTime(start)}-${formatTime(end)}`).join(', ');
         }
 
+        function switchToTodayView(dateStr) {
+            if (!dateStr) return;
+            const minDate = getLocalDateKey(new Date());
+            const safeDate = dateStr < minDate ? minDate : dateStr;
+            selectedDateKey = safeDate;
+            const dateInput = document.getElementById('date-selector');
+            if (dateInput) {
+                dateInput.min = minDate;
+                dateInput.value = safeDate;
+            }
+            setPeriodMode('1');
+        }
+
         function getEffectiveDisplayDate() {
-            return listSubMode === 'today' ? getSelectedDateObject() : new Date();
+            return (listSubMode === 'today' || listSubMode === 'calendar' || listSubMode === 'matrix') ? getSelectedDateObject() : new Date();
         }
 
         function getLocalDateKey(date = new Date()) {
@@ -3080,12 +3096,25 @@
             hideElements.forEach(el => el.style.visibility = 'hidden');
 
             try {
-                const origCanvas = await html2canvas(targetElement, {
+                const rect = targetElement.getBoundingClientRect();
+                const targetW = Math.ceil(Math.max(targetElement.offsetWidth || 0, rect.width || 0, targetElement.scrollWidth || 0));
+                const targetH = Math.ceil(Math.max(targetElement.offsetHeight || 0, rect.height || 0, targetElement.scrollHeight || 0));
+                const isWideTable = targetW > 1200;
+                const html2canvasOpts = {
                     backgroundColor: '#1e1e1e',
-                    scale: 2,
+                    scale: isWideTable ? 1.5 : 2,
                     useCORS: true,
                     logging: false
-                });
+                };
+                if (isWideTable) {
+                    html2canvasOpts.scrollX = 0;
+                    html2canvasOpts.scrollY = 0;
+                    html2canvasOpts.width = targetW;
+                    html2canvasOpts.height = targetH;
+                    html2canvasOpts.windowWidth = targetW + 60;
+                    html2canvasOpts.windowHeight = targetH + 60;
+                }
+                const origCanvas = await html2canvas(targetElement, html2canvasOpts);
 
                 hideElements.forEach(el => el.style.visibility = '');
 
@@ -3308,6 +3337,11 @@
                 shareText = `【${dateFormatted}のラーメン二郎営業情報】\nhttps://app.jirolianmap.com/\n#ラーメン二郎 #二郎 #営業情報 #ジロリアンマップ`;
                 currentShareTarget = { container: grid, shop: null, layoutType: 'today', fileName, shareText, btnElement: event ? event.currentTarget : null };
                 executeImageShare();
+            } else if (listSubMode === 'matrix') {
+                fileName = `営業スケジュール（28日間_${dateYmd}）_${getTimestampStr()}`;
+                shareText = `【ラーメン二郎 28日間営業スケジュール】\nhttps://app.jirolianmap.com/\n#ラーメン二郎 #二郎 #営業情報 #ジロリアンマップ`;
+                currentShareTarget = { container: grid, shop: null, layoutType: 'matrix', fileName, shareText, btnElement: event ? event.currentTarget : null };
+                executeImageShare();
             }
         }
 
@@ -3378,6 +3412,24 @@
                     container.style.gridTemplateColumns = 'repeat(6, 82px)';
                     container.style.justifyContent = 'center';
                     container.style.margin = '0 auto';
+                } else if (layoutType === 'matrix') {
+                    const wrapper = container.querySelector('.matrix-schedule-wrapper');
+                    if (wrapper) {
+                        modifiedElements.push({
+                            el: wrapper,
+                            origHeight: wrapper.style.height,
+                            origMinHeight: wrapper.style.maxHeight,
+                            origDisplay: wrapper.style.overflow
+                        });
+                        wrapper.style.height = 'auto';
+                        wrapper.style.maxHeight = 'none';
+                        wrapper.style.overflow = 'visible';
+                        const table = wrapper.querySelector('table');
+                        const fullW = table ? Math.ceil(table.scrollWidth) : wrapper.scrollWidth;
+                        container.style.width = `${fullW + 16}px`;
+                        container.style.maxWidth = 'none';
+                        container.style.boxSizing = 'border-box';
+                    }
                 }
 
                 // 最小レイアウトにおけるステータス非表示時の表示調整（次回営業情報非表示 ＆ 枠線・背景色・文字色の書式解除）
@@ -3574,7 +3626,7 @@
                             }
                         }
                     }
-                } else if (layoutType === 'minimal' || layoutType === 'today') {
+                } else if (layoutType === 'minimal' || layoutType === 'today' || layoutType === 'matrix') {
                     // 全店舗共有時のヘッダー凡例ブロック（先頭に追加）
                     const activeDate = getEffectiveDisplayDate();
                     const dayNames = ['日', '月', '火', '水', '木', '金', '土'];
@@ -3680,6 +3732,17 @@
                                 ${hasTempSchedule ? '<span style="color:#ff9f43; font-weight:normal; margin-left:auto; text-align:right;">臨時営業/休業</span>' : ''}
                             </div>
                         `;
+                    } else if (layoutType === 'matrix') {
+                        headerBlock.innerHTML = `
+                            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #2a2a2a; padding-bottom:4px;">
+                                <span style="font-weight:bold; color:var(--jiro-yellow);">ラーメン二郎 営業スケジュール一覧（${dateFormatted}〜28日間）</span>
+                            </div>
+                            <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+                                <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; border-radius:2px; background:rgba(46,125,50,0.8); border:1px solid #4caf50;"></span> 営業日</span>
+                                <span style="display:inline-flex; align-items:center; gap:4px;"><span style="width:10px; height:10px; border-radius:2px; background:rgba(97,97,97,0.8); border:1px solid #9e9e9e;"></span> 休業日</span>
+                                <span style="color:#ff9f43; font-weight:normal; margin-left:auto; text-align:right;">臨時営業/休業</span>
+                            </div>
+                        `;
                     }
 
                     container.prepend(headerBlock);
@@ -3720,7 +3783,14 @@
                         if (item.origBorderColor !== undefined) item.el.style.borderColor = item.origBorderColor;
                         if (item.origColor !== undefined) item.el.style.color = item.origColor;
                         if (item.origHeight !== undefined) item.el.style.height = item.origHeight;
-                        if (item.origMinHeight !== undefined) item.el.style.minHeight = item.origMinHeight;
+                        if (item.origMinHeight !== undefined) {
+                            if (item.el.classList && item.el.classList.contains('matrix-schedule-wrapper')) {
+                                item.el.style.maxHeight = item.origMinHeight;
+                                item.el.style.overflow = item.origDisplay || 'auto';
+                            } else {
+                                item.el.style.minHeight = item.origMinHeight;
+                            }
+                        }
                         if (item.origAlignSelf !== undefined) item.el.style.alignSelf = item.origAlignSelf;
                     }
                 });
@@ -3783,7 +3853,14 @@
                         if (item.origBorderColor !== undefined) item.el.style.borderColor = item.origBorderColor;
                         if (item.origColor !== undefined) item.el.style.color = item.origColor;
                         if (item.origHeight !== undefined) item.el.style.height = item.origHeight;
-                        if (item.origMinHeight !== undefined) item.el.style.minHeight = item.origMinHeight;
+                        if (item.origMinHeight !== undefined) {
+                            if (item.el.classList && item.el.classList.contains('matrix-schedule-wrapper')) {
+                                item.el.style.maxHeight = item.origMinHeight;
+                                item.el.style.overflow = item.origDisplay || 'auto';
+                            } else {
+                                item.el.style.minHeight = item.origMinHeight;
+                            }
+                        }
                         if (item.origAlignSelf !== undefined) item.el.style.alignSelf = item.origAlignSelf;
                     }
                 });
@@ -4054,33 +4131,92 @@
             }
         }
 
+        function setMainViewMode(viewMode) {
+            currentMainViewMode = viewMode;
+            window.currentMainViewMode = viewMode;
+            if (viewMode === 'today') {
+                applyPeriodMode(currentPeriodMode);
+            } else {
+                setListSubMode('minimal');
+            }
+        }
+
+        function setPeriodMode(period) {
+            currentPeriodMode = period;
+            window.currentPeriodMode = period;
+            currentMainViewMode = 'today';
+            window.currentMainViewMode = 'today';
+            applyPeriodMode(period);
+        }
+
+        function applyPeriodMode(period) {
+            if (period === 'detailed') {
+                setListSubMode('detailed');
+            } else if (period === '28shop') {
+                setListSubMode('calendar');
+            } else if (period === '1') {
+                setListSubMode('today');
+            } else {
+                setListSubMode('matrix');
+            }
+        }
+
+        function updateModeSwitchButtons() {
+            window.currentMainViewMode = currentMainViewMode;
+            window.currentPeriodMode = currentPeriodMode;
+            const optRealtime = document.getElementById('opt-realtime');
+            const optToday = document.getElementById('opt-today');
+            if (optRealtime) optRealtime.classList.toggle('active', currentMainViewMode === 'realtime');
+            if (optToday) optToday.classList.toggle('active', currentMainViewMode === 'today');
+
+            const periodSelect = document.getElementById('period-select');
+            if (periodSelect) {
+                periodSelect.style.display = (currentMainViewMode === 'today') ? 'inline-block' : 'none';
+                periodSelect.value = currentPeriodMode;
+            }
+        }
+
         function setListSubMode(mode) {
+            if (mode === 'compact') mode = 'minimal';
             listSubMode = mode;
-            document.getElementById('opt-minimal').classList.toggle('active', mode === 'minimal');
-            document.getElementById('opt-compact').classList.toggle('active', mode === 'compact');
-            document.getElementById('opt-detailed').classList.toggle('active', mode === 'detailed');
-            document.getElementById('opt-today').classList.toggle('active', mode === 'today');
-            document.getElementById('opt-calendar').classList.toggle('active', mode === 'calendar');
+
+            if (mode === 'minimal') {
+                currentMainViewMode = 'realtime';
+            } else if (mode === 'detailed') {
+                currentMainViewMode = 'today';
+                currentPeriodMode = 'detailed';
+            } else if (mode === 'today') {
+                currentMainViewMode = 'today';
+                currentPeriodMode = '1';
+            } else if (mode === 'calendar') {
+                currentMainViewMode = 'today';
+                currentPeriodMode = '28shop';
+            } else if (mode === 'matrix') {
+                currentMainViewMode = 'today';
+                currentPeriodMode = '28';
+            }
+
+            updateModeSwitchButtons();
+
+            const showDateControls = (mode === 'today' || mode === 'calendar' || mode === 'matrix');
             const dateArea = document.getElementById('date-selector-area');
             if (dateArea) {
-                dateArea.classList.toggle('is-visible', mode === 'today');
+                dateArea.classList.toggle('is-visible', showDateControls);
+            }
+            const dateSuffix = document.getElementById('date-selector-suffix');
+            if (dateSuffix) {
+                dateSuffix.textContent = (mode === 'today') ? 'の営業状況' : 'からの28日間';
             }
 
             const todayFilterRow = document.getElementById('today-filter-row');
             if (todayFilterRow) {
-                if (mode === 'today') {
+                if (showDateControls) {
                     todayFilterRow.style.display = 'block';
                 } else {
                     todayFilterRow.style.display = 'none';
-                    // 日別以外のレイアウトになったら、日付指定の営業/休業フィルタを全てONにリセットする
                     const checkboxes = document.querySelectorAll('input[name="today-open-filter"]');
                     checkboxes.forEach(cb => cb.checked = true);
                 }
-            }
-
-            const grid = document.getElementById('shop-list-grid');
-            if (grid) {
-                grid.classList.toggle('view-mode-calendar', mode === 'calendar');
             }
 
             const sidebar = document.getElementById('sidebar-container');
@@ -4089,6 +4225,30 @@
             }
 
             render();
+        }
+
+        function updateMatrixWrapperHeight() {
+            const wrapper = document.querySelector('.matrix-schedule-wrapper');
+            const containerEl = document.querySelector('.container');
+            const isMatrixMode = (listSubMode === 'matrix');
+            if (!wrapper || !isMatrixMode) {
+                if (containerEl && !isMatrixMode) {
+                    containerEl.style.padding = '';
+                    containerEl.style.overflow = '';
+                }
+                return;
+            }
+            const footer = document.getElementById('app-footer');
+            const isFooterCollapsed = footer ? footer.classList.contains('is-collapsed') : false;
+            const footerHeight = (footer && !isFooterCollapsed) ? footer.offsetHeight : 0;
+            const rect = wrapper.getBoundingClientRect();
+            const availableHeight = Math.max(100, Math.floor(window.innerHeight - rect.top - footerHeight));
+            wrapper.style.maxHeight = `${availableHeight}px`;
+            wrapper.style.height = `${availableHeight}px`;
+            if (containerEl) {
+                containerEl.style.padding = '0';
+                containerEl.style.overflow = 'hidden';
+            }
         }
 
         function updateLayout() {
@@ -4135,6 +4295,7 @@
 
             updateSortDropdownOptions();
             setTimeout(() => map.invalidateSize(), 50);
+            setTimeout(updateMatrixWrapperHeight, 30);
         }
 
         function toggleWideComponent(component) {
@@ -4345,19 +4506,17 @@
             grid.className = 'shop-grid';
             if (listSubMode === 'minimal') {
                 grid.classList.add('view-mode-minimal');
-            } else if (listSubMode === 'compact') {
-                grid.classList.add('view-mode-compact');
             } else if (listSubMode === 'detailed') {
                 grid.classList.add('view-mode-detailed');
             } else if (listSubMode === 'today') {
                 grid.classList.add('view-mode-today');
-            } else if (listSubMode === 'calendar') {
+            } else if (listSubMode === 'calendar' || listSubMode === 'matrix') {
                 grid.classList.add('view-mode-calendar');
             }
 
             const fullGridShareBtn = document.getElementById('full-grid-share-btn');
             if (fullGridShareBtn) {
-                fullGridShareBtn.style.display = (listSubMode === 'minimal' || listSubMode === 'today') ? 'inline-flex' : 'none';
+                fullGridShareBtn.style.display = (listSubMode === 'minimal' || listSubMode === 'today' || listSubMode === 'matrix') ? 'inline-flex' : 'none';
             }
 
             const preOpenChip = document.getElementById('filter-chip-preopen');
@@ -4376,7 +4535,7 @@
             const selectedVisit = Array.from(document.querySelectorAll('input[name="visit-filter"]:checked')).map(cb => cb.value);
 
             const sortSelect = document.getElementById('sort-select');
-            const sortType = sortSelect ? sortSelect.value : 'distance_center';
+            const sortType = sortSelect ? sortSelect.value : 'pref';
 
             grid.innerHTML = '';
             let displayShops = shops.filter(s => s.lat !== undefined && s.lng !== undefined && !isClosedShopExpired(s));
@@ -4464,6 +4623,8 @@
 
             const fragment = document.createDocumentFragment();
             let visibleShopCount = 0;
+            const visibleShops = [];
+            const isMatrixMode = (listSubMode === 'matrix');
 
             displayShops.forEach(shop => {
                 const isVisited = !!visitedState[shop.id];
@@ -4481,7 +4642,7 @@
                     return;
                 }
 
-                if (listSubMode === 'today') {
+                if (listSubMode === 'today' || listSubMode === 'calendar' || listSubMode === 'matrix') {
                     const selectedTodayOpen = Array.from(document.querySelectorAll('input[name="today-open-filter"]:checked')).map(cb => cb.value);
                     const shifts = getTodayShifts(shop, activeDate);
                     const isShopOpenOnDay = Array.isArray(shifts) && shifts.length > 0;
@@ -4508,6 +4669,11 @@
 
                 updateMarkerVisibility(shop.id, true);
                 visibleShopCount++;
+                visibleShops.push(shop);
+
+                if (isMatrixMode) {
+                    return;
+                }
 
                 const item = document.createElement('div');
                 const displayName = (shop.shortName && shop.shortName.trim()) ? shop.shortName.trim() : shop.name;
@@ -4650,9 +4816,125 @@
                 fragment.appendChild(item);
             });
 
-            grid.appendChild(fragment);
+            const containerEl = grid.closest('.container');
+            if (containerEl) {
+                if (isMatrixMode) {
+                    containerEl.style.overflow = 'hidden';
+                    containerEl.style.padding = '0';
+                } else {
+                    containerEl.style.overflow = '';
+                    containerEl.style.padding = '';
+                }
+            }
+
+            if (isMatrixMode) {
+                grid.innerHTML = renderMatrixScheduleTable(visibleShops, activeDate, 28);
+            } else {
+                grid.appendChild(fragment);
+            }
             updateVisibleCount(visibleShopCount);
             updateStats();
+            setTimeout(updateMatrixWrapperHeight, 30);
+        }
+
+        function getDateDayColorStyle(dateObj) {
+            if (isJapaneseHoliday(dateObj) || dateObj.getDay() === 0) {
+                return 'color: var(--jiro-red);';
+            } else if (dateObj.getDay() === 6) {
+                return 'color: #60a5fa;';
+            }
+            return 'color: #ffffff;';
+        }
+
+        function renderMatrixScheduleTable(displayShops, startDate, daysCount = 28) {
+            const dayNames = ['日', '月', '火', '水', '木', '金', '土'];
+            const baseDate = new Date(startDate);
+            const dates = [];
+
+            for (let i = 0; i < daysCount; i++) {
+                const targetDate = new Date(baseDate);
+                targetDate.setDate(baseDate.getDate() + i);
+                const month = targetDate.getMonth() + 1;
+                const dateNum = targetDate.getDate();
+                const dayOfWeek = dayNames[targetDate.getDay()];
+                dates.push({ dateObj: targetDate, label: `${month}/${dateNum}(${dayOfWeek})` });
+            }
+
+            let thsHtml = dates.map(d => {
+                const dayColorStyle = getDateDayColorStyle(d.dateObj);
+                const dStr = getLocalDateKey(d.dateObj);
+                return `<th style="padding: 3px 3px; min-width: 52px; box-sizing: border-box; border: none; background-color: #1a1a1a; ${dayColorStyle} font-size: 0.62rem; font-weight: normal; white-space: nowrap; position: sticky; top: 0; z-index: 10; cursor: pointer; text-align: center; line-height: 1.1;" title="${d.label} の日別表示を表示" onclick="switchToTodayView('${dStr}')">${d.label}</th>`;
+            }).join('');
+
+            let rowsHtml = '';
+            displayShops.forEach(shop => {
+                const displayName = (shop.shortName && shop.shortName.trim()) ? shop.shortName.trim() : shop.name;
+
+                let maxShiftsInShopRow = 2;
+                dates.forEach(d => {
+                    const shifts = getTodayShifts(shop, d.dateObj);
+                    if (Array.isArray(shifts) && shifts.length > maxShiftsInShopRow) {
+                        maxShiftsInShopRow = shifts.length;
+                    }
+                });
+
+                const cellMinHeight = Math.max(32, 10 + (maxShiftsInShopRow * 11));
+
+                let tdsHtml = dates.map(d => {
+                    const tempStatus = getTemporaryStatus(shop, d.dateObj);
+                    const shifts = getTodayShifts(shop, d.dateObj);
+                    const isPreOpening = isPreOpen(shop, d.dateObj) || (!shop.openedAt || !shop.openedAt.trim());
+                    const isUndecided = shifts === '未定';
+                    const isShopOpenOnDay = !!(Array.isArray(shifts) && shifts.length > 0 && !isPreOpening);
+
+                    let hoursHtml = '';
+                    let plainText = isPreOpening ? 'オープン前' : (isUndecided ? '未定' : '休業');
+                    if (!Array.isArray(shifts) || shifts.length === 0) {
+                        hoursHtml = `<span style="white-space: nowrap; line-height: 1.05; display: inline-block;">${formatShiftTimeText(plainText, 'calendar')}</span>`;
+                    } else {
+                        plainText = shifts.map(([s, e]) => `${formatTime(s)}-${formatTime(e)}`).join(' / ');
+                        hoursHtml = shifts.map(([s, e]) => `<span style="white-space: nowrap; line-height: 1.05; display: inline-block;">${formatShiftTimeText(`${formatTime(s)}-${formatTime(e)}`, 'calendar')}</span>`).join('');
+                    }
+
+                    const textClass = tempStatus ? 'is-temp' : (isShopOpenOnDay ? 'is-open' : 'is-closed');
+                    const bgBorderClass = isShopOpenOnDay ? 'today-open' : 'today-closed';
+
+                    return `
+                        <td style="padding: 0; min-width: 52px; box-sizing: border-box; border: none; vertical-align: middle; text-align: center;">
+                            <div class="calendar-cell ${bgBorderClass}" style="padding: 2px 2px; height: ${cellMinHeight}px; min-height: ${cellMinHeight}px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; border-radius: 4px; cursor: pointer;" title="${shop.name} の詳細情報を表示" onclick="handleShopSelect('${shop.id}')">
+                                <div class="today-summary-card">
+                                    <div class="today-hours-text ${textClass}" style="font-size: 0.64rem; line-height: 1.05;" title="${plainText}">${hoursHtml}</div>
+                                </div>
+                            </div>
+                        </td>
+                    `;
+                }).join('');
+
+                rowsHtml += `
+                    <tr>
+                        <td style="padding: 3px 3px; width: 72px; min-width: 72px; max-width: 72px; box-sizing: border-box; border: none; background-color: #1e1e1e; font-weight: normal; text-align: center; color: var(--jiro-yellow); font-size: 0.62rem; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; position: sticky; left: 0; z-index: 5; cursor: pointer;" title="${shop.name}" onclick="handleShopSelect('${shop.id}')">
+                            ${displayName}
+                        </td>
+                        ${tdsHtml}
+                    </tr>
+                `;
+            });
+
+            return `
+                <div class="matrix-schedule-wrapper" style="grid-column: 1 / -1; width: 100%; height: auto; max-height: calc(100vh - 175px); overflow-x: auto; overflow-y: auto; border: none; border-radius: 6px; background: #141414;">
+                    <table style="width: 100%; min-width: max-content; table-layout: fixed; border-collapse: separate; border-spacing: 3px 3px; border: none; font-family: inherit;">
+                        <thead>
+                            <tr>
+                                <th style="padding: 3px 3px; width: 72px; min-width: 72px; max-width: 72px; box-sizing: border-box; border: none; background-color: #1a1a1a; position: sticky; top: 0; left: 0; z-index: 20;"></th>
+                                ${thsHtml}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${rowsHtml}
+                        </tbody>
+                    </table>
+                </div>
+            `;
         }
 
         function updateMarkerVisibility(shopId, isVisible) {
@@ -4710,10 +4992,6 @@
             }
 
             updateSortDropdownOptions();
-            const sortSelect = document.getElementById('sort-select');
-            if (sortSelect && sortSelect.value !== 'distance_user') {
-                sortSelect.value = 'distance_user';
-            }
 
             render();
         }
@@ -4986,6 +5264,11 @@
             window.openShareOptionsModal = openShareOptionsModal;
             window.closeShareOptionsModal = closeShareOptionsModal;
             window.setListSubMode = setListSubMode;
+            window.setMainViewMode = setMainViewMode;
+            window.setPeriodMode = setPeriodMode;
+            window.renderMatrixScheduleTable = renderMatrixScheduleTable;
+            window.switchToTodayView = switchToTodayView;
+            window.setSelectedDate = setSelectedDate;
             window.shareFullGridImage = shareFullGridImage;
             window.executeImageShare = executeImageShare;
             window.toggleVisit = toggleVisit;
@@ -5002,6 +5285,7 @@
 
         window.addEventListener('resize', () => {
             updateLayout();
+            setTimeout(updateMatrixWrapperHeight, 30);
         });
 
         window.addEventListener('DOMContentLoaded', initApp);
