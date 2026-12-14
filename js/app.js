@@ -75,7 +75,7 @@
         let selectedDateKey = getLocalDateKey(new Date());
 
         let isShowMap = true;
-        let isShowList = true;
+        let isShowList = false;
         let narrowViewMode = 'map';
 
         let userCoords = null;
@@ -135,7 +135,7 @@
         }
 
         function getEffectiveDisplayDate() {
-            return currentMainViewMode === 'today' ? getSelectedDateObject() : new Date();
+            return (currentMainViewMode === 'today' && currentPeriodMode !== 'detailed') ? getSelectedDateObject() : new Date();
         }
 
         function getLocalDateKey(date = new Date()) {
@@ -869,7 +869,15 @@
 
         function setListSubMode(mode) {
             if (mode === 'compact') mode = 'minimal';
+            if (mode === 'all') mode = 'matrix';
             listSubMode = mode;
+            if (typeof isAppInitialized !== 'undefined' && isAppInitialized && isMapActive) {
+                isMapActive = false;
+                window.isMapActive = false;
+                isShowMap = false;
+                isShowList = true;
+                narrowViewMode = 'list';
+            }
 
             if (mode === 'minimal') {
                 currentMainViewMode = 'realtime';
@@ -925,7 +933,7 @@
 
             const sidebar = document.getElementById('sidebar-container');
             if (sidebar) {
-                sidebar.style.minWidth = (currentMainViewMode === 'realtime') ? '280px' : '390px';
+                sidebar.style.minWidth = '0';
             }
 
             updateLayout();
@@ -933,10 +941,19 @@
         }
         window.setListSubMode = setListSubMode;
 
-        function toggleMapActive() {
-            isMapActive = !isMapActive;
+        function setPrimaryView(mode) {
+            isMapActive = (mode === 'map');
             window.isMapActive = isMapActive;
+            isShowMap = isMapActive;
+            isShowList = !isMapActive;
+            narrowViewMode = isMapActive ? 'map' : 'list';
             updateLayout();
+            render();
+        }
+        window.setPrimaryView = setPrimaryView;
+
+        function toggleMapActive() {
+            setPrimaryView(isMapActive ? 'list' : 'map');
         }
         window.toggleMapActive = toggleMapActive;
 
@@ -947,77 +964,30 @@
             } else if (mode === 'list') {
                 setPeriodMode('detailed');
             }
-            updateLayout();
+            setPrimaryView('list');
         }
         window.setLayoutViewMode = setLayoutViewMode;
 
         function updateLayout() {
-            const isWide = window.innerWidth >= 900;
             const mapWrapper = document.getElementById('map-wrapper');
             const sidebar = document.getElementById('sidebar-container');
             const resizer = document.getElementById('drag-resizer');
             const container = document.getElementById('layout-switch-group');
 
-            sidebar.style.minWidth = (listSubMode === 'minimal') ? '280px' : '390px';
-
-            if (isWide) {
-                // ワイド画面: 地図ONなら地図+リスト(2ペイン)、地図OFFならリスト100%全幅
-                if (isMapActive) {
-                    mapWrapper.style.display = 'block';
-                    sidebar.style.display = 'flex';
-                    resizer.style.display = 'block';
-                    if (sidebar.style.width === '100%') sidebar.style.width = '380px';
-                } else {
-                    mapWrapper.style.display = 'none';
-                    sidebar.style.display = 'flex';
-                    sidebar.style.width = '100%';
-                    resizer.style.display = 'none';
-                }
-            } else {
-                // 狭い画面 (スマホ): 地図ONなら地図のみ、地図OFFならリストのみ
-                resizer.style.display = 'none';
+            if (resizer) resizer.style.display = 'none';
+            if (sidebar) {
                 sidebar.style.width = '100%';
-                if (isMapActive) {
-                    mapWrapper.style.display = 'block';
-                    sidebar.style.display = 'none';
-                } else {
-                    mapWrapper.style.display = 'none';
-                    sidebar.style.display = 'flex';
-                }
+                sidebar.style.minWidth = '0';
+                sidebar.style.display = isMapActive ? 'none' : 'flex';
+            }
+            if (mapWrapper) {
+                mapWrapper.style.display = isMapActive ? 'block' : 'none';
             }
 
             if (container) {
-                const isGridActive = (listSubMode === 'minimal');
-                const isListActive = (listSubMode === 'compact' || listSubMode === 'detailed');
                 container.innerHTML = `
-                    <div class="layout-icon-btn-group">
-                        <button type="button" class="layout-icon-btn ${isMapActive ? 'active' : ''}" onclick="toggleMapActive()" title="地図表示切替" aria-label="地図表示切替">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
-                                <line x1="8" y1="2" x2="8" y2="18"></line>
-                                <line x1="16" y1="6" x2="16" y2="22"></line>
-                            </svg>
-                        </button>
-                        <div class="layout-btn-divider"></div>
-                        <button type="button" class="layout-icon-btn ${isGridActive ? 'active' : ''}" onclick="setLayoutViewMode('grid')" title="グリッド表示" aria-label="グリッド表示">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <rect x="3" y="3" width="7" height="7"></rect>
-                                <rect x="14" y="3" width="7" height="7"></rect>
-                                <rect x="14" y="14" width="7" height="7"></rect>
-                                <rect x="3" y="14" width="7" height="7"></rect>
-                            </svg>
-                        </button>
-                        <button type="button" class="layout-icon-btn ${isListActive ? 'active' : ''}" onclick="setLayoutViewMode('list')" title="リスト表示" aria-label="リスト表示">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <line x1="8" y1="6" x2="21" y2="6"></line>
-                                <line x1="8" y1="12" x2="21" y2="12"></line>
-                                <line x1="8" y1="18" x2="21" y2="18"></line>
-                                <line x1="3" y1="6" x2="3.01" y2="6"></line>
-                                <line x1="3" y1="12" x2="3.01" y2="12"></line>
-                                <line x1="3" y1="18" x2="3.01" y2="18"></line>
-                            </svg>
-                        </button>
-                    </div>
+                    <button type="button" class="mode-switch-option ${isMapActive ? 'active' : ''}" onclick="setPrimaryView('map')">地図</button>
+                    <button type="button" class="mode-switch-option ${!isMapActive ? 'active' : ''}" onclick="setPrimaryView('list')">リスト</button>
                 `;
             }
 
@@ -1027,14 +997,11 @@
         }
 
         function toggleWideComponent(component) {
-            if (component === 'map') {
-                toggleMapActive();
-            }
+            setPrimaryView(component === 'map' ? 'map' : 'list');
         }
 
         function setNarrowView(mode) {
-            isMapActive = (mode === 'map');
-            updateLayout();
+            setPrimaryView(mode === 'map' ? 'map' : 'list');
         }
 
         function updateSortDropdownOptions() {
@@ -1054,7 +1021,7 @@
             const distCenterOpt = sortSelect.querySelector('option[value="distance_center"]');
 
             if (distUserOpt) distUserOpt.disabled = !userCoords;
-            if (distCenterOpt) distCenterOpt.disabled = !isShowMap && (window.innerWidth >= 900 ? !isShowMap : narrowViewMode !== 'map');
+            if (distCenterOpt) distCenterOpt.disabled = false;
         }
 
         function onSortChange() {
@@ -1217,7 +1184,7 @@
         }
 
         function handleShopSelect(shopId) {
-            const isMapVisible = isShowMap && (window.innerWidth >= 900 || narrowViewMode === 'map');
+            const isMapVisible = isMapActive;
 
             if (!isMapVisible) {
                 showGridShopPopup(shopId);
@@ -1565,7 +1532,7 @@
                     </div>
                 </div>
             `;
-                } else if (listSubMode === 'calendar' || (currentMainViewMode === 'today' && currentPeriodMode === '28_shop')) {
+                } else if (listSubMode === 'calendar' || (currentMainViewMode === 'today' && currentPeriodMode === '28shop')) {
                     item.onclick = (e) => {
                         if (e.target.tagName !== 'BUTTON' && e.target.tagName !== 'A') {
                             handleShopSelect(shop.id);
