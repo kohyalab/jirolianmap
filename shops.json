@@ -287,18 +287,27 @@
     "id": "sengawa",
     "name": "仙川店",
     "kana": "センガワテン",
+    "shortName": "仙川",
+    "prefCode": "13",
+    "cityCode": "13208",
     "addressText": "仙川町1丁目10-17",
     "lat": 35.66178057812209,
     "lng": 139.5838900256975,
+    "openedAt": "1995-10-16",
+    "closedAt": null,
     "urls": {
       "pc": "https://ramen-jiro-pc3.com/sengawa/",
       "rdb": "https://ramendb.supleks.jp/s/2748.html",
       "tabelog": "https://tabelog.com/tokyo/A1326/A132601/13000699/"
     },
     "x": "senjiro26",
+    "instagram": "",
     "ticketTiming": "",
-    "openedAt": "1995-10-16",
-    "closedAt": null,
+    "soupType": "",
+    "renge": "",
+    "takeout": "",
+    "hoursNotes": "",
+    "remarks": "",
     "temporary": [
       {
         "startDate": "2026-08-10",
@@ -314,7 +323,6 @@
             21
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/senjiro26/status/2114953519484875092",
         "_isAiImported": true
       },
@@ -322,7 +330,6 @@
         "startDate": "2026-12-14",
         "endDate": "2026-12-14",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/senjiro26/status/2127644777542017054",
         "_isAiImported": true
       },
@@ -330,7 +337,6 @@
         "startDate": "2026-12-30",
         "endDate": "2026-12-30",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/senjiro26/status/2127644777542017054",
         "_isAiImported": true
       },
@@ -338,15 +344,13 @@
         "startDate": "2026-12-31",
         "endDate": "2026-12-31",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/senjiro26/status/2127644777542017054",
         "_isAiImported": true
       },
       {
         "startDate": "2027-01-02",
-        "endDate": "2027-01-02",
+        "endDate": "2027-01-04",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/senjiro26/status/2127644777542017054",
         "_isAiImported": true
       }
@@ -390,16 +394,7 @@
       ],
       "6": []
     },
-    "holidayShifts": [],
-    "remarks": "",
-    "hoursNotes": "",
-    "instagram": "",
-    "shortName": "仙川",
-    "soupType": "",
-    "renge": "",
-    "takeout": "",
-    "cityCode": "13208",
-    "prefCode": "13"
+    "holidayShifts": []
   },
   {
     "id": "tsurumi",
@@ -9820,9 +9815,7 @@
           ]
         ],
         "reason": "仕入れ・準備のため",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2128727944000602155",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-04T06:02:15.712Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2128727944000602155"
       },
       {
         "startDate": "2026-12-07",
@@ -9838,27 +9831,19 @@
           ]
         ],
         "reason": "仕入れの都合のため",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2129786945891115400",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-07T04:02:52.542Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2129786945891115400"
       },
       {
         "startDate": "2026-12-17",
         "endDate": "2026-12-17",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-13T23:02:52.508Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322"
       },
       {
         "startDate": "2026-12-20",
         "endDate": "2026-12-20",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-13T23:02:52.588Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322"
       },
       {
         "startDate": "2026-12-25",
@@ -9869,14 +9854,11 @@
             14
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-13T23:02:52.589Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322"
       },
       {
         "startDate": "2026-12-30",
-        "endDate": "2027-01-02",
+        "endDate": "2026-12-30",
         "hours": [
           [
             11,
@@ -9888,18 +9870,14 @@
           ]
         ],
         "reason": "年末年始特別営業",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-13T23:02:52.590Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322"
       },
       {
         "startDate": "2027-01-03",
         "endDate": "2027-01-07",
         "hours": [],
         "reason": "年末年始休業",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-13T23:02:52.590Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322"
       }
     ],
     "holidaySpecialShifts": [
