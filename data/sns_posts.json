@@ -62267,5 +62267,67 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_ikebukuro_2132385605736890444",
+    "shopId": "ikebukuro",
+    "shopName": "池袋東口店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikejikabuji/status/2132385605736890444",
+    "postedAt": "2026-12-14T08:02:00.000Z",
+    "postText": "池袋店です‼️ 本日12月14日(月)通常営業となります。 よろしくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12月14日(月)は通常営業です。"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2132389175609663937",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2132389175609663937",
+    "postedAt": "2026-12-14T08:16:11.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更の告知は含まれていないため変更なし。"
+  },
+  {
+    "id": "sns_post_hibarigaoka_20261214_0_2132388655033381303",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2132388655033381303",
+    "postedAt": "2026-12-14T08:14:07.000Z",
+    "postText": "本日12月14日(月)夜の部、午後８時頃の閉店になります。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "hours": [
+        [
+          11.5,
+          14.5
+        ],
+        [
+          18,
+          20
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-14T08:31:07.411Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]

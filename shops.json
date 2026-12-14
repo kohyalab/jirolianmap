@@ -3098,6 +3098,24 @@
         "reason": "",
         "sourceUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2117072512135942296",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-14",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ],
+          [
+            18,
+            20
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2132388655033381303",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-14T08:31:07.411Z"
       }
     ],
     "shiftsByDay": {
