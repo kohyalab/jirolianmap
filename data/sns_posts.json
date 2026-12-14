@@ -62593,5 +62593,42 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業時間の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2132616678303547668",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2132616678303547668",
+    "postedAt": "2026-12-14T23:20:12.000Z",
+    "postText": "2026年12月15日火曜日  11:00～15:00 17:30～21:00 ✨テイクアウト、鍋二郎あります 並ばず買えます  ドクロ 小➕100円",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびテイクアウト・限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2132613752227041733",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132613752227041733",
+    "postedAt": "2026-12-14T23:08:35.000Z",
+    "postText": "本日 ◇12/15火 【昼の部のみ営業🈺】 10:20から〜14:00迄に ご来店ご到着お並びの お客様まで営業致します🈺  最終のご案内です！ →［相撲部屋のしょうがダレ］🉐🈹！ ※券売機50円設定！  →［グッチーズカレー］ →［お椀でとろけるチーズ］ →［ニンニククタクタ煮🧄］  やっております！ https://t.co/NIymzTPzbb",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-if1MdsOuO5zZCCBT0DMOGfKJY_NJ5ew7FqGLB7lD5s_KrawU9XBJDxstdLIrnkke3GBH1hRAWPmj8wh4HJFScuYLgY64kTuQB5A1OU1yPJfAo4fzyk5t_oJEgoS6NrZlYR1ohuBYnZNr4Do4rp6dZg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-e5exOPeZ2yTBk0Lc7GD1-IgWSmoRZ0OpKD5FPaBr5oekR_XxgjVtJ2wv2rVyKeCZszEofgvSAPB3eou3KScujgO4r1sOY1G9hsjtckNxEqBfcuYs-7Ss73bXJKj6orrKEZ_NUJdG4_asdtH28FdTHQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nryaSte66H2HGlTR8TieoCfMcNhGiSxivyPXvlaSkR5ruFiTLtK3QqFn4-RReUSl2aY0mlPE6EaCBALDxfC1dw0EeRPhTOae0___QL1KDmPNkRbDx-_EfJMIyUDubgV6VB0wpiOthQ6MDzmh4RbiDA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-I8ZqNhkbr_CAwPw6aZ8WmwfzO2K2f3t0tpuHmMtRxQfVGEZdAnpH0FsAjo6XPRVbyoIM5Ym78y4SwyWBR08SDwZSfcf2z77WnHOl3i7P6RCtws8_4txHCcc4CVeZIRCJrHjPIYRH8vmDO9qzqVWlcA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0qLJFKFWtnlHGfOJs4MVHIu80MzjAfE5qb3x43lcRciQkPmzqeaeRfgaKWnyFCafn8BUBtcSS-a63fuXd_Kz_YdC1udCm9cSo0AqmwmTBpAnXaZqUR1aeRsIPsI5lX4AvCEPgIDWAxEtBgSJN7idhQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Fs8AqUH1Q2XG5vl2TvtpHipHsNQzQEcfs7l3NY7uDn_QN43EsnxlHriT46T5cNYJhelILUpw-sCOXTb9bjd4crmZbz0nVAnReN7g7Oeek-f7WBnD6dkqKsfXMoGlFDmKoIAt4RC5XCHAoZKkHVld8g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12/15(火)は通常営業（昼の部のみ）であり、営業時間変更には該当しません。"
   }
 ]
