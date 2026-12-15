@@ -63495,5 +63495,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "年越しそば・ブタの予約受付に関する案内であり、店舗の営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2132951924597236134",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2132951924597236134",
+    "postedAt": "2026-12-15T21:32:21.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月16日(水) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇 https://t.co/eaO8afelpF",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0h20pqoBWHod5rNlCGvxNZ6pdXtQQko-DrXiEzitzHQ-S849o8Gcl8y43Be7-rB-eIiKjuvJtwddSNnAnqm7-bYzfJgZhmXDCBRJ-44iFxXzykeIpdFW-5i8vYY3fOHe7RLysU76PTskuA3DXfRMTg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
   }
 ]
