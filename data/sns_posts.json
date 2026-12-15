@@ -63512,5 +63512,42 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2132966377107706118",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2132966377107706118",
+    "postedAt": "2026-12-15T22:29:47.000Z",
+    "postText": "ラー油あります！  ※営業時間10時30分〜 15時30分ラストオーダー！ https://t.co/4UaOg0Qzj5",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pcmnudLVhlKIWW84vBXRXDz45cuoOhXs6VD0ihEypG06cR7NjcuHyZcQvUxfdKHnlUutkM_PkNbOgyh_PJLr2uURLLLKmtvgFGRdsBk8SdCeKhpkm69mo_efeMywLCnBRSFBh8KAYEkplWKemrDdRg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業時間の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2132966390130987109",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132966390130987109",
+    "postedAt": "2026-12-15T22:29:50.000Z",
+    "postText": "◇12/16水 【昼の部】 10:20〜14:00 【夜の部】 17:00〜20:30  →［相撲部屋のしょうがダレ］そろそろ終了☑️です♪本日も🉐🈹！ ※券売機50円設定  →［グッチーズカレー］ 今日＆明日にて年内最終です！  よろしくお願い致します。 https://t.co/E8sKuHswL0",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FXCShauyUVmcWWfsbCvuhIOQwrqEcYgWoJemWZkgltDgPWUNr4eQNDH9MYQbiapbSPNBpRpMYFZpGtnS_LsUttgb29MH8YMMyLG7BFKtU8bQ3NHihkLM69qAZc4ZflSIUviBYqHHl2ozU4eZhAD8XQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HGEuwYtEGEPOdQF8rkDyagt4JoCbqSj7NCASOfZ_-kCudthomBHI50orgfFMKxmq8vrnd3kblTiGQ0xAsP9Sf5qhQEd_zZvZ-oWkHgv_Aqvszu56-tW5-RklIqoMDTJGMSQ1eA6yzrAFoK5_mw1xjw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-E6U8b7bctdfQZPNRMeYjW1SXr_H09lAjaOBXt94XsXkrK5yB3fu8fmpqFxD6sJKdL5Qsdp1Q7Bjz9kUBaqWOO4zk1itv9437fzNwad9ocTpfxFAe6xOqxRH3aP5gqyYDqdxc6KC_h10sOG4nq0lPWw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-L7klWXWrchZkQGt89F5Lr1YJV3LheASaAnn2lkNCIxJ_2LcnbrgmokeYxiC-X3h5VUu9Z8cGV0S88iYszHHPhVB4dztiDh9HU_7zhKaLn0TsYcN6vcbzBOVDFbfeRik31vmhVDTX8SQLTbSViKrQLA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の範囲内であり、変更なし。"
   }
 ]
