@@ -7909,6 +7909,20 @@
         "reason": "",
         "sourceUrl": "https://x.com/omiyapark26/status/2128439561386852528",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/omiyapark26/status/2132722501168095533",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-15T06:31:58.547Z"
       }
     ],
     "shiftsByDay": {

@@ -63136,5 +63136,48 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2132720765581889638",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2132720765581889638",
+    "postedAt": "2026-12-15T06:13:49.000Z",
+    "postText": "15日(火)夜の部 「ジロリアン陸」 ボタン¥150で「食べる辛カリカリほぐし豚ラー油」更に追加20くらい 「ざく切り白髪ねぎ」と相性バッチリ👌  17:00〜18:30 「塩汁なし(醤油ベース)」対応します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューおよびトッピングの案内のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20261215_0_2132722501168095533",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2132722501168095533",
+    "postedAt": "2026-12-15T06:20:43.000Z",
+    "postText": "本日12/15夜営業  【臨時休業】  宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hours": [
+        [
+          11.5,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-15T06:31:58.547Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
