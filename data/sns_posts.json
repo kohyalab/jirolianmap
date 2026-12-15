@@ -63209,5 +63209,22 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kameido_2132737311007969496",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2132737311007969496",
+    "postedAt": "2026-12-15T07:19:33.000Z",
+    "postText": "お世話になってます。夜の部「辛味噌ラーメン」やります！希望の方はラーメン＋本日のトッピング¥100を購入してください。また、夜の部のタレは肉カスと葉ニンニクです！こちらもよろしくお願いします🙇‍♂️ https://t.co/KE7Tci7OuZ",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZWmta6RPXD5IBbnaXZBpwS7Po2MApmN09pUgdvoZa5uoWJsdeOD9BdrITe79vnbcyCrCojXXsxXUnIGJDl48qFabk2XkPjOi4_wgdPH7OrinVSCBUUMO7iNbSeTtifHtoqJvYu7s8uolMxeTpYDMgg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューおよびトッピングの案内であり、営業時間の変更はありません。"
   }
 ]
