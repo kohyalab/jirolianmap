@@ -62988,5 +62988,31 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の範囲内であり、臨時休業や営業時間変更の告知はありません。"
+  },
+  {
+    "id": "sns_post_ikuta_20261215_0_2132644744589455731",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2132644744589455731",
+    "postedAt": "2026-12-15T01:11:44.000Z",
+    "postText": "おはようございます。告知済みになりますが、本日12月15日(火)はお休みになります。明日も定休日で連休になります。お気をつけください。  ※17日(木) 発汗(ピリ辛ラーメン)やります🔥 よろしくお願いします！ https://t.co/JRhUcj6bec",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yuZW6wf79SW9GO0hDct5J28sz8fOl1OPLkT8DeOzpPKnFVP72pClxfkQm9dYUavBBHiT0yWMJQiuTTNgSY_IXQYJDFjgsT4l7rPdrPpeQe3EBYXplPMTALIUZVAYcoFovG_JdPTAiNZlmLHBgqxjEQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uLT8ppbBYr4G1IskQkVcJSLvuqAXQlWoazzPE_XIW27ZVmU9-6FDzLiWrhQp8Rm6Od2QG1PnrcS7D2sDBsi2agc6VhIfdgsJJgXeoV23rlGZwNxG84WKmPQt58MXh6nG1JeKJQKb5KDpGIYkqA1HrQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
