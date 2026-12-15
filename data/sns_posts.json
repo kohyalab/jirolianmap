@@ -63106,5 +63106,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの昼の部終了告知であり、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2132711754589433936",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2132711754589433936",
+    "postedAt": "2026-12-15T05:38:00.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。営業時間17：00〜21：00",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2132716207052832922",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2132716207052832922",
+    "postedAt": "2026-12-15T05:55:42.000Z",
+    "postText": "あるいてこれるひとどうぞ！ https://t.co/TJpJLxW6pS",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
