@@ -63373,5 +63373,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更の予定は含まれていないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2132791168597643513",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2132791168597643513",
+    "postedAt": "2026-12-15T10:53:34.000Z",
+    "postText": "本日、15日の 切り落としは売り切れました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "売り切れ報告のため変更なし"
   }
 ]
