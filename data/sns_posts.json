@@ -62652,5 +62652,270 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定トッピング（刻みしょうが）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261224_0_2132627975044804608",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132627975044804608",
+    "postedAt": "2026-12-15T00:05:06.000Z",
+    "postText": "【お願い】 こちらは相模大野店公式の年末年始営業🈺予定です。 一部間違った情報なども見参されます。  ご来店の際はどうぞ 相模大野店のＸにてご確認下さい。 必ず当日の営業情報をご案内致しております。  よろしくお願い致します。  ラーメン二郎 相模大野店 https://t.co/2KXOzDq6xA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkIjj7F4VOl6T8x19YpnkTBBVD7W9T9VJwxNpnO4hWAUbU1GPQLOAXLjItRG9fjhAwYQXJqV60Di36OdHZvygNfNyqZ9pvhXiQ3Bt_113yNc7X4Y4tUGXDD-Btqm0oMT3IutYUWYGcy4FoEmZc-MRA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ARUVQbAgYa3yL4bBZm5XXYAOYj8DKhrPLf2ZBZsqeQtpRJraUpGaPcUYCLNB1wz_XjR66ayz6CzYZXa5ve3OHYPvPw2c47bE8DRc4D6SCJ7Leq-F-hJKbf6x9V_F1ZznptrOtkg5c8lEcbx5l-YWSA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261225_1_2132627975044804608",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132627975044804608",
+    "postedAt": "2026-12-15T00:05:06.000Z",
+    "postText": "【お願い】 こちらは相模大野店公式の年末年始営業🈺予定です。 一部間違った情報なども見参されます。  ご来店の際はどうぞ 相模大野店のＸにてご確認下さい。 必ず当日の営業情報をご案内致しております。  よろしくお願い致します。  ラーメン二郎 相模大野店 https://t.co/2KXOzDq6xA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkIjj7F4VOl6T8x19YpnkTBBVD7W9T9VJwxNpnO4hWAUbU1GPQLOAXLjItRG9fjhAwYQXJqV60Di36OdHZvygNfNyqZ9pvhXiQ3Bt_113yNc7X4Y4tUGXDD-Btqm0oMT3IutYUWYGcy4FoEmZc-MRA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ARUVQbAgYa3yL4bBZm5XXYAOYj8DKhrPLf2ZBZsqeQtpRJraUpGaPcUYCLNB1wz_XjR66ayz6CzYZXa5ve3OHYPvPw2c47bE8DRc4D6SCJ7Leq-F-hJKbf6x9V_F1ZznptrOtkg5c8lEcbx5l-YWSA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261230_2_2132627975044804608",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132627975044804608",
+    "postedAt": "2026-12-15T00:05:06.000Z",
+    "postText": "【お願い】 こちらは相模大野店公式の年末年始営業🈺予定です。 一部間違った情報なども見参されます。  ご来店の際はどうぞ 相模大野店のＸにてご確認下さい。 必ず当日の営業情報をご案内致しております。  よろしくお願い致します。  ラーメン二郎 相模大野店 https://t.co/2KXOzDq6xA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkIjj7F4VOl6T8x19YpnkTBBVD7W9T9VJwxNpnO4hWAUbU1GPQLOAXLjItRG9fjhAwYQXJqV60Di36OdHZvygNfNyqZ9pvhXiQ3Bt_113yNc7X4Y4tUGXDD-Btqm0oMT3IutYUWYGcy4FoEmZc-MRA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ARUVQbAgYa3yL4bBZm5XXYAOYj8DKhrPLf2ZBZsqeQtpRJraUpGaPcUYCLNB1wz_XjR66ayz6CzYZXa5ve3OHYPvPw2c47bE8DRc4D6SCJ7Leq-F-hJKbf6x9V_F1ZznptrOtkg5c8lEcbx5l-YWSA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261231_3_2132627975044804608",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132627975044804608",
+    "postedAt": "2026-12-15T00:05:06.000Z",
+    "postText": "【お願い】 こちらは相模大野店公式の年末年始営業🈺予定です。 一部間違った情報なども見参されます。  ご来店の際はどうぞ 相模大野店のＸにてご確認下さい。 必ず当日の営業情報をご案内致しております。  よろしくお願い致します。  ラーメン二郎 相模大野店 https://t.co/2KXOzDq6xA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkIjj7F4VOl6T8x19YpnkTBBVD7W9T9VJwxNpnO4hWAUbU1GPQLOAXLjItRG9fjhAwYQXJqV60Di36OdHZvygNfNyqZ9pvhXiQ3Bt_113yNc7X4Y4tUGXDD-Btqm0oMT3IutYUWYGcy4FoEmZc-MRA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ARUVQbAgYa3yL4bBZm5XXYAOYj8DKhrPLf2ZBZsqeQtpRJraUpGaPcUYCLNB1wz_XjR66ayz6CzYZXa5ve3OHYPvPw2c47bE8DRc4D6SCJ7Leq-F-hJKbf6x9V_F1ZznptrOtkg5c8lEcbx5l-YWSA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20270101_4_2132627975044804608",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132627975044804608",
+    "postedAt": "2026-12-15T00:05:06.000Z",
+    "postText": "【お願い】 こちらは相模大野店公式の年末年始営業🈺予定です。 一部間違った情報なども見参されます。  ご来店の際はどうぞ 相模大野店のＸにてご確認下さい。 必ず当日の営業情報をご案内致しております。  よろしくお願い致します。  ラーメン二郎 相模大野店 https://t.co/2KXOzDq6xA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkIjj7F4VOl6T8x19YpnkTBBVD7W9T9VJwxNpnO4hWAUbU1GPQLOAXLjItRG9fjhAwYQXJqV60Di36OdHZvygNfNyqZ9pvhXiQ3Bt_113yNc7X4Y4tUGXDD-Btqm0oMT3IutYUWYGcy4FoEmZc-MRA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ARUVQbAgYa3yL4bBZm5XXYAOYj8DKhrPLf2ZBZsqeQtpRJraUpGaPcUYCLNB1wz_XjR66ayz6CzYZXa5ve3OHYPvPw2c47bE8DRc4D6SCJ7Leq-F-hJKbf6x9V_F1ZznptrOtkg5c8lEcbx5l-YWSA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20270107_5_2132627975044804608",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2132627975044804608",
+    "postedAt": "2026-12-15T00:05:06.000Z",
+    "postText": "【お願い】 こちらは相模大野店公式の年末年始営業🈺予定です。 一部間違った情報なども見参されます。  ご来店の際はどうぞ 相模大野店のＸにてご確認下さい。 必ず当日の営業情報をご案内致しております。  よろしくお願い致します。  ラーメン二郎 相模大野店 https://t.co/2KXOzDq6xA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkIjj7F4VOl6T8x19YpnkTBBVD7W9T9VJwxNpnO4hWAUbU1GPQLOAXLjItRG9fjhAwYQXJqV60Di36OdHZvygNfNyqZ9pvhXiQ3Bt_113yNc7X4Y4tUGXDD-Btqm0oMT3IutYUWYGcy4FoEmZc-MRA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ARUVQbAgYa3yL4bBZm5XXYAOYj8DKhrPLf2ZBZsqeQtpRJraUpGaPcUYCLNB1wz_XjR66ayz6CzYZXa5ve3OHYPvPw2c47bE8DRc4D6SCJ7Leq-F-hJKbf6x9V_F1ZznptrOtkg5c8lEcbx5l-YWSA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-07",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "初売り",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 初売り"
+  },
+  {
+    "id": "sns_post_sapporo_20261216_0_2132630493766275272",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2132630493766275272",
+    "postedAt": "2026-12-15T00:15:06.000Z",
+    "postText": "15日(火)昼の部 「ジロリアン陸」 ボタン¥150で「食べる辛カリカリほぐし豚ラー油」追加20くらい 「ざく切り白髪ねぎ」と相性バッチリ👌  先日告知通り明日16日(水)終日休業になります。 https://t.co/St7KOscksM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-o5loBmbDH956a9DlLEAixK_OW1t1unwA4E3tMEQ6w-gDNzIAgJMj3ygH_tVtHijUp9hqwx4-XR_JwxbuTfSX-E8aIueoCA7_zbCF2XSUOlJz1Yg0x0Psd6yeE6rqDtRycd0ZyaUknbScJCzwfZ9zgg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_asakuragaido_20261215_0_2132634065530650909",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2132634065530650909",
+    "postedAt": "2026-12-15T00:29:18.000Z",
+    "postText": "毎度ありがとうございます。 本日電車人身事故の影響によりスタッフが来れず開店が遅れます。 12:00〜12:30開店予定です。 申し訳ございませんが、よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hours": [
+        [
+          12,
+          14.5
+        ],
+        [
+          18,
+          21
+        ]
+      ],
+      "reason": "電車人身事故の影響のため",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-15T00:32:36.572Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 電車人身事故の影響のため"
+  },
+  {
+    "id": "sns_post_okinawa_20261215_0_2132634312977862768",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2132634312977862768",
+    "postedAt": "2026-12-15T00:30:17.000Z",
+    "postText": "本日都合により、夜の部は17:30頃のオープンとなります。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "hours": [
+        [
+          11,
+          14
+        ],
+        [
+          17.5,
+          20
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-15T00:32:51.207Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]

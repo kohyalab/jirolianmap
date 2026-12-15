@@ -9111,6 +9111,24 @@
         "sourceUrl": "https://x.com/r26akgd/status/2131583089382199325",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-12T03:02:50.066Z"
+      },
+      {
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            12,
+            14.5
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "reason": "電車人身事故の影響のため",
+        "sourceUrl": "https://x.com/r26akgd/status/2132634065530650909",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-15T00:32:36.572Z"
       }
     ],
     "shiftsByDay": {
@@ -9832,6 +9850,24 @@
         ],
         "reason": "仕入れの都合のため",
         "sourceUrl": "https://x.com/okinawa_jiro/status/2129786945891115400"
+      },
+      {
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132634312977862768",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-15T00:32:51.207Z"
       },
       {
         "startDate": "2026-12-17",
