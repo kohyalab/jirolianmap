@@ -1416,6 +1416,29 @@
         "sourceUrl": "https://x.com/jiro_kame/status/2132010981840843186",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-13T07:30:30.724Z"
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/jiro_kame/status/2132742762672099461",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-15T08:00:31.131Z"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-04",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/jiro_kame/status/2132742762672099461",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-15T08:00:31.147Z"
       }
     ],
     "shiftsByDay": {
