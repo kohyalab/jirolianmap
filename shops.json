@@ -4301,6 +4301,20 @@
         "autoAppliedAt": "2026-11-24T01:01:45.270Z"
       },
       {
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-16",
+        "hours": [
+          [
+            10.416666666666666,
+            13.833333333333334
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_nishidai/status/2133001185171050744",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-16T01:01:31.251Z"
+      },
+      {
         "startDate": "2026-12-30",
         "endDate": "2026-12-30",
         "hours": [],
