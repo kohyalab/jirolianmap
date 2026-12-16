@@ -63989,5 +63989,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更なし。投稿は商店街のイベント告知および日常の営業案内です。"
+  },
+  {
+    "id": "sns_post_jimbocho_20261217_0_2133120587732271509",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2133120587732271509",
+    "postedAt": "2026-12-16T08:42:34.000Z",
+    "postText": "スミマセン！間違えました。明日は木曜日でした！ 明日12月17日(木)はお休みさせていただきます！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
