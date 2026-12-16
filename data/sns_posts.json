@@ -64076,5 +64076,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容はマンガに関する日常的な話題であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_mention_kameido_2133236975280996402",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133236975280996402",
+    "postedAt": "2026-12-16T16:25:03.000Z",
+    "postText": "@oku_mura いやーへうげものはマジで僕のバイブルの１つなので😅",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
