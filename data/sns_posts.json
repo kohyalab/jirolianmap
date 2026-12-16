@@ -63688,5 +63688,53 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の範囲内であるため変更なし"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2133004568363769997",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2133004568363769997",
+    "postedAt": "2026-12-16T01:01:33.000Z",
+    "postText": "12/16(水)昼・夜とも時間内売切れなし。  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/7A7gZQZJMc",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FRtqA3ljnxSIenC0c8VSeG5YZZc8hOptqz4VH653p7qhhb27OJbkHMtIvZKDZacIsLkyQZcRiRDMw2D7QOStbosxxpqoNjhb_e30FJePeW3aU8Ooml16vLg1eHt8gHPo2khD50x0d7eNsSxCK8jtTw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-P0i8xvmaGhal33WRilh248I0KOya2HbdQTcozyBeph7BmPShRS4LSutVXrkv389WvvLFJfKNEibCM305bV9KIv5qmOfyfBgEyBjaNedHjKyV720x5AAyZNVM4IwfZmut23k895p9Hp9bAlA-RsOi9Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2133009983084319030",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2133009983084319030",
+    "postedAt": "2026-12-16T01:23:04.000Z",
+    "postText": "豆板醤の味はすきなんだけどにおいが苦手なので生姜とまぜてみました！ そういうひとどうぞ！ https://t.co/BTF8sikJEq",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2133008726907088916",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2133008726907088916",
+    "postedAt": "2026-12-16T01:18:04.000Z",
+    "postText": "本日通常営業！ ネギあります！ よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の報告のため、変更なし。"
   }
 ]
