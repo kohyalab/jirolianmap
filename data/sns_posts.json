@@ -64143,5 +64143,39 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2133310986962792690",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2133310986962792690",
+    "postedAt": "2026-12-16T21:19:08.000Z",
+    "postText": "おはようございます。  12月17日(木)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  野山商店特製味噌青葱🔥  本日もよろしくお願いいたします。 https://t.co/u6qpQ1D0ID",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ygFnHMCFT17QtkGT8tHcsnK79xeR4lwDBCXvh1nAsRIINzWsKg3o-M84MNDHLQx_xLo0FXTQRA3JsvVwEEpHfUcnpj33zwr9RCs6n0tc49mti-8NYc23oNEKXpuYpVcR6aTrcIS4RDIoiApYtV_BSA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および限定トッピングの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2133311360272613589",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2133311360272613589",
+    "postedAt": "2026-12-16T21:20:37.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月17日(木) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇 https://t.co/WcWvx79RzT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0h20pqoBWHod5rNlCGvxNZ6pdXtQQko-DrXiEzitzHQ-S849o8Gcl8y43Be7-rB-eIiKjuvJtwddSNnAnqm7-bYzfJgZhmXDCBRJ-44iFxXzykeIpdFW-5i8vYY3fOHe7RLysU76PTskuA3DXfRMTg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
   }
 ]
