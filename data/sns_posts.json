@@ -63877,5 +63877,27 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2133080055173787733",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133080055173787733",
+    "postedAt": "2026-12-16T06:01:30.000Z",
+    "postText": "本日 ◇12/16水 【夜】 →こちらをご覧のお客様限定です！ ↓ ※お客様ご自身で→丸の🟥赤又は白🤍食券を１枚お取りになって席までお越しください。→食券は券売機の前の台の二段目に置いておきます。 ※必ず着席時にお出しください。 ※サービス中の目印は［黄色いハンカチ］ どうぞご利用下さい♪ https://t.co/ckfGl9YlkH https://t.co/CIdINvpwE5",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-42IliKfcShigddp8D5Oog0Abubc7HfKyYClhvS7Paz-zBCpkTkgCILIDwm4M2RTE89jKvHVybZobZV5e8zJOZh48UhZl__Px5AsRXG859mTqWn3a7kqjUnp_E4EWMhQRZ1qRIUpXXgEvy-OafLxfTw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YokddYkRTz7Orv3Lt-X5YQJX6HNdJM7-XdtlWbM1ifKx7Hb4Nfjy98ZBsuFVkZ-bCpgVrHatUYbKKbpEWAlWlELU7EMk7e8vSgCRJos_0WQL9B8VcpmrDaHEkDFRAR3S5k-xUCnGa4vkHuaS7ZPT4A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3LHWALhPfrdbRTwefdBz7hOEBwAOoPnaOKQTxHTwLlSAsDOD01Rb4r7G3Z5GdeGErXrpJZiHUl1x3V5zozIx6B7YsJjxECxluUkVeDVj66Gi-qlxU0BOh7VWFDts9mGmjZwP03Ll5pAHscOzCBWAzQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-U20ovSRCcJcrP9hw0tnIfpX11nfmAx2xF1RapZ2n8EovHR9Lot01ADjiX226M2s--A1fNzRFWpg3XZZAWNm5jvzTCb_GpX-BRg1GCbNZnjdQa96oaJsv01vQd8LRDsAbqZerttzUiQgSy9nEvQLabg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9ko5ttIAvtrNtZUOFlbsOWAGNSV5BggBOo8pqRrzOzbo6WXMPD1lIS63KzZfyGBkAL9tzFkwxabTECE5jEzTqOVFoYvHfQ77VvEW42SthGid7AEIP2UJk1ezDdx88XDWcybTCLqg7YCCNUVIS6Bz6w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3A1d-4RfR8oaAX0L7E-MiJbxI6UbmupSx0o5yYjXEmlsKt4Bm8OeEFlMG7491y-s8TBDi2emTxrXJ9e7E7kGXHr0K1k6Fegxg_WMczWaepM3On3lGiPdnkd7sHC9g-sy0zARWMhgIXXv1Q1Fw-Gcjw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（刻みしょうが）の案内であり、営業時間の変更はありません。"
   }
 ]
