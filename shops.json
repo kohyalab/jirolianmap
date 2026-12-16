@@ -2730,6 +2730,15 @@
         "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2131284980068454566",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-11T07:31:32.057Z"
+      },
+      {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [],
+        "reason": "都合により",
+        "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2133109551717327028",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-16T08:00:58.888Z"
       }
     ],
     "shiftsByDay": {

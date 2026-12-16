@@ -63946,5 +63946,48 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_jimbocho_20261217_0_2133109551717327028",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2133109551717327028",
+    "postedAt": "2026-12-16T07:58:43.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。  なお、明日12月17日(水)の営業は都合によりお休みさせていただきます。  よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "hours": [],
+      "reason": "都合により",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-16T08:00:58.888Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 都合により"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2133109847948423618",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2133109847948423618",
+    "postedAt": "2026-12-16T07:59:53.000Z",
+    "postText": "商店街のお客様感謝祭のやつ持って行ってくださいー！！！まだまだありますー！！ レッツゴー海外旅行！！ 今晩も御来店お待ちしております！！ 御来店後のヒカペー、クリスマスマーケットでのニンニクアタックもかましてきてください！！ https://t.co/BqWEtrM3tA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ozezQOkPDiR-sLlR9s6TzfuoT7C6Fn5m_xerOjHrAD-Wc7QTGFH8hHBuGknd0lKypAYp9QMMFjYb61RiW-u0aJl8Fs4J1ak3h3O3xG_jm7nEyrCtk7IS_g8dcON0_DeDCopoFBRHr-Hcc76PmqT5rA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-4CsmCSnXLr7NWd_b1g7dByZq_Kf7fA281SqG--CEfx5In2qybxs72uNTdfEVEEJo3b6nQqfcKiCHSNcbvlZ5Y1xmfMz_tb7aZaiH9-PI5y08fMgs3_wM8XoVruSOwSpZ1-qSvDv8F6gcwxvUPguYLg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3ruFNnvNu1w48eVnZHW1ksryC3DQerg4_9yvgC1MSrP_M0I1ISZ06pM373My98T5-lMgAY12bFyQ2oy1QDnrmll1Z0MSu6JB4oHlrzj8ext6X2rFv7cL86JYFJwMdsBE9IVK0aoA-odSWOaZ2xaocA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-J4VLZR9xO9e65ToroOOP1daYGmdMahvZtjF1ME5iZCMG42LG1NhQ9S2MDXNhkFYttud55QtW2_uxRB8WnuGLZB_dCyT51R40jPtwgeyg9isIO6q7zyQtIgOLTuXLJmascHFulRqbh1pf82E1EjOtDg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更なし。投稿は商店街のイベント告知および日常の営業案内です。"
   }
 ]
