@@ -63914,5 +63914,37 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kameido_2133100463902114101",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133100463902114101",
+    "postedAt": "2026-12-16T07:22:36.000Z",
+    "postText": "気合いでコンプリートしました🏝️ https://t.co/Gh4Z17M4CX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kZeN3jLEIZoilBQLN_oSL-tneE1c-KCT4H7HccodXDkeL2nyBu0Lx_wimLkV2Xv8CK0G9aoOivDTyVZ-VefaUjbe2O7aITBg9DH1uHRu316pDqzbGNr0nf_Ot5eJ2Ky-ioVQAhJ3Rair5rEjv1CVDQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2133098007046537716",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2133098007046537716",
+    "postedAt": "2026-12-16T07:12:50.000Z",
+    "postText": "毎度ありがとうございます。 ラーメン二郎越谷店です！  夜の部「つけ麺」やります！ 塩ラーメン「現金100円」で承ります。 ご来店お待ちしております🙇 https://t.co/3kgFmN8bMc",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
