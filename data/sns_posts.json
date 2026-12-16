@@ -63616,5 +63616,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、臨時休業や時間変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2132982394231853077",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2132982394231853077",
+    "postedAt": "2026-12-15T23:33:26.000Z",
+    "postText": "2026/12/16水曜日  11:00～15:00 17:30～21:00  ✨テイクアウト、鍋二郎あります 並ばず買えます  昼ドクロ 夜ニラ",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびテイクアウト・限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
