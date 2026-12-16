@@ -63828,5 +63828,24 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日昼の部の終了告知のみであり、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2133067457854398556",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2133067457854398556",
+    "postedAt": "2026-12-16T05:11:27.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/Z1ufCNyL8C",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6hwtrRoucRUk22X-DcqRVLqkojIljqRrGFQ3aaxx0lHR9hAQGo8vGDwGqBjXczP6-f66I2PpPvu9iusZnXB4FBvxE0SbBquQG8Xo9KljfOsU7305nfiLeXatreIErY-ErHHFr-rDv7ToKj6N2KGTTA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cSD6SanXk2jlI2CEPTdA-P8gQrmo0vf3dcTD01uXIKRbElryfv19ajCG-H1n0_nH-NulSSBunBnzr5got1k7P4gavhYe6HHmXwDrLl3lvg2mck7rKyVx8SrbRVP5LyhnMRYtaxqhaoE3kYS-pWmRfw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Lnbr2avRT6TuGFDWuHvCjFJyU8bLSwwj49gWx0ajx5NhkTkXqwY8OxSSSCaj8i2KA30CF0n5C53dCLHDF3gt4ACwPG75OKAOQck7aS-uI5lDP4u_VgJeBsXgONmtEZNpuqy1ZDVf0hUtmGYY4eIm-g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および調味料の紹介であり、営業時間の変更はありません。"
   }
 ]
