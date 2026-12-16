@@ -63798,5 +63798,35 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2133061094319243336",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2133061094319243336",
+    "postedAt": "2026-12-16T04:46:09.000Z",
+    "postText": "現在外並び7名",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "現在外並び7名という日常的な混雑状況の報告であり、営業時間の変更や臨時休業の告知ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2133058404327551321",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2133058404327551321",
+    "postedAt": "2026-12-16T04:35:28.000Z",
+    "postText": "ラーメン二郎名古屋大曽根店です。 只今の時間、並びをもちまして本日昼の営業は終了とさせていただきます。 夜の部もよろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日昼の部の終了告知のみであり、営業時間の変更には該当しません。"
   }
 ]
