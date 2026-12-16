@@ -64222,5 +64222,47 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2133333245127471254",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133333245127471254",
+    "postedAt": "2026-12-16T22:47:35.000Z",
+    "postText": "本日 ◇12/17木 【昼】 →こちらをご覧のお客様限定です！ ↓ ※お客様ご自身で→丸の🟥赤又は白🤍食券を１枚お取りになって席までお越しください。→食券は券売機の前の台の二段目に置いておきます。 ※必ず着席時にお出しください。 ※サービス中の目印は［黄色いハンカチ］ どうぞご利用下さい♪ https://t.co/WbuBB6rgZH https://t.co/FiTF5RvkWs",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-IYrqz72sq78kiaVAoqXtGq8A-0Xmlrs_h4lcXSAkXWCEbq3ANU6UowJk7L_LP7kmrFia8O_eUw4Z1ua7pLp2Sberfoa3hheux9uQu_aL5qmUn2aqPd1zvOjNJyZ1kl9TeiozHnQoodp51vOlsHrijQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-PhbnIEuN65mmqia2HpEFwiIFF75H2txdZbNoHnBw1n_wWSY0tHKjZjaUmvdyZpiA5X0wkweOZIuW7VVPJs-ZNFxzdWFQPCrq4Qz9tqn8RSIDjnoKiwft-UO4MrwoPz27Z16ND3bCXTJlNZ7qCAEg1w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q3umCyLhk1hf9-nlWA8meLSAtSGbO_37WdMKlT6Dxa23aJvGIXcelKvZZmTBgqIPWBYMq4mVgJ6SBkPdNcGsHqGRr7WqJ36y53wHfaFHqskLqRlBl6S2j11yo-ze5qfDQbkvr5852imRB6-wTjXzdQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-22eyherZE9j2Ah7YTsSOvZq8Ggb0Bn7GsgGsIxSEn_R_SMMHPLXH5i5qHeRo5ZaK7qKirl4WHd6JrX-8klFiGMvorY1UNW3CotqbScbh3Q78rw_Et8JSBo-Ll5nFgJYzvaZR9PG0606qV8gD-iZuLw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-F_klgXpnM_GDjWJzxUEeEjQW321XxqEFmsiVaOD-MBERGZ9Hx_mubTZwHBnXsj1Jlnw4lAY9vL7vb8hNk18n7zJ6ssHyUROyqNpb-t5Mf35IetLtIH87s8fY9uIottRFLx6mnfgeRpAmu-qwjElZIQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2y__pgHdeTezJAbFUhxVEqFRaqIqxbaD-JWQuRswuN3ZuKb26dVzQpUeKGW-2SEHIJEgozpkFKcuKL3L9bps0eWOBinyP4kR6ig_gkXvxducLy_2PlLv-ZTk6GC4jEPHxN4Ar766ZIRpMMzijBBF-A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（紅しょうがの刻みしょうが）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2133332609229009061",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133332609229009061",
+    "postedAt": "2026-12-16T22:45:04.000Z",
+    "postText": "本日 ◇12/17木 【昼の部のみ営業】 10:20から14:00迄に ご来店ご到着お並びの お客様まで営業致します🈺  →［グッチーズカレー］ →［相撲部屋のしょうがダレ］ ※本日年内最後となります！  よろしくお願い致します。 https://t.co/b9RNLHQV7v",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-XbPMuGQfpX5p3Tk5J3b8LfnVDDYi0pviW3ZNX3OC97O7JZ5_UcGfOPM7kV8IZiRRo9EvamBfnr4dCm1Cs0CqnxrAibCU8bSE71d7X3w1KnnuqYv_SVW77UYokZBl75XJxnmMoClOF-8VHZ-givqiqQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5zhUFpstqydot-uvxlPsJIQXD15wQy4ltO6yJtxJWOb4xjNO8Z1bZucKV9YE89pm5l2C844znIdMlaj2zYSpR0eOGSn5SkmHWmj0XXODabT-dkqOBo6ItgCOrU9vwJerdPVDb86FI7hKE-zv4Y3BbA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZCM5x_IMp7Oxgs_AnsxjyUONbj2gh40KyCCNpFm_nRzCb4437sRHdsyVuo3W9Zjf5VkqlNC4DZ2LfAgtfaEjGPOXV255JBdPsu1zrMQds-2hhN6T-2ABckUK3FIF4Hq4fRLUPOL2rUKF3OcWEV0xfQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uoU5SjPpPRxg0rIc471zB2Lh6A_1uxqDz1zPV-7OxnVQ-VQ7ltz35cA2LPPl5uXXERqiLZNPAOaDhRRxWBopECKHksvnJK0WgZf0Ccf8wV2QfnAjvwnIZwBrBo7MGYl90DKnZd6Sok7FUex1JXhq5w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/17(木)は通常営業（昼の部のみ）であり、変更なし"
   }
 ]
