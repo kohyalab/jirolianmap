@@ -64482,5 +64482,33 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_ikebukuro_20261217_0_2133430576569094479",
+    "shopId": "ikebukuro",
+    "shopName": "池袋東口店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikejikabuji/status/2133430576569094479",
+    "postedAt": "2026-12-17T05:14:21.000Z",
+    "postText": "池袋店です。  本日12月17日(木) 都合により20時30分迄の 営業とさせて頂きます。 オープンはいつも通り17時〜になります、ご迷惑おかけしますが、 お間違えのないようにお越しださい。  尚、年末年始の営業案内は近日中に告知しますので、重ねて宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "hours": [
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "都合により",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-17T05:31:21.499Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 都合により"
   }
 ]

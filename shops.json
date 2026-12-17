@@ -1076,6 +1076,20 @@
         "_isAiImported": true
       },
       {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [
+          [
+            17,
+            20.5
+          ]
+        ],
+        "reason": "都合により",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2133430576569094479",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-17T05:31:21.499Z"
+      },
+      {
         "startDate": "2026-12-19",
         "endDate": "2026-12-19",
         "hours": [],
