@@ -64815,5 +64815,35 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_kameido_2133583115922882935",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133583115922882935",
+    "postedAt": "2026-12-17T15:20:29.000Z",
+    "postText": "当店のチュートリアル動画のナレーションでもお世話になった柴田秀勝さん、来年の3月で90歳！？お元気すぎる✨ https://t.co/CfYs3zxKQZ",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2133582907264655482",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133582907264655482",
+    "postedAt": "2026-12-17T15:19:39.000Z",
+    "postText": "当店のチュートリアル動画でもお世話になった柴田秀勝さん、来年の3月で90歳！？お元気すぎる✨ https://t.co/CfYs3zxKQZ",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更なし"
   }
 ]
