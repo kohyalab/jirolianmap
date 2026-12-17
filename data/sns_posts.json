@@ -64764,5 +64764,56 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "材料切れによるリアルタイムの営業終了告知のため、変更なし。"
+  },
+  {
+    "id": "sns_post_matsudo_20261230_0_2133568811072929873",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2133568811072929873",
+    "postedAt": "2026-12-17T14:23:39.000Z",
+    "postText": "【年末年始のお知らせ】  31日(木)~2027年1月6日(水) ※予定  30日(水)のみ 昼営業 ※予定  よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-17T14:31:36.681Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_matsudo_20261231_1_2133568811072929873",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2133568811072929873",
+    "postedAt": "2026-12-17T14:23:39.000Z",
+    "postText": "【年末年始のお知らせ】  31日(木)~2027年1月6日(水) ※予定  30日(水)のみ 昼営業 ※予定  よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-17T14:31:36.695Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]

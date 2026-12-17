@@ -1865,6 +1865,29 @@
         "reason": "",
         "sourceUrl": "https://x.com/matsudojiro3/status/2126572174916059413",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/matsudojiro3/status/2133568811072929873",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-17T14:31:36.681Z"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/matsudojiro3/status/2133568811072929873",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-17T14:31:36.695Z"
       }
     ],
     "shiftsByDay": {
