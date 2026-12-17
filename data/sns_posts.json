@@ -64698,5 +64698,56 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業およびテイクアウト販売の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_kaminoge_20261230_0_2133500511756104179",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2133500511756104179",
+    "postedAt": "2026-12-17T09:52:15.000Z",
+    "postText": "年末年始の休業は12/31~1/6です　尚12/30は昼営業のみで当日営業前に麺玉数を告知致します 1/7から通常営業致します",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.25
+        ]
+      ],
+      "reason": "年末年始のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-17T10:01:42.235Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始のため"
+  },
+  {
+    "id": "sns_post_kaminoge_20261231_1_2133500511756104179",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2133500511756104179",
+    "postedAt": "2026-12-17T09:52:15.000Z",
+    "postText": "年末年始の休業は12/31~1/6です　尚12/30は昼営業のみで当日営業前に麺玉数を告知致します 1/7から通常営業致します",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-17T10:01:42.343Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始のため"
   }
 ]

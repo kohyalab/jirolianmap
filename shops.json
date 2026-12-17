@@ -2155,6 +2155,29 @@
         "reason": "空調設備工事のため",
         "sourceUrl": "https://x.com/kaminogeJiro/status/2110407815496142876",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.25
+          ]
+        ],
+        "reason": "年末年始のため",
+        "sourceUrl": "https://x.com/kaminogeJiro/status/2133500511756104179",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-17T10:01:42.235Z"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "reason": "年末年始のため",
+        "sourceUrl": "https://x.com/kaminogeJiro/status/2133500511756104179",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-17T10:01:42.343Z"
       }
     ],
     "shiftsByDay": {
