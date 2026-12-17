@@ -9584,6 +9584,20 @@
         "sourceUrl": "https://x.com/jiro_NGY/status/2130995395669135390",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-10T12:02:57.649Z"
+      },
+      {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": "機材トラブルのため",
+        "sourceUrl": "https://x.com/jiro_NGY/status/2133456904395624547",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-17T07:03:05.582Z"
       }
     ],
     "shiftsByDay": {
