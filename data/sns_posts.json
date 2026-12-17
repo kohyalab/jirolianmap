@@ -64343,5 +64343,84 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内および限定メニュー・テイクアウトの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2133376541434564840",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133376541434564840",
+    "postedAt": "2026-12-17T01:39:38.000Z",
+    "postText": "お世話になってます。今日は冷たい雨が降ってますね☔️店主も流石に短パンの下にヒートテックのレギンスを履くようになりました💦本格的な冬の到来です⛄️本日のタレは肉カス、タマネギ、葉ニンニク、青トウガラシです！ラーメン＋辛いもので体を中から温めましょう✨本日の11時から開店です！ https://t.co/28xmrLTUaV",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xAS--csPIIw07I6s0Kf22aFfqjitO19TMDY9RYg0Af9ztYNGenA-y4voN0gPnJFer1pbvt0h8o0x3TcGYk43hAOuTrtFZnGWDIABbgcrlS8e4xUz2zzQz4mrWcHKy490HJxzlXo2u46eIwwaCDJ56Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の営業案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2133378553689604166",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2133378553689604166",
+    "postedAt": "2026-12-17T01:47:38.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  引き続きとろろ、スライスチーズ、煮干しの波動は券売機でお買い求めください。 ラー油はコール時に「アレ」とお伝え下さい。  急な雨の時はお店の横に傘を置いて用意しておくのでお並びの際にご利用ください。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2133380685138456690",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2133380685138456690",
+    "postedAt": "2026-12-17T01:56:06.000Z",
+    "postText": "だれも来ませんかー？ https://t.co/kOH68HvlNv",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2133376899946799358",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2133376899946799358",
+    "postedAt": "2026-12-17T01:41:03.000Z",
+    "postText": "本日通常営業！ ネギあります！ よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の報告のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2133378005292789979",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2133378005292789979",
+    "postedAt": "2026-12-17T01:45:27.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00  ご来店の際は、足元にお気をつけてお越しくださいませ。 引き続きスタッフさん募集中です。 よろしくお願いいたします。 https://t.co/fEVOOmKWre",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6mZmqvpvJZTOG1q_tsqgQw97w86hjkxliYopLw2VMraf51ex1aoyBc8IekbUPLrGdIwnJ7IFA0PoA5vgpOkdO8ZzGJVqrH0EkCA_Es48Aisu_T5y7HinAdzf3R7FmiStO6fNJ_f-LmT0pl76F5GYpw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびスタッフ募集の告知であり、営業時間の変更はありません。"
   }
 ]
