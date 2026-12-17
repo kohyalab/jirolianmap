@@ -64600,5 +64600,103 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261218_0_2133466316967383425",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133466316967383425",
+    "postedAt": "2026-12-17T07:36:22.000Z",
+    "postText": "明日から→ →［ニンニクとゴマ油のつけ麺］やります！  ◇12/18金［夜のみ］ 17:00から〜20:30 ご来店ご到着お並びの お客様まで営業致します🈺 ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】  よろしくお願い致します！ https://t.co/8GCAJrjnAX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-joyzNB0saqI0grApLYi7sf-qUlyXsDvf2be98p4YKZs6yln4JHqvqmHqOgzeLmdaT3nLEx_yByQ39cEuORASGtS-tiQS4sd0PSGSIhuo28CFXQcL1y7zGiOcKlnnDYOfUwTRz5XKbmFGxz3iXcQLwA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kIQmo2b8O3lRyI1MO6iL4eRtGTKOASTfkUPzE0_IUm6q2ytNgdbRrGgPCnusCZKT1NekQBtK2LxP7QoR7IBcfS5zYF8ApRwGsx4xXrVvMKjumBriuz2ia6juBAe6dymAFQ0uxESjVspkG2FgRPBFmQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "hours": [
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261220_1_2133466316967383425",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133466316967383425",
+    "postedAt": "2026-12-17T07:36:22.000Z",
+    "postText": "明日から→ →［ニンニクとゴマ油のつけ麺］やります！  ◇12/18金［夜のみ］ 17:00から〜20:30 ご来店ご到着お並びの お客様まで営業致します🈺 ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】  よろしくお願い致します！ https://t.co/8GCAJrjnAX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-joyzNB0saqI0grApLYi7sf-qUlyXsDvf2be98p4YKZs6yln4JHqvqmHqOgzeLmdaT3nLEx_yByQ39cEuORASGtS-tiQS4sd0PSGSIhuo28CFXQcL1y7zGiOcKlnnDYOfUwTRz5XKbmFGxz3iXcQLwA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kIQmo2b8O3lRyI1MO6iL4eRtGTKOASTfkUPzE0_IUm6q2ytNgdbRrGgPCnusCZKT1NekQBtK2LxP7QoR7IBcfS5zYF8ApRwGsx4xXrVvMKjumBriuz2ia6juBAe6dymAFQ0uxESjVspkG2FgRPBFmQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261221_2_2133466316967383425",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133466316967383425",
+    "postedAt": "2026-12-17T07:36:22.000Z",
+    "postText": "明日から→ →［ニンニクとゴマ油のつけ麺］やります！  ◇12/18金［夜のみ］ 17:00から〜20:30 ご来店ご到着お並びの お客様まで営業致します🈺 ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】  よろしくお願い致します！ https://t.co/8GCAJrjnAX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-joyzNB0saqI0grApLYi7sf-qUlyXsDvf2be98p4YKZs6yln4JHqvqmHqOgzeLmdaT3nLEx_yByQ39cEuORASGtS-tiQS4sd0PSGSIhuo28CFXQcL1y7zGiOcKlnnDYOfUwTRz5XKbmFGxz3iXcQLwA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kIQmo2b8O3lRyI1MO6iL4eRtGTKOASTfkUPzE0_IUm6q2ytNgdbRrGgPCnusCZKT1NekQBtK2LxP7QoR7IBcfS5zYF8ApRwGsx4xXrVvMKjumBriuz2ia6juBAe6dymAFQ0uxESjVspkG2FgRPBFmQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2133467931862499499",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2133467931862499499",
+    "postedAt": "2026-12-17T07:42:47.000Z",
+    "postText": "こんにちは！本日通常営業です！  テイクアウトあります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業およびテイクアウト販売の案内であり、営業時間の変更はありません。"
   }
 ]
