@@ -62654,68 +62654,6 @@
     "aiReason": "限定トッピング（刻みしょうが）の案内であり、営業時間の変更はありません。"
   },
   {
-    "id": "sns_post_sagamiohno_20261224_0_2132627975044804608",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2132627975044804608",
-    "postedAt": "2026-12-15T00:05:06.000Z",
-    "postText": "【お願い】 こちらは相模大野店公式の年末年始営業🈺予定です。 一部間違った情報なども見参されます。  ご来店の際はどうぞ 相模大野店のＸにてご確認下さい。 必ず当日の営業情報をご案内致しております。  よろしくお願い致します。  ラーメン二郎 相模大野店 https://t.co/2KXOzDq6xA",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkIjj7F4VOl6T8x19YpnkTBBVD7W9T9VJwxNpnO4hWAUbU1GPQLOAXLjItRG9fjhAwYQXJqV60Di36OdHZvygNfNyqZ9pvhXiQ3Bt_113yNc7X4Y4tUGXDD-Btqm0oMT3IutYUWYGcy4FoEmZc-MRA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ARUVQbAgYa3yL4bBZm5XXYAOYj8DKhrPLf2ZBZsqeQtpRJraUpGaPcUYCLNB1wz_XjR66ayz6CzYZXa5ve3OHYPvPw2c47bE8DRc4D6SCJ7Leq-F-hJKbf6x9V_F1ZznptrOtkg5c8lEcbx5l-YWSA=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "hours": [
-        [
-          10.333333333333334,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
-  },
-  {
-    "id": "sns_post_sagamiohno_20261225_1_2132627975044804608",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2132627975044804608",
-    "postedAt": "2026-12-15T00:05:06.000Z",
-    "postText": "【お願い】 こちらは相模大野店公式の年末年始営業🈺予定です。 一部間違った情報なども見参されます。  ご来店の際はどうぞ 相模大野店のＸにてご確認下さい。 必ず当日の営業情報をご案内致しております。  よろしくお願い致します。  ラーメン二郎 相模大野店 https://t.co/2KXOzDq6xA",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkIjj7F4VOl6T8x19YpnkTBBVD7W9T9VJwxNpnO4hWAUbU1GPQLOAXLjItRG9fjhAwYQXJqV60Di36OdHZvygNfNyqZ9pvhXiQ3Bt_113yNc7X4Y4tUGXDD-Btqm0oMT3IutYUWYGcy4FoEmZc-MRA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ARUVQbAgYa3yL4bBZm5XXYAOYj8DKhrPLf2ZBZsqeQtpRJraUpGaPcUYCLNB1wz_XjR66ayz6CzYZXa5ve3OHYPvPw2c47bE8DRc4D6SCJ7Leq-F-hJKbf6x9V_F1ZznptrOtkg5c8lEcbx5l-YWSA=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-25",
-      "hours": [
-        [
-          10.333333333333334,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "既に登録済みの臨時スケジュールと一致"
-  },
-  {
     "id": "sns_post_sagamiohno_20261230_2_2132627975044804608",
     "shopId": "sagamiohno",
     "shopName": "相模大野店",
@@ -65094,6 +65032,109 @@
     "postUrl": "https://x.com/jiro_sendai1023/status/2133744248633897072",
     "postedAt": "2026-12-18T02:00:46.000Z",
     "postText": "明善寮の人〜！ うちのバイトが寝坊してます！！ 起こしてくださいー！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261224_0_2133751364480360617",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133751364480360617",
+    "postedAt": "2026-12-18T02:29:03.000Z",
+    "postText": "【昼の部のみのご案内】 ◇12/24木［昼のみ］ ◇12/25金［昼のみ］ ※両日共に夜の部はありません💦  →限定 ［白いグッチーズ］やります！ 予定に入れといてください🧀🧀🧀 https://t.co/zH9eRhqME5",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EvWqhLuqs3-wXfgeIsBVnWEharHoXwX2Qicst-lg6e7huK731NhelBT9PyEdLB02mgjLKa2Dn7oklI1PVSzJN2ny6_B1coQ257wfRbo9eyvQFBpIAdWFV9NHnDKGxqeZ5tYpHQ-NUvxLWCAnWnINLA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-C0Ffdc7RX8PFRx8bI_y9PFYfPoUpipucxdnr6m1oqxD_sei4jqnTbE9P0q0xv-kHS3m6kOO-d4aCTGybCxo1Ug8lB5VoBpHa59dv_jO3vgIGZX6-clspLrnhdztksCKroMGpLRr7YH8AFHI7FbJJVg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8HzK5lOhqVxmGWgisB_blKztdgD3jar4RAm5lB7R25tQQg9q__T6Z8u8_gJg6_xD0sNc-dpVBx-gNO9_FMgxZ9n1e8nCYUaZs-pOQAXGMIeMRopbsNW_zJPJxM4upnXMUu7D4NkvNNEl1z_gtgApcw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-D7jlHf9c60uJe2PZ7MVnNjvcCtsumvxs_PvWK4mtK1OdaNn_pkyyQCle5iJQXb4lCpqMEUGZ67QIZs5ag9jVBHLmzHsXS8b2TgP3l3nvg4rw2jBdEujhHPi14S1NFqqoZlqKWmB0czeRIEWBAusMIg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hxOAxE2xsjJ9uMgAuBDTXUoNDsY0dcyzL8inOpEyV4oQs6l3q1FEVxMcRXE66tB0dAfAFi7m69lebFKA39ulQyTyqRbVrJjd2KibcQnX0eawJI9TAjxeFi8dYqhMUbRNx__6AuSvIThN0cgsULirpg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261225_1_2133751364480360617",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133751364480360617",
+    "postedAt": "2026-12-18T02:29:03.000Z",
+    "postText": "【昼の部のみのご案内】 ◇12/24木［昼のみ］ ◇12/25金［昼のみ］ ※両日共に夜の部はありません💦  →限定 ［白いグッチーズ］やります！ 予定に入れといてください🧀🧀🧀 https://t.co/zH9eRhqME5",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EvWqhLuqs3-wXfgeIsBVnWEharHoXwX2Qicst-lg6e7huK731NhelBT9PyEdLB02mgjLKa2Dn7oklI1PVSzJN2ny6_B1coQ257wfRbo9eyvQFBpIAdWFV9NHnDKGxqeZ5tYpHQ-NUvxLWCAnWnINLA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-C0Ffdc7RX8PFRx8bI_y9PFYfPoUpipucxdnr6m1oqxD_sei4jqnTbE9P0q0xv-kHS3m6kOO-d4aCTGybCxo1Ug8lB5VoBpHa59dv_jO3vgIGZX6-clspLrnhdztksCKroMGpLRr7YH8AFHI7FbJJVg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8HzK5lOhqVxmGWgisB_blKztdgD3jar4RAm5lB7R25tQQg9q__T6Z8u8_gJg6_xD0sNc-dpVBx-gNO9_FMgxZ9n1e8nCYUaZs-pOQAXGMIeMRopbsNW_zJPJxM4upnXMUu7D4NkvNNEl1z_gtgApcw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-D7jlHf9c60uJe2PZ7MVnNjvcCtsumvxs_PvWK4mtK1OdaNn_pkyyQCle5iJQXb4lCpqMEUGZ67QIZs5ag9jVBHLmzHsXS8b2TgP3l3nvg4rw2jBdEujhHPi14S1NFqqoZlqKWmB0czeRIEWBAusMIg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hxOAxE2xsjJ9uMgAuBDTXUoNDsY0dcyzL8inOpEyV4oQs6l3q1FEVxMcRXE66tB0dAfAFi7m69lebFKA39ulQyTyqRbVrJjd2KibcQnX0eawJI9TAjxeFi8dYqhMUbRNx__6AuSvIThN0cgsULirpg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2133750055463182672",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133750055463182672",
+    "postedAt": "2026-12-18T02:23:51.000Z",
+    "postText": "【ご案内】 地元で採れた［レモン🍋］をいただきました♪  本日🍋＆明日🍋＆22火 先着20名様程度にお裾分け（1/4カット）致します。着席時に［レモンお願いします。］と。  オススメは →［ニンニクとゴマ油のつけ麺］の麺に！焼肉の塩＆ゴマ油＆レモン🍋風に！麺をそのまま食べると美味しいですよ🍋 https://t.co/7Y70Txn55t https://t.co/TtEs4GGbjP",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-fmlkAh-DXKSkbUYhZEKYkUR-A3xjFgg_ktShPCvGVRif5CMpZNk7LijmpVDnfSxMUcCr3FNqv7aiUDVixhSn0pamVOoUHm2Z0mZ07tRWuUuQk1Ed6RnsWooRRUvPorLXE3FQeoFEXq0gV6fj32pqlA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BjUtMKKCfG2Kc5k3gZZ2eZ6Q9-NYVs-36J51fb3V6tQMskqawji5donB47P6vaHGware9YtDMi1w2S2644FGDUMPycClc2riBLvI-nehT3oYfaBwoiv5E9sjjJkd2pGcmx958x5rrxWmvuLedTm_Ew==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ETYsTfthighMS-R5mOGQzZbnzasxHSXsS2px7_3WkAMOSU7qzH70cactWxrv_ZkUSsHuIpIVcnf7V-8RvP2XkXhJyols0QZqqOpWwACe-72yVLIvXuzmN0EyAc-gukuHEJQ5P5CgBY4dPcSOzebPxw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3wmgACQPBvqCdyztqpyAcjHGljeEWgUQFYTrGzWQKzIsexDITq91beUrATV9nXS-Tk2lP5Z126UL32nVghmkh6nmNzUIqbjLBDDUq6C2Sc4-6dn-BwrhTd321XO-6z-znXNekyCHhmZaGy8XGr2TRg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（レモン）の提供に関する案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_sendai2_2133748816402960670",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2133748816402960670",
+    "postedAt": "2026-12-18T02:18:55.000Z",
+    "postText": "起こしてくれた人、ラーメン一杯ご馳走します。メガネじゃない方です。 https://t.co/YNG7jAhua2",
     "mediaUrls": [],
     "detectedChange": null,
     "processed": false,
