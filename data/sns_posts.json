@@ -65502,5 +65502,108 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更の予定は含まれていないため変更なし。"
+  },
+  {
+    "id": "sns_post_mention_kameido_2133831491973206169",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133831491973206169",
+    "postedAt": "2026-12-18T07:47:27.000Z",
+    "postText": "@AB10os 錦の御旗を飾らせて頂こうかしら笑",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_kameido_2133828695408423324",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133828695408423324",
+    "postedAt": "2026-12-18T07:36:20.000Z",
+    "postText": "ニュースのラインナップは毎日こんな感じがいい✨笑 https://t.co/RaI8qGY3BU",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9qvZh4cOYRS7HTFCI6bMuoTRggXp5tAZor46q6_oB56BfDCbE3agHSmcTHdz5X7XqJLxWlgJ_zv2dKdcdEFz7-DKJP9s8ada5x13Fy2kh1s1TpW8PpmHtCQqgqo_-j-ls56X2pll_6u8RpTG_hRRew=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_mention_kameido_2133828025825583560",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133828025825583560",
+    "postedAt": "2026-12-18T07:33:40.000Z",
+    "postText": "@kumagoroshi58 辛辣すぎる😅",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_kyoto_20261219_0_2133834743922000218",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2133834743922000218",
+    "postedAt": "2026-12-18T08:00:22.000Z",
+    "postText": "こんにちは！本日通常営業です！ テイクアウトあります！  今週土日はお昼の部のみの営業となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_kyoto_20261220_1_2133834743922000218",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2133834743922000218",
+    "postedAt": "2026-12-18T08:00:22.000Z",
+    "postText": "こんにちは！本日通常営業です！ テイクアウトあります！  今週土日はお昼の部のみの営業となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
