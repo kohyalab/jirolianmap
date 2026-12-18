@@ -6435,7 +6435,31 @@
     "takeout": "",
     "hoursNotes": "",
     "remarks": "",
-    "temporary": [],
+    "temporary": [
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11.5,
+            24
+          ]
+        ],
+        "reason": "大掃除のため",
+        "sourceUrl": "https://x.com/kabujiikeji/status/2133816817055580235",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-18T07:02:32.335Z"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-03",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/kabujiikeji/status/2133816817055580235",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-18T07:02:32.337Z"
+      }
+    ],
     "shiftsByDay": {
       "0": [
         [

@@ -65261,5 +65261,105 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2133812871704510883",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2133812871704510883",
+    "postedAt": "2026-12-18T06:33:27.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。営業時間17：00〜21：00",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更なし"
+  },
+  {
+    "id": "sns_post_mention_kameido_2133818621877207188",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133818621877207188",
+    "postedAt": "2026-12-18T06:56:18.000Z",
+    "postText": "@syokumutaiman 確かにそうでしょうね！学生の時にご学友と一緒に二郎を並んで食べるのは今しかできませんしね✨",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_kabuki_20261230_0_2133816817055580235",
+    "shopId": "kabuki",
+    "shopName": "新宿歌舞伎町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kabujiikeji/status/2133816817055580235",
+    "postedAt": "2026-12-18T06:49:08.000Z",
+    "postText": "歌舞伎町店です‼️ 年末年始の営業案内になります。 本年もたくさんの御来店ありがとうございました🙇‍♂️ 来年もどうぞよろしくお願い致します🎍🎍 https://t.co/W5Upy43qOC",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-O9-xIflIfsF-fKCakdxZ4ZKL-pwBvUXkQr0coFIAQ39JwsdGm6GJkuDcA25SCzXPXhrMFyIGpd2TvoKtvniQ5cGQQAKEZ1Zp5glGQEPNOLg47VAjzgX65jvLku0zvxCCyGZr0fxTUohq7M0-hZma1w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11.5,
+          24
+        ]
+      ],
+      "reason": "大掃除のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-18T07:02:32.335Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 大掃除のため"
+  },
+  {
+    "id": "sns_post_kabuki_20261231_1_2133816817055580235",
+    "shopId": "kabuki",
+    "shopName": "新宿歌舞伎町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kabujiikeji/status/2133816817055580235",
+    "postedAt": "2026-12-18T06:49:08.000Z",
+    "postText": "歌舞伎町店です‼️ 年末年始の営業案内になります。 本年もたくさんの御来店ありがとうございました🙇‍♂️ 来年もどうぞよろしくお願い致します🎍🎍 https://t.co/W5Upy43qOC",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-O9-xIflIfsF-fKCakdxZ4ZKL-pwBvUXkQr0coFIAQ39JwsdGm6GJkuDcA25SCzXPXhrMFyIGpd2TvoKtvniQ5cGQQAKEZ1Zp5glGQEPNOLg47VAjzgX65jvLku0zvxCCyGZr0fxTUohq7M0-hZma1w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-18T07:02:32.337Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_koshigaya_2133820021596201433",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2133820021596201433",
+    "postedAt": "2026-12-18T07:01:52.000Z",
+    "postText": "毎度ありがとうございます！ ラーメン二郎越谷店です！  夜の部「つけ麺」やります！ 塩ラーメン「現金100円」で承ります🙇 ご来店お待ちしております！ https://t.co/aUWVKUVTRZ",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー（つけ麺・塩ラーメン）の告知のみであり、営業時間の変更はありません。"
   }
 ]
