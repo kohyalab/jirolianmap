@@ -2,6 +2,693 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_ichinoe_20270101_1_2133272575791051138",
+      "timestamp": "2026-12-18T17:15:49.488Z",
+      "shopId": "ichinoe",
+      "shopName": "環七一之江店",
+      "postDate": "2026-12-16T18:46:31.000Z",
+      "postText": "ご案内します https://t.co/yxt1X1LUKe",
+      "aiStatus": "match",
+      "aiReason": "既に登録済みの臨時スケジュールと一致",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "reason": "年末年始休業"
+      }
+    },
+    {
+      "id": "sns_post_kyoto_20261220_1_2133834743922000218",
+      "timestamp": "2026-12-18T17:15:41.519Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-18T08:00:22.000Z",
+      "postText": "こんにちは！本日通常営業です！ テイクアウトあります！  今週土日はお昼の部のみの営業となります。よろしくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_kyoto_20261219_0_2133834743922000218",
+      "timestamp": "2026-12-18T17:15:40.261Z",
+      "shopId": "kyoto",
+      "shopName": "京都店",
+      "postDate": "2026-12-18T08:00:22.000Z",
+      "postText": "こんにちは！本日通常営業です！ テイクアウトあります！  今週土日はお昼の部のみの営業となります。よろしくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261229_1_2133826200028234219",
+      "timestamp": "2026-12-18T17:14:11.068Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-18T07:26:25.000Z",
+      "postText": "池袋店です‼️ 年末年始営業案内と時間帯変更のお知らせとなります。 2027年1月6日(水)から11:00～14:30までの早番営業となります。 詳細は下記画像をご参照ください。 本年もたくさんの御来店ありがとうございました🙇‍♂️ 来年もどうぞよろしくお願い致します🎍🎍 https://t.co/Cs6DaWdv82",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始休業",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-29",
+        "endDate": "2027-01-05",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-29",
+        "endDate": "2027-01-05",
+        "hours": [],
+        "reason": "年末年始休業"
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261228_0_2133826200028234219",
+      "timestamp": "2026-12-18T17:14:11.067Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-18T07:26:25.000Z",
+      "postText": "池袋店です‼️ 年末年始営業案内と時間帯変更のお知らせとなります。 2027年1月6日(水)から11:00～14:30までの早番営業となります。 詳細は下記画像をご参照ください。 本年もたくさんの御来店ありがとうございました🙇‍♂️ 来年もどうぞよろしくお願い致します🎍🎍 https://t.co/Cs6DaWdv82",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 大掃除のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-28",
+        "endDate": "2026-12-28",
+        "hours": [
+          [
+            17,
+            20
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-28",
+        "endDate": "2026-12-28",
+        "hours": [
+          [
+            17,
+            20
+          ]
+        ],
+        "reason": "大掃除のため"
+      }
+    },
+    {
+      "id": "sns_post_kabuki_20261231_1_2133816817055580235",
+      "timestamp": "2026-12-18T17:14:11.065Z",
+      "shopId": "kabuki",
+      "shopName": "新宿歌舞伎町店",
+      "postDate": "2026-12-18T06:49:08.000Z",
+      "postText": "歌舞伎町店です‼️ 年末年始の営業案内になります。 本年もたくさんの御来店ありがとうございました🙇‍♂️ 来年もどうぞよろしくお願い致します🎍🎍 https://t.co/W5Upy43qOC",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始休業",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-03",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-03",
+        "hours": [],
+        "reason": "年末年始休業"
+      }
+    },
+    {
+      "id": "sns_post_kabuki_20261230_0_2133816817055580235",
+      "timestamp": "2026-12-18T17:14:11.063Z",
+      "shopId": "kabuki",
+      "shopName": "新宿歌舞伎町店",
+      "postDate": "2026-12-18T06:49:08.000Z",
+      "postText": "歌舞伎町店です‼️ 年末年始の営業案内になります。 本年もたくさんの御来店ありがとうございました🙇‍♂️ 来年もどうぞよろしくお願い致します🎍🎍 https://t.co/W5Upy43qOC",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 大掃除のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11.5,
+            24
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11.5,
+            24
+          ]
+        ],
+        "reason": "大掃除のため"
+      }
+    },
+    {
+      "id": "sns_post_matsudo_20261231_1_2133568811072929873",
+      "timestamp": "2026-12-18T17:14:11.061Z",
+      "shopId": "matsudo",
+      "shopName": "松戸駅前店",
+      "postDate": "2026-12-17T14:23:39.000Z",
+      "postText": "【年末年始のお知らせ】  31日(木)~2027年1月6日(水) ※予定  30日(水)のみ 昼営業 ※予定  よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始休業",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "reason": "年末年始休業"
+      }
+    },
+    {
+      "id": "sns_post_matsudo_20261230_0_2133568811072929873",
+      "timestamp": "2026-12-18T17:14:11.059Z",
+      "shopId": "matsudo",
+      "shopName": "松戸駅前店",
+      "postDate": "2026-12-17T14:23:39.000Z",
+      "postText": "【年末年始のお知らせ】  31日(木)~2027年1月6日(水) ※予定  30日(水)のみ 昼営業 ※予定  よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始営業",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年末年始営業"
+      }
+    },
+    {
+      "id": "sns_post_kaminoge_20261231_1_2133500511756104179",
+      "timestamp": "2026-12-18T17:14:11.056Z",
+      "shopId": "kaminoge",
+      "shopName": "上野毛店",
+      "postDate": "2026-12-17T09:52:15.000Z",
+      "postText": "年末年始の休業は12/31~1/6です　尚12/30は昼営業のみで当日営業前に麺玉数を告知致します 1/7から通常営業致します",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始のため",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "reason": "年末年始のため"
+      }
+    },
+    {
+      "id": "sns_post_kaminoge_20261230_0_2133500511756104179",
+      "timestamp": "2026-12-18T17:14:11.054Z",
+      "shopId": "kaminoge",
+      "shopName": "上野毛店",
+      "postDate": "2026-12-17T09:52:15.000Z",
+      "postText": "年末年始の休業は12/31~1/6です　尚12/30は昼営業のみで当日営業前に麺玉数を告知致します 1/7から通常営業致します",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.25
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.25
+          ]
+        ],
+        "reason": "年末年始のため"
+      }
+    },
+    {
+      "id": "sns_post_nagoyaosone_20261217_0_2133456904395624547",
+      "timestamp": "2026-12-18T17:14:11.052Z",
+      "shopId": "nagoyaosone",
+      "shopName": "名古屋大曽根店",
+      "postDate": "2026-12-17T06:58:58.000Z",
+      "postText": "ラーメン二郎名古屋大曽根店です。 急な機材トラブルにより、本日夜の部はお休みさせていただきます。 大変申し訳ございません。 明日は通常通り昼のみ営業予定ですのでよろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 機材トラブルのため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": "機材トラブルのため"
+      }
+    },
+    {
+      "id": "sns_post_ikebukuro_20261217_0_2133430576569094479",
+      "timestamp": "2026-12-18T17:14:11.050Z",
+      "shopId": "ikebukuro",
+      "shopName": "池袋東口店",
+      "postDate": "2026-12-17T05:14:21.000Z",
+      "postText": "池袋店です。  本日12月17日(木) 都合により20時30分迄の 営業とさせて頂きます。 オープンはいつも通り17時〜になります、ご迷惑おかけしますが、 お間違えのないようにお越しださい。  尚、年末年始の営業案内は近日中に告知しますので、重ねて宜しくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [
+          [
+            17,
+            20.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [
+          [
+            17,
+            20.5
+          ]
+        ],
+        "reason": "都合により"
+      }
+    },
+    {
+      "id": "sns_post_jimbocho_20261217_0_2133109551717327028",
+      "timestamp": "2026-12-18T17:14:11.047Z",
+      "shopId": "jimbocho",
+      "shopName": "神田神保町店",
+      "postDate": "2026-12-16T07:58:43.000Z",
+      "postText": "ただ今お並びのお客様までで本日の営業終了となります。  なお、明日12月17日(水)の営業は都合によりお休みさせていただきます。  よろしくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-17",
+        "endDate": "2026-12-17",
+        "hours": [],
+        "reason": "都合により"
+      }
+    },
+    {
+      "id": "sns_post_nishidai_20261216_0_2133001185171050744",
+      "timestamp": "2026-12-18T17:14:11.045Z",
+      "shopId": "nishidai",
+      "shopName": "西台駅前店",
+      "postDate": "2026-12-16T00:48:06.000Z",
+      "postText": "おはようございます。 本日、16日、水曜日 13:50頃まで営業いたします。 https://t.co/GuMvsUfL9t",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-16",
+        "hours": [
+          [
+            10.416666666666666,
+            13.833333333333334
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-16",
+        "endDate": "2026-12-16",
+        "hours": [
+          [
+            10.416666666666666,
+            13.833333333333334
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_kameido_20261231_2_2132742762672099461",
+      "timestamp": "2026-12-18T17:14:11.041Z",
+      "shopId": "kameido",
+      "shopName": "亀戸店",
+      "postDate": "2026-12-15T07:41:13.000Z",
+      "postText": "遅くなってしまい申し訳ありません、年末年始はこのような営業になります。 29日(火)昼の部のみ 30日(水)昼の部のみ 31日〜1月4日まで休み 5日(火)営業 の予定です。もし変更があった場合は改めてお知らせします。よろしくお願いします。 https://t.co/tDRnfqWL6f",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始休業",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-04",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-04",
+        "hours": [],
+        "reason": "年末年始休業"
+      }
+    },
+    {
+      "id": "sns_post_kameido_20261229_0_2132742762672099461",
+      "timestamp": "2026-12-18T17:14:11.038Z",
+      "shopId": "kameido",
+      "shopName": "亀戸店",
+      "postDate": "2026-12-15T07:41:13.000Z",
+      "postText": "遅くなってしまい申し訳ありません、年末年始はこのような営業になります。 29日(火)昼の部のみ 30日(水)昼の部のみ 31日〜1月4日まで休み 5日(火)営業 の予定です。もし変更があった場合は改めてお知らせします。よろしくお願いします。 https://t.co/tDRnfqWL6f",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始営業",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年末年始営業"
+      }
+    },
+    {
+      "id": "sns_post_omiyakoenekimae_20261215_0_2132722501168095533",
+      "timestamp": "2026-12-18T17:14:11.036Z",
+      "shopId": "omiyakoenekimae",
+      "shopName": "大宮公園駅前店",
+      "postDate": "2026-12-15T06:20:43.000Z",
+      "postText": "本日12/15夜営業  【臨時休業】  宜しくお願い致します。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20261215_0_2132634312977862768",
+      "timestamp": "2026-12-18T17:14:11.034Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-15T00:30:17.000Z",
+      "postText": "本日都合により、夜の部は17:30頃のオープンとなります。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_asakuragaido_20261215_0_2132634065530650909",
+      "timestamp": "2026-12-18T17:14:11.031Z",
+      "shopId": "asakuragaido",
+      "shopName": "朝倉街道駅前店",
+      "postDate": "2026-12-15T00:29:18.000Z",
+      "postText": "毎度ありがとうございます。 本日電車人身事故の影響によりスタッフが来れず開店が遅れます。 12:00〜12:30開店予定です。 申し訳ございませんが、よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 電車人身事故の影響のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            12,
+            14.5
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-15",
+        "hours": [
+          [
+            12,
+            14.5
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "reason": "電車人身事故の影響のため"
+      }
+    },
+    {
+      "id": "sns_post_hitotsubashi_20261218_0_2133876702459854936",
+      "timestamp": "2026-12-18T17:11:16.837Z",
+      "shopId": "hitotsubashi",
+      "shopName": "一橋学園店",
+      "postDate": "2026-12-18T10:47:06.000Z",
+      "postText": "券売機トラブルにより本日の営業は終了します。たいへん申し訳ありませんが、よろしくお願いします",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 券売機トラブルのため",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-18",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "auto_apply_undone",
+      "evaluation": "incorrect",
+      "subReason": "auto_apply_undone",
+      "finalDetails": null
+    },
+    {
       "id": "sns_post_routine_ikebukuro_2132441237881778470",
       "timestamp": "2026-12-14T12:06:01.492Z",
       "shopId": "ikebukuro",
@@ -5060,13 +5747,78 @@
   ],
   "evaluationStats": {
     "total": {
-      "correct": 176,
+      "correct": 196,
       "unnecessary": 0,
-      "incorrect": 3
+      "incorrect": 4
     },
     "byShop": {
+      "ichinoe": {
+        "correct": 3,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kyoto": {
+        "correct": 14,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "ikebukuro": {
-        "correct": 7,
+        "correct": 10,
+        "unnecessary": 0,
+        "incorrect": 1
+      },
+      "kabuki": {
+        "correct": 2,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "matsudo": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kaminoge": {
+        "correct": 2,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "nagoyaosone": {
+        "correct": 9,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "jimbocho": {
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "nishidai": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "kameido": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "omiyakoenekimae": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "okinawa": {
+        "correct": 12,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "asakuragaido": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "hitotsubashi": {
+        "correct": 3,
         "unnecessary": 0,
         "incorrect": 1
       },
@@ -5085,23 +5837,8 @@
         "unnecessary": 0,
         "incorrect": 1
       },
-      "okinawa": {
-        "correct": 11,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "kameido": {
-        "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "kannai": {
         "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "kyoto": {
-        "correct": 12,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -5115,28 +5852,8 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "asakuragaido": {
-        "correct": 5,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "jimbocho": {
-        "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "nakayamaekimae": {
         "correct": 1,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "nagoyaosone": {
-        "correct": 8,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "nishidai": {
-        "correct": 4,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -5155,22 +5872,12 @@
         "unnecessary": 0,
         "incorrect": 1
       },
-      "hitotsubashi": {
-        "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "mejirodai": {
         "correct": 6,
         "unnecessary": 0,
         "incorrect": 0
       },
       "ogikubo": {
-        "correct": 5,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "omiyakoenekimae": {
         "correct": 5,
         "unnecessary": 0,
         "incorrect": 0
@@ -5210,16 +5917,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "ichinoe": {
-        "correct": 2,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "matsudo": {
-        "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "koshigaya": {
         "correct": 5,
         "unnecessary": 0,
@@ -5231,6 +5928,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-14T12:06:01.492Z"
+    "updatedAt": "2026-12-18T17:15:49.488Z"
   }
 }
