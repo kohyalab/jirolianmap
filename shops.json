@@ -1106,6 +1106,29 @@
         "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-11T04:31:05.527Z"
+      },
+      {
+        "startDate": "2026-12-28",
+        "endDate": "2026-12-28",
+        "hours": [
+          [
+            17,
+            20
+          ]
+        ],
+        "reason": "大掃除のため",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2133826200028234219",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-18T07:31:31.068Z"
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2027-01-05",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/ikejikabuji/status/2133826200028234219",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-18T07:31:31.422Z"
       }
     ],
     "holidaySpecialShifts": [
