@@ -65808,5 +65808,26 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "12月19日(土)は通常通りの通し営業です。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2134065393715261819",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134065393715261819",
+    "postedAt": "2026-12-18T23:16:53.000Z",
+    "postText": "【年末予約】 まだまだ予約受付中です！ ［テイクアウトラーメン家二郎セット］ ［冷凍乱切りチャーシュー］  どうぞー♪ https://t.co/wRK15Ud1VG https://t.co/phA04VflMi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_oQQowUAu14iHtXzZQtuuATlJU4ShtFWoBTBe9EIVi_awxfoWJUfdGYuLWdMquRvkgM2W1jifuc2THuvbPakVlRoHVrzvW2sHgQfqiDZocwGzMXECAGiEt6FF9zkiWkYL4QrHhOUPlV_dVEiqsv7aQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-JrNbiEeo1GeJnF_XK9mCjI6474jas4RGDc2A7OOpuIajoWGAdyxvBjB9qJpr_Hv8zdaHBpa7YaNrf6_IKC_4uLhvCFjIRmfY3WTtXFvx-_EpoZsDO_bgi_HhOIwIAnA7ztKzNSNBKoZDj59X_Qm6ew==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TyAdho4xc3FXIlWrJTaEi7QC0otn9tdZ_RDevLrpqzGs4WFwPVsdxjzMLH8u0fpA8DJwDqCOhVgGw-VMnb0XNCSUPD4__BI2VNXIS-Lt1uWRyVJSR_NJp3HxKwA_IrWareuvrnC7x9FWjvcLUEQV1A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cbN329y_X8c32HYwwiKKfxiGkILiq3VjtOIYfQbCWkTfaKB5TxdtE0yEcGjJprvn1coqdaqmC963GLi-Nsg5UNO3P6ttAUSsS43vMeD1HJa1XMHDgOOT4Rqezds__DzygLIQ4vwU-PBPeN18Nlvdkw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-fbGxCO7RomiBuvUfqDE9JnY2BZOwDTsLmtSdJc-GEdZqt6zRZBtRbx7L8LxphT8Rg7qOH83TcFhCZQuzs87tNSrkFcvvz0QNfCZCyr5a1gJfEG11nyouIE3dZGgytIUtxlIy6gUlbh4NXPiJ1061gg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト予約に関する案内であり、店舗の通常営業時間の変更ではないため反映不要。"
   }
 ]
