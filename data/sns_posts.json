@@ -65643,5 +65643,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 券売機トラブルのため"
+  },
+  {
+    "id": "sns_post_daily_kaminoge_2133898960381374713",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2133898960381374713",
+    "postedAt": "2026-12-18T12:15:32.000Z",
+    "postText": "まもなく麺切れ&豚切れになりそうです",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
