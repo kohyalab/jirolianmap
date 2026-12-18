@@ -64543,58 +64543,6 @@
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   },
   {
-    "id": "sns_post_sagamiohno_20261220_1_2133466316967383425",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2133466316967383425",
-    "postedAt": "2026-12-17T07:36:22.000Z",
-    "postText": "明日から→ →［ニンニクとゴマ油のつけ麺］やります！  ◇12/18金［夜のみ］ 17:00から〜20:30 ご来店ご到着お並びの お客様まで営業致します🈺 ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】  よろしくお願い致します！ https://t.co/8GCAJrjnAX",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-joyzNB0saqI0grApLYi7sf-qUlyXsDvf2be98p4YKZs6yln4JHqvqmHqOgzeLmdaT3nLEx_yByQ39cEuORASGtS-tiQS4sd0PSGSIhuo28CFXQcL1y7zGiOcKlnnDYOfUwTRz5XKbmFGxz3iXcQLwA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kIQmo2b8O3lRyI1MO6iL4eRtGTKOASTfkUPzE0_IUm6q2ytNgdbRrGgPCnusCZKT1NekQBtK2LxP7QoR7IBcfS5zYF8ApRwGsx4xXrVvMKjumBriuz2ia6juBAe6dymAFQ0uxESjVspkG2FgRPBFmQ=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "hours": [],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
-    "id": "sns_post_sagamiohno_20261221_2_2133466316967383425",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2133466316967383425",
-    "postedAt": "2026-12-17T07:36:22.000Z",
-    "postText": "明日から→ →［ニンニクとゴマ油のつけ麺］やります！  ◇12/18金［夜のみ］ 17:00から〜20:30 ご来店ご到着お並びの お客様まで営業致します🈺 ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】  よろしくお願い致します！ https://t.co/8GCAJrjnAX",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-joyzNB0saqI0grApLYi7sf-qUlyXsDvf2be98p4YKZs6yln4JHqvqmHqOgzeLmdaT3nLEx_yByQ39cEuORASGtS-tiQS4sd0PSGSIhuo28CFXQcL1y7zGiOcKlnnDYOfUwTRz5XKbmFGxz3iXcQLwA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kIQmo2b8O3lRyI1MO6iL4eRtGTKOASTfkUPzE0_IUm6q2ytNgdbRrGgPCnusCZKT1NekQBtK2LxP7QoR7IBcfS5zYF8ApRwGsx4xXrVvMKjumBriuz2ia6juBAe6dymAFQ0uxESjVspkG2FgRPBFmQ=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-21",
-      "hours": [],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
-  },
-  {
     "id": "sns_post_routine_kyoto_2133467931862499499",
     "shopId": "kyoto",
     "shopName": "京都店",
@@ -65658,5 +65606,82 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261220_0_2133908598317326512",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133908598317326512",
+    "postedAt": "2026-12-18T12:53:50.000Z",
+    "postText": "明日も！ →［ニンニクとゴマ油のつけ麺］やります！  ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】  よろしくお願い致します！ https://t.co/kIQf0XRloY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8oa7vNg0ymatwrgbMFmUcXjf3D24KdvnAYdb8QT4Gl6mAl4aElQj8GYcD67S10Oxa8ftBw-465RbSuPa0IZtwnYtmyTbt6K9oYu7ISqoq5gQmbaGUFLP2GKkgDUn4J5FVvEYod7fZKQef94N2-dUgQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Al1F4wBBF7576x1L-FLh9PAmxmVr2vXOCkqngLVyktI7UzBMOgKTjdqx3NEXwWdRrtf7AVR-e9HNAMSLYHFcq49k3YfQ7eKkCJA9borfLjkjxjbfQOrrBq-z8znaM1gmd-Gt_Fim_-VJqjbBE4Dmqg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOIrT6eOBwa2ExaJiUn239yWEZFVCPeKCnqK6DsZkblxThGUtdAdIhugDEkWbw_nJajoNZyP__DPfD6rbrCHlX4FiNsQ_Z99GSMuffmhVLzU6G647Ym3mPHWoUmaCn2SXjYDhRgQ5WKsxQMxbJ-D7A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ho9wp_4W87FQkIlSdXiJBMOiSzCgbAOFSSYkPRRl7o6NJdUwCPpnca4RIAjld7_x98e64O7N9BycaMPJasCtlqX26fhgz3nxAiEhtHheu_bAX_4r-Pbnb-SNm5jqUTUYQNCe0RjNBsuPzSFGqbBgVA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261221_1_2133908598317326512",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133908598317326512",
+    "postedAt": "2026-12-18T12:53:50.000Z",
+    "postText": "明日も！ →［ニンニクとゴマ油のつけ麺］やります！  ◇11/19土 　昼※10〜14時　 　夜※16:30〜20:00 夜の部新設🈺致しました！ ◆12/20日【休業】 ◆12/21月【定休日】  よろしくお願い致します！ https://t.co/kIQf0XRloY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8oa7vNg0ymatwrgbMFmUcXjf3D24KdvnAYdb8QT4Gl6mAl4aElQj8GYcD67S10Oxa8ftBw-465RbSuPa0IZtwnYtmyTbt6K9oYu7ISqoq5gQmbaGUFLP2GKkgDUn4J5FVvEYod7fZKQef94N2-dUgQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Al1F4wBBF7576x1L-FLh9PAmxmVr2vXOCkqngLVyktI7UzBMOgKTjdqx3NEXwWdRrtf7AVR-e9HNAMSLYHFcq49k3YfQ7eKkCJA9borfLjkjxjbfQOrrBq-z8znaM1gmd-Gt_Fim_-VJqjbBE4Dmqg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOIrT6eOBwa2ExaJiUn239yWEZFVCPeKCnqK6DsZkblxThGUtdAdIhugDEkWbw_nJajoNZyP__DPfD6rbrCHlX4FiNsQ_Z99GSMuffmhVLzU6G647Ym3mPHWoUmaCn2SXjYDhRgQ5WKsxQMxbJ-D7A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ho9wp_4W87FQkIlSdXiJBMOiSzCgbAOFSSYkPRRl7o6NJdUwCPpnca4RIAjld7_x98e64O7N9BycaMPJasCtlqX26fhgz3nxAiEhtHheu_bAX_4r-Pbnb-SNm5jqUTUYQNCe0RjNBsuPzSFGqbBgVA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2133907661993525541",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133907661993525541",
+    "postedAt": "2026-12-18T12:50:07.000Z",
+    "postText": "地元で採れた［レモン🍋］をいただきました♪  19土も🍋＆22火も 先着30名様程度にお裾分け（1/4カット）致します。着席時に［レモンお願いします。］と。目印は黄ハンカチ  オススメは →［ニンニクとゴマ油のつけ麺］の麺に！焼肉の塩＆ゴマ油＆レモン🍋風に！麺をそのまま食べると美味しいですよ🍋 https://t.co/R4LJ8LPOcQ",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-X55zUV52wzcma4IxY_NP2O7_ER_TyLzj_kFjjjqaNhPr_v_4n-MVEecR_qXuDWO_OtOSllCcL9u89zV64IbDzEebgu1sZiqulLDjI6mfnuiDJKdt5yCuzx2F9v0Cv8hOpnyw0lrg8QW88Rnc4tNqBA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bGAMgHK-ETtidOOPqbmtoppK9HmHLyr9HgagBeROWTfie_lEszh3NVTeSTViI-k_TAgK590H5BaxHXaZxT-rNSel925geXA9gaCUqUxIwPjaToWDw1KA5DwtKyvXo30RV5ANQRZummX_ngu_yxKtjA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-DcKv9INDa3wqVdLEjzd1_26aig06UPhLKKsepkN_2AqUZ9aIbzJl7WNKHBAezOlu8KhWLn-_XxVQ3WGp92789zjIpWDp6PeOxDCILHz8etDklhJDeyebgMtybqpFasHpcbhZrjE0yzdakY8AToPmYQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-98iVl46dsFWTQ3J-UONzikc89DNx-R5GBT_74-aaaQt_puHS0ilAabpYSjUiY0r_IAxKsNx_w8awGW75a4XsAewC4MJcluPqrSG7ZOSJoK5Lif2nE8IZFvo2URdJFqg3nEm5KuLwazsOjlDwedj2Zw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-c1c3ppBTX6vj5ch33XTOxWeBrFwqMSWQFyzgkvXKm4pkEglzBjY0jVMOtz35CZkNjjgN6zQhvGuyiGftyel0eKZEdzrTUZAHKtgGJ6_zZksGUKhXFX4fQNLTU2SCK4Miah6xTTEPuyw_JxHGcY_-5g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（レモン）の提供案内であり、営業時間の変更はありません。"
   }
 ]
