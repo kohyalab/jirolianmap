@@ -65050,5 +65050,55 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の報告のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_kameido_2133740701812965499",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133740701812965499",
+    "postedAt": "2026-12-18T01:46:40.000Z",
+    "postText": "お世話になってます。本日のタレはニラたっぷりの実質餃子のタレです！無くなり次第終了です。よろしくお願いします🥟 https://t.co/L1SoP4Nyuv",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vaf0vhHV-2Q5A2XGSbcozgu5GY65k7HNNpBE5rf3l9QaRQsguio8TBWLWugawcuouUZkXEc3Qy2FkOH6yl11bKMTLcsMugiH6tjfOuTqaZ7wWFOgvgpF3Qwu44WeAjuI7wnK93640Xm8O-YAfBGsNw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（ニラたっぷりのタレ）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nakayamaekimae_2133744259409063997",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2133744259409063997",
+    "postedAt": "2026-12-18T02:00:49.000Z",
+    "postText": "おはようございます。 https://t.co/XpusyfjWQi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-v97XMXga8lsFUdhr7XwWZUlqEVdkB6nXPkBIXNG4cwnZpzvkHGzU6GWUK_PzQDL3B1rifWchvekp4FziiQMZzFKEWFqN1vyt9k86-OohphvfdHg-g1hVFdVQbbhKN7L5qWSZvFIK3wZW22MfOaBiRA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rybpmqEqJLgESR08UO_n8hZY9lg5ReGkTwAqa1uYLcrPGsYj4X8BW0oRDqbJke2YRZAcibx9V5OWfBwEwdBun24xp8fw-vDEBS_xdfh9dj2_6vsB3xuxF8AuO1DplgWqFBJXtbr3na4RQyB5GkaUGA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（しょうが）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_sendai2_2133744248633897072",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2133744248633897072",
+    "postedAt": "2026-12-18T02:00:46.000Z",
+    "postText": "明善寮の人〜！ うちのバイトが寝坊してます！！ 起こしてくださいー！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
