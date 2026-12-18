@@ -65216,5 +65216,50 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "現在外並び30名というリアルタイムの混雑状況報告であり、営業時間の変更や臨時休業に関する情報ではないため、変更なしと判定します。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2133790970613502381",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2133790970613502381",
+    "postedAt": "2026-12-18T05:06:25.000Z",
+    "postText": "ただいまお並びのお客様をもちまして本日の営業は終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみのため、変更なし"
+  },
+  {
+    "id": "sns_post_daily_sagamiohno_2133795608947560932",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2133795608947560932",
+    "postedAt": "2026-12-18T05:24:51.000Z",
+    "postText": "誤解をさせてしまったら申し訳ございません。 当店ではないと思います💦 https://t.co/SvrjQvEzvP",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2133791328664473710",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2133791328664473710",
+    "postedAt": "2026-12-18T05:07:51.000Z",
+    "postText": "いまいるひとでおわりです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
