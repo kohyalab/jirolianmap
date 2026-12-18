@@ -64988,5 +64988,37 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2133722822140915952",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2133722822140915952",
+    "postedAt": "2026-12-18T00:35:38.000Z",
+    "postText": "おはようございます。  12月18日(金)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  野山商店特製味噌青葱🔥  ノーランさん新作パンヤバいです🍞 売り切れ困りますが、みなさんにも食べていただいです🔥 https://t.co/Snb7dGBrfm",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cSA-jKpZRC_LNrX5CD5gYI_SyQPcxNNcQ1VazDdMNRgmjAL_sYUdaSG2Ap9FhP-lG704U2lvkM3_yhBLhO2eXqpyYZuLwEXFvnM3cVJLYWjEUNdzzVWTBU_LF9YDA_w33E_H34YsXfPhsb9C9eEVoQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングおよびメニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2133729279137743224",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2133729279137743224",
+    "postedAt": "2026-12-18T01:01:17.000Z",
+    "postText": "18日(金)通常営業です🍜 年末の「持ち帰り豚」受付中🍖 ロケットナウ提供中🚀 皆様の御来店お待ち致しております🍜  https://t.co/GRYM8AATKC",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更はありません。"
   }
 ]
