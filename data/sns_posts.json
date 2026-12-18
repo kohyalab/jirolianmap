@@ -64574,34 +64574,6 @@
     "aiReason": "営業変更検出: 機材トラブルのため"
   },
   {
-    "id": "sns_post_nagoyaosone_20261218_1_2133456904395624547",
-    "shopId": "nagoyaosone",
-    "shopName": "名古屋大曽根店",
-    "postSource": "x",
-    "postUrl": "https://x.com/jiro_NGY/status/2133456904395624547",
-    "postedAt": "2026-12-17T06:58:58.000Z",
-    "postText": "ラーメン二郎名古屋大曽根店です。 急な機材トラブルにより、本日夜の部はお休みさせていただきます。 大変申し訳ございません。 明日は通常通り昼のみ営業予定ですのでよろしくお願いいたします。",
-    "mediaUrls": [],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "hours": [
-        [
-          11,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
-  },
-  {
     "id": "sns_post_sagamiohno_20261218_0_2133466316967383425",
     "shopId": "sagamiohno",
     "shopName": "相模大野店",
@@ -64952,5 +64924,69 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_kameido_2133719818935341087",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2133719818935341087",
+    "postedAt": "2026-12-18T00:23:42.000Z",
+    "postText": "言ってもらえればラーメン作りに伺いますのに…笑   https://t.co/tLPLYqIeKc",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2133715258787463249",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2133715258787463249",
+    "postedAt": "2026-12-18T00:05:34.000Z",
+    "postText": "12/18(金)昼・夜とも時間内売切れなし営業です！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中  ※3枚目写真は他店様です。 https://t.co/3NJLLE4fUu",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gbtdIFG8HPHpKhkjY9KDi69_6tFaDIaZozS1z2jfAJcP8q-uGMU4i7oq-RYL_KZPXwlRJYyzVFCBd8Q-C30-BVWfrpANJK9fPnCAn-yw99ytzaVfdYRs04A-MpmFcFqq_ETEB_BARmIhJyj2PIshPQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rdU1pCglmOyMDrbnUkKajXxveNJcskkQ5Wm8-orXk3mKl6F3OS-RNUhqjtXlCdSLEnHDCqQkjgYy6k7wkpF5LNewLTOpfVwPTCRZ_oIDmMtO1QvtGbat9QsCHQzljW7KqsdiRf-s5J0yHpvWKg38NQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0HLVvN3KITQ1LdhXVO6phACVBIYYXvQRFO5ZmQylyQCmtZli-SLVMsaOpmf_NShCSKpTV2kLuXp8O5QfiBQwkjI-6f9fWBNTAqChL3IsuCH6UrqU9zUGzorTGUgDehLJi-l1istGeGVLKxsQgKcDOw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261218_0_2133714714987471299",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2133714714987471299",
+    "postedAt": "2026-12-18T00:03:25.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 昨日は大変ご迷惑をおかけいたしました。  本日は昼のみ営業となります。 営業時間11:00〜14:00 よろしくお願いいたします。 引き続きスタッフさん募集中です。 https://t.co/0QHdh928sd",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rdVbUc_PA9HosaQvEmxJs6m0QDE2neYXBRLi2sfx2xoWchIAPm33zcGMMc4t7UiRuLmwKM5VzhiaY-uaW_UeuaR743rQKsBMKJp3GMfYB1aJfedIHEfhdzNiV90v_F1TAfnak9Tab_EobylckKJ9FQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
