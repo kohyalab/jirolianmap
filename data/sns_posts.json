@@ -66225,5 +66225,52 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2134164866562769196",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2134164866562769196",
+    "postedAt": "2026-12-19T05:52:09.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2134164753119674715",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2134164753119674715",
+    "postedAt": "2026-12-19T05:51:42.000Z",
+    "postText": "12/19の追加メニュー  🐷豚ハーフ 🐽くずれ豚 📍生麺 📍汁なしの素 📍味付き脂  個数制限無し  ※くずれ豚は2個以上ご購入で１個あたり800円→700円にお値下げします。  追加メニューだけのご購入も大歓迎です。  ※つけ麺の素はしばらく販売停止します😭",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "追加メニューの案内のみであり、営業時間の変更や臨時休業の記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2134166850527518728",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2134166850527518728",
+    "postedAt": "2026-12-19T06:00:02.000Z",
+    "postText": "只今の時間より🍜  SH脂蕎麦セット 2人前1セット  1500円 （麺1玉2袋、豚入脂パック2つ）  ノーマル1つとPlus  ラー油🐖or魚粉油そば🐟 味噌脂🐖or1010カレー🐖 生姜醤油脂🫚復刻BP塩油そば🐖 よりお1つお選び下さい！  お1人様  2セットまで！  豚1本1500円🐷 https://t.co/sMdgP1hQ3B",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-4jIITCbBVu0r4b48OBppu6hjlMTljV3NrmuNkBWspT59gPJIbQedzHJ-n-Qx181YqFzIvjvQWp90J7kzDIMHqLi1i3luAzLh5a9GtJim3BE9_-Gs7Ype6n83mANBMKIT5SLXj1CdyUTivUgZwYHWkA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト商品の販売告知であり、営業時間の変更や臨時休業に関する言及はありません。"
   }
 ]
