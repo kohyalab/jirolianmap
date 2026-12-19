@@ -66355,5 +66355,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 正月休みのため"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2134183898259341404",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2134183898259341404",
+    "postedAt": "2026-12-19T07:07:47.000Z",
+    "postText": "本日のテイクアウトラーメンセット、受け渡しが全て完了しましたので、本日はこの時間をもちまして営業終了となります。  お買上げ頂いたお客様、拡散にご協力頂いたお客様、ありがとうございました🙏  明日は雪の予報ですね❄  良い週末をお過ごしください😊",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売終了に伴うリアルタイムの営業終了報告であり、営業時間の変更には該当しません。"
   }
 ]
