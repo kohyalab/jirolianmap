@@ -2,6 +2,78 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_kannai_20261229_1_2134103487923527959",
+      "timestamp": "2026-12-19T02:37:54.648Z",
+      "shopId": "kannai",
+      "shopName": "横浜関内店",
+      "postDate": "2026-12-19T01:48:15.000Z",
+      "postText": "おはようございます！ 本日も辣油ありますので ご希望の方は「アレ」でお願いします。  24(木)は昼のみの営業！ 合わせまして年内の営業は29(火)昼の部までとなります。 今年も残すところわずかとなってきましたが宜しくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年内営業終了のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年内営業終了のため"
+      }
+    },
+    {
+      "id": "sns_post_kannai_20261224_0_2134103487923527959",
+      "timestamp": "2026-12-19T02:37:49.222Z",
+      "shopId": "kannai",
+      "shopName": "横浜関内店",
+      "postDate": "2026-12-19T01:48:15.000Z",
+      "postText": "おはようございます！ 本日も辣油ありますので ご希望の方は「アレ」でお願いします。  24(木)は昼のみの営業！ 合わせまして年内の営業は29(火)昼の部までとなります。 今年も残すところわずかとなってきましたが宜しくお願いします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-24",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-24",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
       "id": "sns_post_ichinoe_20270101_1_2133272575791051138",
       "timestamp": "2026-12-18T17:15:49.488Z",
       "shopId": "ichinoe",
@@ -5709,40 +5781,6 @@
         "hours": [],
         "reason": ""
       }
-    },
-    {
-      "id": "sns_post_kyoto_20261026_0_2114563239195685285",
-      "timestamp": "2026-10-26T14:48:03.472Z",
-      "shopId": "kyoto",
-      "shopName": "京都店",
-      "postDate": "2026-10-26T03:42:17.000Z",
-      "postText": "こんにちは。本日従業員体調不良の為、休業いたします。 立て続けになってしまい申し訳ありません。風邪が流行っている様なので、皆様もお気をつけください🙇‍♂️",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業変更検出: 従業員体調不良のため",
-      "humanAction": "applied",
-      "finalDetails": {
-        "startDate": "2026-10-26",
-        "endDate": "2026-10-26",
-        "hours": [],
-        "reason": "従業員体調不良のため"
-      }
-    },
-    {
-      "id": "sns_post_sagamiohno_20261101_4_2114584723712602486",
-      "timestamp": "2026-10-26T14:47:55.364Z",
-      "shopId": "sagamiohno",
-      "shopName": "相模大野店",
-      "postDate": "2026-10-26T05:07:39.000Z",
-      "postText": "◆10/26月【定休】 ◇10/27火［昼のみ］ ◇10/28水［昼&夜］ ◇10/29木［昼のみ］ ◇10/30金［夜のみ］  ◇10/31土 ※10〜14時 ※16:30〜20:00 ↑夜の部臨時営業🈺します。  ◆11/1日【休業】  →［お椀で和ッカレー］ →［相撲部屋のしょうがダレ］  よろしくお願い致します。 https://t.co/FhakBkK0f8",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "humanAction": "applied",
-      "finalDetails": {
-        "startDate": "2026-11-01",
-        "endDate": "2026-11-01",
-        "hours": [],
-        "reason": ""
-      }
     }
   ],
   "evaluationStats": {
@@ -5752,13 +5790,18 @@
       "incorrect": 4
     },
     "byShop": {
+      "kannai": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "ichinoe": {
         "correct": 3,
         "unnecessary": 0,
         "incorrect": 0
       },
       "kyoto": {
-        "correct": 14,
+        "correct": 13,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -5833,14 +5876,9 @@
         "incorrect": 0
       },
       "sagamiohno": {
-        "correct": 6,
+        "correct": 5,
         "unnecessary": 0,
         "incorrect": 1
-      },
-      "kannai": {
-        "correct": 4,
-        "unnecessary": 0,
-        "incorrect": 0
       },
       "hitachinaka": {
         "correct": 9,
@@ -5928,6 +5966,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-18T17:15:49.488Z"
+    "updatedAt": "2026-12-19T02:37:54.648Z"
   }
 }
