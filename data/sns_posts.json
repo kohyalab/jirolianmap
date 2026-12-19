@@ -66645,5 +66645,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、変更なし"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2134272800210735225",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2134272800210735225",
+    "postedAt": "2026-12-19T13:01:03.000Z",
+    "postText": "明日は雪の予報ですが通常通り営業します。ご来店の際はお気をつけください。100円玉多めにご用意ください🧀 よろしくお願いします。 https://t.co/V9MnIZILjv",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-U1PdDib7l8-jSxptVYxd6imXWGaq48mYWVX7PO_Q5Z0sjMw7gJo8UJ3G3Q7q5Kb2JR119WN7ARASAp2gSoLdLcjC5hRl1sIgV_Qhi3FmylDsLuex08OhxIAuZN8TiqsO9niloEQPCThSiEe7YifF1w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kSGLHHQS3hESh9LN3HdgrZCz0e9ThbdACMH1EeZvleRTJYBCHgweMB9E1C_7ce_FxmXgr_FLeDH0agcTWfVnfsncaZEHf-0SX_HN2k6lZ-0T2Tvl7f-mS1u9WTtfCq6u0tXiC1nt3EowjkALzAXFBQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
   }
 ]
