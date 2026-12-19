@@ -2567,6 +2567,34 @@
         "sourceUrl": "https://x.com/kannaijiro/status/2131978606796853738",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-13T05:30:53.772Z"
+      },
+      {
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-24",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/kannaijiro/status/2134103487923527959",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-19T02:02:01.003Z"
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年内営業終了のため",
+        "sourceUrl": "https://x.com/kannaijiro/status/2134103487923527959",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-19T02:02:01.211Z"
       }
     ],
     "shiftsByDay": {

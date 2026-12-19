@@ -65989,5 +65989,93 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの告知および翌日の通常営業予定の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2134104464026173444",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2134104464026173444",
+    "postedAt": "2026-12-19T01:52:08.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  スライスチーズ、とろろ、煮干しの波動は券売機で、ラー油はコール時に「アレ」とお伝え下さい。  今年も2週間切りましたが年明けまでラストスパートかけて元気に営業致します。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_kannai_20261224_0_2134103487923527959",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2134103487923527959",
+    "postedAt": "2026-12-19T01:48:15.000Z",
+    "postText": "おはようございます！ 本日も辣油ありますので ご希望の方は「アレ」でお願いします。  24(木)は昼のみの営業！ 合わせまして年内の営業は29(火)昼の部までとなります。 今年も残すところわずかとなってきましたが宜しくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-19T02:02:01.003Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_kannai_20261229_1_2134103487923527959",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2134103487923527959",
+    "postedAt": "2026-12-19T01:48:15.000Z",
+    "postText": "おはようございます！ 本日も辣油ありますので ご希望の方は「アレ」でお願いします。  24(木)は昼のみの営業！ 合わせまして年内の営業は29(火)昼の部までとなります。 今年も残すところわずかとなってきましたが宜しくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年内営業終了のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-19T02:02:01.211Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年内営業終了のため"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2134106431255454157",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2134106431255454157",
+    "postedAt": "2026-12-19T01:59:57.000Z",
+    "postText": "おはようございます！！ 本日、11〜21時の通し営業です！！！ ロケットナウもやってますので、是非！！ https://t.co/nE5WtoSzMk",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-RJRXjeVQhot0nq1yMwDOKlhg1rXF8l0qj-djXXEtYX2TQLc1evA9Yquebd6gUrkst26qmhqF_szsvbmKSvlHuo1_6SJ1y0jVALICbONut6N2Jz3HiJOZfniunM1HJov8d_opd-FWRcLvYNFT3xOtsg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
   }
 ]
