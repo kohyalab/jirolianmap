@@ -65879,5 +65879,46 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2134083888872144983",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2134083888872144983",
+    "postedAt": "2026-12-19T00:30:23.000Z",
+    "postText": "本日は15時30分前よりテイクアウト販売のみの営業となりますのでご注意をお願いいたします！  フォロワー限定🐖 味噌脂蕎麦🐖魚粉油そば🐖 生姜醤油脂🐖1010カレー脂🐖 BP塩油そば🐖豚１本🐖 https://t.co/KBQGy0PmBN",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3mRV6q9Lp6XGIckAKBDdPLqtIpCY82Cb_x3VrrOxHzZsxk9Gol9FQrh1nmnvrAWSKtqhxGZaD2lfwi0FxD6ffaCBngGCVjzAf4_k0EHg-lkO2-JbsiT9aOX8w_25IQ8hChOhmVEP0AQuDcl3TxXmfw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5HoddPmAsCS8bZhi7AkMB1etttZvz_yfBZRnH3DyENAzC-tCpN-Bh7jISVdF0lzUr9y89SEntYSj-ljt_qyFXycMy77tjFc1ZnGomWcH7d_RldZYQBpad4WPT0zGCiFi96RwBuHicDXxGuspQuMQmQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売のみの営業に関する告知のため、店内営業の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20261219_0_2134079449947930707",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2134079449947930707",
+    "postedAt": "2026-12-19T00:12:44.000Z",
+    "postText": "本日12/19(土)は都合により臨時休業とさせていただきます。当日のご連絡になり大変申し訳ありません。よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "hours": [],
+      "reason": "都合により",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 都合により"
   }
 ]
