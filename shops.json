@@ -4163,6 +4163,43 @@
         "startDate": "2026-09-28",
         "endDate": "2026-09-30",
         "hours": []
+      },
+      {
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-24",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年末年始の営業変更",
+        "sourceUrl": "https://x.com/fujirow26/status/2134395281634652173",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-19T21:33:00.218Z"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年末年始の営業変更",
+        "sourceUrl": "https://x.com/fujirow26/status/2134395281634652173",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-19T21:33:00.488Z"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-04",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/fujirow26/status/2134395281634652173",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-19T21:33:00.489Z"
       }
     ],
     "shiftsByDay": {

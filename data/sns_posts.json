@@ -66678,5 +66678,93 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内およびテイクアウト・限定トッピングの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_fujisawa_20261224_0_2134395281634652173",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2134395281634652173",
+    "postedAt": "2026-12-19T21:07:44.000Z",
+    "postText": "おはようございます。  12月20日(日)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  野山商店特製味噌タマネギ🧅  お休みのお知らせ よろしくお願いいたします。 https://t.co/BthfpFrrfs",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eEZb1V7n5nA5OQ7RRkPHmkR7sOpIqmhxrANoLPQomZ7xEatn4napUKCvFo6EjHsnvNNcAyUa6iBbI_bvbccwAgXmezCY8r5Y2COdX7i2WZBTc9xTYZ2sjCNQAAZFfa_0slLA_lUHN1dvn2L_DXQ-LQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KUfxoDzMAsCblUMqRrp9rSTVmI3oyEacSVHb_NjmjGBJFHW9y_lok3EeZzl4qysOsBb6Gxv2_dV3PIA0aqPsvytuLHkukBD7YwujxP0qc7qfc4QMqwGvgqEgj8E9wrmQ1IAwlJ5hj9eoYsQqk7Hc0Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年末年始の営業変更",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-19T21:33:00.218Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始の営業変更"
+  },
+  {
+    "id": "sns_post_fujisawa_20261230_1_2134395281634652173",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2134395281634652173",
+    "postedAt": "2026-12-19T21:07:44.000Z",
+    "postText": "おはようございます。  12月20日(日)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  野山商店特製味噌タマネギ🧅  お休みのお知らせ よろしくお願いいたします。 https://t.co/BthfpFrrfs",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eEZb1V7n5nA5OQ7RRkPHmkR7sOpIqmhxrANoLPQomZ7xEatn4napUKCvFo6EjHsnvNNcAyUa6iBbI_bvbccwAgXmezCY8r5Y2COdX7i2WZBTc9xTYZ2sjCNQAAZFfa_0slLA_lUHN1dvn2L_DXQ-LQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KUfxoDzMAsCblUMqRrp9rSTVmI3oyEacSVHb_NjmjGBJFHW9y_lok3EeZzl4qysOsBb6Gxv2_dV3PIA0aqPsvytuLHkukBD7YwujxP0qc7qfc4QMqwGvgqEgj8E9wrmQ1IAwlJ5hj9eoYsQqk7Hc0Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年末年始の営業変更",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-19T21:33:00.488Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始の営業変更"
+  },
+  {
+    "id": "sns_post_fujisawa_20261231_2_2134395281634652173",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2134395281634652173",
+    "postedAt": "2026-12-19T21:07:44.000Z",
+    "postText": "おはようございます。  12月20日(日)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  野山商店特製味噌タマネギ🧅  お休みのお知らせ よろしくお願いいたします。 https://t.co/BthfpFrrfs",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eEZb1V7n5nA5OQ7RRkPHmkR7sOpIqmhxrANoLPQomZ7xEatn4napUKCvFo6EjHsnvNNcAyUa6iBbI_bvbccwAgXmezCY8r5Y2COdX7i2WZBTc9xTYZ2sjCNQAAZFfa_0slLA_lUHN1dvn2L_DXQ-LQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KUfxoDzMAsCblUMqRrp9rSTVmI3oyEacSVHb_NjmjGBJFHW9y_lok3EeZzl4qysOsBb6Gxv2_dV3PIA0aqPsvytuLHkukBD7YwujxP0qc7qfc4QMqwGvgqEgj8E9wrmQ1IAwlJ5hj9eoYsQqk7Hc0Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-19T21:33:00.489Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
