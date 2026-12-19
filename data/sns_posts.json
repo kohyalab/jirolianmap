@@ -65829,5 +65829,55 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウト予約に関する案内であり、店舗の通常営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2134076249165246876",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2134076249165246876",
+    "postedAt": "2026-12-19T00:00:01.000Z",
+    "postText": "本日のテイクアウトラーメン購入URLです⇩  https://t.co/RnBFNnJHxY  フォロワーの皆さま、リポストにて拡散のご協力をお願いいたします。  📢上記リンクをタップするとエラーになる方は、小岩二郎公式LINEのトーク画面に「テイクアウト」とメッセージをください。  購入リンクが届きます。 https://t.co/f5xvJMPmRj",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UjEuYy7CeWo3l2vIjAzdz1hgpKUkhHqp9yoH3vJsMxpGehgRu0hu3RmCkW_CuRnHdgMkrc5z4XYWntq9gfx2aYzFbYG5wNwffw7niHxa6TO5qTLSpz8rQK1hXxXKqm_urlacJTZ0qGRLrmCpjLLDSg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売に関する案内であり、店舗の営業スケジュールに変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2134070029830574291",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2134070029830574291",
+    "postedAt": "2026-12-18T23:35:18.000Z",
+    "postText": "おはようございます。  12月19日(土)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  野山商店特製味噌タマネギ🧅  本日もよろしくお願いいたします。 https://t.co/jqAJioKiYf",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ViFMX1R7mKK2xXLt_1G8TzFDE2YP4tyfozC6SH3gtMPxU6ejStUMA2g4R0uf_y3OESpzlqjt8jCA1P8tbbuWe_lcIJI6LNfPRbfIjDxev8fw3f0wjiBH116dq49q5Di5uJY4VgvTpgC5s9adW1rJXw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wO8wH8J3oL5SoaAUOX0JAH5D2qzRddwUV58cbcXnuNeZM2C4Kp7ttu_ypAurNiauIDgC_uy0DyimrULzvlFDFbXynJ2GjhHXSOZgEkXpuh2PBWOaIaN0IvLVaBv11g7MJxrD2sOMeAH0JOxsqbdUVA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー（豚チゲ）の提供に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2134073125671444576",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2134073125671444576",
+    "postedAt": "2026-12-18T23:47:36.000Z",
+    "postText": "本日19日(土) 「汁なし」やってます🍜 [塩汁なし(醤油ベース)]変更可　現金＋100円 必ずスタッフ確認時に申告して下さい。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
