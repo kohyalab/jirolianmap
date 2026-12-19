@@ -65954,5 +65954,40 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューおよびテイクアウト販売の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2134097228063199656",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2134097228063199656",
+    "postedAt": "2026-12-19T01:23:23.000Z",
+    "postText": "ラーメン二郎立川店 12/19(土)昼・夜とも時間内売切れなし営業です！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/5zZiAr5y2V https://t.co/Sc7iHQaeBv",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-akNFm9SJpy-L3I2trizLrfYkdodOimd2BfwBh1NP6DkI8AdoSFumvRxQimqv0KFfeU2B0Y_C5Geji3Jv9LT0frtq4HYHQcOLZ7I_HJiknS4P_B55sD9XMkMrYqhzino2wzwI9ZVnAmtvY_XYhvQnzw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tCjS7bMVkNvBDoli9su25d7DX_3Bo4a4xZdtvape3Y9-ts3KOe-5qcWnidx6_gUrBjxCRXzEzSrVCNRqvRPf_ZFFOtQJgrj-1o2pURy7x2FUQMxUyPp5a3mx31puETmcVDV7Mp5VY_BKlq-ou3HOdA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2134096190279152078",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2134096190279152078",
+    "postedAt": "2026-12-19T01:19:16.000Z",
+    "postText": "本日「ごま玉 麻辣ver.」あります🔴 溶かすと胡麻味噌麻辣湯ぽくなります。 少しビリビリしますがキムチが食べれれば大丈夫な辛さです。 麻辣ver. なくなったら普通のごま玉になります。  明日は雪の予報ですが通常通り営業予定です。  よろしくお願いします。 https://t.co/2AKY3R0BWF",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-I_EXyrg-EGOqDjZlK1z_rcEq7yq6-V1alU0xEXBxjMvE8Uhm41AFllo3F3Z54afxMct7jHQMl19csnIzrn3YbOvqbGlVQzehBFPWNrGPxHOPzAHY-Chb4zv-88AwRcrmBDs5bPuoLURbJuMxlWej9g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知および翌日の通常営業予定の案内であり、営業時間の変更はありません。"
   }
 ]
