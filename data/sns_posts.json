@@ -66996,5 +66996,37 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "原材料（魚粉）に関する案内であり、営業時間の変更や臨時休業の告知ではありません。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2134424191575421316",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2134424191575421316",
+    "postedAt": "2026-12-19T23:02:37.000Z",
+    "postText": "急で申し訳ないですが なんか疲れがたまっちゃったのと雪が降るみたいなので短縮にします！ ごめんなさい！ https://t.co/JPNMGkIPEh",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_mejirodai_2134424493338808800",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2134424493338808800",
+    "postedAt": "2026-12-19T23:03:49.000Z",
+    "postText": "毎度ありがとうございます 本日20日(日)の営業時間は11〜15時となります なおアルバイト募集中ですのでXのDMの方までご連絡お待ちしてます よろしくお願いします🙇 https://t.co/HRlzxuUZ4G",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GLd1XjrQPjoFTTRh6pOwdywQBNm9_0XQL2Rp5gcjvwEfqyFPxZYumiwls0ryX6AOl-jS9LTLcyucFHVJ5h0CRBt8WXfcOGHtcd76E08fpTlAbyFanZQHthUl6e5PQpjo9du_NzMraqjyodYqRIvpHQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日20日(日)の営業時間は通常通り（11:00〜15:00）のため変更なし"
   }
 ]
