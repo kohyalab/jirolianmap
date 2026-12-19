@@ -66152,5 +66152,33 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの営業終了告知のため、変更なし"
+  },
+  {
+    "id": "sns_post_sengawa_20261230_0_2134141956926406828",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2134141956926406828",
+    "postedAt": "2026-12-19T04:21:07.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦め調味料です。 https://t.co/35EdjWbMlj",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-D4dujApw5uKs38TXtuAD-dSAHtFmDBrqjPTcGu4kl45t1QrN3lQO-GeWYdM1w0hdxGOFckjkgpt4ve9FER-MkqDYfbj0IqVLBqT8K3LGcPD0GaMjbpM9VylAUpAEE7j8QbxWhtcTYMMZCpfjoxcwWw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kn1O2lfKltt3coh6OxGllmJQ77VdXtqhSUdG4rhr1lN1o7bmssX8dHET8lUFQE1bmkXEL8t9B0aID8ICXixXpA7v92Ya3Ywuwv8I0BG4VE-xS9r02KOt2SaR5NZ9zcIAoIrt6yoL-8Q9prUadF0zwA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-4Tjvb0N7kvVLfUf7knlSdsTYsFiMyGPlKasUXrAsIyz-GZMhyxObMiJnt4fCy3iuQ9tfcqxhWVlevUYplDE20GYD6fs19TvIWWQCtSbGxC-eHhEA60vFbf_hYw8aJI5RiK4HO1sTrj5gJSULVG2Www==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eU4cudOYnZJDvbJnbtq1KnFp52WsnV95ttKGGqLAXyGALJYagDL4dmC4bzGm8qmxDcWAAELVuu__ZJt4c5b9ptdFNfcmnoZdQd2CkvPsUOyx6opuxpq7nUa-V2mH9AwJP7cWPSeTstDW8cA8YuAs1w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
