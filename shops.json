@@ -7683,6 +7683,15 @@
         "reason": "",
         "sourceUrl": "https://x.com/SnBZt6eRCdz7lQw/status/2110612984217448618",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-05",
+        "hours": [],
+        "reason": "正月休みのため",
+        "sourceUrl": "https://x.com/SnBZt6eRCdz7lQw/status/2134176149614059768",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-19T07:03:00.919Z"
       }
     ],
     "shiftsByDay": {

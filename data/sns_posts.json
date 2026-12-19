@@ -66289,5 +66289,71 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の販売終了報告であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2134177077897343143",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2134177077897343143",
+    "postedAt": "2026-12-19T06:40:41.000Z",
+    "postText": "豚ハーフ、くずれ豚は売り切れました🐷",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "売り切れ報告のため変更なし"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261220_0_2134179906909347885",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134179906909347885",
+    "postedAt": "2026-12-19T06:51:55.000Z",
+    "postText": "この後！ 【夜の部】 ※明日12/20日はお休みです。明日は風に吹かれてきます✨休養第一の日です✨  →16:30から〜20:00 ※20:00終了予定ですが、明日が休業日、昼が忙しくなった影響で早閉まいの可能性がございます。早めの御来店がオススメです。材料がある場合は20:00終了予定です。 ※Xにてご案内有 https://t.co/CRPB5ZAxuH https://t.co/qOZvaAO4za",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rlcsfPlHP52tgW5dV3hyGOpmcI_sv608AVhb5bml5FuiyjeMInT9ZxBYR7QJkMB7Q-qbiEeU6b29CIf9Wa1TEaUns6Dr8rOL28rOY8O0BZDvfS6k7u6atBMUniredgjNWj3OIbbhg90c8j_ISer4OA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pcKmKCnk6S3u5qun8hWCHQysJrFDa-SYRy00SWncFFjslUaieqbgyshSDLvkLwQdulnaw4v0vT3dm9hdpclASGUWJNODDz7UvoScC5-BAjCmzG8xK4j8OqNCNZifEnYb_F1Qom4jqR9XvNMFXK_OYw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [],
+      "reason": "休養のため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 休養のため"
+  },
+  {
+    "id": "sns_post_maebashichiyoda_20270101_0_2134176149614059768",
+    "shopId": "maebashichiyoda",
+    "shopName": "前橋千代田町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/SnBZt6eRCdz7lQw/status/2134176149614059768",
+    "postedAt": "2026-12-19T06:36:59.000Z",
+    "postText": "ラーメン二郎前橋千代田町店です。 正月はご5連休いただきます。 宜しくお願い致します。 https://t.co/djg9swbR81",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EfNpo77qPssD9A8pfAhwXhYv2TLLtRjXm8oTl9uBOY9bPRIvEUhoApg-_Fm0sAbKGWMWFeY1t1s3l4aAvnFLTOHJRZiuOG5wtQvd8ivXWEjFjCQ7qP4jmkJh_jLOdae5KtSCyypKVUzke57asVMPEg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-05",
+      "hours": [],
+      "reason": "正月休みのため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-19T07:03:00.919Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 正月休みのため"
   }
 ]
