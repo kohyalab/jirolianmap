@@ -66766,5 +66766,130 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2134416481937215918",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2134416481937215918",
+    "postedAt": "2026-12-19T22:31:59.000Z",
+    "postText": "2026年12月20日（日）  通常営業です！ 11:00～16:00くらいです！  よろしくお願いします！  ※住宅地なのでおしゃべりしないで待っててください",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261226_0_2134416170556289290",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2134416170556289290",
+    "postedAt": "2026-12-19T22:30:45.000Z",
+    "postText": "【年始までの営業時間のご案内】 https://t.co/aeuF2jTQNO https://t.co/EOsrzB0b40",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-08P8PLp31kYgTdmQYK_F5uH3EUyVlAkMaYzQpM8kTujIhzM0w2QAwNsbr244-c7GQN4p2RIdLEgbZjq1fcdeQSgKfKy2fnyXxEfJJHe4wG02-5y-3tlWloQz5DKx8YvPc5TznUq506XxEBxiPXS3sA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          10,
+          16
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261227_1_2134416170556289290",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2134416170556289290",
+    "postedAt": "2026-12-19T22:30:45.000Z",
+    "postText": "【年始までの営業時間のご案内】 https://t.co/aeuF2jTQNO https://t.co/EOsrzB0b40",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-08P8PLp31kYgTdmQYK_F5uH3EUyVlAkMaYzQpM8kTujIhzM0w2QAwNsbr244-c7GQN4p2RIdLEgbZjq1fcdeQSgKfKy2fnyXxEfJJHe4wG02-5y-3tlWloQz5DKx8YvPc5TznUq506XxEBxiPXS3sA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "hours": [],
+      "reason": "テイクアウト営業のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261229_2_2134416170556289290",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2134416170556289290",
+    "postedAt": "2026-12-19T22:30:45.000Z",
+    "postText": "【年始までの営業時間のご案内】 https://t.co/aeuF2jTQNO https://t.co/EOsrzB0b40",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-08P8PLp31kYgTdmQYK_F5uH3EUyVlAkMaYzQpM8kTujIhzM0w2QAwNsbr244-c7GQN4p2RIdLEgbZjq1fcdeQSgKfKy2fnyXxEfJJHe4wG02-5y-3tlWloQz5DKx8YvPc5TznUq506XxEBxiPXS3sA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          10,
+          16
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261230_3_2134416170556289290",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2134416170556289290",
+    "postedAt": "2026-12-19T22:30:45.000Z",
+    "postText": "【年始までの営業時間のご案内】 https://t.co/aeuF2jTQNO https://t.co/EOsrzB0b40",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-08P8PLp31kYgTdmQYK_F5uH3EUyVlAkMaYzQpM8kTujIhzM0w2QAwNsbr244-c7GQN4p2RIdLEgbZjq1fcdeQSgKfKy2fnyXxEfJJHe4wG02-5y-3tlWloQz5DKx8YvPc5TznUq506XxEBxiPXS3sA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
