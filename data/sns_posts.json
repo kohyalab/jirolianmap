@@ -67611,5 +67611,22 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kannai_2134557682128609662",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2134557682128609662",
+    "postedAt": "2026-12-20T07:53:04.000Z",
+    "postText": "こんばんは。辣油は全部無くなりました！ そこで本日このあと雪予報みたいなので雪をイメージして海老のホワイトソース作ったのですが赤くなっちゃいました。 ご希望の方は「アレ」でお願いします。 https://t.co/EUgI7XBIOO",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CbLPSvbZVHkxXHjL4LWKOQMyvhHwSoSJLt0jwGiRXLWzssU_mCOOqfM3QzCQRoYQqx1zsbbFJ2xB5E8nvsn_Rxl-r_e5NV-gUe5S1dEek2Z8PWl2QySlH3kVDAQyNTXeOfl9SoQeBNLVhFeeYtVG0Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
   }
 ]
