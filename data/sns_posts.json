@@ -67423,5 +67423,33 @@
     "aiReason": "営業変更検出: 店主の怪我（膝の故障）のため",
     "autoApplyConfirmed": true,
     "autoApplyConfirmedAt": "2026-12-20T03:08:31.755Z"
+  },
+  {
+    "id": "sns_post_kyoto_20261220_0_2134489716796133697",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2134489716796133697",
+    "postedAt": "2026-12-20T03:23:00.000Z",
+    "postText": "ツイートし忘れてましたが、営業しております！ 本日もお昼の部のみの営業です。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
