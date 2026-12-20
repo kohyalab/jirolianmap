@@ -2,6 +2,166 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_shndaita_20261226_3_2134526992594972996",
+      "timestamp": "2026-12-20T21:28:52.769Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-20T05:51:07.000Z",
+      "postText": "2026年12月20日(日) 解ってる範囲の営業予定です！  月 〇(15:00くらい) 火 お休み 水 〇 木 〇 金 お休み 土 〇(15:00くらい) 日 〇  11:00〜16:00くらい 味噌(＋200円)とsnow(＋100円～) もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-26",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-26",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261225_2_2134526992594972996",
+      "timestamp": "2026-12-20T21:28:52.767Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-20T05:51:07.000Z",
+      "postText": "2026年12月20日(日) 解ってる範囲の営業予定です！  月 〇(15:00くらい) 火 お休み 水 〇 木 〇 金 お休み 土 〇(15:00くらい) 日 〇  11:00〜16:00くらい 味噌(＋200円)とsnow(＋100円～) もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-25",
+        "endDate": "2026-12-25",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-25",
+        "endDate": "2026-12-25",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261222_1_2134526992594972996",
+      "timestamp": "2026-12-20T21:28:52.766Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-20T05:51:07.000Z",
+      "postText": "2026年12月20日(日) 解ってる範囲の営業予定です！  月 〇(15:00くらい) 火 お休み 水 〇 木 〇 金 お休み 土 〇(15:00くらい) 日 〇  11:00〜16:00くらい 味噌(＋200円)とsnow(＋100円～) もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-22",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-22",
+        "hours": [],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_shndaita_20261221_0_2134526992594972996",
+      "timestamp": "2026-12-20T21:28:52.763Z",
+      "shopId": "shndaita",
+      "shopName": "環七新新代田店",
+      "postDate": "2026-12-20T05:51:07.000Z",
+      "postText": "2026年12月20日(日) 解ってる範囲の営業予定です！  月 〇(15:00くらい) 火 お休み 水 〇 木 〇 金 お休み 土 〇(15:00くらい) 日 〇  11:00〜16:00くらい 味噌(＋200円)とsnow(＋100円～) もやります！  よろしくお願いします！",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "sns_post_fujisawa_20261220_0_2134503080003772885",
+      "timestamp": "2026-12-20T21:28:52.759Z",
+      "shopId": "fujisawa",
+      "shopName": "湘南藤沢店",
+      "postDate": "2026-12-20T04:16:06.000Z",
+      "postText": "いつもありがとうございます。  12月20日(日) 夜の部のお休みいたします。  申し訳ありませんが、 よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業時間の変更を検出",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": ""
+      }
+    },
+    {
       "id": "sns_post_tochigikaido_20261221_0_2134475761453314380",
       "timestamp": "2026-12-20T03:08:31.794Z",
       "shopId": "tochigikaido",
@@ -5875,110 +6035,6 @@
         ],
         "reason": ""
       }
-    },
-    {
-      "id": "sns_post_asakuragaido_20261107_0_2118899332409954599",
-      "timestamp": "2026-11-07T10:04:26.920Z",
-      "shopId": "asakuragaido",
-      "shopName": "朝倉街道駅前店",
-      "postDate": "2026-11-07T02:52:22.000Z",
-      "postText": "本日12:00-15:00営業いたします。 西鉄ストア様、西日本シティ銀行様、他店舗病院等駐車禁止 空いていても一般的なコインパーキングをご利用下さい。 グループの方は歩道を塞がずお静かにお願いします。 代表待ち、割込み、飲酒喫煙禁止 朝倉街道駅徒歩1分、天拝山駅7分",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "humanAction": "applied",
-      "finalDetails": {
-        "startDate": "2026-11-07",
-        "endDate": "2026-11-07",
-        "hours": [
-          [
-            12,
-            15
-          ]
-        ],
-        "reason": ""
-      }
-    },
-    {
-      "id": "sns_post_sapporo_20261109_0_2118581201892200785",
-      "timestamp": "2026-11-06T18:30:59.240Z",
-      "shopId": "sapporo",
-      "shopName": "札幌店",
-      "postDate": "2026-11-06T05:48:14.000Z",
-      "postText": "11月9日(月)昼営業のみ、夜お休み。 宜しくお願い致します🍜",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "humanAction": "applied",
-      "finalDetails": {
-        "startDate": "2026-11-09",
-        "endDate": "2026-11-09",
-        "hours": [
-          [
-            11,
-            14
-          ]
-        ],
-        "reason": ""
-      }
-    },
-    {
-      "id": "sns_post_matsudo_20261109_0_2118594501761798310",
-      "timestamp": "2026-11-06T18:30:52.505Z",
-      "shopId": "matsudo",
-      "shopName": "松戸駅前店",
-      "postDate": "2026-11-06T06:41:05.000Z",
-      "postText": "毎度ありがとうございます。  9日(月) 代替休業します。  よろしくお願いいたします。",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "humanAction": "applied",
-      "finalDetails": {
-        "startDate": "2026-11-09",
-        "endDate": "2026-11-09",
-        "hours": [],
-        "reason": ""
-      }
-    },
-    {
-      "id": "sns_post_okinawa_20261106_0_2118605911518482449",
-      "timestamp": "2026-11-06T18:30:39.875Z",
-      "shopId": "okinawa",
-      "shopName": "沖縄店",
-      "postDate": "2026-11-06T07:26:25.000Z",
-      "postText": "誠に申し訳ございません。  大変ありがたいことに、本日昼の部にて想定を上回る多くのお客様にご来店いただきました。  つきましては、スープの調整・準備のため、本日の夜の部は  17時30分オープン  とさせていただきます。 何卒ご理解のほどよろしくお願いいたします。",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業変更検出: スープの調整・準備のため",
-      "humanAction": "applied",
-      "finalDetails": {
-        "startDate": "2026-11-06",
-        "endDate": "2026-11-06",
-        "hours": [
-          [
-            11,
-            14
-          ],
-          [
-            17.5,
-            20
-          ]
-        ],
-        "reason": "スープの調整・準備のため"
-      }
-    },
-    {
-      "id": "sns_post_hitachinaka_20261121_0_2118412336348405901",
-      "timestamp": "2026-11-05T22:42:59.734Z",
-      "shopId": "hitachinaka",
-      "shopName": "ひたちなか店",
-      "postDate": "2026-11-05T18:37:13.000Z",
-      "postText": "【週末営業の件】  臨時休業 大変失礼しました。 週末は通常通り営業しますので、 よろしくお願いします。  6日 金曜日 11：00〜14：30 17：30〜21：00  7日 土曜日 10：00〜16：00  8日 日曜日 定休日  基本ラストオーダー宣告ナシ 列が途切れたら閉店 https://t.co/YtgT1LBbN4",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "humanAction": "applied",
-      "finalDetails": {
-        "startDate": "2026-11-21",
-        "endDate": "2026-11-23",
-        "hours": [],
-        "reason": ""
-      }
     }
   ],
   "evaluationStats": {
@@ -5988,6 +6044,16 @@
       "incorrect": 5
     },
     "byShop": {
+      "shndaita": {
+        "correct": 26,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "fujisawa": {
+        "correct": 4,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "tochigikaido": {
         "correct": 2,
         "unnecessary": 0,
@@ -5997,11 +6063,6 @@
         "correct": 7,
         "unnecessary": 0,
         "incorrect": 2
-      },
-      "fujisawa": {
-        "correct": 3,
-        "unnecessary": 0,
-        "incorrect": 0
       },
       "ikuta": {
         "correct": 11,
@@ -6014,7 +6075,7 @@
         "incorrect": 0
       },
       "asakuragaido": {
-        "correct": 7,
+        "correct": 6,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6044,7 +6105,7 @@
         "incorrect": 0
       },
       "matsudo": {
-        "correct": 6,
+        "correct": 5,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6079,7 +6140,7 @@
         "incorrect": 0
       },
       "okinawa": {
-        "correct": 11,
+        "correct": 10,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6089,7 +6150,7 @@
         "incorrect": 1
       },
       "sapporo": {
-        "correct": 13,
+        "correct": 12,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6099,12 +6160,7 @@
         "incorrect": 0
       },
       "hitachinaka": {
-        "correct": 8,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "shndaita": {
-        "correct": 22,
+        "correct": 7,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6174,6 +6230,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-20T03:08:31.794Z"
+    "updatedAt": "2026-12-20T21:28:52.769Z"
   }
 }
