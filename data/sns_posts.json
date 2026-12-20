@@ -67645,5 +67645,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "アルバイト募集に関する投稿であり、営業時間の変更や臨時休業の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2134567795576942964",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2134567795576942964",
+    "postedAt": "2026-12-20T08:33:15.000Z",
+    "postText": "夜もチーズ玉あります🧀 なるべく売り切れないように用意してますが、もし売り切れたらすみません。 雪が降るみたいなので、お越しの際は足元お気をつけください。 よろしくお願いします！ https://t.co/xNM9l7ZH9H",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-oa-ILREDciDEBL7diMpUWB8Qw18RVd7P2QokDY0JRHx2F3gdamq8x_EpVyRa3MPLvXzIHvqTtWDq0_vWZzjd-yIVNDqKuYEmK49fFqfZD1TCKwrchk3ggBYjWsnrs_UuLLLEH__KTDEQpB6-Qvu9ig==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZJgxLBsvOvCxzu13KLrFeWdzfS_LGqNGtBN492oBXx776ge3Ole2PtSeY2cXSp34eobmOKWAO0A6mPVK07lCGjr-iXfo41qYeC9IXeDdqvA_zTqORwCfsZwyLLnQAblyDLQrQdN1vniJfReaAPJqzA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー（チーズ玉）の提供案内であり、営業時間の変更はありません。"
   }
 ]
