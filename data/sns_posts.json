@@ -67680,5 +67680,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "クリスマス限定メニューの告知であり、営業時間の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_daily_kameido_2134651632990425469",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2134651632990425469",
+    "postedAt": "2026-12-20T14:06:23.000Z",
+    "postText": "美味しそう✨ https://t.co/FVmlqMvOsb",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kannai_2134656899656421388",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2134656899656421388",
+    "postedAt": "2026-12-20T14:27:19.000Z",
+    "postText": "本日もありがとうございました。 明日も海老っちょホワイトソースありますのでご希望の方は「アレ」でお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更なし"
   }
 ]
