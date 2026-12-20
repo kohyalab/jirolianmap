@@ -67710,5 +67710,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更なし"
+  },
+  {
+    "id": "sns_post_routine_kameido_2134670985869795794",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2134670985869795794",
+    "postedAt": "2026-12-20T15:23:17.000Z",
+    "postText": "テレビ朝日の「Eight-Jam」内で当店に海外アーティストのWeekndさんが来店されたことを紹介していただきました笑TVerでもしばらく観れるようなのでもしよかったらチェックしてみてください！話題に出していただいた川谷絵音さん、ありがとうございます！ https://t.co/Vfvlhp4RbE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-h8HtjHRPFZJHVAxanmkDHV1MgY1UGnNKSiBwyNqDQ62pAHzUMoi51COG3atYKWUDu3D21riNy4xeNa0plypqOIjph3-82GP_pPQaSTsnM9KqDgwMnMWx2TRfIq_LeUfyyo3vau5SCMIuPCpQpeKsRg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-S1WTkw-eAXD_VHhBLeLSKCZu5dA0dNlGve-NCiLHLHgJeV5YMa2nxi4ziWNBPd35TzLF3UarTh0iVJ_Ei5SYZoTDTuHXkUOkytYqVT_6WrbkPFN6lfKGh_iLMP7kNriPRr6eYj3aeh-TCa6gYI8Bwg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "メディア出演に関する報告であり、営業情報の変更はありません。"
   }
 ]
