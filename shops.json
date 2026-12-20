@@ -4280,6 +4280,20 @@
         "hours": []
       },
       {
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/fujirow26/status/2134503080003772885",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T04:32:04.281Z"
+      },
+      {
         "startDate": "2026-12-24",
         "endDate": "2026-12-24",
         "hours": [
