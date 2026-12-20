@@ -67628,5 +67628,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_routine_omiyakoenekimae_2134566112193106012",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2134566112193106012",
+    "postedAt": "2026-12-20T08:26:34.000Z",
+    "postText": "時給1200円スタートです。 宜しくお願い致します🤲 https://t.co/sOKb5TmER6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lLNiKi5OFaX3K73KzGZMgNzbKvrWNO43bf_qBp4W3YL7Q28k8d-BXAGUJlDJkcKI_KVUncAMrHaYp4K5SF55lR6jAEvlz0T_oW4MfpVki4QrJNdOWaMpB8d1BAd_HknE5tw_cqn4EXX6MqD8J-6ZOQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "アルバイト募集に関する投稿であり、営業時間の変更や臨時休業の告知は含まれていません。"
   }
 ]
