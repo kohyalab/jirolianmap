@@ -66306,32 +66306,6 @@
     "aiReason": "売り切れ報告のため変更なし"
   },
   {
-    "id": "sns_post_sagamiohno_20261220_0_2134179906909347885",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2134179906909347885",
-    "postedAt": "2026-12-19T06:51:55.000Z",
-    "postText": "この後！ 【夜の部】 ※明日12/20日はお休みです。明日は風に吹かれてきます✨休養第一の日です✨  →16:30から〜20:00 ※20:00終了予定ですが、明日が休業日、昼が忙しくなった影響で早閉まいの可能性がございます。早めの御来店がオススメです。材料がある場合は20:00終了予定です。 ※Xにてご案内有 https://t.co/CRPB5ZAxuH https://t.co/qOZvaAO4za",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rlcsfPlHP52tgW5dV3hyGOpmcI_sv608AVhb5bml5FuiyjeMInT9ZxBYR7QJkMB7Q-qbiEeU6b29CIf9Wa1TEaUns6Dr8rOL28rOY8O0BZDvfS6k7u6atBMUniredgjNWj3OIbbhg90c8j_ISer4OA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-pcKmKCnk6S3u5qun8hWCHQysJrFDa-SYRy00SWncFFjslUaieqbgyshSDLvkLwQdulnaw4v0vT3dm9hdpclASGUWJNODDz7UvoScC5-BAjCmzG8xK4j8OqNCNZifEnYb_F1Qom4jqR9XvNMFXK_OYw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "hours": [],
-      "reason": "休養のため",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 休養のため"
-  },
-  {
     "id": "sns_post_maebashichiyoda_20270101_0_2134176149614059768",
     "shopId": "maebashichiyoda",
     "shopName": "前橋千代田町店",
@@ -67028,5 +67002,247 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日20日(日)の営業時間は通常通り（11:00〜15:00）のため変更なし"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261220_0_2134437704729530738",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+    "postedAt": "2026-12-19T23:56:19.000Z",
+    "postText": "◆12/20日【休業】 ◆12/21月【定休日】  ※年内最後のお休みになります。 ※火曜日より年末までお休み無しで営業致します。  よろしくお願い致します。 https://t.co/8vIBDn8oVL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q7-FlwwqYLTq1_9aGkYFBIRiIY1mwnzhYp_B01Yvh1L8offCmdH2Af3N-LAVquozwjENs9xNepHuHCThyRl-eQi1BmdXwjLRpcwyHkwwmKB4swL4zWGer6EWDp80QNl0swV7TIMQvi0HZiDHZshmqg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261222_1_2134437704729530738",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+    "postedAt": "2026-12-19T23:56:19.000Z",
+    "postText": "◆12/20日【休業】 ◆12/21月【定休日】  ※年内最後のお休みになります。 ※火曜日より年末までお休み無しで営業致します。  よろしくお願い致します。 https://t.co/8vIBDn8oVL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q7-FlwwqYLTq1_9aGkYFBIRiIY1mwnzhYp_B01Yvh1L8offCmdH2Af3N-LAVquozwjENs9xNepHuHCThyRl-eQi1BmdXwjLRpcwyHkwwmKB4swL4zWGer6EWDp80QNl0swV7TIMQvi0HZiDHZshmqg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-23",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ],
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "年末営業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-20T00:02:12.443Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末営業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261224_2_2134437704729530738",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+    "postedAt": "2026-12-19T23:56:19.000Z",
+    "postText": "◆12/20日【休業】 ◆12/21月【定休日】  ※年内最後のお休みになります。 ※火曜日より年末までお休み無しで営業致します。  よろしくお願い致します。 https://t.co/8vIBDn8oVL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q7-FlwwqYLTq1_9aGkYFBIRiIY1mwnzhYp_B01Yvh1L8offCmdH2Af3N-LAVquozwjENs9xNepHuHCThyRl-eQi1BmdXwjLRpcwyHkwwmKB4swL4zWGer6EWDp80QNl0swV7TIMQvi0HZiDHZshmqg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "年末営業",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末営業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261226_3_2134437704729530738",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+    "postedAt": "2026-12-19T23:56:19.000Z",
+    "postText": "◆12/20日【休業】 ◆12/21月【定休日】  ※年内最後のお休みになります。 ※火曜日より年末までお休み無しで営業致します。  よろしくお願い致します。 https://t.co/8vIBDn8oVL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q7-FlwwqYLTq1_9aGkYFBIRiIY1mwnzhYp_B01Yvh1L8offCmdH2Af3N-LAVquozwjENs9xNepHuHCThyRl-eQi1BmdXwjLRpcwyHkwwmKB4swL4zWGer6EWDp80QNl0swV7TIMQvi0HZiDHZshmqg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          10,
+          14
+        ],
+        [
+          16.5,
+          20
+        ]
+      ],
+      "reason": "年末営業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-20T00:02:12.715Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末営業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261227_4_2134437704729530738",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+    "postedAt": "2026-12-19T23:56:19.000Z",
+    "postText": "◆12/20日【休業】 ◆12/21月【定休日】  ※年内最後のお休みになります。 ※火曜日より年末までお休み無しで営業致します。  よろしくお願い致します。 https://t.co/8vIBDn8oVL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q7-FlwwqYLTq1_9aGkYFBIRiIY1mwnzhYp_B01Yvh1L8offCmdH2Af3N-LAVquozwjENs9xNepHuHCThyRl-eQi1BmdXwjLRpcwyHkwwmKB4swL4zWGer6EWDp80QNl0swV7TIMQvi0HZiDHZshmqg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "hours": [
+        [
+          10,
+          15
+        ]
+      ],
+      "reason": "年末営業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-20T00:02:12.715Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末営業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261228_5_2134437704729530738",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+    "postedAt": "2026-12-19T23:56:19.000Z",
+    "postText": "◆12/20日【休業】 ◆12/21月【定休日】  ※年内最後のお休みになります。 ※火曜日より年末までお休み無しで営業致します。  よろしくお願い致します。 https://t.co/8vIBDn8oVL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q7-FlwwqYLTq1_9aGkYFBIRiIY1mwnzhYp_B01Yvh1L8offCmdH2Af3N-LAVquozwjENs9xNepHuHCThyRl-eQi1BmdXwjLRpcwyHkwwmKB4swL4zWGer6EWDp80QNl0swV7TIMQvi0HZiDHZshmqg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ],
+        [
+          17,
+          20.5
+        ]
+      ],
+      "reason": "年末営業",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末営業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261230_6_2134437704729530738",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+    "postedAt": "2026-12-19T23:56:19.000Z",
+    "postText": "◆12/20日【休業】 ◆12/21月【定休日】  ※年内最後のお休みになります。 ※火曜日より年末までお休み無しで営業致します。  よろしくお願い致します。 https://t.co/8vIBDn8oVL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q7-FlwwqYLTq1_9aGkYFBIRiIY1mwnzhYp_B01Yvh1L8offCmdH2Af3N-LAVquozwjENs9xNepHuHCThyRl-eQi1BmdXwjLRpcwyHkwwmKB4swL4zWGer6EWDp80QNl0swV7TIMQvi0HZiDHZshmqg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "年末営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末営業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261231_7_2134437704729530738",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+    "postedAt": "2026-12-19T23:56:19.000Z",
+    "postText": "◆12/20日【休業】 ◆12/21月【定休日】  ※年内最後のお休みになります。 ※火曜日より年末までお休み無しで営業致します。  よろしくお願い致します。 https://t.co/8vIBDn8oVL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q7-FlwwqYLTq1_9aGkYFBIRiIY1mwnzhYp_B01Yvh1L8offCmdH2Af3N-LAVquozwjENs9xNepHuHCThyRl-eQi1BmdXwjLRpcwyHkwwmKB4swL4zWGer6EWDp80QNl0swV7TIMQvi0HZiDHZshmqg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
   }
 ]

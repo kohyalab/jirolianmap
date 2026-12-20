@@ -4004,6 +4004,24 @@
         "autoAppliedAt": "2026-12-13T23:31:11.566Z"
       },
       {
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-23",
+        "hours": [
+          [
+            10.333333333333334,
+            14
+          ],
+          [
+            17,
+            20.5
+          ]
+        ],
+        "reason": "年末営業",
+        "sourceUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T00:02:12.443Z"
+      },
+      {
         "startDate": "2026-12-24",
         "endDate": "2026-12-25",
         "hours": [
@@ -4012,6 +4030,38 @@
             14
           ]
         ]
+      },
+      {
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-26",
+        "hours": [
+          [
+            10,
+            14
+          ],
+          [
+            16.5,
+            20
+          ]
+        ],
+        "reason": "年末営業",
+        "sourceUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T00:02:12.715Z"
+      },
+      {
+        "startDate": "2026-12-27",
+        "endDate": "2026-12-27",
+        "hours": [
+          [
+            10,
+            15
+          ]
+        ],
+        "reason": "年末営業",
+        "sourceUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T00:02:12.715Z"
       },
       {
         "startDate": "2026-12-28",
