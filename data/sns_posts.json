@@ -67728,5 +67728,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "メディア出演に関する報告であり、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2134754249989046487",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2134754249989046487",
+    "postedAt": "2026-12-20T20:54:09.000Z",
+    "postText": "おはようございます。  12月21日(月)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  野山商店特製味噌タマネギ🧅  わびすけさんモンブラン🔥 最高うまいです🌈 箱までステキです🌈 https://t.co/pHuccTHbv9",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ryM1RVvtvd0GZI2-qmUSdiUjmTjfM6VnGHAa628IUzgwBkDVvN9WJ_IenZXCn7g2CSd-KNCnx4GsHO8Ob_hSLYZ3L5sbDtZXNy3y5_EXNy3hTX0N7TAUhYy1u0lvwZbhHI2t7JHRv73kuNiEYLNQ9w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7nezh21BXEi5UoEVGBA5KtuMuCjaAU-6PtuHbXYRANKhthNcc9qs9DEFPF3bOL_YE3VVw7I9-tAcrcg6J19xPsvpG2mBJA0xwxqb8EKAd2mEVByzTuk6YmKz9_ahi3T7g2kRODLE46c-4D83gp2RIg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の営業案内および限定トッピングの告知であり、営業時間の変更はありません。"
   }
 ]
