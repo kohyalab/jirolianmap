@@ -7797,6 +7797,66 @@
         "reason": "",
         "sourceUrl": "https://x.com/ksgy26/status/2129688868098310500",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-25",
+        "endDate": "2026-12-25",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/ksgy26/status/2134763328161636387",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T21:32:39.315Z"
+      },
+      {
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-26",
+        "hours": [
+          [
+            10,
+            14.5
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/ksgy26/status/2134763328161636387",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T21:32:39.334Z"
+      },
+      {
+        "startDate": "2026-12-27",
+        "endDate": "2026-12-27",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/ksgy26/status/2134763328161636387",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T21:32:39.335Z"
+      },
+      {
+        "startDate": "2026-12-28",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/ksgy26/status/2134763328161636387",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T21:32:39.335Z"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-03",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/ksgy26/status/2134763328161636387",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T21:32:39.336Z"
       }
     ],
     "shiftsByDay": {
