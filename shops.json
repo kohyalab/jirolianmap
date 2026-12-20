@@ -4018,24 +4018,6 @@
         "autoAppliedAt": "2026-12-13T23:31:11.566Z"
       },
       {
-        "startDate": "2026-12-22",
-        "endDate": "2026-12-23",
-        "hours": [
-          [
-            10.333333333333334,
-            14
-          ],
-          [
-            17,
-            20.5
-          ]
-        ],
-        "reason": "年末営業",
-        "sourceUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-20T00:02:12.443Z"
-      },
-      {
         "startDate": "2026-12-24",
         "endDate": "2026-12-25",
         "hours": [
@@ -9051,6 +9033,19 @@
         "autoAppliedAt": "2026-11-30T23:02:52.287Z"
       },
       {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/ikuta_jiro/status/2134209007833559548",
+        "_isAiImported": true
+      },
+      {
         "startDate": "2027-01-02",
         "endDate": "2027-01-02",
         "hours": [
@@ -9063,6 +9058,19 @@
         "sourceUrl": "https://x.com/ikuta_jiro/status/2134209007833559548",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-19T09:03:05.696Z"
+      },
+      {
+        "startDate": "2027-01-03",
+        "endDate": "2027-01-03",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/ikuta_jiro/status/2134209007833559548",
+        "_isAiImported": true
       },
       {
         "startDate": "2027-01-04",
