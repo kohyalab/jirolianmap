@@ -67663,5 +67663,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニュー（チーズ玉）の提供案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2134631584611573938",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2134631584611573938",
+    "postedAt": "2026-12-20T12:46:43.000Z",
+    "postText": "お世話になってます。本日も寒い中ご来店ありがとうございました！今年もクリスマスが近づいてきました🎄今年も毎年恒例「俺たちのクリスマス」をやらせていただきます。24日と25日は二郎で脂とチーズのホワイトクリスマスにしましょう❄️詳しいことはまた改めてお知らせします。よろしくお願いします🙇‍♂️ https://t.co/Irq0IXS9ix",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sO6TszMMgtLAD7xZS_-UBL92p6jDgsky01t7LYSjprlGjSYOcTnpFB5NA-BJJpOb4u8jcAR-30OM4Sz1otrpQ6GB8N6iuEAo5Ge3TdODd3TY_uKheiNfCmt4k51Icg3JAJ44HCWu3YdfN9PEGH8GfQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "クリスマス限定メニューの告知であり、営業時間の変更は含まれていません。"
   }
 ]
