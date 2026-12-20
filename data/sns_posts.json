@@ -67337,5 +67337,24 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更なし"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2134461750334627955",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2134461750334627955",
+    "postedAt": "2026-12-20T01:31:52.000Z",
+    "postText": "おはようございます！！  めっちゃ寒いですね！！ この勢いで山に雪がもっと降ってほしいですね！！！ 本日も11〜21時で通し営業です！！ 御来店お待ちしております！！ 原価エグいので、ロケットナウ、テイクアウトもたくさん出て有り難いです！ https://t.co/ng9OIZITnu",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ikeVsyoK0AQtkCevJWFgxUy608zDlskddJE3RZNdS1KZj5tN8Qf5bB1-akDlRCTGdySsaKX6OM7vFH8pKu9E8deNtkOL5y24zdBlRhTtOKO6qPKH1oWFK53xia6Kj_lluFj7im0Hxb-7vHRckJJKbg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Sxo__0nTLsb7ZNfNeDmWmNQo2U474VZJBCEQPJdcAQEXygGuAKZ2LYIGmY2WLKMBi5UT4HrssKwoLNCadwHMLkSjAdufF3qlTy3ZRunGg0nCV2oSrNxyeYJMAiJveSEQE_cRem75U-KgY5xF1DiuTA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-D2JJVq8gH9AJFD7kjnYUkh6hH6i8kSZePyQEa9xoqOe5-ytYadRpdGuOcMXbbJQN03vXeAB4Qm1Kpalhb4qEmja7zJkpKd174pckxiAnveczZY1HbNttwVj0QXdTig7NV18ulYuVO8fYjzBkpA_KlA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
   }
 ]
