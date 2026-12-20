@@ -3343,6 +3343,20 @@
         "sourceUrl": "https://x.com/Tochigikaidoten/status/2130839345422848465",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-10T02:01:53.684Z"
+      },
+      {
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "hours": [
+          [
+            18,
+            21
+          ]
+        ],
+        "reason": "店主の怪我（膝の故障）のため",
+        "sourceUrl": "https://x.com/Tochigikaidoten/status/2134475761453314380",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-20T02:31:54.576Z"
       }
     ],
     "shiftsByDay": {
