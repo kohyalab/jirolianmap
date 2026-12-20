@@ -1017,18 +1017,14 @@
           ]
         ],
         "reason": "排水管チェックのため",
-        "sourceUrl": "https://x.com/ikejikabuji/status/2127002120566267906",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-29T11:30:47.889Z"
+        "sourceUrl": "https://x.com/ikejikabuji/status/2127002120566267906"
       },
       {
         "startDate": "2026-12-07",
         "endDate": "2026-12-07",
         "hours": [],
         "reason": "都合により",
-        "sourceUrl": "https://x.com/ikejikabuji/status/2128392644166668449",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-03T08:00:52.612Z"
+        "sourceUrl": "https://x.com/ikejikabuji/status/2128392644166668449"
       },
       {
         "startDate": "2026-12-09",
@@ -1039,28 +1035,20 @@
             20.75
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/ikejikabuji/status/2130220003937165654",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-08T09:00:55.973Z"
+        "sourceUrl": "https://x.com/ikejikabuji/status/2130220003937165654"
       },
       {
         "startDate": "2026-12-10",
         "endDate": "2026-12-10",
         "hours": [],
         "reason": "店主体調不良のため",
-        "sourceUrl": "https://x.com/ikejikabuji/status/2130864085625655673",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-10T03:31:27.268Z"
+        "sourceUrl": "https://x.com/ikejikabuji/status/2130864085625655673"
       },
       {
         "startDate": "2026-12-11",
         "endDate": "2026-12-12",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-11T04:31:05.407Z"
+        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575"
       },
       {
         "startDate": "2026-12-14",
@@ -1071,7 +1059,6 @@
             21
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/ikejikabuji/status/2132441237881778470",
         "_isAiImported": true
       },
@@ -1080,18 +1067,69 @@
         "endDate": "2026-12-19",
         "hours": [],
         "reason": "都合により",
-        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-11T04:31:05.526Z"
+        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575"
       },
       {
         "startDate": "2026-12-21",
         "endDate": "2026-12-21",
         "hours": [],
         "reason": "都合により",
-        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-11T04:31:05.527Z"
+        "sourceUrl": "https://x.com/ikejikabuji/status/2131239789043347575"
+      },
+      {
+        "startDate": "2026-12-28",
+        "endDate": "2026-12-28",
+        "hours": [
+          [
+            17,
+            20
+          ]
+        ]
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2027-01-05",
+        "hours": []
+      },
+      {
+        "startDate": "2027-01-06",
+        "endDate": "2027-01-11",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ]
+      },
+      {
+        "startDate": "2027-01-13",
+        "endDate": "2027-01-18",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ]
+      },
+      {
+        "startDate": "2027-01-20",
+        "endDate": "2027-01-25",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ]
+      },
+      {
+        "startDate": "2027-01-27",
+        "endDate": "2027-02-01",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ]
       }
     ],
     "holidaySpecialShifts": [
@@ -1845,7 +1883,6 @@
         "startDate": "2026-11-09",
         "endDate": "2026-11-09",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/matsudojiro3/status/2118594501761798310",
         "_isAiImported": true
       },
@@ -1861,9 +1898,23 @@
         "startDate": "2026-11-28",
         "endDate": "2026-11-30",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/matsudojiro3/status/2126572174916059413",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            10,
+            14
+          ]
+        ]
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-06",
+        "hours": []
       }
     ],
     "shiftsByDay": {
@@ -2154,6 +2205,21 @@
         "reason": "空調設備工事のため",
         "sourceUrl": "https://x.com/kaminogeJiro/status/2110407815496142876",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            14.25
+          ]
+        ]
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-06",
+        "hours": []
       }
     ],
     "shiftsByDay": {
@@ -4012,10 +4078,7 @@
         "startDate": "2026-12-20",
         "endDate": "2026-12-20",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/sumo_jiro/status/2132256907650027844",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-13T23:31:11.566Z"
+        "sourceUrl": "https://x.com/sumo_jiro/status/2132256907650027844"
       },
       {
         "startDate": "2026-12-24",
@@ -4041,9 +4104,7 @@
           ]
         ],
         "reason": "年末営業",
-        "sourceUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-20T00:02:12.715Z"
+        "sourceUrl": "https://x.com/sumo_jiro/status/2134437704729530738"
       },
       {
         "startDate": "2026-12-27",
@@ -4055,9 +4116,7 @@
           ]
         ],
         "reason": "年末営業",
-        "sourceUrl": "https://x.com/sumo_jiro/status/2134437704729530738",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-20T00:02:12.715Z"
+        "sourceUrl": "https://x.com/sumo_jiro/status/2134437704729530738"
       },
       {
         "startDate": "2026-12-28",
@@ -4108,6 +4167,16 @@
         ],
         "reason": "初売り",
         "sourceUrl": "https://x.com/sumo_jiro/status/2129012441837429066"
+      },
+      {
+        "startDate": "2027-01-08",
+        "endDate": "2027-01-08",
+        "hours": [
+          [
+            17,
+            20.5
+          ]
+        ]
       },
       {
         "startDate": "2027-01-12",
@@ -6492,7 +6561,23 @@
     "takeout": "",
     "hoursNotes": "",
     "remarks": "",
-    "temporary": [],
+    "temporary": [
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11.5,
+            24
+          ]
+        ]
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-03",
+        "hours": []
+      }
+    ],
     "shiftsByDay": {
       "0": [
         [
