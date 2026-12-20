@@ -67478,7 +67478,9 @@
     "processedAt": "2026-12-20T04:32:04.281Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-20T21:28:52.754Z"
   },
   {
     "id": "sns_post_daily_shndaita_2134513607069381113",
@@ -67490,8 +67492,8 @@
     "postText": "いまいるひとでおわりです！ ごめんなさい！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -67521,7 +67523,9 @@
     "processedAt": "2026-12-20T06:02:19.591Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-20T21:28:52.754Z"
   },
   {
     "id": "sns_post_shndaita_20261222_1_2134526992594972996",
@@ -67544,7 +67548,9 @@
     "processedAt": "2026-12-20T06:02:19.607Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-20T21:28:52.754Z"
   },
   {
     "id": "sns_post_shndaita_20261225_2_2134526992594972996",
@@ -67567,7 +67573,9 @@
     "processedAt": "2026-12-20T06:02:19.608Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-20T21:28:52.754Z"
   },
   {
     "id": "sns_post_shndaita_20261226_3_2134526992594972996",
@@ -67595,7 +67603,9 @@
     "processedAt": "2026-12-20T06:02:19.609Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-20T21:28:52.754Z"
   },
   {
     "id": "sns_post_daily_shndaita_2134543445679391136",
@@ -67607,8 +67617,8 @@
     "postText": "snowは粉チーズです！ https://t.co/4WlZDPQ8kR",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -67624,8 +67634,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CbLPSvbZVHkxXHjL4LWKOQMyvhHwSoSJLt0jwGiRXLWzssU_mCOOqfM3QzCQRoYQqx1zsbbFJ2xB5E8nvsn_Rxl-r_e5NV-gUe5S1dEek2Z8PWl2QySlH3kVDAQyNTXeOfl9SoQeBNLVhFeeYtVG0Q=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
   },
@@ -67641,8 +67651,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lLNiKi5OFaX3K73KzGZMgNzbKvrWNO43bf_qBp4W3YL7Q28k8d-BXAGUJlDJkcKI_KVUncAMrHaYp4K5SF55lR6jAEvlz0T_oW4MfpVki4QrJNdOWaMpB8d1BAd_HknE5tw_cqn4EXX6MqD8J-6ZOQ=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "no_change",
     "aiReason": "アルバイト募集に関する投稿であり、営業時間の変更や臨時休業の告知は含まれていません。"
   },
@@ -67659,8 +67669,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZJgxLBsvOvCxzu13KLrFeWdzfS_LGqNGtBN492oBXx776ge3Ole2PtSeY2cXSp34eobmOKWAO0A6mPVK07lCGjr-iXfo41qYeC9IXeDdqvA_zTqORwCfsZwyLLnQAblyDLQrQdN1vniJfReaAPJqzA=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "no_change",
     "aiReason": "限定メニュー（チーズ玉）の提供案内であり、営業時間の変更はありません。"
   },
@@ -67676,8 +67686,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sO6TszMMgtLAD7xZS_-UBL92p6jDgsky01t7LYSjprlGjSYOcTnpFB5NA-BJJpOb4u8jcAR-30OM4Sz1otrpQ6GB8N6iuEAo5Ge3TdODd3TY_uKheiNfCmt4k51Icg3JAJ44HCWu3YdfN9PEGH8GfQ=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "no_change",
     "aiReason": "クリスマス限定メニューの告知であり、営業時間の変更は含まれていません。"
   },
@@ -67691,8 +67701,8 @@
     "postText": "美味しそう✨ https://t.co/FVmlqMvOsb",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -67706,8 +67716,8 @@
     "postText": "本日もありがとうございました。 明日も海老っちょホワイトソースありますのでご希望の方は「アレ」でお願いします。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更なし"
   },
@@ -67724,8 +67734,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-S1WTkw-eAXD_VHhBLeLSKCZu5dA0dNlGve-NCiLHLHgJeV5YMa2nxi4ziWNBPd35TzLF3UarTh0iVJ_Ei5SYZoTDTuHXkUOkytYqVT_6WrbkPFN6lfKGh_iLMP7kNriPRr6eYj3aeh-TCa6gYI8Bwg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "no_change",
     "aiReason": "メディア出演に関する報告であり、営業情報の変更はありません。"
   },
@@ -67742,8 +67752,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7nezh21BXEi5UoEVGBA5KtuMuCjaAU-6PtuHbXYRANKhthNcc9qs9DEFPF3bOL_YE3VVw7I9-tAcrcg6J19xPsvpG2mBJA0xwxqb8EKAd2mEVByzTuk6YmKz9_ahi3T7g2kRODLE46c-4D83gp2RIg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-20T21:28:59.776Z",
     "aiStatus": "no_change",
     "aiReason": "日常の営業案内および限定トッピングの告知であり、営業時間の変更はありません。"
   }
