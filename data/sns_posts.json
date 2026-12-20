@@ -67244,5 +67244,98 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
+  },
+  {
+    "id": "sns_post_routine_kannai_2134449648375083060",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2134449648375083060",
+    "postedAt": "2026-12-20T00:43:46.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  とろろ、スライスチーズ、煮干しの波動は券売機でお買い求めください。 ラー油が少なくなってきたので無くなり次第終了です。ご了承ください。  雨で道が滑りやすくなっているので足元に気をつけてお越しください。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の営業案内および限定トッピングの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2134452192769925269",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2134452192769925269",
+    "postedAt": "2026-12-20T00:53:53.000Z",
+    "postText": "12/20(日)昼・夜とも時間内売切れなし営業です！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/8GCeItRSRt",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sa6NxcGdIl3J6060YD3tUcFvQcv9lm4s52gPqdbnHdtS4FM0YzBsPnRIe7P8EqpMbhOiAfXnKhiuiyqliN31nI8YHi057-UTBg-ANj1ur7Y169Duj2e3Yq5_Hu0bBrkWNgvhsmo7gWMIDa2HAkhc2Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ecsvF6t_Pgbbx0ttcT9KQ40H2KNSOtY6aecAgM-PkEg42o8zDDFY16xGBWK4X9XAJmOWq6zzwBuckjV5NhZUJL1kB8lPatIZcxUGSwMJfSpPQYHtxLVEdNYPvIglJjnrdVFgGVSiOAjx9HyPGeU4EQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2134448512800846309",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2134448512800846309",
+    "postedAt": "2026-12-20T00:39:16.000Z",
+    "postText": "テイクアウト用、製麺 お待ちしています！ https://t.co/N3rdTJwt0N https://t.co/pPRYlWEZST",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nqEeP6e4cwNHPvZd9PJZwrRQM6n-qQmp9LhNgro_ybHiEHo8P9rsE9cqul7zSeh7mZvnhdjAKasfnP9HlaUJYqXZdndkUEp3yhiy5xdqVwuXvgmifXRyscW5E18C8_CdhfStjZGcaQMZm7yAnnhDQQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_kawagoe_20261220_0_2134449137395568656",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2134449137395568656",
+    "postedAt": "2026-12-20T00:41:45.000Z",
+    "postText": "おはようございます！ 本日昼のみ営業です☃️ ○11:00~14:00  🍜持ち帰りあります！  ウーバーイーツ始めました🏍️  無料トッピング｢紅生姜｣あります☺️ トッピング時に「アレ」で！  よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2134450425629929849",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2134450425629929849",
+    "postedAt": "2026-12-20T00:46:52.000Z",
+    "postText": "お肉屋さん(飯島畜産様)のご協力で 今年の秋・冬シーズンの 豚のサイズ大きいです。  追い金になってしまうケースが 多いかもしれません。 小さい物は返金します。  1本1本、重量 計測して販売します。 値上げではなく適正価格と言う事で ご理解の程、よろしくお願いします。 https://t.co/C1T4r2r8wu",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更なし"
   }
 ]
