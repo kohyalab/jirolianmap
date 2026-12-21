@@ -68438,5 +68438,20 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2134902531625214313",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2134902531625214313",
+    "postedAt": "2026-12-21T06:43:22.000Z",
+    "postText": "野菜追加発注できましたので、夜の部、野菜増し大丈夫です🙆  17:00〜18:30の時間帯 「塩汁なし(醤油ベース)」対応します。 汁なし変更券＋現金１００円🧂 必ずスタッフ確認時に申告して下さい。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの提供時間に関する案内であり、営業時間の変更はありません。"
   }
 ]
