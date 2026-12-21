@@ -68715,5 +68715,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの営業終了告知のため、変更なし"
+  },
+  {
+    "id": "sns_post_shndaita_20261222_0_2134987557259944013",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2134987557259944013",
+    "postedAt": "2026-12-21T12:21:14.000Z",
+    "postText": "2026年12月22日（火） お休みです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
