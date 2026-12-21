@@ -68281,5 +68281,45 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2134864814287860022",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134864814287860022",
+    "postedAt": "2026-12-21T04:13:30.000Z",
+    "postText": "昨日は妻に連れられ東京ドームで風に吹かれてきました♪ 座った席はニンニクではなくれんこん やば。れんこんって何なんwと思ったらアリーナ席のエリアが野菜の名前になっていました。  素晴らしいライブでした♪  お休みありがとうございました😊 　#藤井風　#プレマワールドツアー　#俺は立ってた https://t.co/oMbC7Ddg3z",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-C2lfhjvVNImwJtNZIUU3kiilgoh4B9IgiV8jpWOK4vmVW9AFEDsVzLlDsTH8hSEKR6iswYUVJoFUqe2XbEdXL6fu-8ImBtsr3o7FtXcsV_4XpHTt_tnh2gPuxfO11D8BlAXUVFgUaCt2cHTXe0xy-g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--qiCDDtWfeGEajcNjctZ4vMEJV6MoDOm3LJ84l--X0RCha7228Gi8ZammiAdowZuCQZuVx3TPxzqRS3Wt2-1RJxDpGeYggUaA3_Vyi0fpv9vsOy__wILNX8K-g6oioKAGmKL5vSjExLtQdBxxoBEmw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_xkYF0-Rkpe3QvEwr_ZjgKlq2hE_c_o7henLvQUhz44yu_TMOMzKeVL3PdggP99fLa9TvBmiNj2k6we10ar3I-vtrv1mHsRZk7tw6PlwIstrgLF4N6T5cWDSnpszoxaRI5q7TQd1lvEvRxSUqxWYjw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AKsXlW7vvpduifBCfgBAf3SKm8WOmeSz66HI3LEUcZenLCuRD4zLKpAN32jgueg-vKQFahB-DkkjEKjtMcZKc1pYeD5xfvQzOwGVaHv1iBZAUAg60K8NRvn73WBs1_kEJeJeaBDIGvy1ZlHmpzCEiw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は店主の私的な外出報告であり、営業情報の変更に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2134863649533784380",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134863649533784380",
+    "postedAt": "2026-12-21T04:08:52.000Z",
+    "postText": "明日 ◇12/22火 【昼の部のみ営業🈺】 10:20から〜14:00迄に 御来店ご到着お並びのお客様まで営業致します🈺  →［ニンニクとゴマ油のつけ麺］22火と23水にて終了予定です。  →［レモン🍋］20程度無料🆓サービス中！ ※必ず着席時に『レモンお願いします。🍋』 ※サービス中の目印は黄色いハンカチ https://t.co/9pANT3a1xI",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cqtshKM6BIH1TSxytelgbefdXcO8gCVG0QZSymDaj40Y7UEonbdwasdHM95fPyMOME47L4uzvYDYA-GbPa0flb-pINqVmTNO7TNRO-eyJJ_eZgZuWQhww3FmfSiFLYzJBcVdyeFrPdbY6pIGi_ViEA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QCnOhw97dYh2i2JtgPLM2IEJZagR1cjDrpZxGKmyHCNPt8xZtsMHSJqmt2ebqMWNrz06LyGhjVOr0tvLPfDAuu7Ms0bErEuJWOANhhodPL9pyyX9wm-6tqvX34G4ISUUa0EstL1IzwgYtvczoLJn7g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8O2uhA601baIKzphjN0T6UT8V0s9ELhUwfzRpnSKWZaBLy6TH1GR6LPrgwGFY5WQ0KdvX67jRTerextxzCPE6kklya_ltEqfPvM3fVE09yfKd9RgyQN2s5dkVsdgYzNZYuEDeH99zSlU2LRdGjNrgQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WCXYk-SFDPfNKSWraXwhOpwHhnmV3yNfmmLPaGMpWtZSarMQ2DIKjCtEQfo7F2aImiIxUBgM9ApqUtw4rO9Z6HVNYZY6O8JAystjJCITocdnRLLsPJnKOgID5LIy5eQej_bnrEUt3bISKe9IMD2YPg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/22(火)は通常営業の範囲内であるため変更なし"
   }
 ]
