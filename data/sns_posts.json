@@ -68236,5 +68236,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 急な事情のため"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2134836126112440490",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2134836126112440490",
+    "postedAt": "2026-12-21T02:19:30.000Z",
+    "postText": "あるいと来れるひとどうぞ！ https://t.co/yr69xGZ3Ay",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
