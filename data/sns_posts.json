@@ -68453,5 +68453,135 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの提供時間に関する案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_kyoto_20261224_0_2134914611862467023",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2134914611862467023",
+    "postedAt": "2026-12-21T07:31:22.000Z",
+    "postText": "最近のお客さんの入りからして、多分24日は誰も来なそうなので、休業いたします。25日は鶏使います。 https://t.co/oVK1z46Pu3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-txQPPqu_wbFwqUt6mj7lYn7EIJi3jTxddSTrqZ0E0qEABT5sRohK7wHY00ltrAaDE1UUi42TvUWIPezekXLbUr9zOO2hwFmPRzFPRAru1h2Iqn5k68WYBWWUl0DIQ_hBwtg341iVaucJLFC8ZFbj8w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [],
+      "reason": "客足が見込めないため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-21T07:32:31.338Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 客足が見込めないため"
+  },
+  {
+    "id": "sns_post_kyoto_20261226_1_2134914611862467023",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2134914611862467023",
+    "postedAt": "2026-12-21T07:31:22.000Z",
+    "postText": "最近のお客さんの入りからして、多分24日は誰も来なそうなので、休業いたします。25日は鶏使います。 https://t.co/oVK1z46Pu3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-txQPPqu_wbFwqUt6mj7lYn7EIJi3jTxddSTrqZ0E0qEABT5sRohK7wHY00ltrAaDE1UUi42TvUWIPezekXLbUr9zOO2hwFmPRzFPRAru1h2Iqn5k68WYBWWUl0DIQ_hBwtg341iVaucJLFC8ZFbj8w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-21T07:32:31.350Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_kyoto_20261229_2_2134914611862467023",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2134914611862467023",
+    "postedAt": "2026-12-21T07:31:22.000Z",
+    "postText": "最近のお客さんの入りからして、多分24日は誰も来なそうなので、休業いたします。25日は鶏使います。 https://t.co/oVK1z46Pu3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-txQPPqu_wbFwqUt6mj7lYn7EIJi3jTxddSTrqZ0E0qEABT5sRohK7wHY00ltrAaDE1UUi42TvUWIPezekXLbUr9zOO2hwFmPRzFPRAru1h2Iqn5k68WYBWWUl0DIQ_hBwtg341iVaucJLFC8ZFbj8w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          17,
+          23
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_kyoto_20261230_3_2134914611862467023",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2134914611862467023",
+    "postedAt": "2026-12-21T07:31:22.000Z",
+    "postText": "最近のお客さんの入りからして、多分24日は誰も来なそうなので、休業いたします。25日は鶏使います。 https://t.co/oVK1z46Pu3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-txQPPqu_wbFwqUt6mj7lYn7EIJi3jTxddSTrqZ0E0qEABT5sRohK7wHY00ltrAaDE1UUi42TvUWIPezekXLbUr9zOO2hwFmPRzFPRAru1h2Iqn5k68WYBWWUl0DIQ_hBwtg341iVaucJLFC8ZFbj8w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2134913894074425790",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2134913894074425790",
+    "postedAt": "2026-12-21T07:28:31.000Z",
+    "postText": "こんにちは！本日通常営業です！  本日は今年人気だったアレ、「も〜っと！ドパ味噌」あります。ご希望の方は100円の限定1の食券をご購入ください！ ヤサイマシは非推奨。底からしっかり混ぜるのがオススメらしいです！  テイクアウトあります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業および限定メニューの案内のみであり、営業時間の変更はありません。"
   }
 ]

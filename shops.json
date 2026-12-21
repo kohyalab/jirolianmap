@@ -7123,6 +7123,29 @@
         "_isAiImported": true
       },
       {
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-24",
+        "hours": [],
+        "reason": "客足が見込めないため",
+        "sourceUrl": "https://x.com/jiro_kyoto/status/2134914611862467023",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-21T07:32:31.338Z"
+      },
+      {
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-26",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_kyoto/status/2134914611862467023",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-21T07:32:31.350Z"
+      },
+      {
         "startDate": "2026-12-29",
         "endDate": "2026-12-29",
         "hours": [
