@@ -9626,6 +9626,15 @@
         "sourceUrl": "https://x.com/r26akgd/status/2134120699992461802",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-19T03:03:14.085Z"
+      },
+      {
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-23",
+        "hours": [],
+        "reason": "急な事情のため",
+        "sourceUrl": "https://x.com/r26akgd/status/2134831213567468009",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-21T02:03:13.945Z"
       }
     ],
     "shiftsByDay": {

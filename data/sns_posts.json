@@ -68178,5 +68178,63 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_kameido_2134828445859528796",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2134828445859528796",
+    "postedAt": "2026-12-21T01:48:59.000Z",
+    "postText": "昨晩の放送はこちらで観れます！ 28:05あたりからThe Weeknd登場します！  EIGHT-JAM https://t.co/zSOphL2cZ2",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2134824696902512682",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2134824696902512682",
+    "postedAt": "2026-12-21T01:34:05.000Z",
+    "postText": "12/21(月)昼・夜とも時間内売切れなし営業です！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/rLRdx6yiM1 https://t.co/07IiLTGjaM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yivmcA8FdCPKNZrG3mBVSyE67VUauj_6tI8tvIBsxCt3HLPQL39UY298yCSNFfDXXUjAC1mUre1s13yCztH6GiECbteUbWif_0a6cEWR-mEdxz7zgTHBZyNAuVPy-3OWD9VG4NnJPegYaINGL9d0Dw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GY-xIvJsNwCO0iQGIazzyKLY_ZbAUJL4FCZdsslJWWgYiFlT1mwqDJNhTYGJHz2sx7h8_m133DOGoAvc2a8xX3TKQuB_WGUDRBhDeCJEr03Hqa7OhOX-LYR3AIzhdSmTbLo-2US58pVnft8FKYGSJg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hOyiqDMd_PqhDLreYoZvgXuQsHd3fiQjsBQZg6VA5hogT4kBLWELk8GMXuOOn7TSWfEd16dvLiA7xIph5utFQq7cy3dy_hTt1iSV9FQj1sUgzEyP_Zsy0rpGJNupr5JNaMu1WqQqiGHxzNWtxfiavA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-V8_0kS6d_-Ij7U4qZ3CygU1CZ2I7TkOBNGAF5vJlKVQACHVikQgKpYRltoaRWLIV7Huzc0ZWRP92DN2T1mKNfT99u2HUEZKRHGyPOnL27Z2oPJHwgqpxfl1N_36B25eqyed-NBoWoBNvbyAijVC87w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/21(月)は通常営業です。限定メニューやトッピング変更の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_asakuragaido_20261223_0_2134831213567468009",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2134831213567468009",
+    "postedAt": "2026-12-21T01:59:59.000Z",
+    "postText": "本日通常営業！ ネギあります！  急な事情により12/23(水)はお休みいたします。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [],
+      "reason": "急な事情のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-21T02:03:13.945Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 急な事情のため"
   }
 ]
