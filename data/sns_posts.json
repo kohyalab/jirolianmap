@@ -68683,5 +68683,22 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_routine_aizuwakamatsu_2134971694280491313",
+    "shopId": "aizuwakamatsu",
+    "shopName": "会津若松駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/aizu_jiro/status/2134971694280491313",
+    "postedAt": "2026-12-21T11:18:12.000Z",
+    "postText": "毎度ありがとうございます。 クリスマス限定2026やります！ どうぞよろしくお願いいたしますm(__)m https://t.co/ZIqfiwpNwQ",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-S0ZRK2ue8IzW3ZlqNXxbUd-Aem16Z4E3NzOWcDMRdl2AAmzzSszzdNC7eKQs_XtZkAhqNZvMe9AtfWHtBdobYvteve8erz90sEj0ihH_827QOJgFgiB_jmMkZsTpqouMGirRD7pGFaKYNsDZZegSOA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "クリスマス限定メニューの告知であり、営業時間の変更は含まれていないため変更なし。"
   }
 ]
