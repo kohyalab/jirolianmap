@@ -10397,6 +10397,24 @@
         "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322"
       },
       {
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "reason": "もやし品切れによる仕入れのため",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2134889276899053779",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-21T06:03:07.595Z"
+      },
+      {
         "startDate": "2026-12-25",
         "endDate": "2026-12-25",
         "hours": [

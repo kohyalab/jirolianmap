@@ -68354,5 +68354,37 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_okinawa_20261221_0_2134889276899053779",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2134889276899053779",
+    "postedAt": "2026-12-21T05:50:42.000Z",
+    "postText": "昼の部にて、もやしが品切れとなってしまいましたため、急遽仕入れに向かいます。  誠に申し訳ございませんが、本日の夜の部は 17:30より営業開始 とさせていただきます。  ご来店を予定されていたお客様にはご迷惑をおかけいたしますが、何卒ご理解のほどよろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "hours": [
+        [
+          11,
+          14
+        ],
+        [
+          17.5,
+          20
+        ]
+      ],
+      "reason": "もやし品切れによる仕入れのため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-21T06:03:07.595Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: もやし品切れによる仕入れのため"
   }
 ]
