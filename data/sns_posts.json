@@ -68138,5 +68138,45 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業および限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2134823189138358681",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2134823189138358681",
+    "postedAt": "2026-12-21T01:28:06.000Z",
+    "postText": "お世話になってます。今朝は雪がパラつくくらい寒いですね🥶みなさん風邪をひかないように暖かくお過ごしください。なお、今日のタレは肉カス（少々）と生姜です！ラーメンのスープと生姜で体の中から温めましょう☀️本日もご来店お待ちしております！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため変更なし"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261230_0_2134821233195995249",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2134821233195995249",
+    "postedAt": "2026-12-21T01:20:19.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00  年末年始は12/30〜1/6までお休みをいただく予定です。よろしくお願いいたします。 引き続きスタッフさん募集中です。 よろしくお願いいたします。 https://t.co/ekS7E5R7x4",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9g1L1HdbiEOdL-4c5NjBh_Qq_WC2vCIAU9ZkbKS31UxP5uCj1w6SxhvrBNFVem8luYzu2b086Ej1CHxdOXlsdNFHeTGDYYjRQMh-gkreZt0HDcMeb_16M_kxioETJ4Shm80sNMZaLX1qV972vceExw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-21T01:33:06.890Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]

@@ -10007,6 +10007,15 @@
         "sourceUrl": "https://x.com/jiro_NGY/status/2130995395669135390",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-10T12:02:57.649Z"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/jiro_NGY/status/2134821233195995249",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-21T01:33:06.890Z"
       }
     ],
     "shiftsByDay": {
