@@ -68583,5 +68583,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業および限定メニューの案内のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2134919300192584172",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2134919300192584172",
+    "postedAt": "2026-12-21T07:50:00.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更の記載はありません。"
   }
 ]
