@@ -68700,5 +68700,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "クリスマス限定メニューの告知であり、営業時間の変更は含まれていないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2134976236263031234",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2134976236263031234",
+    "postedAt": "2026-12-21T11:36:15.000Z",
+    "postText": "只今並びの方までで本日の営業は終了です。申し訳ありません",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの営業終了告知のため、変更なし"
   }
 ]
