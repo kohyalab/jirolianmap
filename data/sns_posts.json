@@ -68827,5 +68827,33 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な趣味の投稿であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_ichinoe_20261222_0_2135083241283698798",
+    "shopId": "ichinoe",
+    "shopName": "環七一之江店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ichinoejiro/status/2135083241283698798",
+    "postedAt": "2026-12-21T18:41:27.000Z",
+    "postText": "ご案内します 本日22（火）は 昼だけ10:30〜14:00 営業となります。 また、誠に勝手ながら 年内のお持ち帰りの ご予約は終了とさせて頂きます。  宜しくお願い申し上げます",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "hours": [
+        [
+          10.5,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
