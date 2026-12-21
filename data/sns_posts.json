@@ -67991,5 +67991,137 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は限定メニューの告知および店頭での並び方に関する案内であり、営業時間の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261222_0_2134799228862087530",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134799228862087530",
+    "postedAt": "2026-12-20T23:52:53.000Z",
+    "postText": "今週もよろしくお願い致します！ ◆12/21月定休日 ◇12/22火［昼のみ］ ◇12/23水［昼&夜］ ◇12/24木［昼のみ］ 白いグッチーズ ◇12/25金［※昼のみ］ 白いグッチーズ ◇12/26土 　昼※10〜14時　 　夜※16:30〜20:00 ◇12/27日10〜15時 ◇12/28月［昼&夜］ ◇12/29火［昼&夜］ ◇12/30水※昼のみ https://t.co/JfL8yIHvBq",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5e1W_LcTd8Bjgi621oJT8Sau6udhW0NCer5F9zTrx0FR2TAVLTfbLgjkEAjZ5wyAcShFIWXU4H1jOywcDTpAQft10P1c3eg-hwkp7m6UkzAuqScP_TTvQ_v6Yufk_X2wtnL6pK1qDqb2DEQJre_DHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-aylSHWFmwlcMF526F--Jpsx8eKh6RRt6W-xh3R9JSmZHxQfJlYvwqaFjCflIxgyWO73QozrWdcmugSsZB4Y9jSSzVk4ftRTWf51f5Ues9He2-g4cvBjsF5Z6grqT_XAgnjGJtvc_KiN5zVFa1Iu-Dg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HjV9RI7j5P6eJ9R1_Dis2CIWcqhmqTmx9imfBMHcWdkQaG1NqYXhTaGQ8d9WnzFCGNblj1CeuwkQw5Ov9Odb8xhvWAw5KDbjujZau-APzWYgculMFbiDJxQnxQvP8BQVl9KxBq72O6R9xI5GRcZ-BQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0rUNSFGwSWbj4VQpIxLOzyL01i42FkU6MVfy3UWB1tuwKOvVbI3Uz1WKI6CRkWbcyoch9zgvJsGhO3stcmOMXAEmzyz20XUm2aEbRSQOHwZCtPZDWuYcoas2FwTzzbI659sUXAXz5a4slKJq3Q8IRg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261224_1_2134799228862087530",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134799228862087530",
+    "postedAt": "2026-12-20T23:52:53.000Z",
+    "postText": "今週もよろしくお願い致します！ ◆12/21月定休日 ◇12/22火［昼のみ］ ◇12/23水［昼&夜］ ◇12/24木［昼のみ］ 白いグッチーズ ◇12/25金［※昼のみ］ 白いグッチーズ ◇12/26土 　昼※10〜14時　 　夜※16:30〜20:00 ◇12/27日10〜15時 ◇12/28月［昼&夜］ ◇12/29火［昼&夜］ ◇12/30水※昼のみ https://t.co/JfL8yIHvBq",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5e1W_LcTd8Bjgi621oJT8Sau6udhW0NCer5F9zTrx0FR2TAVLTfbLgjkEAjZ5wyAcShFIWXU4H1jOywcDTpAQft10P1c3eg-hwkp7m6UkzAuqScP_TTvQ_v6Yufk_X2wtnL6pK1qDqb2DEQJre_DHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-aylSHWFmwlcMF526F--Jpsx8eKh6RRt6W-xh3R9JSmZHxQfJlYvwqaFjCflIxgyWO73QozrWdcmugSsZB4Y9jSSzVk4ftRTWf51f5Ues9He2-g4cvBjsF5Z6grqT_XAgnjGJtvc_KiN5zVFa1Iu-Dg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HjV9RI7j5P6eJ9R1_Dis2CIWcqhmqTmx9imfBMHcWdkQaG1NqYXhTaGQ8d9WnzFCGNblj1CeuwkQw5Ov9Odb8xhvWAw5KDbjujZau-APzWYgculMFbiDJxQnxQvP8BQVl9KxBq72O6R9xI5GRcZ-BQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0rUNSFGwSWbj4VQpIxLOzyL01i42FkU6MVfy3UWB1tuwKOvVbI3Uz1WKI6CRkWbcyoch9zgvJsGhO3stcmOMXAEmzyz20XUm2aEbRSQOHwZCtPZDWuYcoas2FwTzzbI659sUXAXz5a4slKJq3Q8IRg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261225_2_2134799228862087530",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134799228862087530",
+    "postedAt": "2026-12-20T23:52:53.000Z",
+    "postText": "今週もよろしくお願い致します！ ◆12/21月定休日 ◇12/22火［昼のみ］ ◇12/23水［昼&夜］ ◇12/24木［昼のみ］ 白いグッチーズ ◇12/25金［※昼のみ］ 白いグッチーズ ◇12/26土 　昼※10〜14時　 　夜※16:30〜20:00 ◇12/27日10〜15時 ◇12/28月［昼&夜］ ◇12/29火［昼&夜］ ◇12/30水※昼のみ https://t.co/JfL8yIHvBq",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5e1W_LcTd8Bjgi621oJT8Sau6udhW0NCer5F9zTrx0FR2TAVLTfbLgjkEAjZ5wyAcShFIWXU4H1jOywcDTpAQft10P1c3eg-hwkp7m6UkzAuqScP_TTvQ_v6Yufk_X2wtnL6pK1qDqb2DEQJre_DHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-aylSHWFmwlcMF526F--Jpsx8eKh6RRt6W-xh3R9JSmZHxQfJlYvwqaFjCflIxgyWO73QozrWdcmugSsZB4Y9jSSzVk4ftRTWf51f5Ues9He2-g4cvBjsF5Z6grqT_XAgnjGJtvc_KiN5zVFa1Iu-Dg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HjV9RI7j5P6eJ9R1_Dis2CIWcqhmqTmx9imfBMHcWdkQaG1NqYXhTaGQ8d9WnzFCGNblj1CeuwkQw5Ov9Odb8xhvWAw5KDbjujZau-APzWYgculMFbiDJxQnxQvP8BQVl9KxBq72O6R9xI5GRcZ-BQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0rUNSFGwSWbj4VQpIxLOzyL01i42FkU6MVfy3UWB1tuwKOvVbI3Uz1WKI6CRkWbcyoch9zgvJsGhO3stcmOMXAEmzyz20XUm2aEbRSQOHwZCtPZDWuYcoas2FwTzzbI659sUXAXz5a4slKJq3Q8IRg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261230_3_2134799228862087530",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2134799228862087530",
+    "postedAt": "2026-12-20T23:52:53.000Z",
+    "postText": "今週もよろしくお願い致します！ ◆12/21月定休日 ◇12/22火［昼のみ］ ◇12/23水［昼&夜］ ◇12/24木［昼のみ］ 白いグッチーズ ◇12/25金［※昼のみ］ 白いグッチーズ ◇12/26土 　昼※10〜14時　 　夜※16:30〜20:00 ◇12/27日10〜15時 ◇12/28月［昼&夜］ ◇12/29火［昼&夜］ ◇12/30水※昼のみ https://t.co/JfL8yIHvBq",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5e1W_LcTd8Bjgi621oJT8Sau6udhW0NCer5F9zTrx0FR2TAVLTfbLgjkEAjZ5wyAcShFIWXU4H1jOywcDTpAQft10P1c3eg-hwkp7m6UkzAuqScP_TTvQ_v6Yufk_X2wtnL6pK1qDqb2DEQJre_DHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-aylSHWFmwlcMF526F--Jpsx8eKh6RRt6W-xh3R9JSmZHxQfJlYvwqaFjCflIxgyWO73QozrWdcmugSsZB4Y9jSSzVk4ftRTWf51f5Ues9He2-g4cvBjsF5Z6grqT_XAgnjGJtvc_KiN5zVFa1Iu-Dg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HjV9RI7j5P6eJ9R1_Dis2CIWcqhmqTmx9imfBMHcWdkQaG1NqYXhTaGQ8d9WnzFCGNblj1CeuwkQw5Ov9Odb8xhvWAw5KDbjujZau-APzWYgculMFbiDJxQnxQvP8BQVl9KxBq72O6R9xI5GRcZ-BQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0rUNSFGwSWbj4VQpIxLOzyL01i42FkU6MVfy3UWB1tuwKOvVbI3Uz1WKI6CRkWbcyoch9zgvJsGhO3stcmOMXAEmzyz20XUm2aEbRSQOHwZCtPZDWuYcoas2FwTzzbI659sUXAXz5a4slKJq3Q8IRg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
