@@ -810,7 +810,45 @@
     "ticketTiming": "",
     "openedAt": "1999-02-08",
     "closedAt": null,
-    "temporary": [],
+    "temporary": [
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2026-12-31",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-21T09:31:22.629Z"
+      },
+      {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "hours": [],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-21T09:31:22.630Z"
+      },
+      {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-03",
+        "hours": [
+          [
+            11,
+            20.333333333333332
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-21T09:31:22.682Z"
+      }
+    ],
     "shiftsByDay": {
       "0": [
         [

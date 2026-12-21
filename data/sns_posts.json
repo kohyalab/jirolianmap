@@ -68598,5 +68598,90 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_kotakibashi_20261231_0_2134942590881436104",
+    "shopId": "kotakibashi",
+    "shopName": "新宿小滝橋通り店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
+    "postedAt": "2026-12-21T09:22:33.000Z",
+    "postText": "年末年始の営業時間のお知らせです。 https://t.co/17uDqZsRxP",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KUNUvnR5f0Tcga-Dm3C2V1hVrsXIMPvJYpjc8H4Jcqg06eL8KWZh_5Vov4bI9Dz2gaQW7HKIa3ofkkZhNEpP0-ulYKCrjUSvLXylX9q8qfFwURJ5YF4Xs4Kh6wlbDlVXLrHUeSeUHB4-I0H-0_r-8Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-21T09:31:22.629Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_kotakibashi_20270101_1_2134942590881436104",
+    "shopId": "kotakibashi",
+    "shopName": "新宿小滝橋通り店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
+    "postedAt": "2026-12-21T09:22:33.000Z",
+    "postText": "年末年始の営業時間のお知らせです。 https://t.co/17uDqZsRxP",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KUNUvnR5f0Tcga-Dm3C2V1hVrsXIMPvJYpjc8H4Jcqg06eL8KWZh_5Vov4bI9Dz2gaQW7HKIa3ofkkZhNEpP0-ulYKCrjUSvLXylX9q8qfFwURJ5YF4Xs4Kh6wlbDlVXLrHUeSeUHB4-I0H-0_r-8Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "hours": [],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-21T09:31:22.630Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_kotakibashi_20270102_2_2134942590881436104",
+    "shopId": "kotakibashi",
+    "shopName": "新宿小滝橋通り店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
+    "postedAt": "2026-12-21T09:22:33.000Z",
+    "postText": "年末年始の営業時間のお知らせです。 https://t.co/17uDqZsRxP",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KUNUvnR5f0Tcga-Dm3C2V1hVrsXIMPvJYpjc8H4Jcqg06eL8KWZh_5Vov4bI9Dz2gaQW7HKIa3ofkkZhNEpP0-ulYKCrjUSvLXylX9q8qfFwURJ5YF4Xs4Kh6wlbDlVXLrHUeSeUHB4-I0H-0_r-8Q=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          20.333333333333332
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-21T09:31:22.682Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
   }
 ]
