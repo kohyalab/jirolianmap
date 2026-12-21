@@ -68809,5 +68809,23 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kameido_2135014063902273773",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2135014063902273773",
+    "postedAt": "2026-12-21T14:06:34.000Z",
+    "postText": "ナナチ×3とミーティ×2に愛された男 https://t.co/DgntQEirn3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--Axz10r0th0LgglO1ntBsbDHKPT8wJETq-HJFtbDIVl13X0TG2SMNIEu-EJZgckVRLaiAnKy2idH1U326mtbUiKHPta5igYhNl7WzYRb-UmB4K0E715xQUKfZn1yP3mjhdwUZlggN7Uk7UTHtCeEag==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-j8FlnVgq16N3yCxfPNeGnTADflQVg_bd-RRY27a2CbYR26JLWcivpRKhazm5w1r3isBVarFLv9GEaxKcKgs1BDqUVfIMvvqcZsjj72TLvIBpZ8gxwvKBedErX7d5GP6ivuNqy2JiLsmIAQ6zA0xmDA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的な趣味の投稿であり、営業情報の変更に関する言及はありません。"
   }
 ]
