@@ -69469,5 +69469,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニュー（粉チーズ）の販売開始に関する投稿であり、営業時間の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2135305933979058346",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2135305933979058346",
+    "postedAt": "2026-12-22T09:26:21.000Z",
+    "postText": "本日、22日の 切り落とし、肩ロースは 売り切れました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な売り切れ報告のため、営業時間の変更はありません。"
   }
 ]
