@@ -7175,6 +7175,20 @@
         "_isAiImported": true
       },
       {
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-22",
+        "hours": [
+          [
+            17,
+            22
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_kyoto/status/2135320513006473279",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-22T10:32:36.425Z"
+      },
+      {
         "startDate": "2026-12-24",
         "endDate": "2026-12-24",
         "hours": [],

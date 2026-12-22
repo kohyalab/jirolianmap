@@ -69484,5 +69484,48 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な売り切れ報告のため、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_kyoto_20261222_0_2135320513006473279",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2135320513006473279",
+    "postedAt": "2026-12-22T10:24:17.000Z",
+    "postText": "22時くらいまでは確実に出来そうなので、本日22時閉店とさせていただきます🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "hours": [
+        [
+          17,
+          22
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-22T10:32:36.425Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2135318079169315036",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2135318079169315036",
+    "postedAt": "2026-12-22T10:14:37.000Z",
+    "postText": "ラーメン二郎名古屋大曽根店です 只今の時間、並びをもちまして本日の営業は終了とさせていただきます。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、スケジュール変更なし"
   }
 ]
