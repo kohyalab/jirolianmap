@@ -69422,5 +69422,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な限定トッピング（ほぐし豚）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2135288764461363352",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2135288764461363352",
+    "postedAt": "2026-12-22T08:18:07.000Z",
+    "postText": "通常のごま玉は今ある分（今日なくなると思います）で一旦終了の予定です。 発汗とも合わせられます。 よろしくお願いします。 https://t.co/WdP7nVkHDJ",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの終了告知であり、営業時間の変更はありません。"
   }
 ]
