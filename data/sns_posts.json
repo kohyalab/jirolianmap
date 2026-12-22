@@ -69310,5 +69310,87 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の限定メニュー販売告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2135270254423282154",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2135270254423282154",
+    "postedAt": "2026-12-22T07:04:34.000Z",
+    "postText": "お世話になってます。今日は冬至です！\"ん\"がつく食べ物を食べるのがいいらしいのでラーメンを食べましょう笑 夜の部のタレに柚子を入れておきますのでよろしければどうぞ🍊無くなり次第終了です、よろしくお願いします✨ https://t.co/ORVyEBHIIf",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2iVGr21YqT5itGZ4reDvI1AZN-vxYa2o5635JwmQJbGiYA-UlYqAPVNmIbZR4Z6GO7aWHT9DHH5q9FEqVfRX_8ZZDQDjs48knP23Y-PbkFCScmCTMqKVVK96tOIx1Cor1iWHZ3g5JnHJF8t4siN__Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（柚子）の提供に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2135277198085066759",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2135277198085066759",
+    "postedAt": "2026-12-22T07:32:10.000Z",
+    "postText": "明日 ◇12/23水 【昼の部】 10:20〜14:00 【夜の部】 17:00〜20:30  →［ニンニクとゴマ油のつけ麺］年内最終です！  →［レモン🍋］明日も昼&夜やります🍋  よろしくお願い致します。 https://t.co/znqeShrKMr",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-j1-gAerCmdMq-4Qky6zys_30LJqcvOwutmDguUIzBBLA2xNM85iUoQud6oYHZFA75wHzFeDjMAT7eDFkt9wGzpzbaT-Gt756N9-t2PkMc_cgxNIOmBgseZB_cy8i5Je5g3HcHul5IbEFQtxJ5YHvag==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-X344EReDltcuDAatjJrPq_21LLR8-7MfCmkUHOe6vOGhlicAXrBpyNMoxwK2-Sb8rFzIwVWuBlUWgBFOGuEE8AT8pVUel5WogqFXHuEsYzPzoLA5uuVRteeEg6bq8qLeQSEE9pEd5fqUtynDkahafQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-NArr6n0_RleHbKJIv-kNMvzcDgi1bWtQ_ZlZCny38Go_RAuKhczuojCzb3ia9vaBnkGnOwzQPwMyuUfOCuI5_eALBzYWuZLb15fzDdtEqoG0BpPknGMONMIK5HdTxz2-GwSfoglhqK_WMYcqNQ8Ylg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/23(水)の営業案内および限定メニューの告知であり、通常営業時間と一致しているため変更なし。"
+  },
+  {
+    "id": "sns_post_kyoto_20261223_0_2135276309299532196",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2135276309299532196",
+    "postedAt": "2026-12-22T07:28:38.000Z",
+    "postText": "こんにちは！本日通常営業ですが、昨日予測より多くのお客様に来ていただいたので、材料の都合で早めに閉店する可能性ありです！  テイクアウトあります！  明日と24日は休みです！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_kyoto_20261224_1_2135276309299532196",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2135276309299532196",
+    "postedAt": "2026-12-22T07:28:38.000Z",
+    "postText": "こんにちは！本日通常営業ですが、昨日予測より多くのお客様に来ていただいたので、材料の都合で早めに閉店する可能性ありです！  テイクアウトあります！  明日と24日は休みです！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
