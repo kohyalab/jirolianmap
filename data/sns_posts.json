@@ -69047,5 +69047,82 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日通し営業の案内およびテイクアウト・ウーバーイーツ・限定トッピングの告知であり、通常営業時間（11:00-20:00）に変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2135174919155863986",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2135174919155863986",
+    "postedAt": "2026-12-22T00:45:45.000Z",
+    "postText": "12/22(火) 特別営業でも時間内売切れなしです！  味噌とマー油入味噌(新作)(^^)v  昼11:00-14:30 夜17:00-21:30  味噌ラーメンは 　①コーン付(不要な方は事前申告)  　②紅生姜をトッピングコール時に 　　追加可能(無くなり次第終了)  　③汁なし変更◯ 　④相伝変更✖️  ↑は全て、マー油入りも同様 https://t.co/cmT7BxowPt https://t.co/07IiLTGjaM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hEA6yL2dH6e6PBC1GyS54XpvSA0nEnle8-DdwLFZ1SumlO5ZnoZ4g1d3f43-vpFvxJ-AZW6Mne7WGz9V0vHjnEiBePwP_AsYqCXBiBILQoJH1N2rCrvuej8ClH5vtVeuyZ2HYv-0Y6pOiQohdiC79Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/22(火)は通常営業（特別メニュー提供）のため、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_sapporo_20261223_0_2135178617999311213",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2135178617999311213",
+    "postedAt": "2026-12-22T01:00:26.000Z",
+    "postText": "22日(火)通常営業です🍜  「魚介風汁なし」、「魚介風ラーメン」 昼12:30〜14:00の時間帯対応します。 🐟🐚🌪️  プラス現金１００円  必ず、スタッフ確認時に申告して下さい。  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み https://t.co/WGM7A8RDVr",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ti9Gfr2byfdAXfgn1v9hxOaBXjfXjY921O5NQa9hSiOpe1kX-gvhO11-cKbBl4pXw6Cwu_1FINt3ygYJYEtM1nj4yIIa6DqvCAlLtujs-MkhRU59WpbiE36MU8xOv1GTpc9rxtwihKBYSo3oAKnwNg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261224_1_2135178617999311213",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2135178617999311213",
+    "postedAt": "2026-12-22T01:00:26.000Z",
+    "postText": "22日(火)通常営業です🍜  「魚介風汁なし」、「魚介風ラーメン」 昼12:30〜14:00の時間帯対応します。 🐟🐚🌪️  プラス現金１００円  必ず、スタッフ確認時に申告して下さい。  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み https://t.co/WGM7A8RDVr",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ti9Gfr2byfdAXfgn1v9hxOaBXjfXjY921O5NQa9hSiOpe1kX-gvhO11-cKbBl4pXw6Cwu_1FINt3ygYJYEtM1nj4yIIa6DqvCAlLtujs-MkhRU59WpbiE36MU8xOv1GTpc9rxtwihKBYSo3oAKnwNg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
