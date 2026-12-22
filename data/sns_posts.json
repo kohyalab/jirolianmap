@@ -69192,5 +69192,33 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内およびスタッフ募集の告知であり、臨時休業や営業時間変更はありません。"
+  },
+  {
+    "id": "sns_post_kannai_20261224_0_2135192300162859387",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2135192300162859387",
+    "postedAt": "2026-12-22T01:54:48.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  先日お伝えしましたが24日(木)は昼の部のみの営業で夜の部はお休みさせていただきます。ご了承ください。  海老っちょホワイトソースは引き続きご用意しています。ご希望の方はコール時に「アレ」とお伝え下さい。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-22T02:01:58.295Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
