@@ -69437,5 +69437,37 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの終了告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kaminoge_2135293043947556936",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2135293043947556936",
+    "postedAt": "2026-12-22T08:35:08.000Z",
+    "postText": "本日は20時45分お並びのお客様で終了とさせてください。申し訳ございません",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの営業終了告知のため、スケジュール変更なし"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2135299135708581921",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2135299135708581921",
+    "postedAt": "2026-12-22T08:59:20.000Z",
+    "postText": "まー、なくなりました。  代わりと言ってはなんですが、粉チーズ入を販売します。 https://t.co/oJEa4a3yqo https://t.co/EenV9ZctEI",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wyGhDoZQx8yz_xVZ8gYWfAZL_0MEP1hFI7A9B1HR-XuFOVdXTPJDjMaJb4Jx6Dbcr8-H_yPeJiJhDKWRxR0g_0b8P-PcX8X15eeEg9Jlt0j-LOTq7YRTyB8HjLDnN9FsvSGoqR3fdfl6fawb5C2rBg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー（粉チーズ）の販売開始に関する投稿であり、営業時間の変更は含まれていません。"
   }
 ]
