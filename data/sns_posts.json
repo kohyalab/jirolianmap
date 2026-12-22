@@ -69572,5 +69572,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了報告のため、スケジュールの変更はありません。"
+  },
+  {
+    "id": "sns_post_mention_kameido_2135366754402730333",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2135366754402730333",
+    "postedAt": "2026-12-22T13:28:02.000Z",
+    "postText": "@sizuku0701 おめでとうございます✨",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
   }
 ]
