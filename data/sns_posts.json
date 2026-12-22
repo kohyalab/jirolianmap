@@ -69527,5 +69527,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、スケジュール変更なし"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2135337413409177922",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2135337413409177922",
+    "postedAt": "2026-12-22T11:31:26.000Z",
+    "postText": "まーごめ  粉チーズ及び紅生姜が終了しました。 https://t.co/pKEJK5svxY",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的なトッピング売り切れ報告のため、営業時間の変更はありません。"
   }
 ]
