@@ -69392,5 +69392,35 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_daily_kameido_2135283373732155546",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2135283373732155546",
+    "postedAt": "2026-12-22T07:56:42.000Z",
+    "postText": "エンドレス！笑 https://t.co/9oCvVegcrS",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kannai_2135282270319812693",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2135282270319812693",
+    "postedAt": "2026-12-22T07:52:19.000Z",
+    "postText": "こんばんは。 夜の部ほぐし豚用意できました！ ５００円です。 ご希望の方はお声掛けください!",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な限定トッピング（ほぐし豚）の案内であり、営業時間の変更はありません。"
   }
 ]
