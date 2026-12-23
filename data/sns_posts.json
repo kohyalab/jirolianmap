@@ -70500,5 +70500,25 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2135867056570687998",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2135867056570687998",
+    "postedAt": "2026-12-23T22:36:03.000Z",
+    "postText": "本日 ◇12/24木 クリスマスイブ🌲 10:20から〜14:00 御来店ご到着お並びのお客様まで営業致します🈺  限定 →［白いグッチーズ］ 本日は売り切れ無しにて販売致します！  合わせて… →［味付けうずらのたまご］ →［ニンニククタクタ煮］ →［すき焼きタレたまご］ →［お椀で和ッカレー］  どうぞ！ https://t.co/qqDUHaRAyd",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-41Pr_O0kRaxOGspDnraqPFkczpO0zJda_EY-1uPNQecPHT6ANtYGgDVdG8o2RT1XYkiz2ZcP4Zi7bYxuGQ0pfAsOlKugcmKEWUVAnlR40G50lLRKxiXmFfLgNXndNy5dpsJmPTUgJAY6j1LQgeaWRA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-DVu7oX97hyzUO8oZC_L0U-xaBcWjy-_lSgyVwyz7CjJGAzku2gwhxzqHNtMeK_6rcx6PMRNEmiiDgg2SLisw83ynY0oyfnc7oYzaAegbnR0k_8JYNjIK-qiInuNVqeCTMxUzIVrKkTFDCicKq88hLQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FYaVcOOmSpu7X2ZmUFG41dD2kNH4JNdhqbkV_9ZUNAgDnfktvHgSKzmdIFp1t9-3RqNkcSazkInCYo8oQ3rNWmNJdos82tPCCYM3h18mFJ338Ru7e7J0lbwBGLUGkuM7Zlpl_rw_hVoMYVLWQf-eUg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OBlW1S628ZgaMt7yTE2TXstT-HRcEC1gniwBy5YGU-PrgmhlyiJ9O7_AsPB_FOt_0YxGmK75R-TxVlamluOprBBtlMgObrHD_TO_7K0NbM0pPLDu9Dat9U7cdt8WZqx0BaVgg8IzZaajzGc9OFuQyw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/24(木)は通常営業の範囲内であり、限定メニューの提供に関する投稿であるため変更なし。"
   }
 ]
