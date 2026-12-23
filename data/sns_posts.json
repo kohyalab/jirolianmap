@@ -70147,5 +70147,37 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_kameido_2135632771917955311",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2135632771917955311",
+    "postedAt": "2026-12-23T07:05:05.000Z",
+    "postText": "お世話になってます。当店のキムチを作ってくれている店主の母が「キムチのごま油炒め」を作って持って来てくれました。発酵が進んで少し酸っぱくなったキムチをごま油で炒めたものです。ので夜の部に提供します！新しく作った本日のトッピング¥50を購入してください。無くなり次第終了です。また、今 https://t.co/lW7mOyRuio",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zZqYZjWmaF-k8dYNu3uIoWg-X2DrDJbtdTmanGUaXNjGS-AzbKbqUuJw0KqD75TTdgbgnnh09_UFYauO9w-PIFZglsOo04CBHlbZ56hCoBljFoSRiLOWfebpPuw4tCWKsd9al6zy62tz-eyLehIDMQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングの提供に関する案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2135634858047406205",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2135634858047406205",
+    "postedAt": "2026-12-23T07:13:22.000Z",
+    "postText": "来年度から人いなくなるので、ヘルプミー！！ ラーメン味見し放題！！ https://t.co/gMyQtVzqde",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "求人募集の投稿であり、営業時間の変更や臨時休業に関する情報はありません。"
   }
 ]
