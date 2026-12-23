@@ -6106,6 +6106,15 @@
         "sourceUrl": "https://x.com/26shinshindaita/status/2134526992594972996",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-20T06:02:19.609Z"
+      },
+      {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-02",
+        "hours": [],
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2135553743475384818",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-23T02:02:30.539Z"
       }
     ],
     "shiftsByDay": {

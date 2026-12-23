@@ -69814,5 +69814,135 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2135550961158643853",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2135550961158643853",
+    "postedAt": "2026-12-23T01:40:00.000Z",
+    "postText": "12/23(水) ラーメン二郎立川店、昨日特別営業でも売り切れ無しで昼夜やります！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/4BmrIbkhdu https://t.co/vD1amBMieb",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tAWmhHKQ3iIyueCT_atyqYXrVUwXuGMadqO8r-lYgyASaoYffCMWqDkTMADYIa8uCrvn1JQyMuMBFv4NWW8AowT4HpgxPXrUiNjR8IC1Wc39_Qh5bJPq_C7fmKfckutFq7sVUrsL_jSL4Qev4t3TOg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yurVPIm8gkwgDe1EfC1lrk1xmYQcDrkA8INu3yw8bv4JAiAHRl9bYbGa3uJMshO6fGiJ4SNBrZ7ez3I4ylE-htYpgCuZWi-E58HJXMQRlhwtKbKx3cU8fvqQlT7jA2YsSC8jT6hwcN_XZOcQapsdJQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_shndaita_20261228_0_2135553743475384818",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2135553743475384818",
+    "postedAt": "2026-12-23T01:51:03.000Z",
+    "postText": "とりあえずです！ https://t.co/oMiuAQnkdi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6PZIDxcVf6s4fumEKXOr1_wSvvfSRZyQltEhowWaqCGh5fQE5f9GKZ4PY29n2NHLFKWqs0sTQbSW52WBTXUGYH2mh2esayydHqR_izBhR4x-c5MAhUuyXmIBQ_4nq5dNIkcMDslwJN4uM0Lr33W-Ww==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-W0q8aNyW08vlgH96kqmAo6wPvOv9ennaGROoqxlK2E2C1XrAYjtQsl5ixCwS6FEyJZAyMXOrglao5a2NojvIbl24N-fQ39FxfyuWxkGwfPzOHJRVmqOBI7VfYRtBa4anjG0VLuuxvbKskBRIbSH4dA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_shndaita_20270101_1_2135553743475384818",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2135553743475384818",
+    "postedAt": "2026-12-23T01:51:03.000Z",
+    "postText": "とりあえずです！ https://t.co/oMiuAQnkdi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6PZIDxcVf6s4fumEKXOr1_wSvvfSRZyQltEhowWaqCGh5fQE5f9GKZ4PY29n2NHLFKWqs0sTQbSW52WBTXUGYH2mh2esayydHqR_izBhR4x-c5MAhUuyXmIBQ_4nq5dNIkcMDslwJN4uM0Lr33W-Ww==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-W0q8aNyW08vlgH96kqmAo6wPvOv9ennaGROoqxlK2E2C1XrAYjtQsl5ixCwS6FEyJZAyMXOrglao5a2NojvIbl24N-fQ39FxfyuWxkGwfPzOHJRVmqOBI7VfYRtBa4anjG0VLuuxvbKskBRIbSH4dA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-02",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-23T02:02:30.539Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_shndaita_20270104_2_2135553743475384818",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2135553743475384818",
+    "postedAt": "2026-12-23T01:51:03.000Z",
+    "postText": "とりあえずです！ https://t.co/oMiuAQnkdi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6PZIDxcVf6s4fumEKXOr1_wSvvfSRZyQltEhowWaqCGh5fQE5f9GKZ4PY29n2NHLFKWqs0sTQbSW52WBTXUGYH2mh2esayydHqR_izBhR4x-c5MAhUuyXmIBQ_4nq5dNIkcMDslwJN4uM0Lr33W-Ww==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-W0q8aNyW08vlgH96kqmAo6wPvOv9ennaGROoqxlK2E2C1XrAYjtQsl5ixCwS6FEyJZAyMXOrglao5a2NojvIbl24N-fQ39FxfyuWxkGwfPzOHJRVmqOBI7VfYRtBa4anjG0VLuuxvbKskBRIbSH4dA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_kawagoe_2135554320875782291",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2135554320875782291",
+    "postedAt": "2026-12-23T01:53:21.000Z",
+    "postText": "おはようございます！ 本日通し営業です☁ ○11:00~20:00  🍜持ち帰りあります！  ウーバーイーツ始めました～🏍️  無料トッピング｢紅生姜｣あります☺️ トッピング時に「アレ」で！  よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびテイクアウト・ウーバーイーツ・限定トッピングの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2135554823949001145",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2135554823949001145",
+    "postedAt": "2026-12-23T01:55:21.000Z",
+    "postText": "先日東京行ってきて、ラーメン二郎食べてきました！(麺半分) どのお店も美味しく、すごく勉強になりました！！！ 千住、三田本店、上野毛。 もう少し回りたかったのですが、流石に腹が限界を迎え断念。 直系二郎大好きマンさんやばすぎるだろ笑 本日も御来店お待ちしております！！ https://t.co/afFleEC4tA",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lv2KxXF22z1jXDOQ1JnP4XHEA3vosTjfV1QKe7lbjw0S90bKVoWkTiEam_tGjB_Z8DrB5es20EF4qA5_9ZvF_jOGJE48R1Rp7sOzTvZV5EweMLrVNr773gJN79VW0om3SuwTr1MmL7Fn8h4Fi_QnHQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HhV-E7dWla_y9nfZVCYYzSP7kk1Pyyxd6vb2HmguFbYf5vFeX2rMX1iEMeP0mMEZdRmCD0IAEhry1A55rTDIT9WOhWKV-xm7WV7-LC5Br1bWlGlQuOSSfFkR-MkCr57J0t96kaMchWDM7KiAi6AeiQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ySoUgMxVoAokglJohx7BY8S-yCH4M8nBKGVm4VLHrQB0r5arilYs4w5IBZqugQ4aCkVERpT6VlwLf2WcH7xMxL1BMOwf1FzVWevbLGpDrQ79hLZmjk_2tldGIfc3bt2C5XKP-N3rMNztEM3O4xW3zA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
   }
 ]
