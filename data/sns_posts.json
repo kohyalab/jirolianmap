@@ -70413,5 +70413,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "12月24日(木)の営業案内。通常営業時間内での限定メニュー提供およびテイクアウト・鍋二郎の案内であり、営業時間の変更はない。"
+  },
+  {
+    "id": "sns_post_routine_kawagoe_2135792739262599400",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2135792739262599400",
+    "postedAt": "2026-12-23T17:40:44.000Z",
+    "postText": "メリクリ完成しました https://t.co/OQGNQdQvaV",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-wSYsKydX5UHb-lBK32kx10YmrWVRkIKKwynJDx6g-p5rucJo0bNjfmbUpcictX1X2RxPNcFe4d54Qp71m1omAVsYoW7KF7Em93NNtpoMgUY6dif0885jT5MaSElyMBr0Gt5MPuO4obqeDzSbWF0GZA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な限定メニューの調理報告であり、営業時間の変更に関する言及はありません。"
   }
 ]
