@@ -69989,5 +69989,67 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、変更なし"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2135613157410586672",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2135613157410586672",
+    "postedAt": "2026-12-23T05:47:09.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/glwwzpilKG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gHiKdxLlaSLChh7edj6L5Cte619T3Jr3JS6C8tH9g5fl7btvCLZNSJ0SUq_mqQV_mOkYoCNgdwe5B8EiQfekFKr6i2T7AS_gWd9DCXxo1lrk6gKwgI-tLwkZDo-3YuG4ViNiXpvQG816GY6iUJsx5g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12/23(水)は通常通りの営業です。"
+  },
+  {
+    "id": "sns_post_daily_kameido_2135615470770565507",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2135615470770565507",
+    "postedAt": "2026-12-23T05:56:20.000Z",
+    "postText": "色々誤解もあったのかもしれませんが「店側に人間扱いされなかった」というのを冗談でも言っていいと思っている時点でお店の店主さんやスタッフのことを人間だと思ってないってことですよね。悲しいなぁ https://t.co/iTKwX5yIwP",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2135615398238409210",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2135615398238409210",
+    "postedAt": "2026-12-23T05:56:03.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更の予定は含まれていないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2135611885722681485",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2135611885722681485",
+    "postedAt": "2026-12-23T05:42:05.000Z",
+    "postText": "この後！ 【夜の部】にて終了☑️！ →［ニンニクとゴマ油のつけ麺］ →［レモン🍋］  どうぞー♪ https://t.co/Eo9oS1uIav",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な営業終了告知のため、変更なし"
   }
 ]
