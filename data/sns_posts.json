@@ -69714,62 +69714,6 @@
     "aiReason": "既に登録済みの臨時スケジュールと一致"
   },
   {
-    "id": "sns_post_sapporo_20261223_0_2135538744581390738",
-    "shopId": "sapporo",
-    "shopName": "札幌店",
-    "postSource": "x",
-    "postUrl": "https://x.com/jiro_sapporo_/status/2135538744581390738",
-    "postedAt": "2026-12-23T00:51:27.000Z",
-    "postText": "23日(水)昼営業のみ、夜お休みです🍜  券売機「ジロリアン陸」¥250で 「濃厚TARO2」やります。  12月24日(木)昼営業のみ、夜お休み 鶏油サブ塩",
-    "mediaUrls": [],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "hours": [
-        [
-          11,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
-    "id": "sns_post_sapporo_20261224_1_2135538744581390738",
-    "shopId": "sapporo",
-    "shopName": "札幌店",
-    "postSource": "x",
-    "postUrl": "https://x.com/jiro_sapporo_/status/2135538744581390738",
-    "postedAt": "2026-12-23T00:51:27.000Z",
-    "postText": "23日(水)昼営業のみ、夜お休みです🍜  券売機「ジロリアン陸」¥250で 「濃厚TARO2」やります。  12月24日(木)昼営業のみ、夜お休み 鶏油サブ塩",
-    "mediaUrls": [],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "hours": [
-        [
-          11,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "既に登録済みの臨時スケジュールと一致"
-  },
-  {
     "id": "sns_post_hitotsubashi_20261223_0_2135539291967410684",
     "shopId": "hitotsubashi",
     "shopName": "一橋学園店",
@@ -69814,5 +69758,61 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261223_0_2135546131430146356",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2135546131430146356",
+    "postedAt": "2026-12-23T01:20:48.000Z",
+    "postText": "23日(水)昼営業のみ、夜お休みです🍜  券売機「ジロリアン陸」¥250で 「濃厚TARO2」やります。  12月24日(木)昼営業のみ、夜お休み 鶏油サブ塩  持ち帰り鍋🫕ロケットナウ🚀は12月29日まで予定です。 遅い時間帯は材料切れ確率が高いです。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261224_1_2135546131430146356",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2135546131430146356",
+    "postedAt": "2026-12-23T01:20:48.000Z",
+    "postText": "23日(水)昼営業のみ、夜お休みです🍜  券売機「ジロリアン陸」¥250で 「濃厚TARO2」やります。  12月24日(木)昼営業のみ、夜お休み 鶏油サブ塩  持ち帰り鍋🫕ロケットナウ🚀は12月29日まで予定です。 遅い時間帯は材料切れ確率が高いです。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
