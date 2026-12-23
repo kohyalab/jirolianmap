@@ -70366,5 +70366,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2135726338992738667",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2135726338992738667",
+    "postedAt": "2026-12-23T13:16:53.000Z",
+    "postText": "お世話になってます。本日もご来店ありがとうございました！明日24日と25日は「俺たちのホワイトクリスマス」ということで無料トッピング「チーズ」をやります🧀それに合わせて明日は「辛味噌ラーメン」もやります！辛味噌ラーメン希望の方はラーメン＋本日のトッピング¥100を購入してください。チーズ https://t.co/7sx22qw6cW",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-NwtlzZ8ZBPyZXKMjhAX64kGhbkpnl6BJTCYp5U6tSF7hTMKzNVdbxH8FWg13y4JFDd9SZ_c9nuhtIHfFvCRRGkTVkJ3TChr_n4Kw_BIIExhbVeDzAKPCYe6p_AWSdo1wbLx3JVhW9n0ZZpBqYFeXtA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングおよび限定メニューの案内であり、営業時間の変更はありません。"
   }
 ]
