@@ -69666,5 +69666,38 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業時間の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2135519744157724942",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2135519744157724942",
+    "postedAt": "2026-12-22T23:35:57.000Z",
+    "postText": "12月23日(水) 11:00～15:00 17:30～21:00 ⭐テイクアウト、鍋二郎あります ニラドクロテイクアウト現金3000えん 並ばず買えます",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびテイクアウト販売の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2135525452622225860",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2135525452622225860",
+    "postedAt": "2026-12-22T23:58:38.000Z",
+    "postText": "【本日最終日】 →［ニンニクとゴマ油のつけ麺］本日にて終了予定です！  本日最終！ →［レモン🍋］昼＆夜 20程度無料🆓サービス中！ ※必ず着席時に『レモンお願いします。🍋』 ※サービス中の目印は黄色いハンカチ ※こちらをご覧頂いて御来店のお客様限定です。必ず着席時にお願いします。 https://t.co/CIcGhLgFIC https://t.co/wQyn5Dr8in",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-dFvzSon6c_k52PlDETqDCxISVUxY7NceHCqRYUwSrORRBPdFXCnK-DjMmGdhY5B8NFUgbLeDxDK8xOio3i2Vn51_ON8IVW6fOu6c39RPWA-rT6MuznwITkabMc3cWMPbhRI2FaOhpxiE_PJxZZcoRw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YD5GSWtIUvZSJYezdiGL3TV7CDsOk2DGb4-lYS7hcMlPQD-PeAptJaVMDSPdiNd3ZyJ1WE8azrNiKTm0cSJ5f4rgzqMtO_db9HLp4ofKx9OBM9qoIw7hlQTIj3Dgu2hQEHUwt4CkybU_VWIBaV6CKg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューおよびトッピングの提供に関する投稿であり、営業時間の変更はありません。"
   }
 ]
