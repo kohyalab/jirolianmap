@@ -70383,5 +70383,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定トッピングおよび限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2135736974581629415",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2135736974581629415",
+    "postedAt": "2026-12-23T13:59:09.000Z",
+    "postText": "夜分遅くに失礼致します。  明日＆あさって こちらをやっております♪ よろしくお願い致します。 https://t.co/RzgB1t0xdb",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更は含まれていません。"
   }
 ]
