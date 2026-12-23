@@ -70096,5 +70096,56 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_sendai2_20261230_0_2135625074225164486",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2135625074225164486",
+    "postedAt": "2026-12-23T06:34:30.000Z",
+    "postText": "遅くなりました！！ 年末年始30日が通し営業で、最終日。 新年２日から、土、日祝は通しの平日は中休みありの通常営業です！ テイクアウト結構出る傾向にあるので、年末年始買わなくても大丈夫な方は、 ちょっと早めに、 もしくは年明けちょっと遅めにお買い上げくださいませ！！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          21
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_sendai2_20261231_1_2135625074225164486",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2135625074225164486",
+    "postedAt": "2026-12-23T06:34:30.000Z",
+    "postText": "遅くなりました！！ 年末年始30日が通し営業で、最終日。 新年２日から、土、日祝は通しの平日は中休みありの通常営業です！ テイクアウト結構出る傾向にあるので、年末年始買わなくても大丈夫な方は、 ちょっと早めに、 もしくは年明けちょっと遅めにお買い上げくださいませ！！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
