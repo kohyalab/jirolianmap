@@ -70349,5 +70349,22 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2135722144642531386",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2135722144642531386",
+    "postedAt": "2026-12-23T13:00:13.000Z",
+    "postText": "本日もご来店ありがとうございました。  明日12月24日(木) クリスマスイブ🎄  天使るなし👼 スタッフ試作重ね作りました🔥 ニンニクめっちゃクリスマス🎄  普段の汁なしお休みいたします。 沢山あるので25日も予定してます。  しょっぱ豚  新潟妙高より 生かんずり青葱  よろしくお願いいたします⛄️⛄️ https://t.co/232m5HL8YO",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tZg3dYJiU3ei8vjzxR4Dlt89xuDwzG5Qh9z91tf3YuM3Vg4C7m01thw_zB_S8vZKCmV3s87Kt-5-XzaozWv0Biq_1rNA1oSlxXQDQeMSz7bXlaGZMR1G8wDLpk-29xReMnlVYPfRIQWM9GxJmBY43w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
