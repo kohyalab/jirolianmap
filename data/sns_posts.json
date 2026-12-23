@@ -70209,5 +70209,145 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_hibarigaoka_20261228_0_2135703715072061642",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2135703715072061642",
+    "postedAt": "2026-12-23T11:46:59.000Z",
+    "postText": "年末年始のスケジュールです。  ※材料切れの場合、予定時刻より早く閉店します。 https://t.co/t6wrNsEaMS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkUrHeKLFLiR1bL5XQeafz75jp7ZTz1JObAoQPP1WCSfZVqs3XWMraVyuajZ75nzakMVAZm06hfq0hHN3FPpyYQSSK7U_g3zBq0abiBvanbq7rZzMfEeCkw0zKJwbn_vRkwIEAv1Me1D-X0UBmS4dQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "hours": [
+        [
+          11,
+          16
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-23T12:01:57.630Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_hibarigaoka_20261229_1_2135703715072061642",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2135703715072061642",
+    "postedAt": "2026-12-23T11:46:59.000Z",
+    "postText": "年末年始のスケジュールです。  ※材料切れの場合、予定時刻より早く閉店します。 https://t.co/t6wrNsEaMS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkUrHeKLFLiR1bL5XQeafz75jp7ZTz1JObAoQPP1WCSfZVqs3XWMraVyuajZ75nzakMVAZm06hfq0hHN3FPpyYQSSK7U_g3zBq0abiBvanbq7rZzMfEeCkw0zKJwbn_vRkwIEAv1Me1D-X0UBmS4dQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          16
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_hibarigaoka_20261230_2_2135703715072061642",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2135703715072061642",
+    "postedAt": "2026-12-23T11:46:59.000Z",
+    "postText": "年末年始のスケジュールです。  ※材料切れの場合、予定時刻より早く閉店します。 https://t.co/t6wrNsEaMS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkUrHeKLFLiR1bL5XQeafz75jp7ZTz1JObAoQPP1WCSfZVqs3XWMraVyuajZ75nzakMVAZm06hfq0hHN3FPpyYQSSK7U_g3zBq0abiBvanbq7rZzMfEeCkw0zKJwbn_vRkwIEAv1Me1D-X0UBmS4dQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          13
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-23T12:01:57.647Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_hibarigaoka_20261231_3_2135703715072061642",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2135703715072061642",
+    "postedAt": "2026-12-23T11:46:59.000Z",
+    "postText": "年末年始のスケジュールです。  ※材料切れの場合、予定時刻より早く閉店します。 https://t.co/t6wrNsEaMS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkUrHeKLFLiR1bL5XQeafz75jp7ZTz1JObAoQPP1WCSfZVqs3XWMraVyuajZ75nzakMVAZm06hfq0hHN3FPpyYQSSK7U_g3zBq0abiBvanbq7rZzMfEeCkw0zKJwbn_vRkwIEAv1Me1D-X0UBmS4dQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始営業（テイクアウト販売のみのため店内営業は休業）",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-23T12:01:57.648Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業（テイクアウト販売のみのため店内営業は休業）"
+  },
+  {
+    "id": "sns_post_hibarigaoka_20270104_4_2135703715072061642",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2135703715072061642",
+    "postedAt": "2026-12-23T11:46:59.000Z",
+    "postText": "年末年始のスケジュールです。  ※材料切れの場合、予定時刻より早く閉店します。 https://t.co/t6wrNsEaMS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BkUrHeKLFLiR1bL5XQeafz75jp7ZTz1JObAoQPP1WCSfZVqs3XWMraVyuajZ75nzakMVAZm06hfq0hHN3FPpyYQSSK7U_g3zBq0abiBvanbq7rZzMfEeCkw0zKJwbn_vRkwIEAv1Me1D-X0UBmS4dQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-05",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]

@@ -3295,6 +3295,43 @@
         "sourceUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2132388655033381303",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-14T08:31:07.411Z"
+      },
+      {
+        "startDate": "2026-12-28",
+        "endDate": "2026-12-28",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2135703715072061642",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-23T12:01:57.630Z"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            10,
+            13
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2135703715072061642",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-23T12:01:57.647Z"
+      },
+      {
+        "startDate": "2026-12-31",
+        "endDate": "2027-01-03",
+        "hours": [],
+        "reason": "年末年始営業（テイクアウト販売のみのため店内営業は休業）",
+        "sourceUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2135703715072061642",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-23T12:01:57.648Z"
       }
     ],
     "shiftsByDay": {
