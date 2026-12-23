@@ -69458,94 +69458,6 @@
     "aiReason": "限定トッピングの案内であり、営業時間の変更はありません。"
   },
   {
-    "id": "sns_post_koshigaya_20261225_0_2135486011232989331",
-    "shopId": "koshigaya",
-    "shopName": "越谷店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ksgy26/status/2135486011232989331",
-    "postedAt": "2026-12-22T21:21:55.000Z",
-    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月23日(水) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇  12月25日(金) 夜の部お休みします。  12月26日(土)　臨時営業 10:00〜14:30LО よろしくお願いします🙇 https://t.co/huCgPOcRkL",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-s1-vFX7tN_4ZV3PP_xaRgc4LocyKMOQGS_sDdwol050scTganjiF2KkF_nP3wnkAITkUKxCrBxDMEPyeOIobzPQLcTiyS_jFnnsfpnom8B5cxbYiL9YXvfMTIp2xglQTSXLP_Vma7srpi5V73aj10w==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KYT4trGWf78hKqs2NKSJFnMpjNkvm7yNUsnX01t_W7AbNOI64SgF6CM-oM75ywNp3h4U2QEHMGKtqt9tFrC0cps0I2eqcQb12YaH-a_kpLPuG7CWILxju_Ph7ub1-dhptpnwUK4XGrCMlVjKffyrxQ=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-25",
-      "hours": [
-        [
-          11,
-          14.5
-        ]
-      ],
-      "reason": "年末年始営業に伴う変更",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業に伴う変更"
-  },
-  {
-    "id": "sns_post_koshigaya_20261226_1_2135486011232989331",
-    "shopId": "koshigaya",
-    "shopName": "越谷店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ksgy26/status/2135486011232989331",
-    "postedAt": "2026-12-22T21:21:55.000Z",
-    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月23日(水) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇  12月25日(金) 夜の部お休みします。  12月26日(土)　臨時営業 10:00〜14:30LО よろしくお願いします🙇 https://t.co/huCgPOcRkL",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-s1-vFX7tN_4ZV3PP_xaRgc4LocyKMOQGS_sDdwol050scTganjiF2KkF_nP3wnkAITkUKxCrBxDMEPyeOIobzPQLcTiyS_jFnnsfpnom8B5cxbYiL9YXvfMTIp2xglQTSXLP_Vma7srpi5V73aj10w==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KYT4trGWf78hKqs2NKSJFnMpjNkvm7yNUsnX01t_W7AbNOI64SgF6CM-oM75ywNp3h4U2QEHMGKtqt9tFrC0cps0I2eqcQb12YaH-a_kpLPuG7CWILxju_Ph7ub1-dhptpnwUK4XGrCMlVjKffyrxQ=="
-    ],
-    "detectedChange": {
-      "type": "special_open",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "hours": [
-        [
-          10,
-          14.5
-        ]
-      ],
-      "reason": "年末年始営業に伴う変更",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業に伴う変更"
-  },
-  {
-    "id": "sns_post_koshigaya_20261227_2_2135486011232989331",
-    "shopId": "koshigaya",
-    "shopName": "越谷店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ksgy26/status/2135486011232989331",
-    "postedAt": "2026-12-22T21:21:55.000Z",
-    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月23日(水) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇  12月25日(金) 夜の部お休みします。  12月26日(土)　臨時営業 10:00〜14:30LО よろしくお願いします🙇 https://t.co/huCgPOcRkL",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-s1-vFX7tN_4ZV3PP_xaRgc4LocyKMOQGS_sDdwol050scTganjiF2KkF_nP3wnkAITkUKxCrBxDMEPyeOIobzPQLcTiyS_jFnnsfpnom8B5cxbYiL9YXvfMTIp2xglQTSXLP_Vma7srpi5V73aj10w==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KYT4trGWf78hKqs2NKSJFnMpjNkvm7yNUsnX01t_W7AbNOI64SgF6CM-oM75ywNp3h4U2QEHMGKtqt9tFrC0cps0I2eqcQb12YaH-a_kpLPuG7CWILxju_Ph7ub1-dhptpnwUK4XGrCMlVjKffyrxQ=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2026-12-27",
-      "endDate": "2027-01-03",
-      "hours": [],
-      "reason": "年末年始休業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始休業"
-  },
-  {
     "id": "sns_post_daily_shndaita_2135503634381320230",
     "shopId": "shndaita",
     "shopName": "環七新新代田店",
@@ -70455,5 +70367,93 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_koshigaya_20261225_0_2135847735911911506",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2135847735911911506",
+    "postedAt": "2026-12-23T21:19:17.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月24日(木) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇  12月25日(金) 夜の部お休みします。  12月26日(土)　臨時営業 10:00〜14:30LО よろしくお願いします🙇 https://t.co/ziPC6deM8R",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-N0zmjQW0JvWeGXNrOs9t1CnVRrL4eWsoBBdZwZi_b5Cd_bmKQZJEddY8ReSACZwBLuFT3cc8fYi9FoZvCGpHANojZy6nnc7Jotl2BwPSr3S7Ddhl9e5LsADcTx8GTMUgEnBZ1nj3S0Zqtdv9en9MSw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xALsdm0WmL8cUf0W8A40AhPlktOLzE71y6Nm6gQo4AuUOYiHvwJI-F1TJSBxf2pxk7fKf-TWlUkFntS4W5jikByzcDw5eeHX6pmSdjNpF8Ta-pocJ2FcKgP24aTrlgZUtWzUlGP-n9o6a-TqouGM7A=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_koshigaya_20261226_1_2135847735911911506",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2135847735911911506",
+    "postedAt": "2026-12-23T21:19:17.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月24日(木) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇  12月25日(金) 夜の部お休みします。  12月26日(土)　臨時営業 10:00〜14:30LО よろしくお願いします🙇 https://t.co/ziPC6deM8R",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-N0zmjQW0JvWeGXNrOs9t1CnVRrL4eWsoBBdZwZi_b5Cd_bmKQZJEddY8ReSACZwBLuFT3cc8fYi9FoZvCGpHANojZy6nnc7Jotl2BwPSr3S7Ddhl9e5LsADcTx8GTMUgEnBZ1nj3S0Zqtdv9en9MSw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xALsdm0WmL8cUf0W8A40AhPlktOLzE71y6Nm6gQo4AuUOYiHvwJI-F1TJSBxf2pxk7fKf-TWlUkFntS4W5jikByzcDw5eeHX6pmSdjNpF8Ta-pocJ2FcKgP24aTrlgZUtWzUlGP-n9o6a-TqouGM7A=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          10,
+          14.5
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_koshigaya_20261227_2_2135847735911911506",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2135847735911911506",
+    "postedAt": "2026-12-23T21:19:17.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月24日(木) 昼11:00〜14:30LО 夜17:00〜20:30LО ご来店お待ちしております🙇  12月25日(金) 夜の部お休みします。  12月26日(土)　臨時営業 10:00〜14:30LО よろしくお願いします🙇 https://t.co/ziPC6deM8R",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-N0zmjQW0JvWeGXNrOs9t1CnVRrL4eWsoBBdZwZi_b5Cd_bmKQZJEddY8ReSACZwBLuFT3cc8fYi9FoZvCGpHANojZy6nnc7Jotl2BwPSr3S7Ddhl9e5LsADcTx8GTMUgEnBZ1nj3S0Zqtdv9en9MSw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xALsdm0WmL8cUf0W8A40AhPlktOLzE71y6Nm6gQo4AuUOYiHvwJI-F1TJSBxf2pxk7fKf-TWlUkFntS4W5jikByzcDw5eeHX6pmSdjNpF8Ta-pocJ2FcKgP24aTrlgZUtWzUlGP-n9o6a-TqouGM7A=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
