@@ -68978,66 +68978,6 @@
     "aiReason": "12/22(火)は通常営業（特別メニュー提供）のため、営業時間の変更はありません。"
   },
   {
-    "id": "sns_post_sapporo_20261223_0_2135178617999311213",
-    "shopId": "sapporo",
-    "shopName": "札幌店",
-    "postSource": "x",
-    "postUrl": "https://x.com/jiro_sapporo_/status/2135178617999311213",
-    "postedAt": "2026-12-22T01:00:26.000Z",
-    "postText": "22日(火)通常営業です🍜  「魚介風汁なし」、「魚介風ラーメン」 昼12:30〜14:00の時間帯対応します。 🐟🐚🌪️  プラス現金１００円  必ず、スタッフ確認時に申告して下さい。  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み https://t.co/WGM7A8RDVr",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ti9Gfr2byfdAXfgn1v9hxOaBXjfXjY921O5NQa9hSiOpe1kX-gvhO11-cKbBl4pXw6Cwu_1FINt3ygYJYEtM1nj4yIIa6DqvCAlLtujs-MkhRU59WpbiE36MU8xOv1GTpc9rxtwihKBYSo3oAKnwNg=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "hours": [
-        [
-          11,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
-    "id": "sns_post_sapporo_20261224_1_2135178617999311213",
-    "shopId": "sapporo",
-    "shopName": "札幌店",
-    "postSource": "x",
-    "postUrl": "https://x.com/jiro_sapporo_/status/2135178617999311213",
-    "postedAt": "2026-12-22T01:00:26.000Z",
-    "postText": "22日(火)通常営業です🍜  「魚介風汁なし」、「魚介風ラーメン」 昼12:30〜14:00の時間帯対応します。 🐟🐚🌪️  プラス現金１００円  必ず、スタッフ確認時に申告して下さい。  12月23日(水)昼営業のみ、夜お休み 12月24日(木)昼営業のみ、夜お休み https://t.co/WGM7A8RDVr",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Ti9Gfr2byfdAXfgn1v9hxOaBXjfXjY921O5NQa9hSiOpe1kX-gvhO11-cKbBl4pXw6Cwu_1FINt3ygYJYEtM1nj4yIIa6DqvCAlLtujs-MkhRU59WpbiE36MU8xOv1GTpc9rxtwihKBYSo3oAKnwNg=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "hours": [
-        [
-          11,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "既に登録済みの臨時スケジュールと一致"
-  },
-  {
     "id": "sns_post_routine_ikuta_2135180978452877809",
     "shopId": "ikuta",
     "shopName": "生田駅前店",
@@ -69716,5 +69656,163 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内およびスタッフ募集の告知であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_nishidai_20261230_0_2135536540705276073",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2135536540705276073",
+    "postedAt": "2026-12-23T00:42:42.000Z",
+    "postText": "おはようございます。  本日、23日、 煮込みFZ味付き切り落とし ¥1000×4 煮込みFZ味付き崩れ ¥1000×1、¥600×1  あります。  今日は13:45〜50頃に 終了します。 https://t.co/7WpqydySuV",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2nfN3O-N9gUXq30WdqOkgZSOOnA8c4GI5kmwmkGh-KO95AjC8v5QLkenL0PxyzUqJVIWVYXMQNNeBjSkAKsBDEpz6J5_i5eZysqxKO6qQG29kXjMkobcY6OjRRFwKt01Ve9SUmRF8XWgsbAbJ1gLzQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--FdrsKIyh1_N1rkjvZSmQR8Tyurs3cqCcfoYhkhSZw8r23bhn46GtH1QfdQqNLBn_wkcSMwkgiK5r2pfU4NITTTZ4NNBisH0l0N7IILooARRfMhfqHZUm-jg4ZkpT5kTXh4WRPYJ7VOKUdNU8jgG7w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TkEeteLFm80KJzH8hqD_HgFWm93e5gNwxNGvVBL8u3fsd1fsO20pL3DG7TGayKa41xqAHkSGqSam2Ro5V31jDNveVHsiThtJEuuZ9a_yV48_H9COa3UmfmZ16M7P0VxGP5XEnm5jminzS6E1HJlxtA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lSw_kM1rxZJwJxr9KAnWQoGTNsgNU1H30vt3pGVa7vTHOBBvBJ2_9r5Y_cxFN56SPnkXNbKsxTwDBxUE883WdEhwvllcNM973bHWNFaDhkOKgoG_5HgQlbpnBPjjjhla7BgkYCOMViqaD0qtiSydNg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
+  },
+  {
+    "id": "sns_post_nishidai_20261231_1_2135536540705276073",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2135536540705276073",
+    "postedAt": "2026-12-23T00:42:42.000Z",
+    "postText": "おはようございます。  本日、23日、 煮込みFZ味付き切り落とし ¥1000×4 煮込みFZ味付き崩れ ¥1000×1、¥600×1  あります。  今日は13:45〜50頃に 終了します。 https://t.co/7WpqydySuV",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2nfN3O-N9gUXq30WdqOkgZSOOnA8c4GI5kmwmkGh-KO95AjC8v5QLkenL0PxyzUqJVIWVYXMQNNeBjSkAKsBDEpz6J5_i5eZysqxKO6qQG29kXjMkobcY6OjRRFwKt01Ve9SUmRF8XWgsbAbJ1gLzQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--FdrsKIyh1_N1rkjvZSmQR8Tyurs3cqCcfoYhkhSZw8r23bhn46GtH1QfdQqNLBn_wkcSMwkgiK5r2pfU4NITTTZ4NNBisH0l0N7IILooARRfMhfqHZUm-jg4ZkpT5kTXh4WRPYJ7VOKUdNU8jgG7w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TkEeteLFm80KJzH8hqD_HgFWm93e5gNwxNGvVBL8u3fsd1fsO20pL3DG7TGayKa41xqAHkSGqSam2Ro5V31jDNveVHsiThtJEuuZ9a_yV48_H9COa3UmfmZ16M7P0VxGP5XEnm5jminzS6E1HJlxtA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lSw_kM1rxZJwJxr9KAnWQoGTNsgNU1H30vt3pGVa7vTHOBBvBJ2_9r5Y_cxFN56SPnkXNbKsxTwDBxUE883WdEhwvllcNM973bHWNFaDhkOKgoG_5HgQlbpnBPjjjhla7BgkYCOMViqaD0qtiSydNg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_sapporo_20261223_0_2135538744581390738",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2135538744581390738",
+    "postedAt": "2026-12-23T00:51:27.000Z",
+    "postText": "23日(水)昼営業のみ、夜お休みです🍜  券売機「ジロリアン陸」¥250で 「濃厚TARO2」やります。  12月24日(木)昼営業のみ、夜お休み 鶏油サブ塩",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sapporo_20261224_1_2135538744581390738",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2135538744581390738",
+    "postedAt": "2026-12-23T00:51:27.000Z",
+    "postText": "23日(水)昼営業のみ、夜お休みです🍜  券売機「ジロリアン陸」¥250で 「濃厚TARO2」やります。  12月24日(木)昼営業のみ、夜お休み 鶏油サブ塩",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20261223_0_2135539291967410684",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2135539291967410684",
+    "postedAt": "2026-12-23T00:53:38.000Z",
+    "postText": "12/23(水)は臨時休業となります。申し訳ありませんが、よろしくお願いいたします。アルバイトもまだ募集していますので、そちらもよろしくお願いいたします。 https://t.co/DzPFUdFnBA",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_asakuragaido_20261223_0_2135534262074171633",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2135534262074171633",
+    "postedAt": "2026-12-23T00:33:39.000Z",
+    "postText": "毎度ありがとうございます。 本日12/23(水)お休みいたします。 ご来店予定でしたお客様大変申し訳ございません。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
