@@ -70398,5 +70398,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニューの告知であり、営業時間の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2135743016476475567",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2135743016476475567",
+    "postedAt": "2026-12-23T14:23:09.000Z",
+    "postText": "12月24日(木) クリスマスイブ 11:00～15:00 ニラあります ⭐テイクアウト、鍋二郎あります  17:30～21:00 丸鶏入りスープのみです ⭐鍋二郎出来ません",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12月24日(木)の営業案内。通常営業時間内での限定メニュー提供およびテイクアウト・鍋二郎の案内であり、営業時間の変更はない。"
   }
 ]
