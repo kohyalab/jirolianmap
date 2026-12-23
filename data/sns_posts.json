@@ -70430,5 +70430,30 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な限定メニューの調理報告であり、営業時間の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_ichinoe_20261224_0_2135800973637644469",
+    "shopId": "ichinoe",
+    "shopName": "環七一之江店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ichinoejiro/status/2135800973637644469",
+    "postedAt": "2026-12-23T18:13:28.000Z",
+    "postText": "本日、お休み頂きますので、お気をつけください https://t.co/5bkw7uICGv",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6_RDscN_WnVUBu-xDUafl7cQzINBtwKq7RRZ4-H1vATPlVKOTPDpoHeVQ8hsghI8C4r2f6-FX5_n6EFyA5WtXKwgzzvrhQmM_Z7iZgKOXi8bdcxIjCobs5O-2cWKdbCiY3x5mrunUH2qdJ4p1lYkgw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
