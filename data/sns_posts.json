@@ -69570,62 +69570,6 @@
     "aiReason": "通常営業の案内およびスタッフ募集の告知であり、臨時休業や営業時間変更の記載はありません。"
   },
   {
-    "id": "sns_post_nishidai_20261230_0_2135536540705276073",
-    "shopId": "nishidai",
-    "shopName": "西台駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/jiro_nishidai/status/2135536540705276073",
-    "postedAt": "2026-12-23T00:42:42.000Z",
-    "postText": "おはようございます。  本日、23日、 煮込みFZ味付き切り落とし ¥1000×4 煮込みFZ味付き崩れ ¥1000×1、¥600×1  あります。  今日は13:45〜50頃に 終了します。 https://t.co/7WpqydySuV",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2nfN3O-N9gUXq30WdqOkgZSOOnA8c4GI5kmwmkGh-KO95AjC8v5QLkenL0PxyzUqJVIWVYXMQNNeBjSkAKsBDEpz6J5_i5eZysqxKO6qQG29kXjMkobcY6OjRRFwKt01Ve9SUmRF8XWgsbAbJ1gLzQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--FdrsKIyh1_N1rkjvZSmQR8Tyurs3cqCcfoYhkhSZw8r23bhn46GtH1QfdQqNLBn_wkcSMwkgiK5r2pfU4NITTTZ4NNBisH0l0N7IILooARRfMhfqHZUm-jg4ZkpT5kTXh4WRPYJ7VOKUdNU8jgG7w==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TkEeteLFm80KJzH8hqD_HgFWm93e5gNwxNGvVBL8u3fsd1fsO20pL3DG7TGayKa41xqAHkSGqSam2Ro5V31jDNveVHsiThtJEuuZ9a_yV48_H9COa3UmfmZ16M7P0VxGP5XEnm5jminzS6E1HJlxtA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lSw_kM1rxZJwJxr9KAnWQoGTNsgNU1H30vt3pGVa7vTHOBBvBJ2_9r5Y_cxFN56SPnkXNbKsxTwDBxUE883WdEhwvllcNM973bHWNFaDhkOKgoG_5HgQlbpnBPjjjhla7BgkYCOMViqaD0qtiSydNg=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "hours": [],
-      "reason": "テイクアウト販売のみのため店内営業は休業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
-  },
-  {
-    "id": "sns_post_nishidai_20261231_1_2135536540705276073",
-    "shopId": "nishidai",
-    "shopName": "西台駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/jiro_nishidai/status/2135536540705276073",
-    "postedAt": "2026-12-23T00:42:42.000Z",
-    "postText": "おはようございます。  本日、23日、 煮込みFZ味付き切り落とし ¥1000×4 煮込みFZ味付き崩れ ¥1000×1、¥600×1  あります。  今日は13:45〜50頃に 終了します。 https://t.co/7WpqydySuV",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2nfN3O-N9gUXq30WdqOkgZSOOnA8c4GI5kmwmkGh-KO95AjC8v5QLkenL0PxyzUqJVIWVYXMQNNeBjSkAKsBDEpz6J5_i5eZysqxKO6qQG29kXjMkobcY6OjRRFwKt01Ve9SUmRF8XWgsbAbJ1gLzQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--FdrsKIyh1_N1rkjvZSmQR8Tyurs3cqCcfoYhkhSZw8r23bhn46GtH1QfdQqNLBn_wkcSMwkgiK5r2pfU4NITTTZ4NNBisH0l0N7IILooARRfMhfqHZUm-jg4ZkpT5kTXh4WRPYJ7VOKUdNU8jgG7w==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TkEeteLFm80KJzH8hqD_HgFWm93e5gNwxNGvVBL8u3fsd1fsO20pL3DG7TGayKa41xqAHkSGqSam2Ro5V31jDNveVHsiThtJEuuZ9a_yV48_H9COa3UmfmZ16M7P0VxGP5XEnm5jminzS6E1HJlxtA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lSw_kM1rxZJwJxr9KAnWQoGTNsgNU1H30vt3pGVa7vTHOBBvBJ2_9r5Y_cxFN56SPnkXNbKsxTwDBxUE883WdEhwvllcNM973bHWNFaDhkOKgoG_5HgQlbpnBPjjjhla7BgkYCOMViqaD0qtiSydNg=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-03",
-      "hours": [],
-      "reason": "年末年始休業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "既に登録済みの臨時スケジュールと一致"
-  },
-  {
     "id": "sns_post_hitotsubashi_20261223_0_2135539291967410684",
     "shopId": "hitotsubashi",
     "shopName": "一橋学園店",
@@ -70539,5 +70483,61 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニュー（チーズ玉、発汗）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_nishidai_20261230_0_2135889486441800000",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2135889486441800000",
+    "postedAt": "2026-12-24T00:05:11.000Z",
+    "postText": "おはようございます。  本日、24日、昼の部 煮込みFZ味付き切り落とし ¥1000×4  あります！ https://t.co/JMgUwT6YCp",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rSwN8OS5yuLgrEMcBivvr-mpWvE3eZmTPEpsroIqyoX5vnJiCdC4aXTFuY70Zt3UmvQ0SL4AAPwg3zY7mfX_1L6cDYOiS6rX8awQfD1nlrImhCrPm6v3WUWsOMZbFhm6dL1TeIHPrYZCZ3XAzxqJZQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VLbj2EKOct1ovtlTA1WrTeQPkZ6jnLCP5tmkOLwIHLSNgv9MrEL86IpS-1ZziP4KZjQgQDDVUFw2ZNie8uFCwVdpDVPCIiZYdISPpnWGfNC59u3Yl5eB9CsB94ukUlT1FRv91PAYvNXXY94u7F_smw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tRvBS-yErxv4ITpCuASyKDWGrZa9VMntPnsk3zP3Y1ukoyxcqI1vSvevOyVRhCVwQfFp__rOkDGS5Ackj-4Qz5WoCFJQHxcJj19HCmk2nMno8WVEQ5_TlqNaIUBdgixHz6qC3qNXVuxg6FwoHPkHmw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SQR-C8YZ8zwCGNbtn3Bsjlnk0lDsJoSpdWaFuBPq4CqDhOLuvA4XIT0kbN90_bQl_S_BEQ-09wtvv9ILNYsxrmI4XVCBCz669PAGTo4i7icGHqioSJL1cmjyeupFgZj_30SEtfXKGxoKXfcUtgXkfw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
+  },
+  {
+    "id": "sns_post_nishidai_20261231_1_2135889486441800000",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2135889486441800000",
+    "postedAt": "2026-12-24T00:05:11.000Z",
+    "postText": "おはようございます。  本日、24日、昼の部 煮込みFZ味付き切り落とし ¥1000×4  あります！ https://t.co/JMgUwT6YCp",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-rSwN8OS5yuLgrEMcBivvr-mpWvE3eZmTPEpsroIqyoX5vnJiCdC4aXTFuY70Zt3UmvQ0SL4AAPwg3zY7mfX_1L6cDYOiS6rX8awQfD1nlrImhCrPm6v3WUWsOMZbFhm6dL1TeIHPrYZCZ3XAzxqJZQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VLbj2EKOct1ovtlTA1WrTeQPkZ6jnLCP5tmkOLwIHLSNgv9MrEL86IpS-1ZziP4KZjQgQDDVUFw2ZNie8uFCwVdpDVPCIiZYdISPpnWGfNC59u3Yl5eB9CsB94ukUlT1FRv91PAYvNXXY94u7F_smw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tRvBS-yErxv4ITpCuASyKDWGrZa9VMntPnsk3zP3Y1ukoyxcqI1vSvevOyVRhCVwQfFp__rOkDGS5Ackj-4Qz5WoCFJQHxcJj19HCmk2nMno8WVEQ5_TlqNaIUBdgixHz6qC3qNXVuxg6FwoHPkHmw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SQR-C8YZ8zwCGNbtn3Bsjlnk0lDsJoSpdWaFuBPq4CqDhOLuvA4XIT0kbN90_bQl_S_BEQ-09wtvv9ILNYsxrmI4XVCBCz669PAGTo4i7icGHqioSJL1cmjyeupFgZj_30SEtfXKGxoKXfcUtgXkfw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
