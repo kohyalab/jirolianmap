@@ -71839,5 +71839,36 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日は材料無くなり次第終了（13時30分頃）との告知ですが、リアルタイムの終了告知のため反映対象外とします。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261225_0_2136234246914400430",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136234246914400430",
+    "postedAt": "2026-12-24T22:55:08.000Z",
+    "postText": "Merry Xmas🎄 本日 ◇12/25金曜日 【🈺昼の部のみ営業】　 10:20〜14:00です！ ※本日は昼の部のみの営業となっております🈺  ［白いグッチーズ］やっております♪  →［ニンニククタクタ煮🧄］特割🉐🈹！ ※券売機50円設定中！ 🎁🎁Merry Xmas🎁🎁 https://t.co/i2USCUgFVJ https://t.co/7xdf8NFa4u",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-MLEOhLfEpr0jNQN5BWsvdr9IARHPoLmoiyLwrQI_byzaYbFWdTFswPoIOKGML13pwwzR9dcvwF6Isy2b4gud6RRAssSdj0apz_Ya61Kn4NUNpzj1zCqIhwzx_Dby_ZyXV1yTdDcY3u51Dm2ckTCfWQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-MIcqwUTfAEkO0-T58UIo7KKDi25Qw9B-4wvf_FS4WK0bue5NTzeBuDy8KhynK1yY1Zv6nxmMOR6GZgtqxeEAIgKqdfPpfX1IuwcZsX1REZ0Dil8CQgko_4tLAV7hj864uLP5F1ALn_fC-3al1MajXA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          10.333333333333334,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
