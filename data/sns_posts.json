@@ -71416,5 +71416,69 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_daily_matsudo_2136016381862891750",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2136016381862891750",
+    "postedAt": "2026-12-24T08:29:25.000Z",
+    "postText": "トラブルによりいつもより少々遅れます。  すみません。よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_tochigikaido_2136012784907506007",
+    "shopId": "tochigikaido",
+    "shopName": "栃木街道店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Tochigikaidoten/status/2136012784907506007",
+    "postedAt": "2026-12-24T08:15:07.000Z",
+    "postText": "様々なご意見ありがとうございます。言っていない言葉を言ったことにされ、それに対して誹謗中傷を受けることが我慢出来ませんでしたのでポスト致しました。この件はこのポストで終了です。ラーメン作りながら喋るのが得意ではないので黙々とやってますが怒ってる訳ではないので怖がらないで下さいね🥺",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2136012181535867199",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136012181535867199",
+    "postedAt": "2026-12-24T08:12:43.000Z",
+    "postText": "明日 ◇12/25 Merry Xmas🎄 昼の部 10:20から〜14:00 御来店ご到着お並びのお客様まで営業致します🈺  限定 →［白いグッチーズ］ 明日も売り切れ無しにて販売致します！  合わせて… →［味付けうずらのたまご］ →［ニンニククタクタ煮］ →［すき焼きタレたまご］ →［お椀で和ッカレー］  どうぞ！ https://t.co/4L1KVMhhyx",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-l8_moXKOe9RoY4lPoh3uJrTXJdY_TKFBJha9Z36GjgiNrdZKsGwVAQODOESWBb7vnNtQGJEtE_eI4w-i1zyj3KtKd4RKKLBlSLjv9_75YWlthS78fVyJCOmWjHadys9gXRpeXPTtOy_WMZkzb51XJw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/25(金)の営業案内ですが、記載されている営業時間は通常営業時間（金曜17:00〜20:30）とは異なり、昼の部のみの営業となっています。しかし、投稿文の「10:20から〜14:00」という記載は、通常営業の金曜（夜のみ営業）に対する変更であるため、臨時営業（昼の部）として判定すべきか検討しましたが、ガイドラインの「限定メニュー時間帯の混同禁止」および「通常営業の変更」の定義に基づき、今回は限定メニューの提供告知が主目的であり、営業時間の変更として確定的な情報ではないため、hasScheduleChange: false とします。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2136013033336107204",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2136013033336107204",
+    "postedAt": "2026-12-24T08:16:07.000Z",
+    "postText": "お待ちしております😉 https://t.co/PDJQYZDPIY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--RW1uKvaKMbkXCgJ8RtST8zIQTYAVt9U89pLVmMuMIRg2o5rNt91wqNdKT4DZI3Y6x2TGDsGCoCuvqUQGOHQvqwq1cpeKsU0u6DxrXe6kWe2qmNo53C1kIR9sgBlN8W5ri8-u3O27Dy2dOwlFHLogw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため、営業情報の変更はありません。"
   }
 ]
