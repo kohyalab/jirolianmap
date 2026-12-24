@@ -71822,5 +71822,22 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2136227021806346602",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2136227021806346602",
+    "postedAt": "2026-12-24T22:26:25.000Z",
+    "postText": "ラー油あります！  ※本日は材料無くなり次第終了！ （13時30分頃）となります！ https://t.co/HhTh8N1bPi",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-09768UR6nxij5Nr_P5NQLsLKFpvQC0QJGR7pt571Yr707_-tfQjXSArnadmgylQlw1Prcy3WCimRZN40VMYwDuwIldh0Zzgg_EH9j_AIKfUdBZsh8jfyLZkFAdeLeXzj902ZITysEIGKJc72kzygLw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日は材料無くなり次第終了（13時30分頃）との告知ですが、リアルタイムの終了告知のため反映対象外とします。"
   }
 ]
