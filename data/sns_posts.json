@@ -71134,5 +71134,146 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2135979357420372356",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2135979357420372356",
+    "postedAt": "2026-12-24T06:02:18.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみのため、変更なし"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2135986647137411521",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2135986647137411521",
+    "postedAt": "2026-12-24T06:31:16.000Z",
+    "postText": "いまいるひとでおわりです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20261229_0_2135981275530043861",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2135981275530043861",
+    "postedAt": "2026-12-24T06:09:55.000Z",
+    "postText": "【年末年始予定】 宜しくお願い致します。  12/29(火)年内最終日 11:30〜14:30 17:30〜20:00（早仕舞い）  1/2(土)年始営業11:00〜15:00 1/3(日)年始営業11:00〜15:00  1/4(月)     休み🎌 1/5(火)     休み🎌 1/6(水)     休み🎌 1/7(木)     通常営業",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11.5,
+          14.5
+        ],
+        [
+          17.5,
+          20
+        ]
+      ],
+      "reason": "年内最終日",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-24T06:32:47.041Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年内最終日"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20270102_1_2135981275530043861",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2135981275530043861",
+    "postedAt": "2026-12-24T06:09:55.000Z",
+    "postText": "【年末年始予定】 宜しくお願い致します。  12/29(火)年内最終日 11:30〜14:30 17:30〜20:00（早仕舞い）  1/2(土)年始営業11:00〜15:00 1/3(日)年始営業11:00〜15:00  1/4(月)     休み🎌 1/5(火)     休み🎌 1/6(水)     休み🎌 1/7(木)     通常営業",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年始営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-24T06:32:47.053Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年始営業"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20270103_2_2135981275530043861",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2135981275530043861",
+    "postedAt": "2026-12-24T06:09:55.000Z",
+    "postText": "【年末年始予定】 宜しくお願い致します。  12/29(火)年内最終日 11:30〜14:30 17:30〜20:00（早仕舞い）  1/2(土)年始営業11:00〜15:00 1/3(日)年始営業11:00〜15:00  1/4(月)     休み🎌 1/5(火)     休み🎌 1/6(水)     休み🎌 1/7(木)     通常営業",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20270104_3_2135981275530043861",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2135981275530043861",
+    "postedAt": "2026-12-24T06:09:55.000Z",
+    "postText": "【年末年始予定】 宜しくお願い致します。  12/29(火)年内最終日 11:30〜14:30 17:30〜20:00（早仕舞い）  1/2(土)年始営業11:00〜15:00 1/3(日)年始営業11:00〜15:00  1/4(月)     休み🎌 1/5(火)     休み🎌 1/6(水)     休み🎌 1/7(木)     通常営業",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年始休業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-24T06:32:47.054Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年始休業"
   }
 ]

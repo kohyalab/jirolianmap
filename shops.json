@@ -8521,6 +8521,47 @@
         "sourceUrl": "https://x.com/omiyapark26/status/2135898348997771454",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-24T01:02:59.393Z"
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "reason": "年内最終日",
+        "sourceUrl": "https://x.com/omiyapark26/status/2135981275530043861",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T06:32:47.041Z"
+      },
+      {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "年始営業",
+        "sourceUrl": "https://x.com/omiyapark26/status/2135981275530043861",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T06:32:47.053Z"
+      },
+      {
+        "startDate": "2027-01-04",
+        "endDate": "2027-01-06",
+        "hours": [],
+        "reason": "年始休業",
+        "sourceUrl": "https://x.com/omiyapark26/status/2135981275530043861",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T06:32:47.054Z"
       }
     ],
     "shiftsByDay": {
