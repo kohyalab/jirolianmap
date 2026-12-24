@@ -69071,7 +69071,9 @@
     "processedAt": "2026-12-22T02:01:58.295Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:56:15.138Z"
   },
   {
     "id": "sns_post_routine_koiwa_2135235387786396029",
@@ -69363,7 +69365,9 @@
     "processedAt": "2026-12-22T10:32:36.425Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:56:15.138Z"
   },
   {
     "id": "sns_post_routine_nagoyaosone_2135318079169315036",
@@ -69711,7 +69715,9 @@
     "processedAt": "2026-12-23T02:02:30.539Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:56:15.138Z"
   },
   {
     "id": "sns_post_shndaita_20270104_2_2135553743475384818",
@@ -70066,7 +70072,9 @@
     "processedAt": "2026-12-23T12:01:57.630Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業"
+    "aiReason": "営業変更検出: 年末年始営業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:50:27.830Z"
   },
   {
     "id": "sns_post_hibarigaoka_20261229_1_2135703715072061642",
@@ -70126,7 +70134,9 @@
     "processedAt": "2026-12-23T12:01:57.647Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業"
+    "aiReason": "営業変更検出: 年末年始営業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:50:36.673Z"
   },
   {
     "id": "sns_post_hibarigaoka_20261231_3_2135703715072061642",
@@ -70151,7 +70161,9 @@
     "processedAt": "2026-12-23T12:01:57.648Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業（テイクアウト販売のみのため店内営業は休業）"
+    "aiReason": "営業変更検出: 年末年始営業（テイクアウト販売のみのため店内営業は休業）",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:51:02.162Z"
   },
   {
     "id": "sns_post_hibarigaoka_20270104_4_2135703715072061642",
@@ -70596,7 +70608,9 @@
     "processedAt": "2026-12-24T01:02:59.393Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:50:02.099Z"
   },
   {
     "id": "sns_post_routine_koiwa_2135907922869989795",
@@ -70634,7 +70648,9 @@
     "processedAt": "2026-12-24T01:32:05.147Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始の予定"
+    "aiReason": "営業変更検出: 年末年始の予定",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:50:11.511Z"
   },
   {
     "id": "sns_post_tochigikaido_20261227_1_2135911117289652585",
@@ -70662,7 +70678,9 @@
     "processedAt": "2026-12-24T01:32:05.252Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始の予定"
+    "aiReason": "営業変更検出: 年末年始の予定",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:50:18.008Z"
   },
   {
     "id": "sns_post_tochigikaido_20261228_2_2135911117289652585",
@@ -70713,7 +70731,9 @@
     "processedAt": "2026-12-24T01:32:05.253Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始の予定"
+    "aiReason": "営業変更検出: 年末年始の予定",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:49:54.760Z"
   },
   {
     "id": "sns_post_routine_aizuwakamatsu_2135906540108554600",
@@ -70933,7 +70953,9 @@
     "processedAt": "2026-12-24T04:32:35.545Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
+    "aiReason": "営業時間の変更を検出",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:49:30.070Z"
   },
   {
     "id": "sns_post_mejirodai_20270101_1_2135956605607071860",
@@ -70954,8 +70976,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-24T17:59:02.357Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -71195,7 +71217,9 @@
     "processedAt": "2026-12-24T06:32:47.041Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年内最終日"
+    "aiReason": "営業変更検出: 年内最終日",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:49:13.409Z"
   },
   {
     "id": "sns_post_omiyakoenekimae_20270102_1_2135981275530043861",
@@ -71223,7 +71247,9 @@
     "processedAt": "2026-12-24T06:32:47.053Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年始営業"
+    "aiReason": "営業変更検出: 年始営業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:49:23.972Z"
   },
   {
     "id": "sns_post_omiyakoenekimae_20270103_2_2135981275530043861",
@@ -71274,7 +71300,9 @@
     "processedAt": "2026-12-24T06:32:47.054Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年始休業"
+    "aiReason": "営業変更検出: 年始休業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:48:49.642Z"
   },
   {
     "id": "sns_post_fujisawa_20261224_0_2135993294215913671",
@@ -71349,8 +71377,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-24T17:59:02.357Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
@@ -71500,8 +71528,8 @@
       "reason": "年末年始休業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-24T17:59:02.357Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
@@ -71525,8 +71553,8 @@
       "reason": "テイクアウト販売のみのため店内営業は休業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-24T17:59:02.357Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
@@ -71550,8 +71578,8 @@
       "reason": "年末年始休業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-24T17:59:02.357Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
@@ -71659,7 +71687,9 @@
     "processedAt": "2026-12-24T14:01:48.869Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業"
+    "aiReason": "営業変更検出: 年末年始営業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:49:02.803Z"
   },
   {
     "id": "sns_post_kannai_20261230_1_2136095313983394294",
@@ -71684,7 +71714,9 @@
     "processedAt": "2026-12-24T14:01:48.886Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始休業"
+    "aiReason": "営業変更検出: 年末年始休業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2026-12-24T17:49:08.423Z"
   },
   {
     "id": "sns_post_daily_kameido_2136105290563281276",
