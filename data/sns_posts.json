@@ -70732,5 +70732,117 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "クリスマス限定メニューの提供告知であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_kannai_20261224_0_2135914996177793317",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2135914996177793317",
+    "postedAt": "2026-12-24T01:46:33.000Z",
+    "postText": "おはようございます。ラーメン二郎横浜関内店です。  先日も告知させていただきましたが本日の夜の部はお休みさせていただきます。ご了承ください。  本日はラー油やります。ご希望の方はコール時に「アレ」とお伝え下さい。  本日もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2135917803144397218",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2135917803144397218",
+    "postedAt": "2026-12-24T01:57:42.000Z",
+    "postText": "12/24(木)昼・夜とも時間内売切れなし営業です！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/uAmu9LAhf7",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-DY60GWPodWujnTfLeyLlbpfl1dJ1iQQaNr8Y1RC1xBzy4JpokGd3nxkW33u7hCHKMxL4cVlF_PGBHqiyjE5X06SZsE1rMDRqJf07IXNbQs9hDGUP5cW53IcgpNuxhtOIztgvsKa-nrFhdTeRWNXXaw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7uLfFrkaTU9eUdzDECs1hFtOJZ5pYRJnKAOB_ePOGlb7WH3t8ojMm7IEvPd2G4Hwt5WBQHvHPFA_NTv42ucrEeL8CLxZrLetaiRMUdT1ejuf-4VFEWEmiKIdpKnhFeWBkPG0DtZ_IhxkY61MrpjDzQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2135914788651958534",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2135914788651958534",
+    "postedAt": "2026-12-24T01:45:43.000Z",
+    "postText": "#イブの夜もポケスリでおやすみ 💤 イブの夜はこのポケモンと一緒におやすみなさい😴 アチャモ  #ポケスリ #ポケモンスリープ @PokemonSleepApp",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的なSNS投稿であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2135915390798876718",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2135915390798876718",
+    "postedAt": "2026-12-24T01:48:07.000Z",
+    "postText": "本日通常営業！ ネギあります！ よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の報告のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2135912834253152736",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2135912834253152736",
+    "postedAt": "2026-12-24T01:37:57.000Z",
+    "postText": "クリぼっちかもーんぬ！！！  御来店お待ちしております！！！ https://t.co/sGnzQWUx56",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-otTFkD_FLxqCFMsGVw9bVd1ESVPB74Pgt5VhAlTYl5r0tMtAdRsscOIoj6Jvc95BDtkbv7YN6vuULLrk6yKlIhNbnHHhtFvlnxyVgnwzJf_fFjr6m36M79_WLBWA_MX41_e5HEWju4DL5nMVNIAyYg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-lUgo7-6LIeHn4Z0YdSJUhdKil694ZItbg9AwFpQAOPlsl9B5e7V7Nu2f2Kc4zUgGF5HbmNL7OkJ8e6LoCKyykHQ4fEBmQtsPGREUhs9-pPtbPUmPR69S2YVPMxPTfAdghc9olkmNXkp1ksJOlSWXvQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cpqCA18nBN1jsUDfz7_fEcvSjwquZyAaasoM1fAKGcVhxb9AhZ4WTN0yMzK9S8uyKv_JLTnLPqgj3DRNziuYKj8sdve95_FrHEq4cQv9q3OrfrimNHNRDIMPZ8w4f3iGnR0Rd29yX909a8dNGf1J-Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、臨時休業や営業時間変更の記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2135911835044102377",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2135911835044102377",
+    "postedAt": "2026-12-24T01:33:59.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00  引き続きスタッフさん募集中です。 年明けからの勤務でも大丈夫です。 よろしくお願いいたします！ https://t.co/c6br5RSpTS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HX0HkcdJ_shBIOMU-Enlhv8pvfjXSzGsudOU-ZZP20o3G6NsSQmYSVxqnBYHV7Xtv-m4PKZH-bQEj2EiDiVitLGsXN9Mdjjy5VtLlIycxa4LdboB80X8N7n1L1Ztqtl0z3OpQyfj03OH4RKkLJ0AHQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびスタッフ募集の告知であり、臨時休業や営業時間変更はありません。"
   }
 ]
