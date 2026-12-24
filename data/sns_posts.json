@@ -71480,5 +71480,80 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常投稿のため、営業情報の変更はありません。"
+  },
+  {
+    "id": "sns_post_koiwa_20261225_0_2136020316749230219",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136020316749230219",
+    "postedAt": "2026-12-24T08:45:03.000Z",
+    "postText": "【年末年始営業日程】  添付画像をご覧ください。  📢26～29日はテイクアウト販売です。  皆様のご利用をお待ちしております✨️ https://t.co/Ue4S4vlVa2",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-K1oB4aGOEtZ9Y3BWnKpACU_ygrCthADov5qUbQUi7giPr4oDc54d6UtYEDs8s_41CmrKiZi6FmC6nXxYuwnDBr0jtybpFQmShj4LurcSEgMHUf6cRPbVaeybPvrEIeBLRdSFsSp_K1sVmS2XmeATkQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_koiwa_20261226_1_2136020316749230219",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136020316749230219",
+    "postedAt": "2026-12-24T08:45:03.000Z",
+    "postText": "【年末年始営業日程】  添付画像をご覧ください。  📢26～29日はテイクアウト販売です。  皆様のご利用をお待ちしております✨️ https://t.co/Ue4S4vlVa2",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-K1oB4aGOEtZ9Y3BWnKpACU_ygrCthADov5qUbQUi7giPr4oDc54d6UtYEDs8s_41CmrKiZi6FmC6nXxYuwnDBr0jtybpFQmShj4LurcSEgMHUf6cRPbVaeybPvrEIeBLRdSFsSp_K1sVmS2XmeATkQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-29",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_koiwa_20261230_2_2136020316749230219",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136020316749230219",
+    "postedAt": "2026-12-24T08:45:03.000Z",
+    "postText": "【年末年始営業日程】  添付画像をご覧ください。  📢26～29日はテイクアウト販売です。  皆様のご利用をお待ちしております✨️ https://t.co/Ue4S4vlVa2",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-K1oB4aGOEtZ9Y3BWnKpACU_ygrCthADov5qUbQUi7giPr4oDc54d6UtYEDs8s_41CmrKiZi6FmC6nXxYuwnDBr0jtybpFQmShj4LurcSEgMHUf6cRPbVaeybPvrEIeBLRdSFsSp_K1sVmS2XmeATkQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
