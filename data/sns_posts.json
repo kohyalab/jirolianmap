@@ -71685,5 +71685,20 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_daily_kameido_2136105290563281276",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2136105290563281276",
+    "postedAt": "2026-12-24T14:22:42.000Z",
+    "postText": "いい肉だ🍖 https://t.co/6yGRPTEbrV",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
