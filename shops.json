@@ -7622,6 +7622,20 @@
         "sourceUrl": "https://x.com/mejirodai_jiro/status/2127540348880928969",
         "autoApplied": true,
         "autoAppliedAt": "2026-11-30T23:32:24.851Z"
+      },
+      {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-03",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/mejirodai_jiro/status/2135956605607071860",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T04:32:35.545Z"
       }
     ],
     "shiftsByDay": {
