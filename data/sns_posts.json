@@ -71747,5 +71747,23 @@
     "processedAt": "2026-12-24T18:13:49.553Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2136206875746287618",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2136206875746287618",
+    "postedAt": "2026-12-24T21:06:22.000Z",
+    "postText": "おはようございます。  12月25日(金)  天使るなし👼 スタッフ試作重ね作りました🔥 ニンニクめっちゃクリスマス🎄 売り切れ次第通常汁なしです。  新潟妙高より⛄️ 生かんずり青葱 生は風味抜群🔥  しょっぱ豚無料🐷  クリスマスツリー クリスマス釣りー🎄 https://t.co/UjbDTRuXgs",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-y6RNP7prPcAPSsvfGACW00Q1nxt2Lbu5oXRiCbffxIWhSupcNZ7xoZQJUlCSD5St1LLtxUEYyWr8EkJIoWPDonOdvKV5BFpwS6gu42KvsfU-dii67H9ccxGvYDasKdzODeP3pGD0-Ij63vES2n6MfA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6UUXYQFm_6gW4CAEwjsW4QBWs31NLwdGIoLlLVU-0lAuufZvwhEDpdngbxvj6ebteIMfto4qqpGJZ9Vcx8vWzF6jehzQnS6wzmOq_bBf4C4EsOWKcx5-WisdhUL4NtQFk75pW9Ldk3xMF2ATN1rBpw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
