@@ -2444,6 +2444,19 @@
         "hours": []
       },
       {
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-22",
+        "hours": [
+          [
+            10.5,
+            14
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/ichinoejiro/status/2135083241283698798",
+        "_isAiImported": true
+      },
+      {
         "startDate": "2026-12-23",
         "endDate": "2026-12-24",
         "hours": [],
@@ -3515,7 +3528,6 @@
         "startDate": "2026-10-17",
         "endDate": "2026-10-17",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/Tochigikaidoten/status/2111182310154625109",
         "_isAiImported": true
       },
@@ -3531,7 +3543,6 @@
         "startDate": "2026-11-16",
         "endDate": "2026-11-16",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/Tochigikaidoten/status/2121929161342329250",
         "_isAiImported": true
       },
@@ -3540,9 +3551,7 @@
         "endDate": "2026-12-10",
         "hours": [],
         "reason": "店主通院のため",
-        "sourceUrl": "https://x.com/Tochigikaidoten/status/2130839345422848465",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-10T02:01:53.684Z"
+        "sourceUrl": "https://x.com/Tochigikaidoten/status/2130839345422848465"
       },
       {
         "startDate": "2026-12-21",
@@ -3554,9 +3563,27 @@
           ]
         ],
         "reason": "店主の怪我（膝の故障）のため",
-        "sourceUrl": "https://x.com/Tochigikaidoten/status/2134475761453314380",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-20T02:31:54.576Z"
+        "sourceUrl": "https://x.com/Tochigikaidoten/status/2134475761453314380"
+      },
+      {
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-26",
+        "hours": []
+      },
+      {
+        "startDate": "2026-12-27",
+        "endDate": "2026-12-28",
+        "hours": [
+          [
+            12,
+            16
+          ]
+        ]
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2027-01-04",
+        "hours": []
       }
     ],
     "shiftsByDay": {
@@ -6867,6 +6894,19 @@
         "reason": "従業員の体調不良のため",
         "sourceUrl": "https://x.com/kwge26/status/2123202435997168012",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-24",
+        "endDate": "2026-12-24",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/kwge26/status/2135896895205876184",
+        "_isAiImported": true
       }
     ],
     "shiftsByDay": {
@@ -8405,7 +8445,6 @@
         "startDate": "2026-10-27",
         "endDate": "2026-10-27",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/omiyapark26/status/2114897637044580489",
         "_isAiImported": true
       },
@@ -8418,7 +8457,6 @@
             14.5
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/omiyapark26/status/2118217333554790559",
         "_isAiImported": true
       },
@@ -8426,16 +8464,12 @@
         "startDate": "2026-11-27",
         "endDate": "2026-11-27",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/omiyapark26/status/2125773122515415471",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-26T02:32:36.343Z"
+        "sourceUrl": "https://x.com/omiyapark26/status/2125773122515415471"
       },
       {
         "startDate": "2026-11-28",
         "endDate": "2026-11-28",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/omiyapark26/status/2125773122515415471",
         "_isAiImported": true
       },
@@ -8443,16 +8477,12 @@
         "startDate": "2026-12-03",
         "endDate": "2026-12-03",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/omiyapark26/status/2128016212357771305",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-02T07:02:52.735Z"
+        "sourceUrl": "https://x.com/omiyapark26/status/2128016212357771305"
       },
       {
         "startDate": "2026-12-04",
         "endDate": "2026-12-04",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/omiyapark26/status/2128439561386852528",
         "_isAiImported": true
       },
@@ -8465,10 +8495,7 @@
             14.5
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/omiyapark26/status/2132722501168095533",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-15T06:31:58.547Z"
+        "sourceUrl": "https://x.com/omiyapark26/status/2132722501168095533"
       },
       {
         "startDate": "2026-12-24",
@@ -8479,9 +8506,42 @@
             14.5
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/omiyapark26/status/2135996423594537058",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ],
+          [
+            17.5,
+            20
+          ]
+        ]
+      },
+      {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-01",
+        "hours": []
+      },
+      {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-03",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ]
+      },
+      {
+        "startDate": "2027-01-04",
+        "endDate": "2027-01-06",
+        "hours": []
       }
     ],
     "shiftsByDay": {
