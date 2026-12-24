@@ -71630,5 +71630,60 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみのため、スケジュール変更なし"
+  },
+  {
+    "id": "sns_post_kannai_20261229_0_2136095313983394294",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2136095313983394294",
+    "postedAt": "2026-12-24T13:43:04.000Z",
+    "postText": "こんばんは。 年末年始のお知らせです。 年末は29(火)昼の部までとなります。 年始は4(月)より通常営業となります。 先程また少し違った辣油作りましたので明日から数日となりますがご希望の方は「アレ」でお願いします。 https://t.co/1rF7tzbUud",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2M5yNgeZ2pKo3lWHpEcv8b2Cz2QakAQL7RvGN3c-dYPjV8d2tKnuP3GURf-Ucauk2tlLptBvbomLuO0Cvxjy55gVcmmWVSPWCWbigCcEExA8x247fnRjLfcws3oWKMYWSJHkQuNeMMUK5U_rsFUEEw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-24T14:01:48.869Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_kannai_20261230_1_2136095313983394294",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2136095313983394294",
+    "postedAt": "2026-12-24T13:43:04.000Z",
+    "postText": "こんばんは。 年末年始のお知らせです。 年末は29(火)昼の部までとなります。 年始は4(月)より通常営業となります。 先程また少し違った辣油作りましたので明日から数日となりますがご希望の方は「アレ」でお願いします。 https://t.co/1rF7tzbUud",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2M5yNgeZ2pKo3lWHpEcv8b2Cz2QakAQL7RvGN3c-dYPjV8d2tKnuP3GURf-Ucauk2tlLptBvbomLuO0Cvxjy55gVcmmWVSPWCWbigCcEExA8x247fnRjLfcws3oWKMYWSJHkQuNeMMUK5U_rsFUEEw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-24T14:01:48.886Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]

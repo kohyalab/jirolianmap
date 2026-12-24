@@ -2685,6 +2685,29 @@
         "sourceUrl": "https://x.com/kannaijiro/status/2135192300162859387",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-22T02:01:58.295Z"
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "年末年始営業",
+        "sourceUrl": "https://x.com/kannaijiro/status/2136095313983394294",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T14:01:48.869Z"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-03",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/kannaijiro/status/2136095313983394294",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T14:01:48.886Z"
       }
     ],
     "shiftsByDay": {
