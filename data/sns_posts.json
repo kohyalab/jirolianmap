@@ -70859,5 +70859,20 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2135935782145913242",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2135935782145913242",
+    "postedAt": "2026-12-24T03:09:08.000Z",
+    "postText": "現在外並び28名",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "現在外並び28名というリアルタイムの混雑状況報告であり、営業時間の変更や臨時休業の告知ではないため変更なし。"
   }
 ]
