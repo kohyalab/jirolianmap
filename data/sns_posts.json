@@ -70520,5 +70520,24 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "12/24(木)は通常営業の範囲内であり、限定メニューの提供に関する投稿であるため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2135887984365080720",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2135887984365080720",
+    "postedAt": "2026-12-23T23:59:13.000Z",
+    "postText": "クリスマスイブ🎄 24日(木)25日(金)チーズ玉あります🟡🧀 100円玉多めにご用意ください！  発汗(ピリ辛ラーメン)もやります🔥 チーズ玉とも合わせられます。  どちらも昼夜売り切れなしです。  よろしくお願いします！ https://t.co/ELAWRCzAaE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-0DXAUo1BuYhnexPU_KHwC7LFGBpewP75IgWLRDQmYe1I54UY2bkpeBx6MZwy0vv1QvfDa9ZSqDcpXiTiW_W8ga9Kd-weSVCTLLLe4lkb1rCnsLT6P_PVer_hqXuOn4q1crI17CswHsJG2ezySkj5TA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Z5rSICD09H_o7NANKhqNDDTRGBo1g7Gbn8Qm9iTK6FFn8vfqxvJywe1m9vaR-7qK1DsmeqUplv0104Mpy6fYohrIzNaeyiaD-uRxMkEwEAs7tEIh4kM0-dCbTehKO7m7Iv2i6yjZJUXQgGpLqPMbSQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-f67wwUtjn76RKWdcJlh5IlRMH3wwXn_Y8BD4yUOGI-JNg9LkrUO7PCAAPVBVL-eVXlGeIi2V0QccXpykcUKGZYThFXYugeGmDirHiYgYlsFPJRNoJwY9CgAkUVwxyYpalNLLh0aU6p9PXzhEUNon_A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー（チーズ玉、発汗）の案内であり、営業時間の変更はありません。"
   }
 ]
