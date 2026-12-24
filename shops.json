@@ -3512,6 +3512,38 @@
         "sourceUrl": "https://x.com/Tochigikaidoten/status/2134475761453314380",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-20T02:31:54.576Z"
+      },
+      {
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-26",
+        "hours": [],
+        "reason": "年末年始の予定",
+        "sourceUrl": "https://x.com/Tochigikaidoten/status/2135911117289652585",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T01:32:05.147Z"
+      },
+      {
+        "startDate": "2026-12-27",
+        "endDate": "2026-12-27",
+        "hours": [
+          [
+            12,
+            16
+          ]
+        ],
+        "reason": "年末年始の予定",
+        "sourceUrl": "https://x.com/Tochigikaidoten/status/2135911117289652585",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T01:32:05.252Z"
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2027-01-04",
+        "hours": [],
+        "reason": "年末年始の予定",
+        "sourceUrl": "https://x.com/Tochigikaidoten/status/2135911117289652585",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-24T01:32:05.253Z"
       }
     ],
     "shiftsByDay": {
