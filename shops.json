@@ -798,18 +798,27 @@
     "id": "kotakibashi",
     "name": "新宿小滝橋通り店",
     "kana": "シンジュクオタキバシドオリテン",
+    "shortName": "新宿小滝橋",
+    "prefCode": "13",
+    "cityCode": "13104",
     "addressText": "西新宿7丁目5-5",
     "lat": 35.69635098961173,
     "lng": 139.69831539088952,
+    "openedAt": "1999-02-08",
+    "closedAt": null,
     "urls": {
       "pc": "https://ramen-jiro-pc3.com/kotakibashi/",
       "rdb": "https://ramendb.supleks.jp/s/3710.html",
       "tabelog": "https://tabelog.com/tokyo/A1304/A130401/13001044/"
     },
     "x": "jiro_otakibasi",
+    "instagram": "",
     "ticketTiming": "",
-    "openedAt": "1999-02-08",
-    "closedAt": null,
+    "soupType": "",
+    "renge": "",
+    "takeout": "",
+    "hoursNotes": "",
+    "remarks": "",
     "temporary": [
       {
         "startDate": "2026-12-31",
@@ -821,18 +830,14 @@
           ]
         ],
         "reason": "年末年始営業",
-        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-21T09:31:22.629Z"
+        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104"
       },
       {
         "startDate": "2027-01-01",
         "endDate": "2027-01-01",
         "hours": [],
         "reason": "年末年始営業",
-        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-21T09:31:22.630Z"
+        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104"
       },
       {
         "startDate": "2027-01-02",
@@ -840,13 +845,11 @@
         "hours": [
           [
             11,
-            20.333333333333332
+            21.333333333333332
           ]
         ],
         "reason": "年末年始営業",
-        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-21T09:31:22.682Z"
+        "sourceUrl": "https://x.com/jiro_otakibasi/status/2134942590881436104"
       }
     ],
     "shiftsByDay": {
@@ -898,16 +901,7 @@
         11,
         21.333333333333332
       ]
-    ],
-    "remarks": "",
-    "hoursNotes": "",
-    "instagram": "",
-    "shortName": "新宿小滝橋",
-    "soupType": "",
-    "renge": "",
-    "takeout": "",
-    "cityCode": "13104",
-    "prefCode": "13"
+    ]
   },
   {
     "id": "machida",
@@ -2631,7 +2625,6 @@
         "startDate": "2026-10-27",
         "endDate": "2026-10-28",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/kannaijiro/status/2114346309654376913",
         "_isAiImported": true
       },
@@ -2644,7 +2637,6 @@
             14.5
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/kannaijiro/status/2122343829856755850",
         "_isAiImported": true
       },
@@ -2657,19 +2649,13 @@
             14.5
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/kannaijiro/status/2126563091102195887",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-28T06:31:18.537Z"
+        "sourceUrl": "https://x.com/kannaijiro/status/2126563091102195887"
       },
       {
         "startDate": "2026-12-08",
         "endDate": "2026-12-09",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/kannaijiro/status/2129838705599029398",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-07T07:31:18.716Z"
+        "sourceUrl": "https://x.com/kannaijiro/status/2129838705599029398"
       },
       {
         "startDate": "2026-12-13",
@@ -2680,10 +2666,7 @@
             14.5
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/kannaijiro/status/2131978606796853738",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-13T05:30:53.772Z"
+        "sourceUrl": "https://x.com/kannaijiro/status/2131978606796853738"
       },
       {
         "startDate": "2026-12-24",
@@ -2694,10 +2677,22 @@
             14.5
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/kannaijiro/status/2135192300162859387",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-22T02:01:58.295Z"
+        "sourceUrl": "https://x.com/kannaijiro/status/2135192300162859387"
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ]
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-03",
+        "hours": []
       }
     ],
     "shiftsByDay": {
