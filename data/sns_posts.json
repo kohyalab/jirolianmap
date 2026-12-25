@@ -72546,5 +72546,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_daily_kameido_2136477591074906336",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2136477591074906336",
+    "postedAt": "2026-12-25T15:02:06.000Z",
+    "postText": "長い間お疲れ様でした！ありがとうございました！ https://t.co/2mSFizvj54",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2136480643156770987",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2136480643156770987",
+    "postedAt": "2026-12-25T15:14:13.000Z",
+    "postText": "ありがとうございました！！！ ゆっくり体を休めてください！！！ https://t.co/UrZz8MFfDf",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
   }
 ]
