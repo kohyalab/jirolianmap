@@ -72272,5 +72272,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の報告であり、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_nakayamaekimae_2136292646645850140",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2136292646645850140",
+    "postedAt": "2026-12-25T02:47:12.000Z",
+    "postText": "おはようございます。m(._.)m https://t.co/yZbIztaqmm",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-p69t491cuzbrD30undBNX_yP1UJg6EJsIffFYZze1NyC-Yo9BWUXiOK5sgz6rxUhXQOjKc3kb66hPqs4Hx7hpJjpHaiTUbWv5DDNJizXdsIrdOpREBZjrd47BHSBQqsGcNbgV2qngRBfFpmX3pYVqA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿のため変更なし"
   }
 ]
