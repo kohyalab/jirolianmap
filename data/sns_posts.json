@@ -71830,150 +71830,6 @@
     "aiReason": "通常営業の案内およびテイクアウト販売の告知であり、営業時間の変更はありません。"
   },
   {
-    "id": "sns_post_sagamiohno_20261226_0_2136249991828234295",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
-    "postedAt": "2026-12-24T23:57:42.000Z",
-    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "hours": [
-        [
-          10,
-          14
-        ],
-        [
-          16.5,
-          20.5
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
-    "id": "sns_post_sagamiohno_20261227_1_2136249991828234295",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
-    "postedAt": "2026-12-24T23:57:42.000Z",
-    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "hours": [
-        [
-          10,
-          15
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
-    "id": "sns_post_sagamiohno_20261228_2_2136249991828234295",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
-    "postedAt": "2026-12-24T23:57:42.000Z",
-    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-29",
-      "hours": [
-        [
-          10,
-          14
-        ],
-        [
-          16.5,
-          20.5
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
-    "id": "sns_post_sagamiohno_20261230_3_2136249991828234295",
-    "shopId": "sagamiohno",
-    "shopName": "相模大野店",
-    "postSource": "x",
-    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
-    "postedAt": "2026-12-24T23:57:42.000Z",
-    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "hours": [
-        [
-          10,
-          14
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
     "id": "sns_post_sagamiohno_20261231_4_2136249991828234295",
     "shopId": "sagamiohno",
     "shopName": "相模大野店",
@@ -72718,5 +72574,255 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261226_0_2136584434023567686",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136584434023567686",
+    "postedAt": "2026-12-25T22:06:39.000Z",
+    "postText": "本日より！ →［あったかい賄い-汁あり］やります！  ◇11/26 　昼※10〜14時　 　夜※16:30〜20:00 夜の部🈺もやっております♪  よろしくお願い致します！ https://t.co/ngPS7WOsdX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-c-CvPU7k9515ZsfgYKopsYp_kNakiQ4oiCsslQuToJYUoKA0qRWQW_0j1Nw3ge_izIzzinQIoydUMW2YW6fWK9Zsf8gRh_9FXdtf9GOd2KIoPhl05A4vbjYQUpBfGAAZc_Si4C-HtxD6dkE-c0vwbA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Py6u7qAWn89xNgnCud47CJX2ln5P-zsNYI8SvNpWoNrO-WM9gxdZKJpvlo35w7fEXO0S18AXuqABnh9z65cOt68BuaVnZQwd4K8PsBnwarMh5x40OS0il8du410FRaIOXV19jcFMqx7AasRRF0Kq9w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yrOrQrLfY-2zxmJSi2P1TXBkWBVOxUqKCC_08LKdAX3c1GmP6LEX5FSIumzmdZNdwmT4wSl-ssHfGWMVv25IpYzJr0BR6NHdAsX6i1syPaIkc-lzAepC2d520zmpcl6V-2_Tq7j8PesjjYftifWgSQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-F3L96XcilW_3QGj1UQ0MOeZQQx6sk4cYS--VdyYTfrfE8KV9Ol7pztu7BtbEr2JjdATkQAQ5M4d91oPBP_mF_BNe3b3UpB7CobdD_M3016igzOPQVhGUECQbNCpKkUxQT5QYplPdtRo13jILouTDgg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          10,
+          14
+        ],
+        [
+          16.5,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261227_1_2136584434023567686",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136584434023567686",
+    "postedAt": "2026-12-25T22:06:39.000Z",
+    "postText": "本日より！ →［あったかい賄い-汁あり］やります！  ◇11/26 　昼※10〜14時　 　夜※16:30〜20:00 夜の部🈺もやっております♪  よろしくお願い致します！ https://t.co/ngPS7WOsdX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-c-CvPU7k9515ZsfgYKopsYp_kNakiQ4oiCsslQuToJYUoKA0qRWQW_0j1Nw3ge_izIzzinQIoydUMW2YW6fWK9Zsf8gRh_9FXdtf9GOd2KIoPhl05A4vbjYQUpBfGAAZc_Si4C-HtxD6dkE-c0vwbA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Py6u7qAWn89xNgnCud47CJX2ln5P-zsNYI8SvNpWoNrO-WM9gxdZKJpvlo35w7fEXO0S18AXuqABnh9z65cOt68BuaVnZQwd4K8PsBnwarMh5x40OS0il8du410FRaIOXV19jcFMqx7AasRRF0Kq9w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yrOrQrLfY-2zxmJSi2P1TXBkWBVOxUqKCC_08LKdAX3c1GmP6LEX5FSIumzmdZNdwmT4wSl-ssHfGWMVv25IpYzJr0BR6NHdAsX6i1syPaIkc-lzAepC2d520zmpcl6V-2_Tq7j8PesjjYftifWgSQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-F3L96XcilW_3QGj1UQ0MOeZQQx6sk4cYS--VdyYTfrfE8KV9Ol7pztu7BtbEr2JjdATkQAQ5M4d91oPBP_mF_BNe3b3UpB7CobdD_M3016igzOPQVhGUECQbNCpKkUxQT5QYplPdtRo13jILouTDgg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "hours": [
+        [
+          10,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261228_2_2136584434023567686",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136584434023567686",
+    "postedAt": "2026-12-25T22:06:39.000Z",
+    "postText": "本日より！ →［あったかい賄い-汁あり］やります！  ◇11/26 　昼※10〜14時　 　夜※16:30〜20:00 夜の部🈺もやっております♪  よろしくお願い致します！ https://t.co/ngPS7WOsdX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-c-CvPU7k9515ZsfgYKopsYp_kNakiQ4oiCsslQuToJYUoKA0qRWQW_0j1Nw3ge_izIzzinQIoydUMW2YW6fWK9Zsf8gRh_9FXdtf9GOd2KIoPhl05A4vbjYQUpBfGAAZc_Si4C-HtxD6dkE-c0vwbA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Py6u7qAWn89xNgnCud47CJX2ln5P-zsNYI8SvNpWoNrO-WM9gxdZKJpvlo35w7fEXO0S18AXuqABnh9z65cOt68BuaVnZQwd4K8PsBnwarMh5x40OS0il8du410FRaIOXV19jcFMqx7AasRRF0Kq9w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yrOrQrLfY-2zxmJSi2P1TXBkWBVOxUqKCC_08LKdAX3c1GmP6LEX5FSIumzmdZNdwmT4wSl-ssHfGWMVv25IpYzJr0BR6NHdAsX6i1syPaIkc-lzAepC2d520zmpcl6V-2_Tq7j8PesjjYftifWgSQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-F3L96XcilW_3QGj1UQ0MOeZQQx6sk4cYS--VdyYTfrfE8KV9Ol7pztu7BtbEr2JjdATkQAQ5M4d91oPBP_mF_BNe3b3UpB7CobdD_M3016igzOPQVhGUECQbNCpKkUxQT5QYplPdtRo13jILouTDgg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          10,
+          14
+        ],
+        [
+          16.5,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261230_3_2136584434023567686",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136584434023567686",
+    "postedAt": "2026-12-25T22:06:39.000Z",
+    "postText": "本日より！ →［あったかい賄い-汁あり］やります！  ◇11/26 　昼※10〜14時　 　夜※16:30〜20:00 夜の部🈺もやっております♪  よろしくお願い致します！ https://t.co/ngPS7WOsdX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-c-CvPU7k9515ZsfgYKopsYp_kNakiQ4oiCsslQuToJYUoKA0qRWQW_0j1Nw3ge_izIzzinQIoydUMW2YW6fWK9Zsf8gRh_9FXdtf9GOd2KIoPhl05A4vbjYQUpBfGAAZc_Si4C-HtxD6dkE-c0vwbA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Py6u7qAWn89xNgnCud47CJX2ln5P-zsNYI8SvNpWoNrO-WM9gxdZKJpvlo35w7fEXO0S18AXuqABnh9z65cOt68BuaVnZQwd4K8PsBnwarMh5x40OS0il8du410FRaIOXV19jcFMqx7AasRRF0Kq9w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yrOrQrLfY-2zxmJSi2P1TXBkWBVOxUqKCC_08LKdAX3c1GmP6LEX5FSIumzmdZNdwmT4wSl-ssHfGWMVv25IpYzJr0BR6NHdAsX6i1syPaIkc-lzAepC2d520zmpcl6V-2_Tq7j8PesjjYftifWgSQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-F3L96XcilW_3QGj1UQ0MOeZQQx6sk4cYS--VdyYTfrfE8KV9Ol7pztu7BtbEr2JjdATkQAQ5M4d91oPBP_mF_BNe3b3UpB7CobdD_M3016igzOPQVhGUECQbNCpKkUxQT5QYplPdtRo13jILouTDgg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2136584537731928187",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2136584537731928187",
+    "postedAt": "2026-12-25T22:07:04.000Z",
+    "postText": "おはようございます。  12月26日(土) しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  新潟妙高より 生かんずりタマネギ🧅 生風味抜群🔥  テイクアウト沢山用意してますが、 売り切れの可能性あるので、早めおススメです 本日もよろしくお願いします。 https://t.co/NvPXbvYVy6",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-P2iM7cIC3DHAotk5o3FSFmP6V7ylU-iQuPujWoqikNxn6MDlm5-tTHEgK9FY_RjFLXajzCRihLRviW3jI2_sW54jg7KQJNA314AWFgZOatZnXsSis0uiVuHIt61EUnYmxygAUiVfOFx6ILwPkS45rg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zcSfHFanU3FWqxSfguUnn89pj6Mb55vzFlaVouRvUNZNAg0iYVmPd2I287vUwqsnUT-tRnu5uZLjCP3rOL6CmnwxAbG4W5zqI83L0QCSFg18rhmWwQpoxfVekVa2knivXpkCEy635sf--3orWza58A=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピングの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2136586178497491162",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2136586178497491162",
+    "postedAt": "2026-12-25T22:13:35.000Z",
+    "postText": "おはようございます。 本日、26日(土)  麺・500g ➕汁なしの素　1パック つけ麺の素　1パック　セット @¥1100  5セット販売します。 (お1人・1セットです) https://t.co/h83yiO3ymP",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q5eZcVv5QT5ib4V9uv6Yw3A4-wD9MGkVqCA0h8OxluNw09OClL4rQOjUf3O1VpaeH80jZ2ssTAW0V5oX5yeYyK7i3zXsf3GzvcX0_UrfK0hGA5cN01H_gjdRlBU-O8OwN1jhFRu-dpPodyPMsCSUHQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2136584529842450499",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2136584529842450499",
+    "postedAt": "2026-12-25T22:07:02.000Z",
+    "postText": "おはようございます。 本日、26日(土)  麺・500g ➕汁なしの素　1パック つけ麺の素　1パック　セット  5セット販売します。 (お1人・1セットです) https://t.co/JylHyksSxf",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q5eZcVv5QT5ib4V9uv6Yw3A4-wD9MGkVqCA0h8OxluNw09OClL4rQOjUf3O1VpaeH80jZ2ssTAW0V5oX5yeYyK7i3zXsf3GzvcX0_UrfK0hGA5cN01H_gjdRlBU-O8OwN1jhFRu-dpPodyPMsCSUHQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2136589139172868596",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2136589139172868596",
+    "postedAt": "2026-12-25T22:25:21.000Z",
+    "postText": "粉チーズもやります！ ⚠️結構高かったのですくないです！⚠️  1倍  100円(お試し用くらい) 2倍 200円(おすすめ) 3倍 300円(たっぷりめ)です！ ※個人の感想です  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2136589023309373888",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2136589023309373888",
+    "postedAt": "2026-12-25T22:24:53.000Z",
+    "postText": "味噌ラーメン(+200円)もやります！  麺の量と一緒に みそでって言ってください！ ラーメンのひとはしょうゆでって言ってくれるとわかりやすいです！  麺の量を聞かれた時に じぶんから言ってください！  よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_shndaita_20261226_0_2136588908406480986",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2136588908406480986",
+    "postedAt": "2026-12-25T22:24:26.000Z",
+    "postText": "2026年12月26日（土）  ⚠️短縮営業です！⚠️ 11:00～15:00くらいです！  よろしくお願いします！  ※住宅地なのでおしゃべりしないで待っててください",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
