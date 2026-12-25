@@ -72501,5 +72501,35 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kannai_2136412067842396632",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2136412067842396632",
+    "postedAt": "2026-12-25T10:41:44.000Z",
+    "postText": "完売しました。ありがとうございます！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "完売による営業終了報告のため、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2136411542996521382",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2136411542996521382",
+    "postedAt": "2026-12-25T10:39:39.000Z",
+    "postText": "本日、25日の営業は 只今、35人待ちにて 終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
   }
 ]
