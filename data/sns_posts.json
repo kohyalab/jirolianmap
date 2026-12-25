@@ -72319,5 +72319,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日分の営業終了告知のため、スケジュールの変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2136323894516846887",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2136323894516846887",
+    "postedAt": "2026-12-25T04:51:22.000Z",
+    "postText": "只今並びの方まででお昼の部は終了です。夜の部もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの昼の部終了告知のため、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_daily_sendai2_2136321430640021890",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2136321430640021890",
+    "postedAt": "2026-12-25T04:41:34.000Z",
+    "postText": "列切れましたので、宜しかったらどうぞー！！ メリーホワイトクリスマス！！ 寒い中、ありがとうございます！！ https://t.co/ftGtPhvSf9",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
