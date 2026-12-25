@@ -72426,5 +72426,50 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業および限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2136366626622910599",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2136366626622910599",
+    "postedAt": "2026-12-25T07:41:10.000Z",
+    "postText": "@abacaxi8181 キミちゃんも金子さんも美味いですよねー！！ 特にガリデブチュウは、仙台のからいラーメンの帝王だと勝手に思ってます！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2136366215073526159",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2136366215073526159",
+    "postedAt": "2026-12-25T07:39:32.000Z",
+    "postText": "@UUFUUSHIN_RAMEN また再開するのでノーカウントです笑  下調べが甘く、やってない日にバイクで遊びに行って青根温泉入って帰りました笑 再開楽しみにしてます！！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2136365285469020664",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2136365285469020664",
+    "postedAt": "2026-12-25T07:35:50.000Z",
+    "postText": "@monma_001 ありがとうございます！！！ またお越しくださいませ！！！ ブレはありますが、たしかに今日のスープ美味かったですね！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な返信投稿であり、営業情報の変更は含まれていません。"
   }
 ]
