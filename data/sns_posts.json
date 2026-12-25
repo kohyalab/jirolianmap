@@ -72576,5 +72576,90 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_kameido_20261229_0_2136498789955604779",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2136498789955604779",
+    "postedAt": "2026-12-25T16:26:20.000Z",
+    "postText": "お世話になってます。クリスマスの営業も終わり今年も残すところ僅かとなりました。年内の営業はあと数日ですが今年最後の営業まで何卒よろしくお願いします🙇‍♂️ https://t.co/RaXGpHYk9I",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Tfd0KRdwPaO7M_ife0FCggmuJKjP31uhC9X_xlPbrrcn8_SrfteJbCdWufGjHjcRW_K1L3I5a8TSh7YBs15MQJlvaKqF5Dqfli1TCv9R7HRhAtFy1JP8x72fiTTxOxVhflRFD09Y4xYW_bwVnONCUQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_kameido_20261230_1_2136498789955604779",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2136498789955604779",
+    "postedAt": "2026-12-25T16:26:20.000Z",
+    "postText": "お世話になってます。クリスマスの営業も終わり今年も残すところ僅かとなりました。年内の営業はあと数日ですが今年最後の営業まで何卒よろしくお願いします🙇‍♂️ https://t.co/RaXGpHYk9I",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Tfd0KRdwPaO7M_ife0FCggmuJKjP31uhC9X_xlPbrrcn8_SrfteJbCdWufGjHjcRW_K1L3I5a8TSh7YBs15MQJlvaKqF5Dqfli1TCv9R7HRhAtFy1JP8x72fiTTxOxVhflRFD09Y4xYW_bwVnONCUQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_kameido_20261231_2_2136498789955604779",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2136498789955604779",
+    "postedAt": "2026-12-25T16:26:20.000Z",
+    "postText": "お世話になってます。クリスマスの営業も終わり今年も残すところ僅かとなりました。年内の営業はあと数日ですが今年最後の営業まで何卒よろしくお願いします🙇‍♂️ https://t.co/RaXGpHYk9I",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Tfd0KRdwPaO7M_ife0FCggmuJKjP31uhC9X_xlPbrrcn8_SrfteJbCdWufGjHjcRW_K1L3I5a8TSh7YBs15MQJlvaKqF5Dqfli1TCv9R7HRhAtFy1JP8x72fiTTxOxVhflRFD09Y4xYW_bwVnONCUQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
