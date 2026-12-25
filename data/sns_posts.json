@@ -72824,5 +72824,20 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2136591576348737829",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2136591576348737829",
+    "postedAt": "2026-12-25T22:35:02.000Z",
+    "postText": "12月26日(土) 11:00～20:00 通し営業 テイクアウト、鍋二郎あります ニラ辛テイクアウト現金3000えん 並ばず買えます",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の範囲内であり、変更なし。"
   }
 ]
