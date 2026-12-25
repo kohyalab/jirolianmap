@@ -72411,5 +72411,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の売り切れ報告および限定トッピングの提供状況に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2136359626031698230",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2136359626031698230",
+    "postedAt": "2026-12-25T07:13:21.000Z",
+    "postText": "こんにちは！本日通常営業です！  うちなりのクリスマスメニュー「海苔とほうれん草が乗ったラーメン」あります！ヤサイは乗らないです。コールはニンニク、カラメのみです。ご希望の方は100円の限定1の食券をご購入ください！  白飯　現金100円 ドパニンニク　現金50円 あります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業および限定メニューの案内であり、営業時間の変更はありません。"
   }
 ]
