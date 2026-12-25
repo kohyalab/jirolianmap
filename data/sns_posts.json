@@ -72471,5 +72471,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な返信投稿であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2136378606620434893",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2136378606620434893",
+    "postedAt": "2026-12-25T08:28:46.000Z",
+    "postText": "こんばんは！ 夜の部ほぐし豚用意できました！ ５００円です。 よろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な限定メニュー（ほぐし豚）の案内であり、営業時間の変更はありません。"
   }
 ]
