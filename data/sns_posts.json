@@ -72128,5 +72128,69 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "限定メニュー（チーズ玉、ピリ辛ラーメン）の提供案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2136266440676360236",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2136266440676360236",
+    "postedAt": "2026-12-25T01:03:04.000Z",
+    "postText": "25日(金)通常営業です🍜 本日も鶏油入れました。  12:30〜14:00の時間帯 「サブ鶏油醤油ラーメン(ニンニク有無のみ)」 対応致します。ラーメン食券＋現金100円 必ず、スタッフ確認時に申告して下さい。  🎄違いをお楽しみ下さい🤭  ＊持ち帰り鍋について https://t.co/V9ARzSqi1u",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-LJHHT1P_Qjbz5sZ_WnSjsICWFXDv5GCh7xRdv4KjHmaC-I3QYihLv4HylcLh_vDRlfC-jFn5fHkcXpvqEV3zMw7EaayMlG1qM_yBMrVjVGrGnlBJ0_72fLGaU1rcCrn5cQV35evQF1kLTrkC6KwmVA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業および限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2136269658559033427",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2136269658559033427",
+    "postedAt": "2026-12-25T01:15:51.000Z",
+    "postText": "きのう食べた二郎です！ すごくやさしいおいしさで 二郎なのにからだによさそうでした！ 二郎なのに！ https://t.co/pqFDvHiEfL",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-saICzx04dyS4uSc41NfW5NYWLBaq3XbgJEV0aDPvd5c3S4XYXWedKkcw8G4y5t0006t6xj0BOqi38ldSEw8IXjSM3zqJEMIBuC_Fa7w0MlRa4_PofhLYvYdrcB9paj6uv3mXEfYPrJcdEIYq2ABQoA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な食事の報告であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261225_0_2136272122033188912",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2136272122033188912",
+    "postedAt": "2026-12-25T01:25:38.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日は昼営業です。 営業時間11:00〜14:00 ご来店の際は足元にお気をつけてお越しくださいませ。 引き続きスタッフさん募集中です！ よろしくお願いいたします！ https://t.co/XnOplVOU5s",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SOmGJy12fxvRDXwt1xX6MViBOGR-TC4KuWdrG3CIJvJVwTqAFf3delN2tR1YFpHKGLuaCd--9cWoF7RCvJY1GIMYDLFPO01XxdpowhRfCqsMv_tpLdYH2ctkQ817jnAFkiTXHYqHeqUN8_i_bTQqBA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
