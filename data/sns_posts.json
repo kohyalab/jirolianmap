@@ -72091,5 +72091,42 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日11:00〜20:00の通常営業に関する投稿であり、臨時休業や時間変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2136259653520769309",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2136259653520769309",
+    "postedAt": "2026-12-25T00:36:05.000Z",
+    "postText": "12/25(金)昼・夜とも時間内売切れなし営業です。  寒いので味噌ラーメンやります！ 数量限定(^^)v 　(火曜限定の食材余剰放出の為)  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/j94w1J5oLg",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-13xUehApYVQ8SZB7GL5l_liwaTxRppl9bpRc3R80Bkx2_TBErFtDrVGSIJIQ0eHP5QYKER7eFVa2J77ENh5nr-VzsWkHKorjXDlETtKK873eR9FFsD_lCByW4MRG3_RDTI9dsHiJJSKY7VKAc0nPtA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-_U2N4CVPJlMuFmCA693Nf8CgYqOKJXUUfZwOupBADjipRECUGJ1pICYbqjPUK4JhZMwWHj0k3Zjcss9erRzTyZb2pWym2oMGm4JS0VPKm_Ypj-9oTd-NNLfFgZPa2jub63sqtZoLXeA91jrM2Mdq6w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および限定メニューの告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2136259120345088308",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2136259120345088308",
+    "postedAt": "2026-12-25T00:33:58.000Z",
+    "postText": "メリークリスマス🎄 本日25日(金)チーズ玉あります🟡🧀 100円玉多めにご用意ください！  発汗(ピリ辛ラーメン)もやります🔥 チーズ玉とも合わせられます。  どちらも昼夜売り切れなしです。  よろしくお願いします！ https://t.co/N7Tffo67sG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xLLTAI5fwAHnWkgibcg5TXFa3UfiHf5qyevWnvpCrUsNrVeKzMfikfZcHwSq_Py-fW61ak4g0N_Ba_8JSwZhoFvccl21G3SqWK5tDKvJmk0RWYB1rax_3o6Gu7SjGaQjeLHMOg5fIcKj8mvNS6XXqw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cRAsJlTzX5L_YYP5NgXjU8z0IxrNbVZC3BOYfIVdhm_f5rZZtGh5cVcsNeJgtiA5tFFjMJaSskT-IAvDV87OxM7h7r0Xrr27qN8ol3Kyiume5dTM4h-pg9J_D36Ko2aFSBc5-geEAd9_Y7K8t5XKeQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-AMcWWt-0nIsp19MSStYENRPM2xou39GUhkKRjl3AChYgODjVmpBeK0hGjNaLHBM-WV_qtzSh_xQohh952CmGwmAAWG7Wv_djZZnCWIOJ14X3pB4Fw1k73D4uZdk-RObsnB10tFlUimQHuQ-7ysOkdQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー（チーズ玉、ピリ辛ラーメン）の提供案内であり、営業時間の変更はありません。"
   }
 ]
