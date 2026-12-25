@@ -72396,5 +72396,20 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kameido_2136353120783610314",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2136353120783610314",
+    "postedAt": "2026-12-25T06:47:30.000Z",
+    "postText": "お世話になってます。ご好評につき辛味噌ラーメンはお昼の部で完売となりました。ありがとうございます！チーズは夜の部も引き続き提供しますが無くなり次第終了です。クリスマス最後までよろしくお願いします🎄",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の売り切れ報告および限定トッピングの提供状況に関する投稿であり、営業時間の変更はありません。"
   }
 ]
