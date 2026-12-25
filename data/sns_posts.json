@@ -71870,5 +71870,211 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2136247081866314011",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2136247081866314011",
+    "postedAt": "2026-12-24T23:46:08.000Z",
+    "postText": "12月25日(金) 11:00～15:00 17:30～21:00 ⭐テイクアウト、鍋二郎あります ニラドクロテイクアウト 丸鶏テイクアウト 現金3000えん 並ばず買えます",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびテイクアウト販売の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261226_0_2136249991828234295",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
+    "postedAt": "2026-12-24T23:57:42.000Z",
+    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          10,
+          14
+        ],
+        [
+          16.5,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261227_1_2136249991828234295",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
+    "postedAt": "2026-12-24T23:57:42.000Z",
+    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "hours": [
+        [
+          10,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261228_2_2136249991828234295",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
+    "postedAt": "2026-12-24T23:57:42.000Z",
+    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          10,
+          14
+        ],
+        [
+          16.5,
+          20.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261230_3_2136249991828234295",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
+    "postedAt": "2026-12-24T23:57:42.000Z",
+    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261231_4_2136249991828234295",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136249991828234295",
+    "postedAt": "2026-12-24T23:57:42.000Z",
+    "postText": "よろしくお願い致します！  二郎喰う門には福来る！ 食べ納めどうぞー！ https://t.co/AdT0q3l0r3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jncf8uM0N6NEkCG2MsinVkCAHi4NJXsYMn3Hr4kUWFpFVmr2QCjEUrAl_F_8gEdnFkeqM3T2DH9yP23WnoiYfJC_JhN2wp9gS_vHxi6rAQup6ao3-gUiZw_iyaxQt76swRzo-wu-qN6BvDqdXbRVXw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QV4mMqJK-81O2t3yiEQlkgFxYrRavQvYMMpXVoFSeBFwpHy06cCmPk5-Gh4AFhUHibJDDJH2XQbIT_oPkXm-PqhugSHZ5kOGTP5ZvaNW7ADN80itGFhNu0KTO4cOfpwdIah0l_k8kZIZNp4tz6vLWQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boxwzd1gsGnfl8yj4GCNPGam1LbjkwerfeR_YKdH4CPz2qpy7F0VfoUNSETXgsJ15amvQ89i5MA2ciDfJRKQetnZ2sY4Di0acyvKYk72Ze_nKfrjiLHYOehu_uMCSgyy531bOIYLMjLsZ-GCj4y-sw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2KqIjVdsgNOhu5LIFboCIVZ54TggaN36chNIBj08vbBGt0yxww9JYeTNDRjanjq2pet-j8K6ksL3YxsLymEnSuJtZBhHI7_H-RR4x50Mxx0ahGK8oNeitJjbqeedtM38Osep9lVWWXBrVaiQdTVK2A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sOj_gvs8BO6VHlQdB5Au_uz7CC9vn4e1WTvRsezaXIjl2rns84z3PI9cgHsCPfFV8de2DMGAyGPW9wj-NnO7Z-gyupwbRz22gl1YkAuc0jhRdBIf07RtvuNbmzk0b3d_PIoZTW97W3_uqFxo5T_bow=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため店内営業は休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため店内営業は休業"
+  },
+  {
+    "id": "sns_post_routine_aizuwakamatsu_2136244155634606144",
+    "shopId": "aizuwakamatsu",
+    "shopName": "会津若松駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/aizu_jiro/status/2136244155634606144",
+    "postedAt": "2026-12-24T23:34:30.000Z",
+    "postText": "おはようございます。 本日クリスマス限定2026 鶏たくさん仕込みました！ どうぞよろしくお願いいたしますm(__)m https://t.co/YLfpgwkHgr",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TbLamFiTPaYHUzg5qGxWiVdwRVLUS0ngdewiPW7qk5bGRm5VUxf_bl-KkktiORpCQDqSXERDqvNRU5CIAoAyN1_6Yhp5rWRAbf0-GqUuLc1ooGd2P2JnsxlLQlUdRYYHUgezBdF0qzSBW7p41QmfMw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-E1Sw5EWLsgfAxh5ihcv5COHoS1KZS_N2lXagUmambR55U8CfWwokPhfN0xAWHzZz8gNjOjkiItBr0HE40e6iX395kFqjX8EKgDpP1wM4AB_84jNnSqcP-0dKQA4dE7VZ-lQnpI6EWso09LcmGthwag=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "クリスマス限定メニューの提供に関する告知であり、営業時間の変更は含まれていません。"
   }
 ]
