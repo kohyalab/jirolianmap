@@ -72486,5 +72486,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常的な限定メニュー（ほぐし豚）の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_tachikawa_2136389980624953364",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2136389980624953364",
+    "postedAt": "2026-12-25T09:13:58.000Z",
+    "postText": "味噌は売切れないでいけそうです！  　※終盤コーン無しの可能性はあり https://t.co/YoujuTcbRw",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
