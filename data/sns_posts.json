@@ -73083,8 +73083,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YNYQPl6E5jS_0UI_Uz9IeWb6pT-Vq0KBe3eprVenxUQdTJSv0wPOzx1TKHeY1mCMQFwV8H1KmdUIgeosytXNTWMCColeY76j9e0ccgG36jQ-iRcNI4Kz7wS6VudFKBtMf8UBMibFJ-NM4puh-EYozw=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-26T02:18:36.903Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
   },
@@ -73100,8 +73100,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GIR3ShI3P5aRwE8M1u7PPLezkutC8QiOJ-FOgPhQvhZLSMqV-Qm1WO5jkuo61X0CiQa6YG-LnyTI1XaBhIvMrQHNDQz7XXxJHXKTr2wKIZA03UkF9Upwo4lKjytT1KLpm3Ah7rd2yGWCMTU_-xDlNA=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-26T02:18:36.903Z",
     "aiStatus": "no_change",
     "aiReason": "テイクアウト販売のみの営業に関する投稿であり、店内営業の臨時休業や時間変更には該当しないため反映不要。"
   },
@@ -73115,8 +73115,8 @@
     "postText": "おはようございます！本日通常営業です！  テイクアウトは売り切れ中です。  昨日の鶏出汁を販売します。これで鳥の水炊きするとガチで美味しいです。〆用麺付きで500円です。麺は一度茹でてからぶち込んでくださいね。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-26T02:18:36.903Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業およびテイクアウト・限定メニューの案内であり、営業時間の変更はありません。"
   },
@@ -73134,8 +73134,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gmmLV5hDm6O5eL5ITICYUB_KvJO0ci8jrXx--nB3Q6UnmeDuR6nrArEfjcU4JhjMrIxAvGSOme8M8pjBX6MovboG0CWEo2ekW_7pUivxQDrH5EPZrGIRZNhAWN7dakwwOaqv1h93LJx2yxNsGnN4qg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-26T02:18:36.903Z",
     "aiStatus": "no_change",
     "aiReason": "年末年始の営業に関する投稿ですが、具体的な臨時休業や時間変更の指示がないため変更なしと判定します。"
   }
