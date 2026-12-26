@@ -73271,5 +73271,67 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "鶏出汁の売り切れ報告であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2136686654773760271",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2136686654773760271",
+    "postedAt": "2026-12-26T04:52:50.000Z",
+    "postText": "只今並びの方まででお昼の部は終了です。夜の部もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの昼の部終了告知であり、営業時間の変更には該当しないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2136688466192982114",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2136688466192982114",
+    "postedAt": "2026-12-26T05:00:02.000Z",
+    "postText": "ご用意出来ましたので只今の時間より🍜  ラー油脂蕎麦セット🐖 2人前1セット  1500円 （麺1玉2袋、豚入脂パック2つ）  🐖お1人様  2セットまで！🐖  豚1本1500円🐷 https://t.co/762ng0JHed",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-N0o3woDjT_j4vdV9dv6FG1L1OhGfhoxhRpYKf6C2TskFywzWP6ejRx6Wk-3O4OG7Ycb3vvj9sqD7cMzYWXEquNDB_Rklj9M-J9pwOHn4vEvcmsdbhPUhdusmoSC5k-ZOdmid0g9U1f8j6xo50J46jQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、店舗の営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2136687973043413126",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2136687973043413126",
+    "postedAt": "2026-12-26T04:58:05.000Z",
+    "postText": "いまいるひとでおわりです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_mejirodai_2136682769850024021",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2136682769850024021",
+    "postedAt": "2026-12-26T04:37:24.000Z",
+    "postText": "ただ今お並びの方で本日の昼営業は終了しました 申し訳ありません 夜は17時半からとなりますのでよろしくお願いします",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の昼営業終了の告知であり、営業時間の変更ではないため反映不要。"
   }
 ]
