@@ -73712,5 +73712,33 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_yaen2_20261227_0_2136839063370186989",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2136839063370186989",
+    "postedAt": "2026-12-26T14:58:27.000Z",
+    "postText": "12月27日(日) 朝7:00～15:00 年内最終日 材料切れ終了  テイクアウト売り切れです 鍋二郎あります  ニラあります",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "hours": [
+        [
+          7,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
