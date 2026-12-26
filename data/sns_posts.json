@@ -72896,5 +72896,129 @@
     "processedAt": null,
     "aiStatus": "unresolved",
     "aiReason": "解析時エラー: Gemini API Error: All model candidates failed. Last error: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
+  },
+  {
+    "id": "sns_post_matsudo_20261230_0_2136620526831608293",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2136620526831608293",
+    "postedAt": "2026-12-26T00:30:04.000Z",
+    "postText": "【年内】 30日(水) 11:00頃~14:30頃 (材料に限りあり今後の売れ行き次第で閉店時間早まります。そのばあいお知らせします)  【年始】 2027年1月7日(木)夜営業から始業。 https://t.co/8YflH8tQQy",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_matsudo_20270101_1_2136620526831608293",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2136620526831608293",
+    "postedAt": "2026-12-26T00:30:04.000Z",
+    "postText": "【年内】 30日(水) 11:00頃~14:30頃 (材料に限りあり今後の売れ行き次第で閉店時間早まります。そのばあいお知らせします)  【年始】 2027年1月7日(木)夜営業から始業。 https://t.co/8YflH8tQQy",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_aizuwakamatsu_20261228_0_2136615002476015619",
+    "shopId": "aizuwakamatsu",
+    "shopName": "会津若松駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/aizu_jiro/status/2136615002476015619",
+    "postedAt": "2026-12-26T00:08:07.000Z",
+    "postText": "毎度ありがとうございます。 年末年始休業のお知らせです。 本年もご愛顧頂き、誠にありがとうございましたm(__)m 来年もどうぞ宜しくお願い申し上げます m(__)m https://t.co/sjQOsDK7lY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FFFumPi-SEvFZzqpEBQ5SG8M2XStT4AOerkcFNNGyhafMVUUP-ovCWVhc9-wETTCbtmGh0Js_0rqqaxTbaNiwTh2zdxSj6LcOa4CLcstZMp7OH3k9WXgx_jIIi0OlbFl-BO7VCpxfMfLP4opvWThCQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_ikuta_2136615741285875849",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2136615741285875849",
+    "postedAt": "2026-12-26T00:11:03.000Z",
+    "postText": "本日 発汗（ピリ辛ラーメン）やります🔥 昼夜売り切れなし ※一般的なキムチ程度の辛さなのでキムチの辛さが大丈夫なら食べれると思います。辛いのが得意な方はダブル（食券2枚買ってください）もできます。  よろしくお願いします！ https://t.co/FvJMVJ0RKa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uZExgXSZTJVULD2cH0SbpS0_n8eFskmSlKRCfQkW-QbmzsSB_o3IeBbc85H93qmgw__bk7whdoYYD7Jm3HQ8nhM0Dw_Trqye8ZomYOkJlyEtJZ0RVnR32hJ95NZf5dHBUWNogB2krTkomc9mt5w0Rg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-chcU7lpP9jTuLFaYHU-tJBjZ-S-OiEr3aTstuhl2O-glQSbqPR_SUoa8X9Jku7yN4bD2J_65RKj0GyQjIiZqe7IQ5DIIr7St9xJMhTb6TV3ourLK8ViYdgYkPCu3nlyfXEGzKDAd0T79YRUrq4J4Uw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニュー「発汗」の提供に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261226_0_2136619940899934372",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2136619940899934372",
+    "postedAt": "2026-12-26T00:27:45.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日の営業時間 10:00〜14:00となります。  引き続きスタッフさん募集中です。 よろしくお願いいたします。 https://t.co/564oHrtD1A",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-aM4DQ8SKryK51N_qNVgif-FgXZypyy-czpjAsa-POp6At0h7KYCrfEkLiA8ookN1G5aG5ZAm2cge62x43XIGtHwCAgJDUJfHcQIZc7SoxhR2ff0QkjBPh6G3thliWWlKw135Aw-39gJiRvfvussh_g=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
