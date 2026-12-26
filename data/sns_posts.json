@@ -73657,5 +73657,37 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "材料切れによるリアルタイムの営業終了告知のため、変更なしと判定。"
+  },
+  {
+    "id": "sns_post_routine_matsudo_2136798575007080551",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2136798575007080551",
+    "postedAt": "2026-12-26T12:17:34.000Z",
+    "postText": "毎度ありがとうございます。  本日終了しました。  よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日終了の報告のみであり、営業時間の変更や臨時休業の告知は含まれていないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_hibarigaoka_2136795365244535161",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2136795365244535161",
+    "postedAt": "2026-12-26T12:04:49.000Z",
+    "postText": "ヒバジキットの詳細です。  ※今回よりブタが「６枚→４枚」に変更になります。 ※1/2は極太麺、1/3は非乳化スープになります。 https://t.co/nfO7M1rmGY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HwHtbmzoQMpZQyukCrzs3gEOe_FkquAvYTsGbYVjOcUOi_Wng7J-bevAeiLFclSE6QG1ovJlZcNekciMgAmz69OxWxFBMeUAYkQdZ39b8TZE77FvhSqBjLGqqrgrDYiQVxr2A3xjcH6ucKxmd23zWQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト商品（ヒバジキット）の販売告知であり、店舗の通常営業時間の変更ではないため反映不要。"
   }
 ]
