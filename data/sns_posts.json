@@ -73067,5 +73067,76 @@
     "processedAt": "2026-12-26T01:35:40.257Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2136640820380098842",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2136640820380098842",
+    "postedAt": "2026-12-26T01:50:43.000Z",
+    "postText": "12/26(土)昼・夜とも時間内売切れなし営業です！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/CE0NLM8RYQ",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EHbYpjwXxU1deprI0xGKMKSw5RRvpkA6mofe-u9MhL8H70vHD4eGAsW8ZMVPWVsrq8FlE7eIhyFU_xlU8FLqxwJKrl6WRY-OakG1Ux3y4KKVS63f3o1tGkK8Q-Rn7L4r9c5ltySiGQksM58IzgHKzw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tIxLfDFjD7pVflAQEcaNjIj1tHk9W2M73QBoWHrSzF1gHopU6a6POv_ie2awCtUTUAID_0lVZQ08aak_CQD_Gp7AQadd27p0I7Zo4nnAJEFlb4MnTDTM7RQFJpyl6gpmAizGypFUJ00hFVeLLD5xLA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bhK870Aquf1Yf7i_yBKpgG2fDO7CsIh12kZEQyXeYi6LpmB9tg6L5rcWEEBrH8M8PZ6CQtCyYRL3QHnme12IzTh6oNledmoGl4CPP3_8KGLAZb1OqUGS5AxwG3niKvygxxye3nSdxQexgaYW6E2efg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YNYQPl6E5jS_0UI_Uz9IeWb6pT-Vq0KBe3eprVenxUQdTJSv0wPOzx1TKHeY1mCMQFwV8H1KmdUIgeosytXNTWMCColeY76j9e0ccgG36jQ-iRcNI4Kz7wS6VudFKBtMf8UBMibFJ-NM4puh-EYozw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_senjuohashi_2136643255383331268",
+    "shopId": "senjuohashi",
+    "shopName": "千住大橋駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjujirou26/status/2136643255383331268",
+    "postedAt": "2026-12-26T02:00:23.000Z",
+    "postText": "本日はご用意出来次第テイクアウト販売のみの営業となりますのでご注意をお願いいたします！  本日はラー油（千住大橋の）脂蕎麦セット （🐖ノーマルとラー油のセット🐖）と 🐖豚１本🐖のみの販売となります！🐖！🐖！ https://t.co/vMv4M55i0N",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GIR3ShI3P5aRwE8M1u7PPLezkutC8QiOJ-FOgPhQvhZLSMqV-Qm1WO5jkuo61X0CiQa6YG-LnyTI1XaBhIvMrQHNDQz7XXxJHXKTr2wKIZA03UkF9Upwo4lKjytT1KLpm3Ah7rd2yGWCMTU_-xDlNA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売のみの営業に関する投稿であり、店内営業の臨時休業や時間変更には該当しないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2136641914766324192",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2136641914766324192",
+    "postedAt": "2026-12-26T01:55:04.000Z",
+    "postText": "おはようございます！本日通常営業です！  テイクアウトは売り切れ中です。  昨日の鶏出汁を販売します。これで鳥の水炊きするとガチで美味しいです。〆用麺付きで500円です。麺は一度茹でてからぶち込んでくださいね。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業およびテイクアウト・限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2136642998821933477",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2136642998821933477",
+    "postedAt": "2026-12-26T01:59:22.000Z",
+    "postText": "おはようございます！！ ばっちこい！！年末年始！！！！ 11〜21時の通し営業です！！ たくさん仕込んでますので、売り切れ無しで営業出来るかと思います！！ 飲食店、サービス業の皆さん頑張りましょう！！！  うおおおおぉおん！！！  寒いので、ロケットナウもテイクアウトも是非是非！！ https://t.co/sj1CkpcWfd",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-tGoBlTdJdYH0nK4sn9E9NJL_OelCtkVSFwTImW2aXac_U0SS8Ne5xxh7BC9TwvHmQkVnNN__s48aURu9cCRgSlECAVLzyxiJsBAQ0SN_9h3cv22D8cyE8uPrea64Lews35yzn9Zw4MgEVDaJsOZkew==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sG1fBnIUPLeiONnEBT_OMew1drdSOPhBvrknDFfA4c_o6op3wi2UXMLp4RJNITpuMFl6gdZdTr396lkafym_HY7Zo0eCf9NgqSdWg6m6lMUoQuANWHyhPt-fqyMSUVNvwPoFXThAU8WWCBM14xVwpw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gmmLV5hDm6O5eL5ITICYUB_KvJO0ci8jrXx--nB3Q6UnmeDuR6nrArEfjcU4JhjMrIxAvGSOme8M8pjBX6MovboG0CWEo2ekW_7pUivxQDrH5EPZrGIRZNhAWN7dakwwOaqv1h93LJx2yxNsGnN4qg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年末年始の営業に関する投稿ですが、具体的な臨時休業や時間変更の指示がないため変更なしと判定します。"
   }
 ]
