@@ -73333,5 +73333,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の昼営業終了の告知であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2136700304678932517",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136700304678932517",
+    "postedAt": "2026-12-26T05:47:05.000Z",
+    "postText": "12/26の追加メニュー  🐷豚ハーフ 🐽くずれ豚 📍生麺 📍汁なしの素 📍味付き脂  個数制限無し  追加メニューだけのご購入も大歓迎です。  ※つけ麺の素はしばらく販売停止します😭",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "追加メニュー販売に関する投稿であり、営業時間の変更や臨時休業の告知は含まれていません。"
   }
 ]
