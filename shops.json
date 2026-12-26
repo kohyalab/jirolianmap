@@ -71,6 +71,16 @@
         ]
       },
       {
+        "startDate": "2026-12-26",
+        "endDate": "2026-12-26",
+        "hours": [
+          [
+            8,
+            17
+          ]
+        ]
+      },
+      {
         "startDate": "2026-12-27",
         "endDate": "2027-01-05",
         "hours": []
@@ -189,22 +199,36 @@
     "id": "meguro",
     "name": "目黒店",
     "kana": "メグロテン",
+    "shortName": "目黒",
+    "prefCode": "13",
+    "cityCode": "13110",
     "addressText": "目黒3丁目7-2",
     "lat": 35.634217149352175,
     "lng": 139.70711667317136,
-    "urls": {
-      "pc": "https://ramen-jiro-pc3.com/meguro/",
-      "tabelog": "https://tabelog.com/tokyo/A1316/A131601/13003449/",
-      "rdb": "https://ramendb.supleks.jp/s/1414.html"
-    },
-    "x": "",
-    "ticketTiming": "",
     "openedAt": "1995-07",
     "closedAt": null,
+    "urls": {
+      "pc": "https://ramen-jiro-pc3.com/meguro/",
+      "rdb": "https://ramendb.supleks.jp/s/1414.html",
+      "tabelog": "https://tabelog.com/tokyo/A1316/A131601/13003449/"
+    },
+    "x": "",
+    "instagram": "",
+    "ticketTiming": "",
+    "soupType": "",
+    "renge": "",
+    "takeout": "",
+    "hoursNotes": "",
+    "remarks": "",
     "temporary": [
       {
         "startDate": "2026-08-13",
         "endDate": "2026-08-18",
+        "hours": []
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-04",
         "hours": []
       }
     ],
@@ -280,13 +304,7 @@
         ]
       ]
     },
-    "holidayShifts": null,
-    "remarks": "",
-    "hoursNotes": "",
-    "instagram": "",
-    "shortName": "目黒",
-    "cityCode": "13110",
-    "prefCode": "13"
+    "holidayShifts": null
   },
   {
     "id": "sengawa",
