@@ -1747,7 +1747,7 @@
     "lat": 35.672042610593266,
     "lng": 139.47728667116294,
     "openedAt": "2001-05-01",
-    "closedAt": null,
+    "closedAt": "2026-12-25",
     "urls": {
       "pc": "https://ramen-jiro-pc3.com/fuchu/",
       "rdb": "https://ramendb.supleks.jp/s/1370.html",
@@ -1938,10 +1938,13 @@
         "endDate": "2026-12-30",
         "hours": [
           [
-            10,
-            14
+            11,
+            14.5
           ]
-        ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/matsudojiro3/status/2136620526831608293",
+        "_isAiImported": true
       },
       {
         "startDate": "2026-12-31",
@@ -4288,14 +4291,17 @@
         "endDate": "2026-12-29",
         "hours": [
           [
-            10.333333333333334,
+            10,
             14
           ],
           [
-            17.5,
+            16.5,
             20.5
           ]
-        ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/sumo_jiro/status/2136584434023567686",
+        "_isAiImported": true
       },
       {
         "startDate": "2026-12-30",
@@ -6163,11 +6169,13 @@
         "endDate": "2026-12-26",
         "hours": [
           [
-            11,
-            15
+            10.5,
+            16
           ]
         ],
-        "sourceUrl": "https://x.com/26shinshindaita/status/2134526992594972996"
+        "reason": "",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2136626546182140379",
+        "_isAiImported": true
       },
       {
         "startDate": "2026-12-28",
@@ -6404,10 +6412,10 @@
       },
       {
         "startDate": "2026-12-28",
-        "endDate": "2026-12-31",
+        "endDate": "2027-01-04",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/aizu_jiro/status/2127378223579476411",
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/aizu_jiro/status/2136615002476015619",
         "_isAiImported": true
       }
     ],
