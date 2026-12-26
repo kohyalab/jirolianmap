@@ -73642,5 +73642,20 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2136781160059658404",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2136781160059658404",
+    "postedAt": "2026-12-26T11:08:22.000Z",
+    "postText": "大変申し訳ございませんが材料切れのため、只今お並びの方をもって今日の営業を終了とさせていただきます。 本日も大変ありがとうございました！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "材料切れによるリアルタイムの営業終了告知のため、変更なしと判定。"
   }
 ]
