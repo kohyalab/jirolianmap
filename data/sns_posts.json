@@ -72798,34 +72798,6 @@
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
   {
-    "id": "sns_post_shndaita_20261226_0_2136588908406480986",
-    "shopId": "shndaita",
-    "shopName": "環七新新代田店",
-    "postSource": "x",
-    "postUrl": "https://x.com/26shinshindaita/status/2136588908406480986",
-    "postedAt": "2026-12-25T22:24:26.000Z",
-    "postText": "2026年12月26日（土）  ⚠️短縮営業です！⚠️ 11:00～15:00くらいです！  よろしくお願いします！  ※住宅地なのでおしゃべりしないで待っててください",
-    "mediaUrls": [],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "hours": [
-        [
-          11,
-          15
-        ]
-      ],
-      "reason": "",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業時間の変更を検出"
-  },
-  {
     "id": "sns_post_routine_yaen2_2136591576348737829",
     "shopId": "yaen2",
     "shopName": "八王子野猿街道店2",
@@ -73020,5 +72992,78 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_mention_koiwa_2136625129933406709",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136625129933406709",
+    "postedAt": "2026-12-26T00:48:22.000Z",
+    "postText": "@KyleYusukeeee すみません。  公式LINEのトーク画面で「テイクアウト」とメッセージを送っても購入リンクが出てきます。  よろしくお願いいたします🙇‍♀️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2136621595271835818",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2136621595271835818",
+    "postedAt": "2026-12-26T00:34:19.000Z",
+    "postText": "売り切れました。 ありがとうございました。 https://t.co/KLL3L9ymDD",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "売り切れによる営業終了報告のため、スケジュールの変更はありません。"
+  },
+  {
+    "id": "sns_post_shndaita_20261226_0_2136626546182140379",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2136626546182140379",
+    "postedAt": "2026-12-26T00:53:59.000Z",
+    "postText": "年末調整で麺打たなかったので 10:30には開けれそうです！  よろしくお願いします！ https://t.co/rXK9GUeg6l",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "hours": [
+        [
+          10.5,
+          16
+        ]
+      ],
+      "reason": "",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kawagoe_2136624215336075387",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2136624215336075387",
+    "postedAt": "2026-12-26T00:44:44.000Z",
+    "postText": "おはようございます！ 本日通し営業です☁️ ○11:00~20:00  🍜持ち帰りあります！  ウーバーイーツ始めました～🏍️  無料トッピング｢チキンのトマト煮込｣あります☺️ トッピング時に「チキン」で！  無くなり次第終了  ｢紅しょうが｣は｢アレ｣で！ どちらかひとつ入れます  よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
   }
 ]
