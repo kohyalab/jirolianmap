@@ -73860,5 +73860,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は通常営業および限定メニューの案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_mejirodai_2136963047738732717",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2136963047738732717",
+    "postedAt": "2026-12-26T23:11:08.000Z",
+    "postText": "毎度ありがとうございます 本日27日(日)の営業時間は11〜15時となります なおアルバイト募集中ですのでXのDMの方までご連絡お待ちしてます よろしくお願いします🙇 https://t.co/HRe27u2Gqj",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sCx_iXHLs2Cnj62KgaBcLSNXT-fe34JGkX1VkRQ9e-6dMdxN-b6pNK4F9mhgsLBXbWWQ6o-aErUF7uE1aHvmmztYIbLBC-1C8ReN83Emob_2-OK6j2BGHZMsMIJ4Nw6VtfUGbmDAZjRH-LsZ4tJwWg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日12/27(日)の営業時間は通常通り（11:00〜15:00）であり、変更はありません。"
   }
 ]
