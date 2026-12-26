@@ -73138,5 +73138,20 @@
     "processedAt": "2026-12-26T02:18:36.903Z",
     "aiStatus": "no_change",
     "aiReason": "年末年始の営業に関する投稿ですが、具体的な臨時休業や時間変更の指示がないため変更なしと判定します。"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2136643778991866097",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2136643778991866097",
+    "postedAt": "2026-12-26T02:02:28.000Z",
+    "postText": "良いお年をの気持ちはあるんですが 営業中に丁寧なのは微妙なので 良いお年をだけでお願いします！  あと2回営業するので こっちからは言いません！  よろしくお願いします！ https://t.co/rXK9GUeg6l",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業に関する具体的な変更や臨時休業の告知は含まれていません。"
   }
 ]
