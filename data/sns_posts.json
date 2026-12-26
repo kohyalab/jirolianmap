@@ -73617,5 +73617,20 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2136720093707161621",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2136720093707161621",
+    "postedAt": "2026-12-26T07:05:43.000Z",
+    "postText": "いつもありがとうございます。  12月26日(土) 夜の部  急遽入荷🔥 野山商店特製 キムチ胡麻油炒め（別皿） 販売します。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューの告知であり、営業時間の変更はありません。"
   }
 ]
