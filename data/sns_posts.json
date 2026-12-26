@@ -73065,5 +73065,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2136629487949545823",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136629487949545823",
+    "postedAt": "2026-12-26T01:05:41.000Z",
+    "postText": "本日のテイクアウトラーメンセットは完売しました。  こちらの案内の不手際でご購入出来なかったお客様にはお詫び申し上げます。  申し訳ございませんでした。  明日もテイクアウト販売を行いますので、よろしくお願いいたします🙇‍♀️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の完売報告および翌日の販売告知であり、店舗の営業時間変更には該当しないため変更なし。"
   }
 ]
