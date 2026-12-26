@@ -73740,5 +73740,40 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2136921172768084210",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2136921172768084210",
+    "postedAt": "2026-12-26T20:24:44.000Z",
+    "postText": "おはようございます。  12月27日(日)  しょっぱ豚🐷 無料トッピング！ 崩し豚、豚カス醤油、1番スープ、にんにく🧄生姜🫚とにかく色々  新潟妙高より 生かんずりタマネギ🧅 生風味抜群🔥  野山商店特製 キムチ胡麻油炒め 残り僅か  本日もよろしくお願いいたします。 https://t.co/1npcT39EZX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BwqWqWDWbxsG3pVLepG6c7sygk_AHPQVYC5BEA9fug2Je1fONb7pt-ZmFSTxigVa9nBEqx-OE7jrQhVscSLplvSTovacnOUjOmXSGw8enCSPPShuROs-zoE9CsOmOAtQQTrXPpbg_0rasWvYcOsYwg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-E2oeZxdxGNbvLj9ZWx6JIR6bg_E9_A5TRsjHKP51-qhNGP7X8NqJOAMlXECP-jOeOCT21NMapZhXRplx5U43FR8QpgFQmAH7HuOlTa_wXUbmO4W10_uzvzwi1zTWjVvaQnWsVmJk0-Hv3kaa6Qk6Qg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング等の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2136919154099945946",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2136919154099945946",
+    "postedAt": "2026-12-26T20:16:43.000Z",
+    "postText": "【本日のテイクアウト営業の件】  券売機のレイアウト分かりづらくて 申し訳ございません  魚粉 マシ現金50円 マシマシ現金100円  豚(チャーシュー) 大きさによって返金・追い金あり〼  お車での駐車場内・路上待ち ご遠慮ください  正面 出入り口 開いてます お手洗いご利用ください https://t.co/uivH7ZOVQy",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-boIqEYJGS-L1AzSrYcKOb3xLy-1q8CfvMYM878ZmMGf8TXEAH7M2mqt9YUP06pnFRXFyqXdvV_4baPS2pq1rmmPUX-Rr1N-8yhZDTHdo11nSppy-K6E1-zO2-ojds-iS0u6ldk3N39dwCoCtFwbYJw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容はテイクアウト営業の案内であり、店内営業の臨時休業や時間変更は含まれていません。画像内の貼り紙は既に登録済みの年末年始スケジュールと一致しています。"
   }
 ]
