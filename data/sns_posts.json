@@ -73837,5 +73837,28 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2136958440845250658",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2136958440845250658",
+    "postedAt": "2026-12-26T22:52:49.000Z",
+    "postText": "おはようございます。  本日 ◇12/27日曜日 【日曜日営業🈺】 10:00から〜15:00迄に 御来店ご到着お並びのお客様まで営業致します🈺 →［あったかい賄い-汁あり］ →［ニンニククタクタ煮🧄］やっております♪  ご予約無しにて ［冷凍乱切りチャーシュー］販売中です！  どうぞー！ https://t.co/32sL5kppdz",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mEEMdXaCNZrn2_7jtPwWOC2QFt4RXes5cf_UUB7w2FEXy5uAQaurjfuW0R_76AquIZIiQGVLWPJlKfE196Q7s_L5IqZC4RoHFTiHpaWU9_2Dl_fIDL2NFUygl5kvRiORtFYRyOWzdQlsOg3sIZ8Aeg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zAiKX188gSVtGPMmTucFL_ui0HL46IWVtMd2WXXN5oWecoMavThWLen-g2M6xpEbHPyjuGXgGspgUdGirUiIKYX0KqE4hMDUnAa0O4z4tYjeASTuHDb7Zd3WxeRLdoLMrgUj4PTxfUz_hb59fyRr4w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-dUThFKdpKf-PkTyZJ3bV3TBC3WXf1_nCCRrS4pr60sXsy6VfQyZL62xvF7QM-ZeOCGU4wqh-d6gQblGMHBdEmW_B7PrvNms1FoYqVyDwePuin2IBwTghWQATHs6UZuHJ2YU1DTdNlFmw8IQZtO8mTw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-E1IqdT0I3woLXB2UB7E4HeKaqQ61AouuMOwwf7MsFJctmZ6GyIVRu6PiymUuZshLA0bhcOqH5Jy3ec_PppoySfef0j3VZ4DbUJSjdLaXEtqT5dRMZu0m25tBZFC0KN7nFgSaJrJgJu9FSA3LrYFw5A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cF9-ahCAOX3e09h_uBRVgBPCSeCAwhBwPoabA83vSs_1wLed1BfaBcUwSRhRQYYgYEIMUXW2FNU8ZJ0V9bTR-8SCAm5cmz9Yfzasb-EV6xbqqs6BGLRP0eMIhODCnGKtQTvzfX83wMoXPY7fe6VHGQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-V0SiChno_DYMwfhhpA0ItS74TZrRKpya2igqk6V3W2NvCQw22ARu2Q518tSdGfjcW-QKI5yE4zbUhUcQuGxa_UG62-sfA6yLxFkOtehZ2i3WmRW_3X3b0j1oScpIGzKvec3YXhFniWvrdqF98cHEKw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6-fyiK272Sr9ZDuj7idmljzr4tMzpvSDRHyJaf--b2e8BKo83VCxsqanQpoQWmE0cJnKF0e8P_pSCThhLAG4vMIz-tAGjVt4j2w1EBVFKZj9N1U4-YlRtlrJKQpas_nO2Wem_cRRYc827DpyabQ6DQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は通常営業および限定メニューの案内であり、営業時間の変更はありません。"
   }
 ]
