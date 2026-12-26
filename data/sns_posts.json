@@ -73348,5 +73348,52 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "追加メニュー販売に関する投稿であり、営業時間の変更や臨時休業の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2136708593336693187",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2136708593336693187",
+    "postedAt": "2026-12-26T06:20:01.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。営業時間17：00〜21：00 https://t.co/X3jThZSylg",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-JHgHBxtiVNjTd_kEHtgPsSGtuJHuOrASfsQs0Yf5Vyr1PFOMhNniX8QBUDTJVdYEW_k3HeBEwJLVrKz-u7DUzrVmnmTGwUY27wChBMV13ZeRhYPJQpjmvQrJjgwMXxLEmHhNop6oxwTZOFdWfCUq2w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は通常営業時間と同一であり、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2136707560040538537",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136707560040538537",
+    "postedAt": "2026-12-26T06:15:55.000Z",
+    "postText": "豚ハーフ、くずれ豚、汁なしの素、味付き脂は売り切れました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "売り切れ報告のため変更なし"
+  },
+  {
+    "id": "sns_post_daily_kawagoe_2136705346953740567",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2136705346953740567",
+    "postedAt": "2026-12-26T06:07:07.000Z",
+    "postText": "｢チキン｣終わりました～",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
