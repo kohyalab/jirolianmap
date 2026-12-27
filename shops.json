@@ -9257,10 +9257,7 @@
             20
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/genkimoriya/status/2125105572651610513",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-24T06:02:30.726Z"
+        "sourceUrl": "https://x.com/genkimoriya/status/2125105572651610513"
       },
       {
         "startDate": "2026-11-29",
@@ -9272,9 +9269,7 @@
           ]
         ],
         "reason": "都合により",
-        "sourceUrl": "https://x.com/genkimoriya/status/2125200950457688424",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-11-24T12:33:00.416Z"
+        "sourceUrl": "https://x.com/genkimoriya/status/2125200950457688424"
       },
       {
         "startDate": "2026-12-06",
@@ -9285,10 +9280,7 @@
             16
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/genkimoriya/status/2128407930940854626",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-03T09:02:03.257Z"
+        "sourceUrl": "https://x.com/genkimoriya/status/2128407930940854626"
       },
       {
         "startDate": "2026-12-13",
@@ -9300,9 +9292,17 @@
           ]
         ],
         "reason": "都合により",
-        "sourceUrl": "https://x.com/genkimoriya/status/2130893965771800840",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-10T05:32:39.241Z"
+        "sourceUrl": "https://x.com/genkimoriya/status/2130893965771800840"
+      },
+      {
+        "startDate": "2027-01-04",
+        "endDate": "2027-01-04",
+        "hours": [
+          [
+            10.5,
+            16
+          ]
+        ]
       }
     ],
     "shiftsByDay": {
