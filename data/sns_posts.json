@@ -74268,5 +74268,63 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、変更なし"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2137060968882639088",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137060968882639088",
+    "postedAt": "2026-12-27T05:40:14.000Z",
+    "postText": "12/27の追加メニュー  🐷豚ハーフ おひとり様１個まで ※本日は2個しかご用意できませんでした。  🐽くずれ豚 📍生麺 📍汁なしの素 📍味付き脂  個数制限無し  追加メニューだけのご購入も大歓迎です。  このあと15時から販売を開始します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューおよびテイクアウト販売の案内であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2137062190012318191",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2137062190012318191",
+    "postedAt": "2026-12-27T05:45:05.000Z",
+    "postText": "いまいるひとでおわりです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_kawagoe_20261227_0_2137066262685774084",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2137066262685774084",
+    "postedAt": "2026-12-27T06:01:16.000Z",
+    "postText": "本日、１４時にて終了になります。 すみません",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
