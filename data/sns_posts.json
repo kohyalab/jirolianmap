@@ -74014,5 +74014,78 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日12/27(日)は通常営業です。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2136999571872256443",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136999571872256443",
+    "postedAt": "2026-12-27T01:36:16.000Z",
+    "postText": "本日分のテイクアウトラーメンセットは完売しました🍜  明日、明後日も販売しますので、よろしくお願いいたします🙇‍♀️ https://t.co/qLcXWWLfsh",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の完売報告であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2137000937986384221",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2137000937986384221",
+    "postedAt": "2026-12-27T01:41:41.000Z",
+    "postText": "おはようございます！本日日曜通常営業です！  テイクアウトちょっとあります！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内およびテイクアウト販売の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_asakuragaido_20261228_0_2137005287727059385",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2137005287727059385",
+    "postedAt": "2026-12-27T01:58:58.000Z",
+    "postText": "毎度ありがとうございます。 急な事情により12/28(月)はお休みいたします。 ご来店予定のお客様大変申し訳ございません。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "hours": [],
+      "reason": "急な事情のため",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-27T02:02:28.188Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 急な事情のため"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2137004968712515981",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2137004968712515981",
+    "postedAt": "2026-12-27T01:57:42.000Z",
+    "postText": "おはようございます！！ 本日11〜21時の通し営業です！！  体が疲れすぎてテンション上げるために、マライア聴きながら出勤してきました！(数日遅い) 皆さんは何を聞いてテンション上げますか？ ドラクエやカービィのオープニング曲とかGET WILD とかも上がりますよね！！ https://t.co/Y19t5lUZx9",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BARV5D37YpbhQT3XGJ8muaG-8TG1PnDgK6GqyX1DJ1UFeNVYbhWECA5lCXU3s7fQ2jawed2vVX16Hi1sevhwUzKWmn9nohKxKYxsQfecP14WGuTVwp4068xh61Eo1rLAhBy-5w_wNDZ38n7xpwNxag==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-HhXhLrQbWu9xMjC7CDvGfzOvQmAqrMTwE-t6Nxe95aIFq-m19S0oIOBMjwCITPaC-rzyDa_k6OKdgK8EcmCodVwfvb5D7qTo_1tmtUyXY-DcH42DlN_MCRR1qy5gRDFITzCGXkjas33lN46niOzpig==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-z2DdrwLGbmHlTdAcIAxfOSs0cdv8C5oUFHhimWPLm9yDKt2Zr9skyVElpL70PfjSFMAeLsh_oZTYPHvTRhDNdzlWLcFlAwGK5UGUUX9qDiXzGah5fEfJO-u1VuRWU5Y2eE00K6PkqcSkHSESIaiSWA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-RWQdyRetht8Wr4o_HOSbaF3Sf0U0kagptWCvbJTH8V_fSwqPxKQJngqbVZTt9Cmn-kXCodYgjOQ9fOdEAd-enZYtzblAk00e5mgSLG8xX9U-QM986m8SQDxrYv9PZNrZuXYi5upo9ETVBeqDEtBPgw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更なし"
   }
 ]
