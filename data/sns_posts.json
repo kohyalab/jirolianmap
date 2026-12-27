@@ -74253,5 +74253,20 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_mejirodai_2137054710796636381",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2137054710796636381",
+    "postedAt": "2026-12-27T05:15:22.000Z",
+    "postText": "ただ今お並びの方で本日の営業は終了しました 申し訳ありませんがよろしくお願いします🙇",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、変更なし"
   }
 ]
