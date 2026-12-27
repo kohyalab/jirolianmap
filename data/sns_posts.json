@@ -74530,5 +74530,71 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261229_0_2137145417016205348",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2137145417016205348",
+    "postedAt": "2026-12-27T11:15:48.000Z",
+    "postText": "【年内営業の件】  28日(月) 11：00〜14：30 17：30〜21：00  29日(火) 10：00〜16：00  基本ラストオーダー宣告ナシ 列が途切れたら閉店  30日(水)〜4日(月) お休み  5日(火)〜 通常営業",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          10,
+          16
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_hitachinaka_20261230_1_2137145417016205348",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2137145417016205348",
+    "postedAt": "2026-12-27T11:15:48.000Z",
+    "postText": "【年内営業の件】  28日(月) 11：00〜14：30 17：30〜21：00  29日(火) 10：00〜16：00  基本ラストオーダー宣告ナシ 列が途切れたら閉店  30日(水)〜4日(月) お休み  5日(火)〜 通常営業",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2137143942689030232",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2137143942689030232",
+    "postedAt": "2026-12-27T11:09:56.000Z",
+    "postText": "今更ですが、営業終了しております。  ご来店いただきましたお客様、 ありがとうございます。  混み合っていて購入できなかった方、 申し訳ございませんでした。  回転良くなりましたが、 新たな問題・課題が見えて参りました。 次回お盆シーズン開催時に 対策を講じて参ります。 https://t.co/sa75cO7JFo",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業終了の報告であり、今後の営業スケジュール変更に関する言及はないため変更なし。"
   }
 ]
