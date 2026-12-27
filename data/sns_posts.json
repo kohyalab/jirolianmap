@@ -74087,5 +74087,43 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更なし"
+  },
+  {
+    "id": "sns_post_shinagawa_20261230_0_2137006829343527207",
+    "shopId": "shinagawa",
+    "shopName": "品川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/shinagawa26/status/2137006829343527207",
+    "postedAt": "2026-12-27T02:05:06.000Z",
+    "postText": "年末年始 年内は２９日(10時00分〜14時00分)迄、 年始は5日より営業します 宜しくお願い致します  今年は有難うございました 来年も宜しくお願い致します",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2137013065346617724",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2137013065346617724",
+    "postedAt": "2026-12-27T02:29:53.000Z",
+    "postText": "豚(チャーシュー) 売り切れました！ ありがとうございます！  汁なし・麻婆の素はまだまだあります！ https://t.co/D6pKy0uoho",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "売り切れ報告のため変更なし"
   }
 ]
