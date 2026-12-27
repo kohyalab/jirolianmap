@@ -73877,5 +73877,23 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日12/27(日)の営業時間は通常通り（11:00〜15:00）であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2136975351477682556",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2136975351477682556",
+    "postedAt": "2026-12-27T00:00:01.000Z",
+    "postText": "本日のテイクアウトラーメン購入URLです⇩  https://t.co/86RoAJxUSL  フォロワーの皆さま、リポストにて拡散をお願いいたします。  📢上記リンクをタップするとエラーになる場合  ①小岩二郎公式LINEの「黒い丸」をタップ ⓶テキストで「テイクアウト」を送信  どちらでも購入リンクが届きます https://t.co/RmTBzZQZhW",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Q-m8gK8JkmCfmpBSre9x5SLSXRflUqriE3HWTWLeN9cfzhVT7BvnrDITEx5B49lZI1lNFSN6sHNbqoCkL44BedWSj7cgWACivQ4-jh1CSnDFFMyew2QICNlDPPHA4_SorXpXeHnZ-3wq8RJ8yWwl0g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5GTto9vdx2ayoYAhBPWr4DIeWgIyREualooIzcnct4GZo_F8l8qUWPEmTQikq7HS3cQIoOGN2_wFbOxZy5cPAECs6UviAw00O45wFzxzPiYRIAnz_n7RVADVFCXrCYE2IEJ7Tu94BK85-l44ZOy0eQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売に関する案内であり、店舗の営業スケジュールに変更はありません。"
   }
 ]
