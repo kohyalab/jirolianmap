@@ -74807,5 +74807,52 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2137324643023528424",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2137324643023528424",
+    "postedAt": "2026-12-27T23:07:59.000Z",
+    "postText": "おはようございます。  12月28日(月)  豚チゲ🐷 無料トッピング！ 野山商店特製タレ、崩し豚、豚カス醤油、 1番スープ、沢山にんにく🧄その他色々 粉チーズよくあいます。  新潟妙高より 生かんずりタマネギ🧅 生風味抜群🔥  年末に向けて３〜4日間毎日 100〜200キロ投入してます🐷 https://t.co/ig2bsN3szY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-CgE5t8u6X-jiY_c0nw0fK-hqTWkmBS_kuDXvlCn509v5b4AWSdilTfY5aIn9cQcKBOpgrZLN6rvC3xWyseckDZ4vTC_82xHgXbZsRcd0EAzgpJFKfHFlnvsYb4NNkkOtQ_jDusde__BcldS7JhZbfQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業に関する言及はなく、限定トッピングや仕込み状況に関する日常的な投稿です。"
+  },
+  {
+    "id": "sns_post_mejirodai_20261228_0_2137324545346523452",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2137324545346523452",
+    "postedAt": "2026-12-27T23:07:35.000Z",
+    "postText": "毎度ありがとうございます 本日28日(月)は年内最終日、11〜15時の昼営業のみとなってます よろしくお願いします🙇 https://t.co/XlDo87VNvc",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Te1O1Q1j29kycmU2hTFBQ4-A6OwsH8RaDkxv-uvFjz12_lXGN3ppY_0zouUNAYZexgln5VO3byPm5blU4esb2KnxHuHgK3jKp2uzvv-hSv7tKKOl3rZbUNkM52JvE4ss5eJkQ_MlnntFoE_fIbRiLQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年内最終営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年内最終営業"
   }
 ]
