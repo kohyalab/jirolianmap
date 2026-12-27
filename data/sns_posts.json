@@ -74155,5 +74155,103 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "お並び多数によるリアルタイムの営業終了告知のため、スケジュール変更なし。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2137042419187372224",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2137042419187372224",
+    "postedAt": "2026-12-27T04:26:31.000Z",
+    "postText": "ただいま並びの方まででお昼の部は終了です。夜の部もよろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの昼の部終了告知であり、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_daily_ichinoe_2137038260832804981",
+    "shopId": "ichinoe",
+    "shopName": "環七一之江店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ichinoejiro/status/2137038260832804981",
+    "postedAt": "2026-12-27T04:10:00.000Z",
+    "postText": "恐れ入りますが、オーダーストップしました。 ご来店予定のお客さまはお気をつけください。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2137039209672397307",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2137039209672397307",
+    "postedAt": "2026-12-27T04:13:46.000Z",
+    "postText": "今日は小掃除。 いろんな人が微笑んでます！ https://t.co/HMqoobyqiR",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-7NrU3tejodAFrrSVghTa71uhivEXkmomZMu8D5AMGQbvK7M6oZT0B6Y_6FBD0_PblMxfkQMTVYJDmYaf3rl5o4UCJkq9zsfDyk0TVkA2_UhNG2Q6_P9QkvGhBjM2A4ExNZArON7lKWRrhTzgi1m5jA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な投稿であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20261230_0_2137038663582363999",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2137038663582363999",
+    "postedAt": "2026-12-27T04:11:36.000Z",
+    "postText": "〜12/29(火)までは通常営業、12/30(水)、12/31(木)は11時〜15時の変則営業、1/1(金)〜1/7(木)はお休みとなります。よろしくお願いいたします。本日も16時まで営業していますので、よろしくお願いいたします。 https://t.co/DzPFUdFnBA",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-31",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_hitotsubashi_20270101_1_2137038663582363999",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2137038663582363999",
+    "postedAt": "2026-12-27T04:11:36.000Z",
+    "postText": "〜12/29(火)までは通常営業、12/30(水)、12/31(木)は11時〜15時の変則営業、1/1(金)〜1/7(木)はお休みとなります。よろしくお願いいたします。本日も16時まで営業していますので、よろしくお願いいたします。 https://t.co/DzPFUdFnBA",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-07",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
