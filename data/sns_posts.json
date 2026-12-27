@@ -74125,5 +74125,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "売り切れ報告のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_ichinoe_2137021746280824835",
+    "shopId": "ichinoe",
+    "shopName": "環七一之江店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ichinoejiro/status/2137021746280824835",
+    "postedAt": "2026-12-27T03:04:22.000Z",
+    "postText": "只今でお並びのお客さまが100人を超えてますので、そろそろオーダーストップの見込みです。 お越しになられる予定のお客さまに対しては、お断りしましたら申し訳ございません。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの混雑状況およびオーダーストップ見込みの告知であり、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2137025707104715039",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2137025707104715039",
+    "postedAt": "2026-12-27T03:20:07.000Z",
+    "postText": "お並び多数の為終了します",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "お並び多数によるリアルタイムの営業終了告知のため、スケジュール変更なし。"
   }
 ]
