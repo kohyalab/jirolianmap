@@ -6241,10 +6241,38 @@
         "hours": []
       },
       {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "reason": "年越しそば(ラーメン)営業",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2137095200514445478",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-27T08:01:31.748Z"
+      },
+      {
         "startDate": "2026-12-31",
         "endDate": "2027-01-02",
         "hours": [],
         "sourceUrl": "https://x.com/26shinshindaita/status/2135553743475384818"
+      },
+      {
+        "startDate": "2027-01-03",
+        "endDate": "2027-01-03",
+        "hours": [
+          [
+            11,
+            16
+          ]
+        ],
+        "reason": "年明けそば(ラーメン)営業",
+        "sourceUrl": "https://x.com/26shinshindaita/status/2137095200514445478",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-27T08:01:31.772Z"
       },
       {
         "startDate": "2027-01-04",

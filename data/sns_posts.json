@@ -74373,5 +74373,78 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "売り切れ報告のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_hibarigaoka_2137091151186243814",
+    "shopId": "hibarigaoka",
+    "shopName": "ひばりヶ丘駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Aarf0xvdBXkWd7o/status/2137091151186243814",
+    "postedAt": "2026-12-27T07:40:10.000Z",
+    "postText": "仲間とあーだこーだ話して、ゆる〜く始めた「アブラのコーラ煮」  店内に１枚だけポスターを貼り、スタート時は知る人ぞ知る隠れ商品でしたが、いつの間に生産が間に合わない程バカ売れ！ラーメンの仕込みに影響出るし‥販売中止  が、あす12/28のみ復刻  価格50円(50円玉のみ対応) 売り切れ御免 https://t.co/vBwjELCELu",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bdRiKYBbuq8DWotzAH9_5OG185NsserOYqhE-wPCZxmzFr6ogY4ZTBbAyyyuMTLlDQeQgYoxIXbWWp-7E1gpruzgZs8iSDXaE8KuQXbJzP6A20jCalgLKQq_Hoi9YBQHXJIvNiUWBkIY8ACXKVncug=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（アブラのコーラ煮）の復刻販売に関する投稿であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_shndaita_20261230_0_2137095200514445478",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2137095200514445478",
+    "postedAt": "2026-12-27T07:56:15.000Z",
+    "postText": "年末年始の営業予定です！  2026年12月30日(水) 年越しそば(ラーメン) ※そば粉は使ってません！  2027年1月3日(日) 年明けそば(ラーメン) ※そば粉は使ってません！  そのあとは未定です！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          16
+        ]
+      ],
+      "reason": "年越しそば(ラーメン)営業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-27T08:01:31.748Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年越しそば(ラーメン)営業"
+  },
+  {
+    "id": "sns_post_shndaita_20270103_1_2137095200514445478",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2137095200514445478",
+    "postedAt": "2026-12-27T07:56:15.000Z",
+    "postText": "年末年始の営業予定です！  2026年12月30日(水) 年越しそば(ラーメン) ※そば粉は使ってません！  2027年1月3日(日) 年明けそば(ラーメン) ※そば粉は使ってません！  そのあとは未定です！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          16
+        ]
+      ],
+      "reason": "年明けそば(ラーメン)営業",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2026-12-27T08:01:31.772Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年明けそば(ラーメン)営業"
   }
 ]
