@@ -75505,5 +75505,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更なし"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2137436592117821555",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137436592117821555",
+    "postedAt": "2026-12-28T06:32:49.000Z",
+    "postText": "豚ハーフ、くずれ豚、味付き脂は売り切れました😭",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "売り切れ報告のため変更なし"
   }
 ]
