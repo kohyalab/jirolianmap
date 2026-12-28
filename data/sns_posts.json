@@ -75270,5 +75270,56 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日および年内の営業に関する案内であり、通常営業時間内での営業となります。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2137366786991673451",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2137366786991673451",
+    "postedAt": "2026-12-28T01:55:27.000Z",
+    "postText": "28日、昼の切り落としは 売り切れました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_routine_nakayamaekimae_2137367011131089335",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2137367011131089335",
+    "postedAt": "2026-12-28T01:56:20.000Z",
+    "postText": "きくらげ変わります。m(._.)m https://t.co/CaGKi3J2eX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8wQRIFlYFjyx6qBw_bYBV8dSJ_R98D4EbeciLTwmw7gBGSGVQmoJTpNHkwg28a32dnI7M8cvgKg0sxAawtrfgUruyNr9GQ-hZ7xzo72IOHw1qdcR7BMYnnuceH4696mVrgEjysXXQ5nQER-w6_rVdA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "食材の変更に関する投稿であり、営業時間の変更や臨時休業の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2137367312550510593",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2137367312550510593",
+    "postedAt": "2026-12-28T01:57:32.000Z",
+    "postText": "おはようございます！！！ 本日中休みありの 11〜1430、 17〜21の営業になります！！ テイクアウト、ロケットナウも是非是非！！ 店舗営業優先ですので、忙しすぎる場合ロケットナウ止める場合あります。 すみませんが、宜しくお願いいたします！！ https://t.co/O5bhr9ZPUm",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9o06qtTrmkWzh1qCKgS1WvA1j5BPyMVKVhvT2DSmkXWbMX0goi0llNe8vqvLFNq3JiMkQNH8AuhB-LrIPiCyJ---o7qXQ98Klb6IeAY1o4QBmrAI9qyYNoGgWiJviPP8azFm4S9JDb3EZsgKOgCkng==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bU7TSMO7GXex282oZyyYrJu0MzedCINCRMSu-GYZZULNKXY3_WlnoQMdquNb4ELKPW225KuQ4qchjayqaYxDUEsoQn5Df3luImvMbHydgRBSyRhORvoTMEygyM7qjlY6xo4xzv-d9lS1UlkEywmNkQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hxSfxWncnyFU1h6ywfTZNUqlDMIofgnM9o055WHQnds2xdxSVcgnowOnDRRJXtxf3q8LXOtKPSjk1y3kKxiqi3txT9NSpBEbzvLBSSVd1rsQ68a7Ox4idvDBZ2J9qTDMsKSpcBpZXWGmEzdd1FTI0g=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、変更はありません。"
   }
 ]
