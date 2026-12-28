@@ -75381,5 +75381,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "麺切れによるリアルタイム終了告知のため、営業情報の変更なし。"
+  },
+  {
+    "id": "sns_post_routine_yaen2_2137420869920333995",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2137420869920333995",
+    "postedAt": "2026-12-28T05:30:21.000Z",
+    "postText": "年内営業終了しました 今年も沢山のご来店ありがとうございました！😃 来年も沢山食べに来て下さい！✴️ https://t.co/fsFrQ8pJ4G",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eGyGVfbn9i5TVN7DykdBgq_3K7W8oWgGAx240vvzB4lQwne7-NIkIBLeEGeyfxZ7RWmrFX2sur_yFc5vOksNHtmC-XQA4soUAphatPH1yJ5FdgoMblyc2wKAJ3f7fpxSCW3noBSFMu9Eh-TuNU-cTg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年内営業終了の報告であり、既存の臨時スケジュール（2026-12-28〜12-31 終日休業）と整合しているため変更なし。"
   }
 ]
