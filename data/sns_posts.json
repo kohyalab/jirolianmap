@@ -75610,5 +75610,51 @@
     "processedAt": null,
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_nakayamaekimae_20261230_0_2137465081466339413",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2137465081466339413",
+    "postedAt": "2026-12-28T08:26:02.000Z",
+    "postText": "年末年始のお知らせです 年内29日(火)まで通常営業で、 30日(水)はテイクアウト販売のみ(開始は準備でき次第になります17時くらいの予定です) 年始は5日(火)から通常通り営業です。 よろしくお願いします。m(._.)m",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_nakayamaekimae_20261231_1_2137465081466339413",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2137465081466339413",
+    "postedAt": "2026-12-28T08:26:02.000Z",
+    "postText": "年末年始のお知らせです 年内29日(火)まで通常営業で、 30日(水)はテイクアウト販売のみ(開始は準備でき次第になります17時くらいの予定です) 年始は5日(火)から通常通り営業です。 よろしくお願いします。m(._.)m",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
   }
 ]
