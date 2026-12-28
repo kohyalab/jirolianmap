@@ -75791,5 +75791,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "並び多数によるリアルタイムの営業終了告知のため、スケジュール変更なし。"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2137517077384892485",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2137517077384892485",
+    "postedAt": "2026-12-28T11:52:39.000Z",
+    "postText": "神田神保町店は明日29日が2026年最終営業日となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年内最終営業日の告知のみであり、営業時間の変更は含まれていません。"
   }
 ]
