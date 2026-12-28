@@ -75656,5 +75656,35 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_routine_kashiwa_2137478768247882157",
+    "shopId": "kashiwa",
+    "shopName": "柏店",
+    "postSource": "x",
+    "postUrl": "https://x.com/genkimoriya/status/2137478768247882157",
+    "postedAt": "2026-12-28T09:20:25.000Z",
+    "postText": "毎度お世話になっております。 ラーメン二郎柏店です。  年末年始の営業のご案内です。 休まず営業します。都合によりラーメンのみの販売となりますので予めご了承ください。  どうぞ宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年末年始の営業案内ですが、通常営業（休まず営業）の告知であり、具体的な営業時間変更や臨時休業の記載がないため変更なしと判定します。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2137481175077958060",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2137481175077958060",
+    "postedAt": "2026-12-28T09:29:59.000Z",
+    "postText": "ラーメン二郎名古屋大曽根店です。 只今の時間、並びをもちまして本日の営業は終了とさせていただきます。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しません。"
   }
 ]
