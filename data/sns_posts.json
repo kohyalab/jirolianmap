@@ -75882,5 +75882,61 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は年末の挨拶であり、営業時間の変更や臨時休業に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_kameido_20261229_0_2137561467914445191",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2137561467914445191",
+    "postedAt": "2026-12-28T14:49:02.000Z",
+    "postText": "お世話になってます。本日もご来店ありがとうございました！残すところ明日29日、明後日30日で年内の営業は終わりになります。両日とも昼の部のみの営業で材料の都合によりラーメンのみの提供とさせていただきます。大盛りは注文できませんのでご注意ください。年内の営業残り２日間、最後までよろしく",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "材料の都合のため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 材料の都合のため"
+  },
+  {
+    "id": "sns_post_kameido_20261230_1_2137561467914445191",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2137561467914445191",
+    "postedAt": "2026-12-28T14:49:02.000Z",
+    "postText": "お世話になってます。本日もご来店ありがとうございました！残すところ明日29日、明後日30日で年内の営業は終わりになります。両日とも昼の部のみの営業で材料の都合によりラーメンのみの提供とさせていただきます。大盛りは注文できませんのでご注意ください。年内の営業残り２日間、最後までよろしく",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "材料の都合のため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
