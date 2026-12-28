@@ -75836,5 +75836,51 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、変更なし。"
+  },
+  {
+    "id": "sns_post_kannai_20261229_0_2137551839289844198",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2137551839289844198",
+    "postedAt": "2026-12-28T14:10:46.000Z",
+    "postText": "賄いで食べた時の 写真です。 この麻婆が入ります。 ご希望の方は今年最後の 「アレ」でお願いします。 https://t.co/fF6GGMMQp1",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BLnfIAnCTGfT_4qLpE_ZWCO18ewhYRSW0QvGlzi7zTUxTf1G-eS-fjegG-ojLPeiQKwxoDo-kiHSwntr24bj7VeCMdmmV3Wx8oo1Xmjta1Ke2y4HkMUJiiFai4Qk1pMLYh_ih91GawlrGMQtxJb6Aw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-YEEOBtfgNyzo_Mxk7BiP0lVvJiUlIajjB3N_Lez4Uc_uH4aNzpXfuovJViEBp4_-SKsLmvBLMbrp4W-biWzVFWDM4XJRDheOjcGnssLf6HCbeo9tvQdVRVmtHZy-QDAVJiHvPfJ91_pPpTkY3oyDdA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2137552307244192142",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2137552307244192142",
+    "postedAt": "2026-12-28T14:12:38.000Z",
+    "postText": "@Kana_Momonogi いつもご来店くださりまた、寒い中、長時間並んでもらいありがとう ございます🤲  そして2026の二郎納めをウチでとは 嬉しい限りです🙆‍♂️  来年もラーメン二郎をどうぞ ご贔屓にお願いします。  良い年をお迎えください！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は年末の挨拶であり、営業時間の変更や臨時休業に関する言及はありません。"
   }
 ]
