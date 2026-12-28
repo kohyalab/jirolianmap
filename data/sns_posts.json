@@ -75686,5 +75686,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_mejirodai_2137481930522464676",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2137481930522464676",
+    "postedAt": "2026-12-28T09:32:59.000Z",
+    "postText": "本日28日(月)で本年の営業は終了しました 今年一年ご来店していただき誠にありがとうございました🙇 どうぞ良いお年をお迎えください",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本年の営業終了報告であり、既存の臨時スケジュール（12/29〜12/31休業）と矛盾しないため変更なし。"
   }
 ]
