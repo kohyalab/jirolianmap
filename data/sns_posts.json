@@ -75776,5 +75776,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの営業終了告知のため、反映対象外です。"
+  },
+  {
+    "id": "sns_post_routine_matsudo_2137504876964016234",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2137504876964016234",
+    "postedAt": "2026-12-28T11:04:10.000Z",
+    "postText": "並び多数のためそろそろ終了します。  よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "並び多数によるリアルタイムの営業終了告知のため、スケジュール変更なし。"
   }
 ]
