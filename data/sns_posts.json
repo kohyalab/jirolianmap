@@ -75398,5 +75398,67 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "年内営業終了の報告であり、既存の臨時スケジュール（2026-12-28〜12-31 終日休業）と整合しているため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2137426588773822493",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2137426588773822493",
+    "postedAt": "2026-12-28T05:53:04.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。営業時間17：00〜21：00(材料無くなり次第終了) https://t.co/JP4DDgHQCT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-63_HU-rM8VPtwW8_C1RXlrdIljDf5W9PN177b_gFuKAtA-0UU_WmGqrj6aruRajAD7AFtZRzKEDECrZ-rVYRt3a0jURbIiThGhKfedfmKwx9ItuMaB4yEOTvwWHOZICi4jBJLsMDJZQNp0Mepuvb5Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_jimbocho_2137424964949029105",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2137424964949029105",
+    "postedAt": "2026-12-28T05:46:37.000Z",
+    "postText": "ただ今お並びのお客様までで本日の営業終了となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2137422690172670158",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137422690172670158",
+    "postedAt": "2026-12-28T05:37:35.000Z",
+    "postText": "12/28の追加メニュー  🐷豚ハーフ おひとり様１個まで  🐽くずれ豚 📍生麺 📍汁なしの素 📍味付き脂  個数制限無し  追加メニューだけのご購入も大歓迎です。  このあと15時から販売を開始します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "追加メニュー販売の告知であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_tochigikaido_2137424746824585392",
+    "shopId": "tochigikaido",
+    "shopName": "栃木街道店",
+    "postSource": "x",
+    "postUrl": "https://x.com/Tochigikaidoten/status/2137424746824585392",
+    "postedAt": "2026-12-28T05:45:45.000Z",
+    "postText": "現在お並びの方で終了しました。 どうもありがとうございました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの営業終了告知のため、スケジュール変更なし。"
   }
 ]
