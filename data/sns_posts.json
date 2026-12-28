@@ -75185,5 +75185,41 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2137350444179689718",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2137350444179689718",
+    "postedAt": "2026-12-28T00:50:30.000Z",
+    "postText": "ラーメン二郎立川店 12/28(月)昼・夜とも時間内売切れなし営業です！  昼11:00-14:30 夜17:00-21:30  ①汁なしと相伝味が無料化 　ラーメン券に↓のハサミをはさむ形です。 　 　生玉子は別売りに。  ②煮干し変更  ③持帰りラーメン販売中 https://t.co/8bU9nyqG9k https://t.co/2UzczelIxh",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-uXSDVt4WwoDgQjFKer94Bw1kfK31P1TcZluF3bgFpqi9EG0ryIOi0dsTV0joMMouv_A6nZsKOUZ44sasbJqmLcYMtCxMkFeDvH7cfSswx6VhhgQOI5c1CSYREI7keorliiOcbaEWq1RsFoEl8xoGIQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-fKvHQ9vBgUsJBzK7e1bUwihKOUlR8Ut_qdrPSBCGlhSTLt7CUFcTPT9uPLg9FOKoCbLAAOAFVcmnfddMv2oM_Fc1tDRPuhIzqTKVO2S3BjftRWQ-CxaM2K6VrJewKKS2uEx8hzWPYOXEHUyQ8sGsEQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2137348085621907635",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2137348085621907635",
+    "postedAt": "2026-12-28T00:41:08.000Z",
+    "postText": "本日 こちらのボード設置中です！ https://t.co/oOCTvNgpla https://t.co/fP52S0iw74",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-t6A4gvjonGAq9WRYVcWSBe9XNlxjlF_RpM-Ijbs0_mnWXh0KIDBvwJAO89bbMOSbUBfKFH-NLJ3Rs1wdVzy-HAKpvYspMrxu9DitM4bXkxVE4qg0ODuBX2UNTigoJP7jt_2qggijvfFZ9_YvADJaYA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GnRBOOI03ggjJ12Ym-AcXWJppSBnb3LZbmyX6oB_olNQ5eMNkGgZZfDoV2ErjavtpcclTzKP6eifVRfCrmbxKdLqEcw-qkrAn63lU0i1CBKdnbH5i29fZvro09mg4rPxiAfZB_SgTj-DExCJSiBpXg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "店舗の看板設置に関する投稿であり、営業時間の変更や臨時休業に関する情報はありません。"
   }
 ]
