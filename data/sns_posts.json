@@ -75821,5 +75821,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日沢山ご来店いただいているので、早めの終了になると思います🙇‍♂️"
+  },
+  {
+    "id": "sns_post_routine_kyoto_2137536278266818962",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2137536278266818962",
+    "postedAt": "2026-12-28T13:08:56.000Z",
+    "postText": "本日は只今お待ちの方で終了です🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のため、変更なし。"
   }
 ]
