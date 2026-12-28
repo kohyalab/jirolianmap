@@ -75701,5 +75701,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本年の営業終了報告であり、既存の臨時スケジュール（12/29〜12/31休業）と矛盾しないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2137489201545527516",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2137489201545527516",
+    "postedAt": "2026-12-28T10:01:52.000Z",
+    "postText": "大変申し訳ございませんが材料切れのため、只今お並びの方をもって本日の営業を終了とさせていただきます。よろしくお願いします",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "材料切れによるリアルタイムの営業終了告知のため、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2137491073878684094",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2137491073878684094",
+    "postedAt": "2026-12-28T10:09:19.000Z",
+    "postText": "本日、28日の夜の部は 只今、51人待ちにて終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日夜の部の終了報告であり、営業時間の変更ではないため反映不要。"
   }
 ]
