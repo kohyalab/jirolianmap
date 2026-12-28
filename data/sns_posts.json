@@ -75984,5 +75984,27 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2137691105093366220",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2137691105093366220",
+    "postedAt": "2026-12-28T23:24:10.000Z",
+    "postText": "本日 ラス前！ ◇12/29火 【昼の部】 10:00〜14:00 【夜の部】 16:30〜20:00  →［あったかい賄い-汁あり］ →［ニンニククタクタ煮🧄］ オススメです♪  →本日ご予約無しにて ［冷凍乱切りチャーシュー］販売中！  よろしくお願い致します。 https://t.co/M4kDLtP0xh",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EEV05eI6K60MNS9JTdDZnpqliuEXkDAwBbzIj_aeTxQNsOjK5g47RMBa-5GhkbSdy0nbozrDk50VeOjalV1L-c0A4IcM0mQpH9_UR5FwKUm_Nccr8l6WzblBDwWlIkgRq75KpGMRYhHBwIWKb_kGNA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5Z-no8CAQYdWM_GeoowKilhnZc_I6zugNQA-UEdTbPU0pHCpvY34F3vBXHeLaPAmRaP3hyxKAfAiAjlEyWp5f8kHQHR86Ct4avsJSAVq0U7qnGalXdPr64zZ0dInFbDju52hBCRw3i_JzqLLShv_Dg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UabgIEfWrcZ6ZehsdcUFKMgHiTo974xUP1NFrxz7XRpnhfdnOONSd_t0XSWtZLj_qQuh7OIfEHVuCyjIQMIVeuUQsTeDzTdK5KsZae6Dar-EFBXI41FjVZr0eVzma4fveh9zcqyYLCjvMuVtNOAjoA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZK_jvlcl4A1HJqznvkp8cmVCCRBW357oelilKa_I8MDKtYCE3ILgXbvA_q7R2j1dDP13zJh7amPJiFdivrVds_D_L8NuLDI9egCGnuFDlAY-sosWimffpTlpkH0IiOiFYvLsFAzU2Ra7tY8F5OI4ww==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-psIDeXl3b2UxH7IxOXMXXwMkWvnQwrEq7KaZVBuDVN9Bs6HDsdb2pXUOypuXWbfrfHVxzFgjXkRXW57o22zeJvm02CmiJs3F_wjsYevHyiV4YfwjYkAAtBcG4YNtL3W_E7PaA5TgdQHk4g9WrIVftg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8s_J_-VX2flQTit-jPk9lyPyKNJ--rzuZpUt-GbqE94ssuFNJEUjUyaOu0NA3Q_tGzuqRbZwAeSqJvo4yZEwbmlms9t8ejeBxKTEhtr0bbjCNBD9YWC7qLa3YuSmqIyma0PzPqHVDgIlHdFiQ4nhEA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および限定メニュー・テイクアウト販売の告知であり、営業時間の変更はありません。"
   }
 ]
