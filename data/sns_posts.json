@@ -75221,5 +75221,54 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "店舗の看板設置に関する投稿であり、営業時間の変更や臨時休業に関する情報はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2137359491691860033",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2137359491691860033",
+    "postedAt": "2026-12-28T01:26:27.000Z",
+    "postText": "お世話になってます。本日のタレは豚キムチ風です🐷無くなり次第終了ですのでよろしくお願いします https://t.co/6tFVrqdlj0",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-fA3G3ESixT2oN5rd3w_7iFhKNYeQQfQ7FO_T7nBte9JMg5m6MI0IzP-eNzVxXMobxX4XaU68F9duen-E-IRHU5GC42KrSZHjTqknKu8tie1pn4Oq7faPIVcNRWLJ_QS4zA916BdyVzsB22YSAu3ScQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定トッピング（タレ）の提供に関する投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2137356877927436703",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137356877927436703",
+    "postedAt": "2026-12-28T01:16:04.000Z",
+    "postText": "12/28のテイクアウトラーメンセットは完売しました🍜  明日は年内テイクアウト販売最終日です。  よろしくお願いいたします🙇‍♀️ https://t.co/y3BUdy378q",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の完売報告および最終日告知であり、店舗の営業スケジュールに変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nagoyaosone_2137358094577639729",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2137358094577639729",
+    "postedAt": "2026-12-28T01:20:54.000Z",
+    "postText": "おはようございます。 ラーメン二郎名古屋大曽根店です。 本日昼夜営業です。 昼の部11:00〜14:00 夜の部17:00〜20:00  年内は明日が最終日の営業となります。 引き続きスタッフさん募集中です。 よろしくお願いいたします。 https://t.co/XwjrqBuap4",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Nj-pL7fX0k5jrJA9Zx62eHIBJJ_ECqJdaCWp-z642cT7YDxVUmn2P5HwQBsXz3xG_YWbbsLzM0f8LuOqgxPItGLz4kpyInpBeh9K2CSCIMl3rTV5LSP-BNDkOuXisLH805pcV_vH0SaTrVsP5UJRsQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日および年内の営業に関する案内であり、通常営業時間内での営業となります。"
   }
 ]
