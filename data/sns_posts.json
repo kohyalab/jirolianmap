@@ -76469,5 +76469,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "売り切れ報告のみのため、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_hitotsubashi_2137768903493439523",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2137768903493439523",
+    "postedAt": "2026-12-29T04:33:19.000Z",
+    "postText": "本日のお昼の営業はお並びのお客様までで終了とさせて頂きます。申し訳ありませんが、よろしくお願いします",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日のお昼の営業終了告知（リアルタイム終了告知のため反映対象外）"
   }
 ]
