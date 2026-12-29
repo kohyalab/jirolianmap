@@ -76439,5 +76439,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容はリアルタイムの売り切れ報告であり、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_kaminoge_2137761490094682453",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2137761490094682453",
+    "postedAt": "2026-12-29T04:03:51.000Z",
+    "postText": "ただ今の時間で麺切れ終了致します",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "麺切れによるリアルタイム終了告知のため、営業情報の変更なし。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2137766557640245531",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2137766557640245531",
+    "postedAt": "2026-12-29T04:23:59.000Z",
+    "postText": "ごめんなさい、ラーメンセット完売しました。 汁なしセットも残りわずかです。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "売り切れ報告のみのため、営業時間の変更はありません。"
   }
 ]
