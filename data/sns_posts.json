@@ -76516,5 +76516,60 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "昼の部の終了告知および夜の部の通常営業案内、テイクアウト売り切れ報告のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_sengawa_2137788201012269521",
+    "shopId": "sengawa",
+    "shopName": "仙川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/senjiro26/status/2137788201012269521",
+    "postedAt": "2026-12-29T05:49:59.000Z",
+    "postText": "本日17時から店内営業とテイクアウト販売します。営業時間17：00〜21：00(材料無くなり次第終了)生麺の販売は有りません https://t.co/CeyxiNaV25",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-XM3NEb7j8J-1mdbDsanvSgWVjhvaQDkwsxH3O-EsKSI7T8UJ1f_cwEU37xlPB9soLyTk1xjRC2_hl5q7KYoaHUuALMnGy2SDCq4ANBjyW3C9-maXiw47dqD9Z67dwA-gHonsXeKHCe_uzK20HAaGOA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は通常営業時間（17:00〜21:00）と一致しており、変更はありません。"
+  },
+  {
+    "id": "sns_post_jimbocho_20261230_0_2137787440303890457",
+    "shopId": "jimbocho",
+    "shopName": "神田神保町店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jbc_ramen_jiro/status/2137787440303890457",
+    "postedAt": "2026-12-29T05:46:58.000Z",
+    "postText": "ただ今お並びのお客様までで、本年の営業終了となります。  2027年は1月6日(水)からの営業開始となります。よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-05",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-29T06:00:56.666Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2137785309425508679",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137785309425508679",
+    "postedAt": "2026-12-29T05:38:30.000Z",
+    "postText": "12/29の追加メニュー  🐷豚ハーフ 📍生麺 おひとり様2個まで ※残り5個になったらおひとり様１個までになります。  🐽くずれ豚 おひとり様１個まで  📍汁なしの素 📍味付き脂 個数制限無し  追加メニューだけのご購入も大歓迎です。  📢年内最終日の為、各メニュー在庫が乏しいです。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "限定メニューおよびテイクアウト販売に関する案内であり、営業時間の変更はありません。"
   }
 ]
