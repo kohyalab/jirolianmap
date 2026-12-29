@@ -76285,5 +76285,35 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_nakayamaekimae_2137719848277033467",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2137719848277033467",
+    "postedAt": "2026-12-29T01:18:23.000Z",
+    "postText": "また、麺増しはやりません。 すみませんがよろしくお願いします。 ぶたも少ないので申し訳ありませんがぶた増しも売り切れでの営業となります。m(_ _)m 重ねて、よろしくお願いします。m(_ _)m",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常的な売り切れ報告であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_nakayamaekimae_2137716342040211715",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2137716342040211715",
+    "postedAt": "2026-12-29T01:04:27.000Z",
+    "postText": "本日29日(火)で年内最後の店内営業となります。 なのでまたチーズ炙ります！ ピザ、◯ック◯ック風ソースやります。 トッピング時に「ピザ」または、「マヨ」でお願いします。マヨはなくなり次第終了です。m(._.)m",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年内最後の営業に関する告知であり、営業時間の変更や臨時休業の記載はありません。"
   }
 ]
