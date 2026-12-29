@@ -76520,5 +76520,20 @@
     "processedAt": "2026-12-29T06:07:12.683Z",
     "aiStatus": "no_change",
     "aiReason": "昼の部の終了告知および夜の部の通常営業案内、テイクアウト売り切れ報告のため変更なし"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2137793053025013772",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137793053025013772",
+    "postedAt": "2026-12-29T06:09:16.000Z",
+    "postText": "くずれ豚は売り切れました🐷",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "くずれ豚の売り切れ報告のみであり、営業時間の変更はありません。"
   }
 ]
