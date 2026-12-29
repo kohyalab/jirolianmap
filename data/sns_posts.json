@@ -76409,5 +76409,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の食事報告であり、営業情報の変更に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_daily_kannai_2137754045750358467",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2137754045750358467",
+    "postedAt": "2026-12-29T03:34:16.000Z",
+    "postText": "ごめんなさい、ラーメンセットも残りわずかとなりました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2137758278994247872",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2137758278994247872",
+    "postedAt": "2026-12-29T03:51:05.000Z",
+    "postText": "昼の部、持ち帰り鍋の受付終了致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容はリアルタイムの売り切れ報告であり、営業時間の変更には該当しません。"
   }
 ]
