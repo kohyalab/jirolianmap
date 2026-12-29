@@ -76006,5 +76006,40 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内および限定メニュー・テイクアウト販売の告知であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2137700131701207110",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137700131701207110",
+    "postedAt": "2026-12-29T00:00:02.000Z",
+    "postText": "12/29のテイクアウトラーメン購入URLです⇩  https://t.co/3ddUehOulf  フォロワーの皆さま、リポストにて拡散をお願いいたします。  📢上記リンクをタップするとエラーになる場合  ①小岩二郎公式LINEの「黒い丸」をタップ ⓶テキストで「テイクアウト」を送信  どちらでも購入リンクが届きます。 https://t.co/7XMWpA5jyx",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9cP7htFCwYbB87LBQFjNcn_A4HgoRiwdRZ8VB2ATaYjJgu2QIkGmNU5e6kVP_pmpn9SF9OvJV9h5g7BiiW-ZhoXQZs5b9NbR8RCRW_L2yrN1Tizf6-C5UWUVhj3qk6li2jP3TFW8o81_O5tRaYjeHg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-s30hTs-8RWY4MUpNftr1071496OLTIR1qZme0syJ2g04WH5w1lKlUhX5dWwOLvJcnbyt_HSkka4xlI_MU6Shn-kE3kcTnb6BUsZPnurRTqrgTHrhP7cVnBceoKPb2oyov-UWxy8Sds1QO1QiNvCfhg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売に関する案内であり、店内営業の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2137694432996786593",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2137694432996786593",
+    "postedAt": "2026-12-28T23:37:23.000Z",
+    "postText": "本日はこちら！笑 https://t.co/Uu2DpEAkGS https://t.co/r6QasWzLYY",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FMeo_LrGNKHDjs8S9PnbJUxfOaM-h92kyoL6GzE6Fw8gR1D_dMtD5bh-gd1KhiNtkm93J8CVMHY9NnIFcaeIMkmbIWdI7rhg8nD5RBhMjQkBcyl4zcFtmzXqYWSFsVLDGxzN4wVvDPWC8-zLWCEnbQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
   }
 ]
