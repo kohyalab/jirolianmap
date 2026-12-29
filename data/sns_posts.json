@@ -76360,5 +76360,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本年の営業終了告知（リアルタイム終了アナウンス）のため、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2137741323398791599",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2137741323398791599",
+    "postedAt": "2026-12-29T02:43:43.000Z",
+    "postText": "おはようございます。本日、29日 年内最終店舗営業日です。  只今、昼の部、定員に達しましたので 終了しました。 https://t.co/QRxK58ePuz",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-RX7Zg1kzQDDLbecILhq79TSo6yCq3fvOjojmq4mgAOeB0S84EM1fxwyBkicCGN9mVPHTzPqlgkGbSXv8TkPviPtNrFk8JX9XC8rI2qm_NEDPYhEwmeXKPniHVroK38DcOqANJ5XnVsXDfVtqAHoiPw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は本日(12/29)の昼の部終了報告および年末年始の営業予定（テイクアウト販売や休業）であり、店内営業時間の変更には該当しないため反映不要。"
   }
 ]
