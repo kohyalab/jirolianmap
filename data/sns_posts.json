@@ -76815,5 +76815,54 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は売り切れ報告および持ち込みに関する案内であり、営業時間の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_kaminoge_2137883488737243205",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2137883488737243205",
+    "postedAt": "2026-12-29T12:08:38.000Z",
+    "postText": "お並びの方で終了です 申し訳ございません",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_sagamiohno_20261230_0_2137888722024853843",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2137888722024853843",
+    "postedAt": "2026-12-29T12:29:26.000Z",
+    "postText": "明日！ オーラス営業🈺！ ◇12/30水 【昼の部のみ営業🈺】 10:00〜14:00 ※売り切り御免の為、早めのご来店をオススメしております。  →［ニンニククタクタ煮🧄］ →［あったかい賄い-汁あり］  よろしくお願い致します。 https://t.co/eHy6ZSCfsK",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-h-R8gowQSFPe23suIAHaFj4KJBaK-Fge8fAWj2UrNwbVCmL-hT3u1WJSLdCWeoFkQZ2drCnIFzHcisj5PiskDKxVQMpOERR_gjTfrT2uQyg1pgmaHoWiyUM7f3_4vU44YTseSEWsTItwxHSoY-MPvw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OOu3pI_xOCZOB542aZ6Ioysu6MERsMWRkBqGcOAQgiZVMeXwstmOBV1PlXCqPe-kGnX71L8CdYuA8JUvSqr1U8mOa8nvuJJqAI4jy8q2geoFcmtNn9JTtIkZ2_fO_yAAfhhJqYVkuWfPtlbB7yDmDg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UzUoanPG8gQ2tGQMinrIzFGNVr7p1yi-VP2RJARlozw6CNDZ7EHLsp5Cnyf_d8c3APpHvA3uwE_WMyl9o8boYvnSTqCgT_Gh0nvO5S9jAAG7bDjxMEwnRDTXfgItN47J2jG1n6QnKc-IMNBNXo-zHw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Il8ctnjYsPZ3iClXLCylrOQevKpDTlkqgVGojzx784xrjg9uTYLMecFmrM4hcO4HVZO8jkK1lB1FNrpq3vTP5muzVjd1MahfmJ_tV8g6w8CB6sR-VSSyr9ZSX-c4pz0Jky4pJWKmmUcwZMW9Yx9SLA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-u9xA9v2LeOOixIQpQGIY-xYR9L5ilOA0lMDC46R-RYV6igE07j8fPnFmlJa2zqyTkzvCTjHE1N4jhIPglV8Dlw4WdXz1n2m7zYbFAZqz0HvizAPxy56YHU8ttDbiRMobbX9R6T9VGO1WNy8rmvIsCw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
