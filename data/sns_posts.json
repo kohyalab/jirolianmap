@@ -74915,252 +74915,6 @@
     "aiReason": "通常営業および限定メニューの案内であり、営業時間の変更はありません。"
   },
   {
-    "id": "sns_post_ikuta_20261228_0_2137345670264885543",
-    "shopId": "ikuta",
-    "shopName": "生田駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ikuta_jiro/status/2137345670264885543",
-    "postedAt": "2026-12-28T00:31:32.000Z",
-    "postText": "本日魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/2Bj1XkpXm5",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6b72Nek_RGTMMcXa7Eo2VXaSfLS2ZRIh0isl5dpTNAVGeU2SThEtQDmxxTI1bFMFej2UxAtt6vy7LBGXUsgtjZa64ZQAne_3GrBHESKzS07xwum5mZbDai4QJCegcBuarKAzfckvLeB2xXCj5E1nYQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vns7m9abadv1GSM5OJOQleitN0N69Z1BIhnpeKpfwQefqDw1AOcl9V7xE5uSihW6IIKR-tcrCW_T3K-raiDNPHPWXe6_zgrZ9twsWeyVccFf5zRPihOTK1FgwTnkmh74F5GKSeOCNDd24w1TGAEjDA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QbZK6O_QCIUDHy4rJFsKRf1sd76ckSKqOr0p6iKuXEaq2yPI3MVfts5eJg3OSurwyrM72eB4okHnXEB_YoP3VQvs17dbIpjvaJGu5xegQmjKqb2Nw2lgN4BixQTaUU0joNAI9i-Lz0o6PZw25M82Zw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-28",
-      "hours": [
-        [
-          11,
-          15
-        ]
-      ],
-      "reason": "年末年始営業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業"
-  },
-  {
-    "id": "sns_post_ikuta_20261229_1_2137345670264885543",
-    "shopId": "ikuta",
-    "shopName": "生田駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ikuta_jiro/status/2137345670264885543",
-    "postedAt": "2026-12-28T00:31:32.000Z",
-    "postText": "本日魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/2Bj1XkpXm5",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6b72Nek_RGTMMcXa7Eo2VXaSfLS2ZRIh0isl5dpTNAVGeU2SThEtQDmxxTI1bFMFej2UxAtt6vy7LBGXUsgtjZa64ZQAne_3GrBHESKzS07xwum5mZbDai4QJCegcBuarKAzfckvLeB2xXCj5E1nYQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vns7m9abadv1GSM5OJOQleitN0N69Z1BIhnpeKpfwQefqDw1AOcl9V7xE5uSihW6IIKR-tcrCW_T3K-raiDNPHPWXe6_zgrZ9twsWeyVccFf5zRPihOTK1FgwTnkmh74F5GKSeOCNDd24w1TGAEjDA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QbZK6O_QCIUDHy4rJFsKRf1sd76ckSKqOr0p6iKuXEaq2yPI3MVfts5eJg3OSurwyrM72eB4okHnXEB_YoP3VQvs17dbIpjvaJGu5xegQmjKqb2Nw2lgN4BixQTaUU0joNAI9i-Lz0o6PZw25M82Zw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-29",
-      "hours": [
-        [
-          11,
-          15
-        ]
-      ],
-      "reason": "年末年始営業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "既に登録済みの臨時スケジュールと一致"
-  },
-  {
-    "id": "sns_post_ikuta_20261230_2_2137345670264885543",
-    "shopId": "ikuta",
-    "shopName": "生田駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ikuta_jiro/status/2137345670264885543",
-    "postedAt": "2026-12-28T00:31:32.000Z",
-    "postText": "本日魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/2Bj1XkpXm5",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6b72Nek_RGTMMcXa7Eo2VXaSfLS2ZRIh0isl5dpTNAVGeU2SThEtQDmxxTI1bFMFej2UxAtt6vy7LBGXUsgtjZa64ZQAne_3GrBHESKzS07xwum5mZbDai4QJCegcBuarKAzfckvLeB2xXCj5E1nYQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vns7m9abadv1GSM5OJOQleitN0N69Z1BIhnpeKpfwQefqDw1AOcl9V7xE5uSihW6IIKR-tcrCW_T3K-raiDNPHPWXe6_zgrZ9twsWeyVccFf5zRPihOTK1FgwTnkmh74F5GKSeOCNDd24w1TGAEjDA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QbZK6O_QCIUDHy4rJFsKRf1sd76ckSKqOr0p6iKuXEaq2yPI3MVfts5eJg3OSurwyrM72eB4okHnXEB_YoP3VQvs17dbIpjvaJGu5xegQmjKqb2Nw2lgN4BixQTaUU0joNAI9i-Lz0o6PZw25M82Zw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "hours": [],
-      "reason": "年末年始営業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業"
-  },
-  {
-    "id": "sns_post_ikuta_20261231_3_2137345670264885543",
-    "shopId": "ikuta",
-    "shopName": "生田駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ikuta_jiro/status/2137345670264885543",
-    "postedAt": "2026-12-28T00:31:32.000Z",
-    "postText": "本日魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/2Bj1XkpXm5",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6b72Nek_RGTMMcXa7Eo2VXaSfLS2ZRIh0isl5dpTNAVGeU2SThEtQDmxxTI1bFMFej2UxAtt6vy7LBGXUsgtjZa64ZQAne_3GrBHESKzS07xwum5mZbDai4QJCegcBuarKAzfckvLeB2xXCj5E1nYQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vns7m9abadv1GSM5OJOQleitN0N69Z1BIhnpeKpfwQefqDw1AOcl9V7xE5uSihW6IIKR-tcrCW_T3K-raiDNPHPWXe6_zgrZ9twsWeyVccFf5zRPihOTK1FgwTnkmh74F5GKSeOCNDd24w1TGAEjDA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QbZK6O_QCIUDHy4rJFsKRf1sd76ckSKqOr0p6iKuXEaq2yPI3MVfts5eJg3OSurwyrM72eB4okHnXEB_YoP3VQvs17dbIpjvaJGu5xegQmjKqb2Nw2lgN4BixQTaUU0joNAI9i-Lz0o6PZw25M82Zw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
-      "hours": [
-        [
-          11,
-          15
-        ]
-      ],
-      "reason": "年末年始営業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業"
-  },
-  {
-    "id": "sns_post_ikuta_20270101_4_2137345670264885543",
-    "shopId": "ikuta",
-    "shopName": "生田駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ikuta_jiro/status/2137345670264885543",
-    "postedAt": "2026-12-28T00:31:32.000Z",
-    "postText": "本日魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/2Bj1XkpXm5",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6b72Nek_RGTMMcXa7Eo2VXaSfLS2ZRIh0isl5dpTNAVGeU2SThEtQDmxxTI1bFMFej2UxAtt6vy7LBGXUsgtjZa64ZQAne_3GrBHESKzS07xwum5mZbDai4QJCegcBuarKAzfckvLeB2xXCj5E1nYQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vns7m9abadv1GSM5OJOQleitN0N69Z1BIhnpeKpfwQefqDw1AOcl9V7xE5uSihW6IIKR-tcrCW_T3K-raiDNPHPWXe6_zgrZ9twsWeyVccFf5zRPihOTK1FgwTnkmh74F5GKSeOCNDd24w1TGAEjDA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QbZK6O_QCIUDHy4rJFsKRf1sd76ckSKqOr0p6iKuXEaq2yPI3MVfts5eJg3OSurwyrM72eB4okHnXEB_YoP3VQvs17dbIpjvaJGu5xegQmjKqb2Nw2lgN4BixQTaUU0joNAI9i-Lz0o6PZw25M82Zw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
-      "hours": [
-        [
-          11,
-          15
-        ]
-      ],
-      "reason": "年末年始営業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "既に登録済みの臨時スケジュールと一致"
-  },
-  {
-    "id": "sns_post_ikuta_20270102_5_2137345670264885543",
-    "shopId": "ikuta",
-    "shopName": "生田駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ikuta_jiro/status/2137345670264885543",
-    "postedAt": "2026-12-28T00:31:32.000Z",
-    "postText": "本日魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/2Bj1XkpXm5",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6b72Nek_RGTMMcXa7Eo2VXaSfLS2ZRIh0isl5dpTNAVGeU2SThEtQDmxxTI1bFMFej2UxAtt6vy7LBGXUsgtjZa64ZQAne_3GrBHESKzS07xwum5mZbDai4QJCegcBuarKAzfckvLeB2xXCj5E1nYQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vns7m9abadv1GSM5OJOQleitN0N69Z1BIhnpeKpfwQefqDw1AOcl9V7xE5uSihW6IIKR-tcrCW_T3K-raiDNPHPWXe6_zgrZ9twsWeyVccFf5zRPihOTK1FgwTnkmh74F5GKSeOCNDd24w1TGAEjDA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QbZK6O_QCIUDHy4rJFsKRf1sd76ckSKqOr0p6iKuXEaq2yPI3MVfts5eJg3OSurwyrM72eB4okHnXEB_YoP3VQvs17dbIpjvaJGu5xegQmjKqb2Nw2lgN4BixQTaUU0joNAI9i-Lz0o6PZw25M82Zw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-02",
-      "hours": [
-        [
-          11,
-          15
-        ]
-      ],
-      "reason": "年末年始営業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "既に登録済みの臨時スケジュールと一致"
-  },
-  {
-    "id": "sns_post_ikuta_20270103_6_2137345670264885543",
-    "shopId": "ikuta",
-    "shopName": "生田駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ikuta_jiro/status/2137345670264885543",
-    "postedAt": "2026-12-28T00:31:32.000Z",
-    "postText": "本日魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/2Bj1XkpXm5",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6b72Nek_RGTMMcXa7Eo2VXaSfLS2ZRIh0isl5dpTNAVGeU2SThEtQDmxxTI1bFMFej2UxAtt6vy7LBGXUsgtjZa64ZQAne_3GrBHESKzS07xwum5mZbDai4QJCegcBuarKAzfckvLeB2xXCj5E1nYQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vns7m9abadv1GSM5OJOQleitN0N69Z1BIhnpeKpfwQefqDw1AOcl9V7xE5uSihW6IIKR-tcrCW_T3K-raiDNPHPWXe6_zgrZ9twsWeyVccFf5zRPihOTK1FgwTnkmh74F5GKSeOCNDd24w1TGAEjDA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QbZK6O_QCIUDHy4rJFsKRf1sd76ckSKqOr0p6iKuXEaq2yPI3MVfts5eJg3OSurwyrM72eB4okHnXEB_YoP3VQvs17dbIpjvaJGu5xegQmjKqb2Nw2lgN4BixQTaUU0joNAI9i-Lz0o6PZw25M82Zw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_hours",
-      "startDate": "2027-01-03",
-      "endDate": "2027-01-03",
-      "hours": [
-        [
-          11,
-          15
-        ]
-      ],
-      "reason": "年末年始営業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "match",
-    "aiReason": "既に登録済みの臨時スケジュールと一致"
-  },
-  {
-    "id": "sns_post_ikuta_20270104_7_2137345670264885543",
-    "shopId": "ikuta",
-    "shopName": "生田駅前店",
-    "postSource": "x",
-    "postUrl": "https://x.com/ikuta_jiro/status/2137345670264885543",
-    "postedAt": "2026-12-28T00:31:32.000Z",
-    "postText": "本日魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/2Bj1XkpXm5",
-    "mediaUrls": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6b72Nek_RGTMMcXa7Eo2VXaSfLS2ZRIh0isl5dpTNAVGeU2SThEtQDmxxTI1bFMFej2UxAtt6vy7LBGXUsgtjZa64ZQAne_3GrBHESKzS07xwum5mZbDai4QJCegcBuarKAzfckvLeB2xXCj5E1nYQ==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vns7m9abadv1GSM5OJOQleitN0N69Z1BIhnpeKpfwQefqDw1AOcl9V7xE5uSihW6IIKR-tcrCW_T3K-raiDNPHPWXe6_zgrZ9twsWeyVccFf5zRPihOTK1FgwTnkmh74F5GKSeOCNDd24w1TGAEjDA==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QbZK6O_QCIUDHy4rJFsKRf1sd76ckSKqOr0p6iKuXEaq2yPI3MVfts5eJg3OSurwyrM72eB4okHnXEB_YoP3VQvs17dbIpjvaJGu5xegQmjKqb2Nw2lgN4BixQTaUU0joNAI9i-Lz0o6PZw25M82Zw=="
-    ],
-    "detectedChange": {
-      "type": "temporary_closure",
-      "startDate": "2027-01-04",
-      "endDate": "2027-01-04",
-      "hours": [],
-      "reason": "年末年始営業",
-      "confidence": 1
-    },
-    "processed": false,
-    "processedAt": null,
-    "autoApplied": false,
-    "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始営業"
-  },
-  {
     "id": "sns_post_routine_tachikawa_2137350444179689718",
     "shopId": "tachikawa",
     "shopName": "立川店",
@@ -76041,5 +75795,421 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_routine_koiwa_2137704887781855452",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137704887781855452",
+    "postedAt": "2026-12-29T00:18:56.000Z",
+    "postText": "12/29のテイクアウトラーメンセットは完売しました。 https://t.co/tvrb3xvndb",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト完売の報告であり、営業時間の変更や臨時休業ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_chiba_20270101_0_2137704960146198635",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2137704960146198635",
+    "postedAt": "2026-12-29T00:19:13.000Z",
+    "postText": "1月の予定です。よろしくお願い致します。 https://t.co/1zyIV4RETe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--wld0ihfC78y6Wvrn7zE-Z_P6d57PkqssVBR3IibLSFI6HfSr4eDmr-GT1iu-g6Ek_9Q7vTBT2df64R0H7-OeGIwX4Qgu8G8_XYdUMBeyZu1vUxfYDGNAtvitoAnLwzeqCYcUK0fhv5uoQi5W8IgqA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_chiba_20270110_1_2137704960146198635",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2137704960146198635",
+    "postedAt": "2026-12-29T00:19:13.000Z",
+    "postText": "1月の予定です。よろしくお願い致します。 https://t.co/1zyIV4RETe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--wld0ihfC78y6Wvrn7zE-Z_P6d57PkqssVBR3IibLSFI6HfSr4eDmr-GT1iu-g6Ek_9Q7vTBT2df64R0H7-OeGIwX4Qgu8G8_XYdUMBeyZu1vUxfYDGNAtvitoAnLwzeqCYcUK0fhv5uoQi5W8IgqA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_chiba_20270111_2_2137704960146198635",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2137704960146198635",
+    "postedAt": "2026-12-29T00:19:13.000Z",
+    "postText": "1月の予定です。よろしくお願い致します。 https://t.co/1zyIV4RETe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--wld0ihfC78y6Wvrn7zE-Z_P6d57PkqssVBR3IibLSFI6HfSr4eDmr-GT1iu-g6Ek_9Q7vTBT2df64R0H7-OeGIwX4Qgu8G8_XYdUMBeyZu1vUxfYDGNAtvitoAnLwzeqCYcUK0fhv5uoQi5W8IgqA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-11",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-29T00:33:33.144Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_chiba_20270117_3_2137704960146198635",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2137704960146198635",
+    "postedAt": "2026-12-29T00:19:13.000Z",
+    "postText": "1月の予定です。よろしくお願い致します。 https://t.co/1zyIV4RETe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--wld0ihfC78y6Wvrn7zE-Z_P6d57PkqssVBR3IibLSFI6HfSr4eDmr-GT1iu-g6Ek_9Q7vTBT2df64R0H7-OeGIwX4Qgu8G8_XYdUMBeyZu1vUxfYDGNAtvitoAnLwzeqCYcUK0fhv5uoQi5W8IgqA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_chiba_20270124_4_2137704960146198635",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2137704960146198635",
+    "postedAt": "2026-12-29T00:19:13.000Z",
+    "postText": "1月の予定です。よろしくお願い致します。 https://t.co/1zyIV4RETe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--wld0ihfC78y6Wvrn7zE-Z_P6d57PkqssVBR3IibLSFI6HfSr4eDmr-GT1iu-g6Ek_9Q7vTBT2df64R0H7-OeGIwX4Qgu8G8_XYdUMBeyZu1vUxfYDGNAtvitoAnLwzeqCYcUK0fhv5uoQi5W8IgqA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_chiba_20270131_5_2137704960146198635",
+    "shopId": "chiba",
+    "shopName": "千葉店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_chiba/status/2137704960146198635",
+    "postedAt": "2026-12-29T00:19:13.000Z",
+    "postText": "1月の予定です。よろしくお願い致します。 https://t.co/1zyIV4RETe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--wld0ihfC78y6Wvrn7zE-Z_P6d57PkqssVBR3IibLSFI6HfSr4eDmr-GT1iu-g6Ek_9Q7vTBT2df64R0H7-OeGIwX4Qgu8G8_XYdUMBeyZu1vUxfYDGNAtvitoAnLwzeqCYcUK0fhv5uoQi5W8IgqA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "hours": [],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "通常営業スケジュール（祝日・特定シフト等含む）と一致"
+  },
+  {
+    "id": "sns_post_ikuta_20261228_0_2137705005339808044",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2137705005339808044",
+    "postedAt": "2026-12-29T00:19:24.000Z",
+    "postText": "本日も魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/ArJOuZAnmG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fMMjjwY5REH34yOz76WcWu3bckYnzAEEzk5jsIVgoED1bCV8crqhCKzZm1TU-pGZ-Sdx_C7bmcg1_3nZH_lOBOnz52nD42XO3qpVgPynV-kM5ZHG8KbluO6eMWMyYsF_gB_Fff4TgQpcru5qp4rNg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TpbYp93JWp3HSxDyPCMSTQxWIhGnq7-Xm7zvR-X5OqhSd-oysGNUqNyc6eDry1ne0rNxBN6FQTDc2opT67dMAXb_vEktVHGUcP09wK40nRU0iuecu448sQAn34Ng-o1bdgmwgyWarPOaZG7coVo5cg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QaaRoL1ds17W6uL6wsVfbm98jFec5xQCt_jcOQFVX4r1XDgnYnP8BypFGfVkzVXHNMSElYZ4vdqEUk8m6Q-mv-mFUwkUhH2G2t32_mxJ7Tj_n2x1IZvMvI1DtM7bP6at3rLgQrAniyaRnzrPef6Smg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_ikuta_20261229_1_2137705005339808044",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2137705005339808044",
+    "postedAt": "2026-12-29T00:19:24.000Z",
+    "postText": "本日も魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/ArJOuZAnmG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fMMjjwY5REH34yOz76WcWu3bckYnzAEEzk5jsIVgoED1bCV8crqhCKzZm1TU-pGZ-Sdx_C7bmcg1_3nZH_lOBOnz52nD42XO3qpVgPynV-kM5ZHG8KbluO6eMWMyYsF_gB_Fff4TgQpcru5qp4rNg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TpbYp93JWp3HSxDyPCMSTQxWIhGnq7-Xm7zvR-X5OqhSd-oysGNUqNyc6eDry1ne0rNxBN6FQTDc2opT67dMAXb_vEktVHGUcP09wK40nRU0iuecu448sQAn34Ng-o1bdgmwgyWarPOaZG7coVo5cg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QaaRoL1ds17W6uL6wsVfbm98jFec5xQCt_jcOQFVX4r1XDgnYnP8BypFGfVkzVXHNMSElYZ4vdqEUk8m6Q-mv-mFUwkUhH2G2t32_mxJ7Tj_n2x1IZvMvI1DtM7bP6at3rLgQrAniyaRnzrPef6Smg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20261230_2_2137705005339808044",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2137705005339808044",
+    "postedAt": "2026-12-29T00:19:24.000Z",
+    "postText": "本日も魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/ArJOuZAnmG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fMMjjwY5REH34yOz76WcWu3bckYnzAEEzk5jsIVgoED1bCV8crqhCKzZm1TU-pGZ-Sdx_C7bmcg1_3nZH_lOBOnz52nD42XO3qpVgPynV-kM5ZHG8KbluO6eMWMyYsF_gB_Fff4TgQpcru5qp4rNg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TpbYp93JWp3HSxDyPCMSTQxWIhGnq7-Xm7zvR-X5OqhSd-oysGNUqNyc6eDry1ne0rNxBN6FQTDc2opT67dMAXb_vEktVHGUcP09wK40nRU0iuecu448sQAn34Ng-o1bdgmwgyWarPOaZG7coVo5cg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QaaRoL1ds17W6uL6wsVfbm98jFec5xQCt_jcOQFVX4r1XDgnYnP8BypFGfVkzVXHNMSElYZ4vdqEUk8m6Q-mv-mFUwkUhH2G2t32_mxJ7Tj_n2x1IZvMvI1DtM7bP6at3rLgQrAniyaRnzrPef6Smg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_ikuta_20261231_3_2137705005339808044",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2137705005339808044",
+    "postedAt": "2026-12-29T00:19:24.000Z",
+    "postText": "本日も魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/ArJOuZAnmG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fMMjjwY5REH34yOz76WcWu3bckYnzAEEzk5jsIVgoED1bCV8crqhCKzZm1TU-pGZ-Sdx_C7bmcg1_3nZH_lOBOnz52nD42XO3qpVgPynV-kM5ZHG8KbluO6eMWMyYsF_gB_Fff4TgQpcru5qp4rNg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TpbYp93JWp3HSxDyPCMSTQxWIhGnq7-Xm7zvR-X5OqhSd-oysGNUqNyc6eDry1ne0rNxBN6FQTDc2opT67dMAXb_vEktVHGUcP09wK40nRU0iuecu448sQAn34Ng-o1bdgmwgyWarPOaZG7coVo5cg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QaaRoL1ds17W6uL6wsVfbm98jFec5xQCt_jcOQFVX4r1XDgnYnP8BypFGfVkzVXHNMSElYZ4vdqEUk8m6Q-mv-mFUwkUhH2G2t32_mxJ7Tj_n2x1IZvMvI1DtM7bP6at3rLgQrAniyaRnzrPef6Smg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_ikuta_20270101_4_2137705005339808044",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2137705005339808044",
+    "postedAt": "2026-12-29T00:19:24.000Z",
+    "postText": "本日も魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/ArJOuZAnmG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fMMjjwY5REH34yOz76WcWu3bckYnzAEEzk5jsIVgoED1bCV8crqhCKzZm1TU-pGZ-Sdx_C7bmcg1_3nZH_lOBOnz52nD42XO3qpVgPynV-kM5ZHG8KbluO6eMWMyYsF_gB_Fff4TgQpcru5qp4rNg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TpbYp93JWp3HSxDyPCMSTQxWIhGnq7-Xm7zvR-X5OqhSd-oysGNUqNyc6eDry1ne0rNxBN6FQTDc2opT67dMAXb_vEktVHGUcP09wK40nRU0iuecu448sQAn34Ng-o1bdgmwgyWarPOaZG7coVo5cg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QaaRoL1ds17W6uL6wsVfbm98jFec5xQCt_jcOQFVX4r1XDgnYnP8BypFGfVkzVXHNMSElYZ4vdqEUk8m6Q-mv-mFUwkUhH2G2t32_mxJ7Tj_n2x1IZvMvI1DtM7bP6at3rLgQrAniyaRnzrPef6Smg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20270102_5_2137705005339808044",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2137705005339808044",
+    "postedAt": "2026-12-29T00:19:24.000Z",
+    "postText": "本日も魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/ArJOuZAnmG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fMMjjwY5REH34yOz76WcWu3bckYnzAEEzk5jsIVgoED1bCV8crqhCKzZm1TU-pGZ-Sdx_C7bmcg1_3nZH_lOBOnz52nD42XO3qpVgPynV-kM5ZHG8KbluO6eMWMyYsF_gB_Fff4TgQpcru5qp4rNg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TpbYp93JWp3HSxDyPCMSTQxWIhGnq7-Xm7zvR-X5OqhSd-oysGNUqNyc6eDry1ne0rNxBN6FQTDc2opT67dMAXb_vEktVHGUcP09wK40nRU0iuecu448sQAn34Ng-o1bdgmwgyWarPOaZG7coVo5cg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QaaRoL1ds17W6uL6wsVfbm98jFec5xQCt_jcOQFVX4r1XDgnYnP8BypFGfVkzVXHNMSElYZ4vdqEUk8m6Q-mv-mFUwkUhH2G2t32_mxJ7Tj_n2x1IZvMvI1DtM7bP6at3rLgQrAniyaRnzrPef6Smg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20270103_6_2137705005339808044",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2137705005339808044",
+    "postedAt": "2026-12-29T00:19:24.000Z",
+    "postText": "本日も魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/ArJOuZAnmG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fMMjjwY5REH34yOz76WcWu3bckYnzAEEzk5jsIVgoED1bCV8crqhCKzZm1TU-pGZ-Sdx_C7bmcg1_3nZH_lOBOnz52nD42XO3qpVgPynV-kM5ZHG8KbluO6eMWMyYsF_gB_Fff4TgQpcru5qp4rNg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TpbYp93JWp3HSxDyPCMSTQxWIhGnq7-Xm7zvR-X5OqhSd-oysGNUqNyc6eDry1ne0rNxBN6FQTDc2opT67dMAXb_vEktVHGUcP09wK40nRU0iuecu448sQAn34Ng-o1bdgmwgyWarPOaZG7coVo5cg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QaaRoL1ds17W6uL6wsVfbm98jFec5xQCt_jcOQFVX4r1XDgnYnP8BypFGfVkzVXHNMSElYZ4vdqEUk8m6Q-mv-mFUwkUhH2G2t32_mxJ7Tj_n2x1IZvMvI1DtM7bP6at3rLgQrAniyaRnzrPef6Smg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20270104_7_2137705005339808044",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2137705005339808044",
+    "postedAt": "2026-12-29T00:19:24.000Z",
+    "postText": "本日も魚玉(うおだま)あります🐟️ （スープに溶かすと魚介豚骨スープっぽくなります） ※数量限定です  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/ArJOuZAnmG",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1fMMjjwY5REH34yOz76WcWu3bckYnzAEEzk5jsIVgoED1bCV8crqhCKzZm1TU-pGZ-Sdx_C7bmcg1_3nZH_lOBOnz52nD42XO3qpVgPynV-kM5ZHG8KbluO6eMWMyYsF_gB_Fff4TgQpcru5qp4rNg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-TpbYp93JWp3HSxDyPCMSTQxWIhGnq7-Xm7zvR-X5OqhSd-oysGNUqNyc6eDry1ne0rNxBN6FQTDc2opT67dMAXb_vEktVHGUcP09wK40nRU0iuecu448sQAn34Ng-o1bdgmwgyWarPOaZG7coVo5cg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QaaRoL1ds17W6uL6wsVfbm98jFec5xQCt_jcOQFVX4r1XDgnYnP8BypFGfVkzVXHNMSElYZ4vdqEUk8m6Q-mv-mFUwkUhH2G2t32_mxJ7Tj_n2x1IZvMvI1DtM7bP6at3rLgQrAniyaRnzrPef6Smg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
   }
 ]

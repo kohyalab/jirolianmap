@@ -8396,6 +8396,20 @@
         "sourceUrl": "https://x.com/jiro_chiba/status/2127183556053225497",
         "autoApplied": true,
         "autoAppliedAt": "2026-11-29T23:32:24.070Z"
+      },
+      {
+        "startDate": "2027-01-11",
+        "endDate": "2027-01-11",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "",
+        "sourceUrl": "https://x.com/jiro_chiba/status/2137704960146198635",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-29T00:33:33.144Z"
       }
     ],
     "shiftsByDay": {
