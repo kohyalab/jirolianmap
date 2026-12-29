@@ -76377,5 +76377,37 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は本日(12/29)の昼の部終了報告および年末年始の営業予定（テイクアウト販売や休業）であり、店内営業時間の変更には該当しないため反映不要。"
+  },
+  {
+    "id": "sns_post_daily_kannai_2137752031578431819",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2137752031578431819",
+    "postedAt": "2026-12-29T03:26:16.000Z",
+    "postText": "テイクアウトの豚残り少しとなりました。 豚が無くなり次第 ラーメン、汁なし共に500円引きで販売させていただきます。 よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2137751165538644013",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2137751165538644013",
+    "postedAt": "2026-12-29T03:22:50.000Z",
+    "postText": "きょう食べた二郎です！ ごっちゃんでした！！！ https://t.co/MrGE47m26J",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZbgcH22R8oS2N-UwMOLSS_TbrXi_G-IhXjaFvB6EVhANrXksp6TyjbnpGQBcSAdoyVjBHbHx5oI3dRpwia281JQy5y3N3Tf0stSlqnxsF1ZolsXOualqQqW8GJfg6JB18jQTavU0EbxcA5jbiQ9IhA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の食事報告であり、営業情報の変更に関する記載はありません。"
   }
 ]
