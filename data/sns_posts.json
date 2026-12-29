@@ -76695,5 +76695,50 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常の営業報告（スープの仕込み状況）であり、臨時休業や営業時間変更の告知は含まれていません。"
+  },
+  {
+    "id": "sns_post_fujisawa_20261230_0_2137822688391631124",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2137822688391631124",
+    "postedAt": "2026-12-29T08:07:02.000Z",
+    "postText": "いつもありがとうございます。  明日12月30日(水) 年内営業最終日  営業時間 朝9時〜21時 通し営業します。  ゆっくりやっておりますので、 是非よろしくお願いいたします。 https://t.co/89FAXIUzI4",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-y8X2mX3_yU1jjP2NSqM8PZopVL5BN4KvARw9N5JB5G9AwC6nZdZUllOuUld_boHhxjOWccm3caXCgdxLTtqdWhOAmjz7OlzZXZZFue5-vkz07ssFlwvNr_HbnaMncWziyQ6V6x9l4cKOwFfYhztznw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          9,
+          21
+        ]
+      ],
+      "reason": "年内営業最終日のため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年内営業最終日のため"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2137829999755583804",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2137829999755583804",
+    "postedAt": "2026-12-29T08:36:05.000Z",
+    "postText": "本日、29日の 切り落としは売り切れました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "切り落とし売り切れの報告であり、営業時間の変更はありません。"
   }
 ]
