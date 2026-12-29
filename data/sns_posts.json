@@ -76580,5 +76580,103 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "夜の部の営業終了時刻に関するリアルタイム告知のため、変更登録なし。"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20261229_0_2137810358626812069",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2137810358626812069",
+    "postedAt": "2026-12-29T07:18:02.000Z",
+    "postText": "昼の部、沢山のご来店有難うございました。 夜の部、材料の兼ね合いで 17:30〜20:00頃までの営業となります。 ご予定の方、お早めにどうぞ！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          17.5,
+          20
+        ]
+      ],
+      "reason": "材料の兼ね合いのため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 材料の兼ね合いのため"
+  },
+  {
+    "id": "sns_post_nagoyaosone_20261230_0_2137812072830525828",
+    "shopId": "nagoyaosone",
+    "shopName": "名古屋大曽根店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_NGY/status/2137812072830525828",
+    "postedAt": "2026-12-29T07:24:51.000Z",
+    "postText": "本年もたくさんのお客様にご来店いただき、誠にありがとうございました。 おかげさまで、無事に本年の営業を終了いたしました。 年始は 1月7日（木）より通常営業 いたします。 来年も変わらぬご愛顧のほど、よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_routine_okinawa_2137811048900202611",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2137811048900202611",
+    "postedAt": "2026-12-29T07:20:47.000Z",
+    "postText": "また、年末のお持ち帰り豚につきましては、仕入れの都合により、ご予約の受付を終了させていただきます。  なお、お持ち帰り用の年越しそばは、本日夜の部も引き続きご予約を承っております。  ご希望のお客様は、店頭にてスタッフまでお声掛けください。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年末のお持ち帰り豚の予約受付終了および年越しそばの予約案内に関する投稿であり、店舗の営業時間の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_okinawa_20261229_0_2137809366254563550",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2137809366254563550",
+    "postedAt": "2026-12-29T07:14:06.000Z",
+    "postText": "大変ありがたいことに、本日はお持ち帰り用の豚が予想以上にご好評をいただき、夜の部でご提供する分がなくなってしまいました  急ぎ仕込みを行い、本日の夜の部は 17:30頃のオープンとさせていただきます  ご来店を予定されていたお客様にはご不便、ご迷惑をお掛けしてしまい、誠に申し訳ございません",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "hours": [
+        [
+          11,
+          14
+        ],
+        [
+          17.5,
+          20
+        ]
+      ],
+      "reason": "お持ち帰り用豚の仕込みのため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: お持ち帰り用豚の仕込みのため"
   }
 ]
