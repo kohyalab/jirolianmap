@@ -76535,5 +76535,50 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "くずれ豚の売り切れ報告のみであり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2137804578280403176",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2137804578280403176",
+    "postedAt": "2026-12-29T06:55:04.000Z",
+    "postText": "テイクアウト完売しました。 ありがとうございました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト完売報告のみのため、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_daily_koiwa_2137803487308304510",
+    "shopId": "koiwa",
+    "shopName": "小岩店",
+    "postSource": "x",
+    "postUrl": "https://x.com/koiwajiro/status/2137803487308304510",
+    "postedAt": "2026-12-29T06:50:44.000Z",
+    "postText": "追加メニュー、残りは豚ハーフ2本と味付き脂8個のみとなりました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sapporo_2137803925311115653",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2137803925311115653",
+    "postedAt": "2026-12-29T06:52:28.000Z",
+    "postText": "昼の部、沢山のご来店有難うございました。 夜の部、材料の兼ね合いで20時頃までの営業となります。 ご予定の方、お早めにどうぞ！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "夜の部の営業終了時刻に関するリアルタイム告知のため、変更登録なし。"
   }
 ]
