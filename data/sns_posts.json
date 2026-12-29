@@ -76864,5 +76864,62 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_koshigaya_20261230_0_2138013218614513883",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2138013218614513883",
+    "postedAt": "2026-12-29T20:44:08.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月30日(水)　年内最終日 10:00〜14:00LО ご来店お待ちしております🙇  12月31日(木)～1月3日(日) 冬休み☃  1月4日(月)より通常営業予定 よろしくお願いします🙇 https://t.co/44DfmqujZV",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5gkfvm7hq_y75VPyp3LYHY_ufJ9ZoplWBPyiQqN-u1KDqP4K_4k4-s4t8tuyOIDp3oTzFYUnGy_puxpuEQkbjuInajiD6BQ2i8WfMpDmkRAtWgDRtFib-xvWx3N4IpiifyDCvz3RJnJxNuaMc3iO_w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Dc_Xa3vN1u1PN_JTGhuH9CiYVFYI157ZrE3yVYcWWigAt8QFBw9gfY-39gLq9fHzj_NDRMkJPP7IHFoyQlK0szb0qTPg2S1eVBnAEAT__an077aI9ofDsKbpeEsbJzW3CsyccppLBo7f8csEGMhKtg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10,
+          14
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_koshigaya_20261231_1_2138013218614513883",
+    "shopId": "koshigaya",
+    "shopName": "越谷店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ksgy26/status/2138013218614513883",
+    "postedAt": "2026-12-29T20:44:08.000Z",
+    "postText": "おはようございます！ ラーメン二郎越谷店です！  12月30日(水)　年内最終日 10:00〜14:00LО ご来店お待ちしております🙇  12月31日(木)～1月3日(日) 冬休み☃  1月4日(月)より通常営業予定 よろしくお願いします🙇 https://t.co/44DfmqujZV",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-5gkfvm7hq_y75VPyp3LYHY_ufJ9ZoplWBPyiQqN-u1KDqP4K_4k4-s4t8tuyOIDp3oTzFYUnGy_puxpuEQkbjuInajiD6BQ2i8WfMpDmkRAtWgDRtFib-xvWx3N4IpiifyDCvz3RJnJxNuaMc3iO_w==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Dc_Xa3vN1u1PN_JTGhuH9CiYVFYI157ZrE3yVYcWWigAt8QFBw9gfY-39gLq9fHzj_NDRMkJPP7IHFoyQlK0szb0qTPg2S1eVBnAEAT__an077aI9ofDsKbpeEsbJzW3CsyccppLBo7f8csEGMhKtg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
