@@ -76785,5 +76785,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日分の営業終了告知のため、スケジュール変更なし"
+  },
+  {
+    "id": "sns_post_routine_kaminoge_2137878701614432755",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2137878701614432755",
+    "postedAt": "2026-12-29T11:49:36.000Z",
+    "postText": "申し訳ございません 豚が終わってしまいそうです 21時過ぎに終了となりそうです",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの売り切れ・早仕舞い告知のため、反映対象外"
+  },
+  {
+    "id": "sns_post_routine_kaminoge_2137878110700027963",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2137878110700027963",
+    "postedAt": "2026-12-29T11:47:16.000Z",
+    "postText": "明日12/30最終日　卵と烏龍茶売れ切れです　飲み物持ち込みOKです　ただし空の容器は持ち帰って下さい",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は売り切れ報告および持ち込みに関する案内であり、営業時間の変更は含まれていません。"
   }
 ]
