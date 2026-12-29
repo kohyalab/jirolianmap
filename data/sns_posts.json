@@ -76678,5 +76678,22 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: お持ち帰り用豚の仕込みのため"
+  },
+  {
+    "id": "sns_post_routine_okinawa_2137814541346173243",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2137814541346173243",
+    "postedAt": "2026-12-29T07:34:39.000Z",
+    "postText": "🍜｛ 因みにですが、本日夜の部材料が多く入っておりますので普段より濃厚な仕上がりになる見込みです。ご興味ある方は是非に。 ） https://t.co/eqSGKmj6Rs",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-dL1Hekse5dUyQi3mK35HYrId1kAq66mDe-vKHsFSjFbqznp_EM3Vrm4I5Bw-oGOa2dZSc_z12wNR9f4_8iSiHKG2NJWivbc6-TTMvofXrEP-j5s4VXm_vH5wOP7x1IOpubyrUJNRoRwFrWgx8TDmxg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常の営業報告（スープの仕込み状況）であり、臨時休業や営業時間変更の告知は含まれていません。"
   }
 ]
