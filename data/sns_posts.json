@@ -76755,5 +76755,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "材料切れによるリアルタイムの営業終了告知のため、変更なし。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2137863978852446273",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2137863978852446273",
+    "postedAt": "2026-12-29T10:51:06.000Z",
+    "postText": "明日探しに行かなくちゃ… https://t.co/fJHx8FGIoP",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的なつぶやきであり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2137862237184479277",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2137862237184479277",
+    "postedAt": "2026-12-29T10:44:11.000Z",
+    "postText": "本日、29日の営業は 只今にて終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日分の営業終了告知のため、スケジュール変更なし"
   }
 ]
