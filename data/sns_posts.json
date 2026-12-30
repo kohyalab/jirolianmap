@@ -77325,5 +77325,41 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2138138554421444962",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2138138554421444962",
+    "postedAt": "2026-12-30T05:02:10.000Z",
+    "postText": "いまいるひとでおわりです！ ごめんなさい！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_hitachinaka_2138144255906648377",
+    "shopId": "hitachinaka",
+    "shopName": "ひたちなか店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26_hitachinaka/status/2138144255906648377",
+    "postedAt": "2026-12-30T05:24:50.000Z",
+    "postText": "【暮れのご挨拶】  昨日で、年内の営業は終了いたしました。 長期休暇の片付けも終わり お休みいただきます。  最後の最後にまたエアコン壊れました。 と色々とありますが、ご来店いただきましたお客様、営業を支えてくださる取引先様・従業員の力があっての今です。  来年もよろしくお願いします！ https://t.co/HZdFgPA9RF",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-6B8eCzvlMIDtrfUEYQljd_8BlCSKDC-QlI4ysflp1mAkalXd9zkgNzubwUprW-m-BS5MsIq7WvrVRZkAa6QTCnCJ3I-HwZIYLLJQzLXJxx8k3r_d7AUAIzQFhHCy6QHZgNYziJjAaC7JnWi09roeHA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-S5Kwwgs1lWuCXd7MC0Xf3z-9Crhzk5UiESqKOwOrSe78I2mbqqOPnVQS-9Faem8HT0qO4WdxxmA2B__YIIUkNn_GLn2CovH15mGOzGJr21qnIh0hRV5vLh9IHTRcKeIvN53sARlplGAayeN-gvNlGg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vkk_dbjBboAba9K6ooogq6c44DHF-Dgx0E5yEOYla_VKTEamwjbohiSfqyb_pxd136XKhSDcMYXQZOTm1d5ox5P6N1WLx3Obq5DR14gX0g_WSOjRLMz_sOu_WCU8R1t3Ug8-8djhQyzAcnfNp-70QA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9jyUauHYMFkWct5apmnqXvLBZCvezeIQO2bwAMgSggUX4XPAEvZhWrPc_bm70sZsM9B8-1oDryNA3FHEt0jYIC-wTMRGqge6oEj2pMb4MmQOqv2tXIX6ZuF6dB-EAEkKXT3zN8gf8te_wBKrPL_QRg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-B0_0OjLBJNP6nEEKPZ_79aUxSqyBs_xRaC_oCN8qnJ7jgPHbzeKCGFAALLSdywzdyb2hGzC-4Mp4Z7vCpePwXtoubWDT86CMNEqrXhjltLqkAyEy-_VIv0FWlh6ZWs-9rLFqskrPw8cytyjet0uJQQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年内の営業終了に関する報告であり、新たな臨時休業や営業時間変更の告知ではないため反映不要。"
   }
 ]
