@@ -77556,5 +77556,43 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kameido_2138201106459300205",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2138201106459300205",
+    "postedAt": "2026-12-30T09:10:44.000Z",
+    "postText": "ブタは終了しました！麺とモヤシはまだあります！ https://t.co/hk9DYjiD1Q",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "ブタの売り切れ報告であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_asakuragaido_20261231_0_2138200024890888660",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2138200024890888660",
+    "postedAt": "2026-12-30T09:06:26.000Z",
+    "postText": "毎度ありがとうございます。 本年の営業は終了いたしました。 1/4(月)から通常営業いたします。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-30T09:32:56.341Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
