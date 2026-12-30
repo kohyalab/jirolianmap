@@ -77444,5 +77444,57 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 仕入れ搬入状況等を考慮したため"
+  },
+  {
+    "id": "sns_post_daily_kameido_2138175291059298739",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2138175291059298739",
+    "postedAt": "2026-12-30T07:28:09.000Z",
+    "postText": "手さげ袋は持参でお願いします🙇‍♂️ https://t.co/hk9DYjiD1Q",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kameido_2138174827307696430",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2138174827307696430",
+    "postedAt": "2026-12-30T07:26:18.000Z",
+    "postText": "お世話になってます。本日で年内の営業は終了しました！ありがとうございます🙇‍♂️材料が少し余ったため販売します！  ブタ約1本　¥2500 麺　約600g ¥500 もやし　4kg ¥500  ブタはそこまで多くありません。無くなり次第終了です。 掃除しながらのんびり販売してますので、よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年内営業終了の報告およびテイクアウト販売の告知であり、店内営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2138172547959251415",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2138172547959251415",
+    "postedAt": "2026-12-30T07:17:15.000Z",
+    "postText": "【ご予約済みのお客さまへ】 明日 ★12/31 9:30〜11:00 お客様控えを持ってお越し下さい。 ※お代は当日現金にてお願い致します。  ご予約ありがとうございました。 お待ち致しております♪  ※こちらもお出ししておきます笑  ※ご予約無し分も少しだけご用意できそうです。詳しくは明日ご案内致します https://t.co/hX1U0qR6Kj",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sRO-cyAxBQbQcsfRF0JjSxaganV8XdbOgA7oVVQ5uB0NXEaNMRyXZoLv8Pt6AQgynrBm4UYJy1A8wngX3UZf1FfJcyL5RLEi38nuTFHk-z2CpL4EC9qvclPF9HyDV9LNZeHBmbg_Y4KQJehQ4IZclg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1f-riKwXVZ5PVgrVtw0yxCXm9i1vp1R5PTqcy-CnXnQs7UGgRqmN751mtUnVmYbihTOYF7bAoq4erw4Xy7CZ81OIN2XYq_SOnfnc95w2W7A3Km1A6N4dzNTA-rfpn2Y2xnNWF_yexS8fOc5Bh-zVig==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ar9ho26HLBHaiDzsiIBaAOnbMyWbyt37CDo-12TD62jmNwTOsFWlVR7_CWkfyZEyZ710k0k87wXVLl2Sbc8bno8JjRDgWCIoIOGAf9FzltaBrZhQA-gRX5NKCdhTCzgFm6nQgio2Pf6fNhg66WKk7g==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-9NHQLwuCCkK5Cm1y23CUmkY6Jb7VjW51BSmdHzlG36pU9VHDHFG4FhnpU4jgzNAXDLssH5H3eYa_yDZgAf3gHcScH_tqxNCQ8q07WymeO2YdXdsbXcx8kGLa_cvFIXJl1XIQxNkD7ImbZejd1th8hA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-38qhpQkImme1keMY8AosUOfSNJeiNjRjY56o4dMt0TaU7K_W8GR8DBFalxOuAwDIYdOjcl8x_4dnHFR2kzhjjTBMc3SyTTEt7_dNd0bMa6d1pXP6HOS1GJB-V3QfhgmKdL0ECnvRd6gCUBfaSMmoUA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UltSxvoLMRqBe6O8lDuTVF2yH29Vg6P3H0ChS5b4skejQLHZbMfgpBLNkXwpV5cIC1VlFD88v2hkaXvdAok81FuSnQKaXuQi22Kd6wuRKhUf5IEqQgiqbFM5HC3nXM-fRB3_UhRiRnz0e_dnveEXvA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/31はテイクアウト販売のみの営業であり、店内営業は休業のため、営業時間の変更には該当しません。"
   }
 ]
