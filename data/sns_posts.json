@@ -77310,5 +77310,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しないため変更なし。"
+  },
+  {
+    "id": "sns_post_daily_shndaita_2138131019236782207",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2138131019236782207",
+    "postedAt": "2026-12-30T04:32:14.000Z",
+    "postText": "そろそろ切ると思うので 遠くからは向かわないでください！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
