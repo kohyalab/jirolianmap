@@ -76966,5 +76966,87 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_kameido_20261230_0_2138057948144472462",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2138057948144472462",
+    "postedAt": "2026-12-29T23:41:52.000Z",
+    "postText": "お世話になってます。本日年内最終営業日となります！お昼の部のみの営業ですのでご注意ください。キムチなど売り切れのものもあります、申し訳ありません。最終日もよろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_nishidai_20261230_0_2138056203209212056",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2138056203209212056",
+    "postedAt": "2026-12-29T23:34:56.000Z",
+    "postText": "おはようございます。年内最終営業 お待ちしております！ https://t.co/9kCJSqTQgo https://t.co/pmbTeVVcqe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UQjlAd25NaVQmoS9oSQhfGPEdA62KWmM8TalcPGGl02RqsDvb0QtNdHEkCNBOjrKdz11YxVkqEWCBpewBKpBbYGXQD9uhluNA9LWSKGX7MhbqPKbamKVHnoCmWEc7cbMe_gBpD66JUgi3MW9nXOEnA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-4Mj1rXG0uX2tvWU_pigJWABJZ6rTVdI4w6skp6cTDQuwjz5wNxk-LiJMCdwfy3kzlm_eAiEdpo1Fw8Rej6-lcXcB6d1lNZzxKAdF4oDaaIFmkQe0IZnQ4xyNI7t8QD0Cl6DlZeli8atcle--awvfpw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-l7bF-ylOXWEcm8jDzvwWmLyi_w8eISf_cIdOUy7-jB-bOtwV6gY9ZunamXfrPFs4YAEzMfubhrZ-IYIUQa1wk4uileii5JJlxsKgn3gC7QxcFAtfc4_40k6gEb_9K_qhNPNfAVqlPPh-lTeiT0nUmA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [],
+      "reason": "テイクアウト販売のみのため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: テイクアウト販売のみのため"
+  },
+  {
+    "id": "sns_post_nishidai_20261231_1_2138056203209212056",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2138056203209212056",
+    "postedAt": "2026-12-29T23:34:56.000Z",
+    "postText": "おはようございます。年内最終営業 お待ちしております！ https://t.co/9kCJSqTQgo https://t.co/pmbTeVVcqe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UQjlAd25NaVQmoS9oSQhfGPEdA62KWmM8TalcPGGl02RqsDvb0QtNdHEkCNBOjrKdz11YxVkqEWCBpewBKpBbYGXQD9uhluNA9LWSKGX7MhbqPKbamKVHnoCmWEc7cbMe_gBpD66JUgi3MW9nXOEnA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-4Mj1rXG0uX2tvWU_pigJWABJZ6rTVdI4w6skp6cTDQuwjz5wNxk-LiJMCdwfy3kzlm_eAiEdpo1Fw8Rej6-lcXcB6d1lNZzxKAdF4oDaaIFmkQe0IZnQ4xyNI7t8QD0Cl6DlZeli8atcle--awvfpw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-l7bF-ylOXWEcm8jDzvwWmLyi_w8eISf_cIdOUy7-jB-bOtwV6gY9ZunamXfrPFs4YAEzMfubhrZ-IYIUQa1wk4uileii5JJlxsKgn3gC7QxcFAtfc4_40k6gEb_9K_qhNPNfAVqlPPh-lTeiT0nUmA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
