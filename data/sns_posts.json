@@ -77496,5 +77496,50 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "12/31はテイクアウト販売のみの営業であり、店内営業は休業のため、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_nakayamaekimae_2138183561631211647",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2138183561631211647",
+    "postedAt": "2026-12-30T08:01:01.000Z",
+    "postText": "すみません、只今お並びの方で終了となります。 申し訳ありませんが、よろしくお願い致します。m(_ _)m",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの営業終了告知のため、変更なし"
+  },
+  {
+    "id": "sns_post_routine_nakayamaekimae_2138179727005561181",
+    "shopId": "nakayamaekimae",
+    "shopName": "中山駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/NKYMJIRO/status/2138179727005561181",
+    "postedAt": "2026-12-30T07:45:47.000Z",
+    "postText": "只今からテイクアウト販売します。 販売状況はなくなり次第またポスト致します。 並びによっては制限させて頂く場合があります。よろしくお願いします。m(._.)m",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売の告知であり、店舗の通常営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_shndaita_2138177017548066876",
+    "shopId": "shndaita",
+    "shopName": "環七新新代田店",
+    "postSource": "x",
+    "postUrl": "https://x.com/26shinshindaita/status/2138177017548066876",
+    "postedAt": "2026-12-30T07:35:01.000Z",
+    "postText": "ことしもお世話になりました！ また来年もよろしくお願いします！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年末の挨拶投稿であり、営業情報の変更は含まれていません。"
   }
 ]
