@@ -77078,5 +77078,35 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_daily_matsudo_2138077064695775627",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2138077064695775627",
+    "postedAt": "2026-12-30T00:57:50.000Z",
+    "postText": "早めに開けます。 よろしくお願いいたします。 https://t.co/KA63nklZyN",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kaminoge_2138071535793713252",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2138071535793713252",
+    "postedAt": "2026-12-30T00:35:52.000Z",
+    "postText": "本日麺玉残量は120玉です　並び次第で営業終了致します",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日分の麺玉残量告知およびリアルタイムの営業終了告知であり、営業時間の変更には該当しません。"
   }
 ]
