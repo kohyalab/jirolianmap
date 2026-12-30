@@ -77541,5 +77541,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "年末の挨拶投稿であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_daily_tachikawa_2138194743100367263",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2138194743100367263",
+    "postedAt": "2026-12-30T08:45:27.000Z",
+    "postText": "持ち帰りラーメン販売中 1セット2人前(普段と同じ)です。  大口注文をご希望の方はご相談ください。 　※現状5セット10人前とかは無理が…  持ち帰り豚は厳しさの中にあります。 https://t.co/cU4wvyE62e",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
