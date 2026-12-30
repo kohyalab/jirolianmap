@@ -77048,5 +77048,35 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_sapporo_20261230_0_2138063839275163667",
+    "shopId": "sapporo",
+    "shopName": "札幌店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sapporo_/status/2138063839275163667",
+    "postedAt": "2026-12-30T00:05:17.000Z",
+    "postText": "30日(水)本日10:30〜14:30[材料切れ次第終了] 2026最終営業日、宜しくお願い致します🍜  生憎の雪模様で、そこまでお待たせせずだとは思いますが、防寒対策バッチリでお願い致します。  ＊「持ち帰り豚」＊  薄く切るのを強く推すめ致します🍖 https://t.co/0mYsnXSmkx",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-zv6eXJinitkstdhD2M8rfxynaJlcxxlY9INwyVKK52RkXKOnB5BMd94F6X3pMGzFrYwPZYVZ7xtLV49v1xzeMXmeK0--At90QsD5HjwN_-vOps_60khl8nyXqFUwl83szuXOdk5MFdDBbir8FT5-vQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          10.5,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
