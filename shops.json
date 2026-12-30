@@ -2872,28 +2872,25 @@
         "startDate": "2026-12-12",
         "endDate": "2026-12-12",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2131284980068454566",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-11T07:31:32.057Z"
+        "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2131284980068454566"
       },
       {
         "startDate": "2026-12-17",
         "endDate": "2026-12-17",
         "hours": [],
         "reason": "都合により",
-        "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2133109551717327028",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-16T08:00:58.888Z"
+        "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2133109551717327028"
       },
       {
         "startDate": "2026-12-26",
         "endDate": "2026-12-26",
         "hours": [],
-        "reason": "",
-        "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2136611386012905591",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-26T00:01:42.936Z"
+        "sourceUrl": "https://x.com/jbc_ramen_jiro/status/2136611386012905591"
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-05",
+        "hours": []
       }
     ],
     "shiftsByDay": {
@@ -3139,7 +3136,6 @@
         "startDate": "2026-11-01",
         "endDate": "2026-11-02",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/Jiro_Yaenkaido2/status/2115429561446101084",
         "_isAiImported": true
       },
@@ -3147,7 +3143,6 @@
         "startDate": "2026-11-22",
         "endDate": "2026-11-25",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/Jiro_Yaenkaido2/status/2115429561446101084",
         "_isAiImported": true
       },
@@ -3160,13 +3155,12 @@
             15
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/Jiro_Yaenkaido2/status/2136839063370186989",
         "_isAiImported": true
       },
       {
         "startDate": "2026-12-28",
-        "endDate": "2026-12-31",
+        "endDate": "2027-01-05",
         "hours": [],
         "reason": "年末年始休み",
         "sourceUrl": "https://x.com/Jiro_Yaenkaido2/status/2127540879477162490",
@@ -6941,7 +6935,6 @@
         "startDate": "2026-10-13",
         "endDate": "2026-10-13",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/kwge26/status/2109796037225533469",
         "_isAiImported": true
       },
@@ -6949,7 +6942,6 @@
         "startDate": "2026-10-14",
         "endDate": "2026-10-14",
         "hours": [],
-        "reason": "",
         "sourceUrl": "https://x.com/kwge26/status/2109796037225533469",
         "_isAiImported": true
       },
@@ -6966,7 +6958,6 @@
             20
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/kwge26/status/2113066449048866968",
         "_isAiImported": true
       },
@@ -6987,9 +6978,23 @@
             14
           ]
         ],
-        "reason": "",
         "sourceUrl": "https://x.com/kwge26/status/2135896895205876184",
         "_isAiImported": true
+      },
+      {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-01",
+        "hours": []
+      },
+      {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14
+          ]
+        ]
       }
     ],
     "shiftsByDay": {
@@ -10753,10 +10758,7 @@
             20
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2132634312977862768",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-15T00:32:51.207Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2132634312977862768"
       },
       {
         "startDate": "2026-12-17",
@@ -10784,9 +10786,7 @@
           ]
         ],
         "reason": "もやし品切れによる仕入れのため",
-        "sourceUrl": "https://x.com/okinawa_jiro/status/2134889276899053779",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-21T06:03:07.595Z"
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2134889276899053779"
       },
       {
         "startDate": "2026-12-25",
@@ -10854,7 +10854,7 @@
           14
         ],
         [
-          17,
+          17.5,
           20
         ]
       ],
@@ -10864,7 +10864,7 @@
           14
         ],
         [
-          17,
+          17.5,
           20
         ]
       ],
@@ -10875,7 +10875,7 @@
           14
         ],
         [
-          17,
+          17.5,
           20
         ]
       ],
@@ -10885,7 +10885,7 @@
           14
         ],
         [
-          17,
+          17.5,
           20
         ]
       ],
