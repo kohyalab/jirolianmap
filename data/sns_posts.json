@@ -77689,5 +77689,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "変更なし"
+  },
+  {
+    "id": "sns_post_routine_kameido_2138303305721995342",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2138303305721995342",
+    "postedAt": "2026-12-30T15:56:50.000Z",
+    "postText": "@funatsukazuki お疲れ様でした！まさかふなつ先生と釣りをご一緒できることになるなんて想像してませんでした😅また来年もよろしくお願い致します🙇‍♂️良いお年をお過ごしください！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "該当なし"
   }
 ]
