@@ -2,6 +2,86 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_okinawa_20261229_0_2137809366254563550",
+      "timestamp": "2026-12-30T00:09:50.443Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2026-12-29T07:14:06.000Z",
+      "postText": "大変ありがたいことに、本日はお持ち帰り用の豚が予想以上にご好評をいただき、夜の部でご提供する分がなくなってしまいました  急ぎ仕込みを行い、本日の夜の部は 17:30頃のオープンとさせていただきます  ご来店を予定されていたお客様にはご不便、ご迷惑をお掛けしてしまい、誠に申し訳ございません",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: お持ち帰り用豚の仕込みのため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "reason": "お持ち帰り用豚の仕込みのため"
+      }
+    },
+    {
+      "id": "sns_post_fujisawa_20261230_0_2137822688391631124",
+      "timestamp": "2026-12-30T00:09:39.509Z",
+      "shopId": "fujisawa",
+      "shopName": "湘南藤沢店",
+      "postDate": "2026-12-29T08:07:02.000Z",
+      "postText": "いつもありがとうございます。  明日12月30日(水) 年内営業最終日  営業時間 朝9時〜21時 通し営業します。  ゆっくりやっておりますので、 是非よろしくお願いいたします。 https://t.co/89FAXIUzI4",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年内営業最終日のため",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            9,
+            21
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2026-12-30",
+        "hours": [
+          [
+            9,
+            21
+          ]
+        ],
+        "reason": "年内営業最終日のため"
+      }
+    },
+    {
       "id": "sns_post_tachikawa_20261231_0_2137710461617689067",
       "timestamp": "2026-12-29T06:07:04.345Z",
       "shopId": "tachikawa",
@@ -6356,58 +6436,6 @@
         "hours": [],
         "reason": ""
       }
-    },
-    {
-      "id": "sns_post_sapporo_20261216_2_2127293219520324078",
-      "timestamp": "2026-11-30T15:11:06.310Z",
-      "shopId": "sapporo",
-      "shopName": "札幌店",
-      "postDate": "2026-11-30T06:46:41.000Z",
-      "postText": "12月お休みのお知らせ  12月2日(水)終日休業 12月9日(水)終日休業 12月16日(水)終日休業 12月23日(水)終日休業  宜しくお願い致します。  年末年始の日程は、追ってお知らせ致します。",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "aiProposal": {
-        "type": "temporary_closure",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-16",
-        "hours": [],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "auto_apply_confirmed",
-      "finalDetails": {
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-16",
-        "hours": [],
-        "reason": ""
-      }
-    },
-    {
-      "id": "sns_post_sapporo_20261209_1_2127293219520324078",
-      "timestamp": "2026-11-30T15:11:06.308Z",
-      "shopId": "sapporo",
-      "shopName": "札幌店",
-      "postDate": "2026-11-30T06:46:41.000Z",
-      "postText": "12月お休みのお知らせ  12月2日(水)終日休業 12月9日(水)終日休業 12月16日(水)終日休業 12月23日(水)終日休業  宜しくお願い致します。  年末年始の日程は、追ってお知らせ致します。",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "aiProposal": {
-        "type": "temporary_closure",
-        "startDate": "2026-12-09",
-        "endDate": "2026-12-09",
-        "hours": [],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "auto_apply_confirmed",
-      "finalDetails": {
-        "startDate": "2026-12-09",
-        "endDate": "2026-12-09",
-        "hours": [],
-        "reason": ""
-      }
     }
   ],
   "evaluationStats": {
@@ -6417,6 +6445,16 @@
       "incorrect": 9
     },
     "byShop": {
+      "okinawa": {
+        "correct": 10,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "fujisawa": {
+        "correct": 5,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "tachikawa": {
         "correct": 3,
         "unnecessary": 0,
@@ -6532,18 +6570,8 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "okinawa": {
-        "correct": 9,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "nagoyaosone": {
         "correct": 8,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "fujisawa": {
-        "correct": 4,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6588,7 +6616,7 @@
         "incorrect": 1
       },
       "sapporo": {
-        "correct": 8,
+        "correct": 6,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6608,6 +6636,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-29T06:07:04.346Z"
+    "updatedAt": "2026-12-30T00:09:50.443Z"
   }
 }
