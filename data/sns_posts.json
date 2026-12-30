@@ -77235,5 +77235,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "材料切れによるリアルタイムの営業終了告知のため、スケジュール変更なし。"
+  },
+  {
+    "id": "sns_post_routine_matsudo_2138100711221285176",
+    "shopId": "matsudo",
+    "shopName": "松戸駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/matsudojiro3/status/2138100711221285176",
+    "postedAt": "2026-12-30T02:31:48.000Z",
+    "postText": "毎度ありがとうございます。あと15名様ぐらいで終了します。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの終了告知のため、営業スケジュールの変更なし。"
+  },
+  {
+    "id": "sns_post_daily_tachikawa_2138102563698520551",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2138102563698520551",
+    "postedAt": "2026-12-30T02:39:09.000Z",
+    "postText": "持ち帰りラーメンの容器がなくなりいったん終売です。 容器持参の方はお買い求めいただけます。 https://t.co/dHLn10644o",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
