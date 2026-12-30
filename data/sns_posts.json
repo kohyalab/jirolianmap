@@ -77220,5 +77220,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウトのみという誤情報の否定およびイートイン営業の告知であり、営業時間自体の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_kaminoge_2138096160179105993",
+    "shopId": "kaminoge",
+    "shopName": "上野毛店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kaminogeJiro/status/2138096160179105993",
+    "postedAt": "2026-12-30T02:13:43.000Z",
+    "postText": "材料切れにより、まもなく並びのお客様で終了となります。申し訳ありませんが宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "材料切れによるリアルタイムの営業終了告知のため、スケジュール変更なし。"
   }
 ]
