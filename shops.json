@@ -4511,14 +4511,13 @@
         "endDate": "2026-12-30",
         "hours": [
           [
-            11,
-            14.5
+            9,
+            21
           ]
         ],
-        "reason": "年末年始の営業変更",
-        "sourceUrl": "https://x.com/fujirow26/status/2134395281634652173",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-19T21:33:00.488Z"
+        "reason": "年内営業最終日のため",
+        "sourceUrl": "https://x.com/fujirow26/status/2137822688391631124",
+        "_isAiImported": true
       },
       {
         "startDate": "2026-12-31",
@@ -10790,6 +10789,23 @@
           ]
         ],
         "sourceUrl": "https://x.com/okinawa_jiro/status/2132247696262226322"
+      },
+      {
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "hours": [
+          [
+            11,
+            14
+          ],
+          [
+            17.5,
+            20
+          ]
+        ],
+        "reason": "お持ち帰り用豚の仕込みのため",
+        "sourceUrl": "https://x.com/okinawa_jiro/status/2137809366254563550",
+        "_isAiImported": true
       },
       {
         "startDate": "2026-12-30",
