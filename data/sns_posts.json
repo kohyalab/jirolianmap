@@ -77108,5 +77108,67 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日分の麺玉残量告知およびリアルタイムの営業終了告知であり、営業時間の変更には該当しません。"
+  },
+  {
+    "id": "sns_post_kyoto_20261230_0_2138083591540314123",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2138083591540314123",
+    "postedAt": "2026-12-30T01:23:46.000Z",
+    "postText": "おはようございます！本日お昼の部のみの営業です！ よっぽどの事にならない限り15時くらいまでに来ていただけたら大丈夫の気持ちです！  テイクアウト売り切れました！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_mention_sendai2_2138084924553060539",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2138084924553060539",
+    "postedAt": "2026-12-30T01:29:04.000Z",
+    "postText": "@mrpopo1841 そろそろサブバーン滑りたいですね",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2138084606473810038",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2138084606473810038",
+    "postedAt": "2026-12-30T01:27:48.000Z",
+    "postText": "おはようございます！！  最近ロケットナウ始めたのですが、配達員の方に 「宜しくお願いしまーす」 と声掛けるのですが、 無視してスッと行かれる人、ペコっとしてくれる人色んな方がいます。 よく考えたら宜しくお願いしますの返答って難しいよなと。  江戸時代の飛脚とかだったら、 https://t.co/Q3f0bwfaWK",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-UxcFfudbWJPKYNAdKOQEiztPfMyW7upIH4zjW5vSqMyMrZDzdQrcitQ1vRRn6-7XmD3hD5rICVuceQ78xe71xrqjjszHgErvM2ybslzZ8Ov5EWuCfyGGgfq2sS2o-HwO6w-vFKRYftTYAGkmyGipcg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bWVsfCOVGqiZ0rGG-ZkMmIURexoMTfqD6hwFFAC_eBFGWseTtC5CKH2JMO5tU4O_0vGg50SWluKCNO7MW6BLRScSyHkIPALtcMfty1EZNt4JICxUyErEB2j5_y0DHSqxTsTRXu67d96Ovw2LofferA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Nrfj6wHCfk4j-ENWqwgAuZrtInWEh-nYwm4GqVHNGT6VzDEIv7C-Sv1Dy648m6jMtT1NpA-FuPF3UfHUgSzq8gion8WRNalNTsE1B8BH8Ko2J8kgbahdz_w2fv5fws41LE_HPuWqi-g8AInaBzymFg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "日常投稿であり、営業時間の変更に関する言及はありません。"
   }
 ]
