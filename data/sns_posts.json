@@ -76531,8 +76531,8 @@
     "postText": "くずれ豚は売り切れました🐷",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "くずれ豚の売り切れ報告のみであり、営業時間の変更はありません。"
   },
@@ -76546,8 +76546,8 @@
     "postText": "テイクアウト完売しました。 ありがとうございました。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "テイクアウト完売報告のみのため、営業時間の変更はありません。"
   },
@@ -76561,8 +76561,8 @@
     "postText": "追加メニュー、残りは豚ハーフ2本と味付き脂8個のみとなりました。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -76576,8 +76576,8 @@
     "postText": "昼の部、沢山のご来店有難うございました。 夜の部、材料の兼ね合いで20時頃までの営業となります。 ご予定の方、お早めにどうぞ！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "夜の部の営業終了時刻に関するリアルタイム告知のため、変更登録なし。"
   },
@@ -76603,8 +76603,8 @@
       "reason": "材料の兼ね合いのため",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 材料の兼ね合いのため"
@@ -76626,8 +76626,8 @@
       "reason": "年末年始休業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
@@ -76642,8 +76642,8 @@
     "postText": "また、年末のお持ち帰り豚につきましては、仕入れの都合により、ご予約の受付を終了させていただきます。  なお、お持ち帰り用の年越しそばは、本日夜の部も引き続きご予約を承っております。  ご希望のお客様は、店頭にてスタッフまでお声掛けください。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "年末のお持ち帰り豚の予約受付終了および年越しそばの予約案内に関する投稿であり、店舗の営業時間の変更は含まれていません。"
   },
@@ -76673,8 +76673,8 @@
       "reason": "お持ち帰り用豚の仕込みのため",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: お持ち帰り用豚の仕込みのため"
@@ -76691,8 +76691,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-dL1Hekse5dUyQi3mK35HYrId1kAq66mDe-vKHsFSjFbqznp_EM3Vrm4I5Bw-oGOa2dZSc_z12wNR9f4_8iSiHKG2NJWivbc6-TTMvofXrEP-j5s4VXm_vH5wOP7x1IOpubyrUJNRoRwFrWgx8TDmxg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "日常の営業報告（スープの仕込み状況）であり、臨時休業や営業時間変更の告知は含まれていません。"
   },
@@ -76720,8 +76720,8 @@
       "reason": "年内営業最終日のため",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年内営業最終日のため"
@@ -76736,8 +76736,8 @@
     "postText": "本日、29日の 切り落としは売り切れました。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "切り落とし売り切れの報告であり、営業時間の変更はありません。"
   },
@@ -76751,8 +76751,8 @@
     "postText": "大変申し訳ございませんが材料切れのため、只今お並びの方をもって本日の営業を終了とさせていただきます。 これから来られる予定の方ごめんなさい",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "材料切れによるリアルタイムの営業終了告知のため、変更なし。"
   },
@@ -76766,8 +76766,8 @@
     "postText": "明日探しに行かなくちゃ… https://t.co/fJHx8FGIoP",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的なつぶやきであり、営業情報の変更に関する言及はありません。"
   },
@@ -76781,8 +76781,8 @@
     "postText": "本日、29日の営業は 只今にて終了しました。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "本日分の営業終了告知のため、スケジュール変更なし"
   },
@@ -76796,8 +76796,8 @@
     "postText": "申し訳ございません 豚が終わってしまいそうです 21時過ぎに終了となりそうです",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの売り切れ・早仕舞い告知のため、反映対象外"
   },
@@ -76811,8 +76811,8 @@
     "postText": "明日12/30最終日　卵と烏龍茶売れ切れです　飲み物持ち込みOKです　ただし空の容器は持ち帰って下さい",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は売り切れ報告および持ち込みに関する案内であり、営業時間の変更は含まれていません。"
   },
@@ -76826,8 +76826,8 @@
     "postText": "お並びの方で終了です 申し訳ございません",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
   },
@@ -76859,8 +76859,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
@@ -76890,8 +76890,8 @@
       "reason": "年末年始営業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -76916,8 +76916,8 @@
       "reason": "年末年始休業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
@@ -76932,8 +76932,8 @@
     "postText": "丁寧なご挨拶はご遠慮いただいて 良いお年を！だけでお願いします！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -76947,8 +76947,8 @@
     "postText": "きょうは年越しそば(ラーメン)だけです！ そば粉は使ってません！  材料の都合でいろいろいつもより増えません！  よろしくお願いします！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -76962,8 +76962,8 @@
     "postText": "2026年12月30日(水)  通常営業です！ 11:00～16:00くらいです！  よろしくお願いします！  ※住宅地なのでおしゃべりしないで待っててください",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "aiStatus": "no_change",
     "aiReason": "通常営業の案内であり、変更はありません。"
   },
@@ -76989,8 +76989,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -77016,8 +77016,8 @@
       "reason": "テイクアウト販売のみのため",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: テイクアウト販売のみのため"
@@ -77043,8 +77043,8 @@
       "reason": "年末年始休業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2026-12-30T00:10:08.393Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
