@@ -77280,5 +77280,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容はリアルタイムの営業終了報告であり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2138123633201745929",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2138123633201745929",
+    "postedAt": "2026-12-30T04:02:53.000Z",
+    "postText": "終了致します！ ありがとうございました！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_routine_hitotsubashi_2138130755666772392",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2138130755666772392",
+    "postedAt": "2026-12-30T04:31:11.000Z",
+    "postText": "本日の営業はお並びのお客様までで終了とさせて頂きます。申し訳ありませんが、よろしくお願いします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日の営業終了告知のみであり、臨時休業や営業時間変更には該当しないため変更なし。"
   }
 ]
