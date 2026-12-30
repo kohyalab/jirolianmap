@@ -77706,5 +77706,27 @@
     "processedAt": "2026-12-30T18:39:30.332Z",
     "aiStatus": "no_change",
     "aiReason": "該当なし"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2138399016241307862",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2138399016241307862",
+    "postedAt": "2026-12-30T22:17:09.000Z",
+    "postText": "［ご予約無し］ →ラーメンセット 1500円 ※10程度有り  →冷凍乱切りチャーシュー2000円 ※15程度有り  こちらを9:10頃から先着順にて販売致します。  よろしくお願い致します。 https://t.co/SxKeiLfWga https://t.co/w90n1deEbX",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-J0AWKyuXvFrN6czkM037ygWLgvFGCbgSs5XX3g0it9ldTSmzrhYK9KHFUZ0hkGTUfXQX0gb7iIRlyVRpEuQOBgOK8vf5Bs5WnzmPeS0fKEiwLKuDV3IauCHTC9_Vo8tBoYcbtLByu5-haXZerDiLEg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cEMDvUn2YbGYrpIJhucmLsdzkR_z7E2N73KJs8tdaQQ_JX1wof36iGUh_NbkCOuKOVwmtVm8n3Ukn6jjEf9X-zwSaaKmAouShvD4QeryMmXTnUhFLgvr827RLoYbaIYIe8p9YfdEgZq1hsCJL9x_dg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-P9XOTiAtlGj_JfP7lntDcvdql_OvdU-OpjmQkNAtW8DDIpaiosM-qjWjzeyJK7fKwJrG8X3_k7QEW9opa6TIp2GSljnv0gwoic72luh3RomM5Rab39sPqEj27n0yNpHOF9DhULKlmkseVv_OgEvtyw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-3Jpluctexpb2Cu7ra1eRv4mu7RuX--MV6z0-4G1RGYnLgVyhLq1gG7ZXqrSzDksW7_KckOdqg0lEduS-TIYgDXb8m6JStyeydQtpkpFtZ0PBMyVw75opbi9QrRfApgRvR3wIzyOMjTInE5CXhg_TNA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-KBTQVz4dV_DCNR6G5sh9XUu1DV64oPBvgTl8-jItcCFA562CzFnJH-TUKYtuEwPZfJJ3rGChTUOG88go7_mQrFvGyFWCKFNJY3nXAwjRjnUoyxelQBJEZpr3JgKWzWpqfpHq_fEvQu4vGHVRy7thNw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-VQNCAAx5s0n_up3zSg0N9zsVzCz8x-uymlWqVrqBU1HLaH7ebHaOe5_bT693KeBLhVv_6fDQ7azEqLbewffhT2GjVK0dCFv7RMPaMAa2U1RDgsXjDceTBNrZFOcO9lCh2inOVYAB6Uur6GvinS44qw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト商品の販売告知であり、店舗の営業時間の変更ではないため反映不要。"
   }
 ]
