@@ -77378,5 +77378,71 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "2026年の営業終了報告であり、既に登録済みの年末年始休業予定と合致するため変更なし。"
+  },
+  {
+    "id": "sns_post_okinawa_20261230_0_2138161605452116265",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2138161605452116265",
+    "postedAt": "2026-12-30T06:33:46.000Z",
+    "postText": "毎度の申し訳ございませんが、仕込みが間に合わないため、夜の部は17:30頃オープンとさせていただきます。  また、現在の仕入れ搬入状況等を考慮しまして、年明けの営業より夜の部は17:30オープンに変更いたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "hours": [
+        [
+          17.5,
+          20
+        ]
+      ],
+      "reason": "仕込みが間に合わないため",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 仕込みが間に合わないため"
+  },
+  {
+    "id": "sns_post_okinawa_20270101_1_2138161605452116265",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2138161605452116265",
+    "postedAt": "2026-12-30T06:33:46.000Z",
+    "postText": "毎度の申し訳ございませんが、仕込みが間に合わないため、夜の部は17:30頃オープンとさせていただきます。  また、現在の仕入れ搬入状況等を考慮しまして、年明けの営業より夜の部は17:30オープンに変更いたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "regular_schedule_change",
+      "startDate": "2027-01-01",
+      "endDate": "9999-12-31",
+      "hours": [
+        [
+          11,
+          14
+        ],
+        [
+          17.5,
+          20
+        ]
+      ],
+      "daysOfWeek": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "reason": "仕入れ搬入状況等を考慮したため",
+      "confidence": 0.95
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 仕入れ搬入状況等を考慮したため"
   }
 ]
