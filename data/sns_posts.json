@@ -77170,5 +77170,55 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "日常投稿であり、営業時間の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_tachikawa_2138089463750508741",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2138089463750508741",
+    "postedAt": "2026-12-30T01:47:06.000Z",
+    "postText": "12/30(水)昼・夜とも時間内売切れなし営業です！  昼11:00-14:30 夜17:00-21:30  持ち帰り1本豚や持ち帰りラーメン、数に限りがあります。 特に持ち帰りだけの場合、その瞬間の在庫次第でお出しできない可能性があります。 とりあえずお声をかけてみてください！ https://t.co/oppNGGAf0N",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-N2P0nPcVMcg6spZYFe3dA38rWtwIRLUA6RaH_HAuSX3NJCoD5dy0GwDSJbuRw97oT0YE9EDt9vZOTw82_xnB3ySFOmGCoqIpH8Lezt5bSDqp-Sek6PbBLP5JCBlLaFRc4SWc79qIPXUsxVY1Ak4HxA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "12/30(水)は通常通りの営業であり、変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_asakuragaido_2138090908478472201",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2138090908478472201",
+    "postedAt": "2026-12-30T01:52:51.000Z",
+    "postText": "本日通常営業！ 営業西鉄ストア様、西日本シティ銀行様、他店舗病院等駐車禁止 空いていても一般的なコインパーキングをご利用下さい。 グループの方は歩道を塞がず1列でお静かにお願いします。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日通常営業の報告であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_okinawa_2138089374265012598",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2138089374265012598",
+    "postedAt": "2026-12-30T01:46:45.000Z",
+    "postText": "毎度ありがとうございます  「12/30,31の夜の部はテイクアウトのみ」という誤った情報が出回っているようです  夜の部は、年越しそばのみとなりますがイートイン営業も行います  両日とも夜の部は、中太麺の全粒粉入り麺でご提供いたします  提供数には限りがございます 売り切れの際はご容赦ください https://t.co/IfrbnMsIJU",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-B9bFtfsp1VAOxb8bUXzxVhAEKl1sya1sQHawT4cU6levoXfRpQp_eRuaCkuGNsE7i7RTx65_emVbbBloIta6yQeQ_ySsdrngAiM0sBfJL31YWHlhJk3TuwsMEhkWU1L4_lG2PZQAnGMCQh6QhCJ-qg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-bNlPwzHlbgICuj1Wu4q4kJYDSc8ab4ZuVtB1Squ8meNt3ze7_Ll80hvJoQ5CpRuQxAjLXZeLVVkyzoi_NDbGF2toI6FB4Gh8U503fFcDegv4FxGoLsYMDaxoMBYNztQTeyWek_cde2LGqhEh4LKvHw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウトのみという誤情報の否定およびイートイン営業の告知であり、営業時間自体の変更ではないため反映不要。"
   }
 ]
