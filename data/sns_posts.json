@@ -77728,5 +77728,108 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウト商品の販売告知であり、店舗の営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2138419003483934785",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2138419003483934785",
+    "postedAt": "2026-12-30T23:36:34.000Z",
+    "postText": "※失礼致しました。 →9:10から販売ではなく、予約無しのお客様は9:40から販売の間違いでございます。 訂正させて頂きます。 申し訳ございません💦💦 https://t.co/OTww0EB0XK",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は販売開始時刻の訂正に関するものであり、店舗の営業時間変更や臨時休業には該当しません。"
+  },
+  {
+    "id": "sns_post_ikuta_20261231_0_2138418562700378247",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2138418562700378247",
+    "postedAt": "2026-12-30T23:34:49.000Z",
+    "postText": "本日 発汗（ピリ辛ラーメン）やります🔥 ※一般的なキムチ程度の辛さなのでキムチの辛さが大丈夫なら食べれると思います。  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/o0Bc3wpkWe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-30knobWTqPY_LfIiYvgfyrYqi1gfPHl2lRnmgTDYIleBaGApwkOejxz3blBs3jZyubjHXzb-jPLCccNeKrTtauquZ01CTm22RmajvFC7QRAvh_CQwBZvbNmSW1xWA3iYqA6RiS3NgYLRBB2Mit4lgA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Qo5P9DKK9qhkmN3jDGy813ZBGXLdDSsSi-9VqwPK-6MoLERZx7mI1MuP0m2otc11IOIKU78jgNPcNQOJhIdxBve8BravaJH25p-qfIeRZr7pZy0JRrONDPfjvjaFhV7TyzOA6yGliwyHVvRSQohFDg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_ikuta_20270101_1_2138418562700378247",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2138418562700378247",
+    "postedAt": "2026-12-30T23:34:49.000Z",
+    "postText": "本日 発汗（ピリ辛ラーメン）やります🔥 ※一般的なキムチ程度の辛さなのでキムチの辛さが大丈夫なら食べれると思います。  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/o0Bc3wpkWe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-30knobWTqPY_LfIiYvgfyrYqi1gfPHl2lRnmgTDYIleBaGApwkOejxz3blBs3jZyubjHXzb-jPLCccNeKrTtauquZ01CTm22RmajvFC7QRAvh_CQwBZvbNmSW1xWA3iYqA6RiS3NgYLRBB2Mit4lgA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Qo5P9DKK9qhkmN3jDGy813ZBGXLdDSsSi-9VqwPK-6MoLERZx7mI1MuP0m2otc11IOIKU78jgNPcNQOJhIdxBve8BravaJH25p-qfIeRZr7pZy0JRrONDPfjvjaFhV7TyzOA6yGliwyHVvRSQohFDg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20270104_2_2138418562700378247",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2138418562700378247",
+    "postedAt": "2026-12-30T23:34:49.000Z",
+    "postText": "本日 発汗（ピリ辛ラーメン）やります🔥 ※一般的なキムチ程度の辛さなのでキムチの辛さが大丈夫なら食べれると思います。  【営業時間のお知らせ】 28日(月)〜3日(日)はお昼営業のみです（11〜15時）夜の営業はありませんのでお気をつけください。  年末年始も宣告なしです！ よろしくお願いします！ https://t.co/o0Bc3wpkWe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-30knobWTqPY_LfIiYvgfyrYqi1gfPHl2lRnmgTDYIleBaGApwkOejxz3blBs3jZyubjHXzb-jPLCccNeKrTtauquZ01CTm22RmajvFC7QRAvh_CQwBZvbNmSW1xWA3iYqA6RiS3NgYLRBB2Mit4lgA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Qo5P9DKK9qhkmN3jDGy813ZBGXLdDSsSi-9VqwPK-6MoLERZx7mI1MuP0m2otc11IOIKU78jgNPcNQOJhIdxBve8BravaJH25p-qfIeRZr7pZy0JRrONDPfjvjaFhV7TyzOA6yGliwyHVvRSQohFDg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
