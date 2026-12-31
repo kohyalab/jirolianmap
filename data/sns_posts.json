@@ -78089,5 +78089,115 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_sagamiohno_20270101_0_2138524455475568969",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2138524455475568969",
+    "postedAt": "2026-12-31T06:35:36.000Z",
+    "postText": "【満員御礼】  お陰様で本年の営業が全て終了致しました。  ご来店を頂き誠に有難うございました。  来年も美味しいラーメンをお出しできるよう従業員一同、頑張って参ります。  来年も宜しくお願い致します。  新年は1月7日（木）より営業致します。  ラーメン二郎 相模大野店 https://t.co/zFEBaOyXXs",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-URHtj1nrWWN7fcfbNEi5wh9VzpOTAEmI-7DcQjvytP91ahNj_F_KyEzo1l3t0XpQy3vjpdPqEiAsB1Hd2bWEZL42l2DyA-2--XCQbhUfyNbYdKMgxlx8YFH3d9NY3OKST1HhyzrcImQ3XlwPJTbQTg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cTiSRaHwcSusbknOWQNn4HJBhdhAAKDS17zW_nLwIJTIT-Lmx6tgdIB90f0wqWF1j0srJRghFjuhinudfdWvyHDW4bAk-fDuin4PiE-CFpK3WiFrgz36cIFSoOjCRWtpaN-Tf3VyizJbILlmir-vOQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-SEvsENjMclQZ3UDKN0CW6BkvUg6np7lKENtJeCQbTedTXDsTe0gShbxtN2K1DgL5OhDHSgBTTKHv5xaC4S0mJezp4KCTpIXpV9J-S24sByYV7f8Flu5B5YIxNfttBoxMlWkGMozoBbysMshRp8PJAw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--hjrOsp__LubflyBRUXpb_AADEQouct-an1GrZaFn2DwDNJ2vt5tk7A8_4zmPBQtPz8Nm4_ZLUcI6SV74nW8j_0j_5CczqnBgwkCreefgJntP9aARPnghSP04casqtl2RFUZg3YEg9AzVmQHDRv-Bg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Sljhxw38S-QZB7hCI7kUZYpKvaaLFH4VfCTDViREZDvX2jIAgknp3UlajWFxQOfu9NakF2TsQ76d6Vw7BRON3rXCXRpMFf7CzntMWDwHhy976uNNP9cQhndmm8vxtRrM7R9hZEN_Eg-wvP6BA1DupQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-J2VKcgPS4VZT8LQPlmBLbi0Fn4SCqr80-1SOEZmKzlTKcTrQnmIMwveGukFS8su-xkXvFUjIg-dffKioiUqcNcmSO-hGjR7LhK7h9DYHrUmqC9zZdAUJFCi2KFU3YL6OWNM66j-8neW4JjhRaFk_2w=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20261230_0_2138525995523289351",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2138525995523289351",
+    "postedAt": "2026-12-31T06:41:43.000Z",
+    "postText": "今年も大変お世話になりました。  臨休多くてすみません。。 来年もどうぞよろしくお願い致します🙇 https://t.co/S9j9qLyvRw",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2v0lJFLP8Y5XLDjWCAzmxD6d8MZ8zhgL1I6SThijWwLKYqpqgWEWkqJ3-PeZOlwFjBv3NleAK_HbscGiGvRf1EYpJgQYzDwQZZAHNYC3Kb43J6u38qX7lCvdWJkZdZPn-LsT-gj0NttXLD1M2AjxfA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-01",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20270102_1_2138525995523289351",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2138525995523289351",
+    "postedAt": "2026-12-31T06:41:43.000Z",
+    "postText": "今年も大変お世話になりました。  臨休多くてすみません。。 来年もどうぞよろしくお願い致します🙇 https://t.co/S9j9qLyvRw",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2v0lJFLP8Y5XLDjWCAzmxD6d8MZ8zhgL1I6SThijWwLKYqpqgWEWkqJ3-PeZOlwFjBv3NleAK_HbscGiGvRf1EYpJgQYzDwQZZAHNYC3Kb43J6u38qX7lCvdWJkZdZPn-LsT-gj0NttXLD1M2AjxfA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_omiyakoenekimae_20270104_2_2138525995523289351",
+    "shopId": "omiyakoenekimae",
+    "shopName": "大宮公園駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/omiyapark26/status/2138525995523289351",
+    "postedAt": "2026-12-31T06:41:43.000Z",
+    "postText": "今年も大変お世話になりました。  臨休多くてすみません。。 来年もどうぞよろしくお願い致します🙇 https://t.co/S9j9qLyvRw",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2v0lJFLP8Y5XLDjWCAzmxD6d8MZ8zhgL1I6SThijWwLKYqpqgWEWkqJ3-PeZOlwFjBv3NleAK_HbscGiGvRf1EYpJgQYzDwQZZAHNYC3Kb43J6u38qX7lCvdWJkZdZPn-LsT-gj0NttXLD1M2AjxfA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-06",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始休業"
   }
 ]
