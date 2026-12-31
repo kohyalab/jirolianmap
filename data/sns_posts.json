@@ -77919,5 +77919,85 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日も通常通り営業する旨の投稿であり、営業時間の変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_hitotsubashi_2138459681228267951",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2138459681228267951",
+    "postedAt": "2026-12-31T02:18:13.000Z",
+    "postText": "お並びのお客様が多数の為、只今の時間よりお並びを制限させて頂きます。並べるような状態になりましたら、またツイートさせて頂ければと思います。よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの並び制限に関する投稿であり、営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_daily_sendai2_2138462210532000249",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2138462210532000249",
+    "postedAt": "2026-12-31T02:28:16.000Z",
+    "postText": "https://t.co/Axdj739OVA  年末早々に感動したので置いておきます！ こんな事言える高校生になりたい人生でした！！  良いお年を！！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_daily_sendai2_2138460683746574766",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2138460683746574766",
+    "postedAt": "2026-12-31T02:22:12.000Z",
+    "postText": "https://t.co/Axdj739OVA  年末早々に感動したので置いておきます！ 良いお年を！！！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2138459182340997385",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2138459182340997385",
+    "postedAt": "2026-12-31T02:16:14.000Z",
+    "postText": "今年も一年ありがとうございました！！ 昨日で今年の営業は終了です！！ 一年を振り返るような文を書こうと思ったのですが、まだやる事があり、店なうなのでご挨拶だけで失礼いたします！  来年も宜しくお願いいたします！！  2日より通常営業です！！ https://t.co/CvKwY4gswa",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-vz1E-R856xyF_8Wbz6swZCqjhpd9fqMC2fK9dukSckLTvIW7Pxka5eRwM7FJEMlgHqYA2p-dC3KvrBecf-WCRY30rhETznXdZ1HdLiIKArEVC9YgbzWmMU1BWoa1KPamrriSD4KPnmawjJFE0MH1xg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年内営業終了および年始の通常営業開始の告知であり、具体的な臨時休業や時間変更のスケジュール変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_okinawa_2138457719493550535",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2138457719493550535",
+    "postedAt": "2026-12-31T02:10:25.000Z",
+    "postText": "先ほどの投稿に誤りがございました。  全粒粉の年越しそばは、おかげさまで売り切れとなりました。  本日はもやしが入荷いたしましたので、夜の部もラーメンを通常どおりご提供いたします！ あわせて、青唐辛子も入荷しております。  今年の食べ納めに、ぜひお越しください🍜 https://t.co/dWEY3Qfe4L",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kFKaOYBr1b1918JhK86wCRMOP_QpdQ4bbK2eGH5usi2GsyskWZdzZQAZAJ8Ep0IPwQdZLcNVzUbd9h1jYGGKUaHml00K37_V6V9gpxwO8iRLkzB7yVX4W6qhsEqa-zP2wX4skY0dp5fy9TN4gJG2uw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--MsII6oSHCmk-4dqXhErV0I-DeccPLVmcGOR9QcJdW56bDx5tOFYwASRRTWCV4PdIcc6ptA0Zsbz_XQIzJgvas3ZxJPfsiA7Z9xZnv8vEZ53SWKAuTNi362rCsLLrtXT28oVQTi-EOF0cHokwenk1w=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "通常営業の案内および限定トッピングの告知であり、営業時間の変更はありません。"
   }
 ]
