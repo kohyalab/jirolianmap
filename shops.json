@@ -9619,6 +9619,24 @@
         "sourceUrl": "https://x.com/ikuta_jiro/status/2134209007833559548",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-19T09:03:05.696Z"
+      },
+      {
+        "startDate": "2027-01-14",
+        "endDate": "2027-01-14",
+        "hours": [],
+        "reason": "都合により",
+        "sourceUrl": "https://x.com/ikuta_jiro/status/2138628178298142823",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-31T13:32:47.346Z"
+      },
+      {
+        "startDate": "2027-01-26",
+        "endDate": "2027-01-26",
+        "hours": [],
+        "reason": "都合により",
+        "sourceUrl": "https://x.com/ikuta_jiro/status/2138628178298142823",
+        "autoApplied": true,
+        "autoAppliedAt": "2026-12-31T13:32:47.360Z"
       }
     ],
     "shiftsByDay": {

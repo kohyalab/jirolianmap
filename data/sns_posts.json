@@ -78229,5 +78229,110 @@
     "processedAt": "2026-12-31T13:30:53.439Z",
     "aiStatus": "no_change",
     "aiReason": "年末の挨拶投稿であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_ikuta_20270101_0_2138628178298142823",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2138628178298142823",
+    "postedAt": "2026-12-31T13:27:46.000Z",
+    "postText": "1月の予定です。水曜定休日。 1日(金)昼営業のみ🟢 2日(土)昼営業のみ🟢 3日(日)昼営業のみ🟢 4日(月)、14日(木)、26日(火)は都合によりお休みになります。  今年もたくさんのお客様にご来店いただきありがとうございました。 来年もラーメン二郎生田駅前店をよろしくお願いします。 良いお年を！ https://t.co/Hib9TaK8fS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mBmn7SlhfnUsTixn0QYL-DJVI8Wbo-ue8NLi4dfBaJwXkP-xgDr4rwULCWhed-DyoftwELdhNXuRkvuW3JZt50NEFczsyEarzzlPom_Qs-Enqr_jcyLStZnY3ezXUuOJA5LBitWGEyNteqar0sBgGQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20270104_1_2138628178298142823",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2138628178298142823",
+    "postedAt": "2026-12-31T13:27:46.000Z",
+    "postText": "1月の予定です。水曜定休日。 1日(金)昼営業のみ🟢 2日(土)昼営業のみ🟢 3日(日)昼営業のみ🟢 4日(月)、14日(木)、26日(火)は都合によりお休みになります。  今年もたくさんのお客様にご来店いただきありがとうございました。 来年もラーメン二郎生田駅前店をよろしくお願いします。 良いお年を！ https://t.co/Hib9TaK8fS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mBmn7SlhfnUsTixn0QYL-DJVI8Wbo-ue8NLi4dfBaJwXkP-xgDr4rwULCWhed-DyoftwELdhNXuRkvuW3JZt50NEFczsyEarzzlPom_Qs-Enqr_jcyLStZnY3ezXUuOJA5LBitWGEyNteqar0sBgGQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "都合により",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 都合により"
+  },
+  {
+    "id": "sns_post_ikuta_20270114_2_2138628178298142823",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2138628178298142823",
+    "postedAt": "2026-12-31T13:27:46.000Z",
+    "postText": "1月の予定です。水曜定休日。 1日(金)昼営業のみ🟢 2日(土)昼営業のみ🟢 3日(日)昼営業のみ🟢 4日(月)、14日(木)、26日(火)は都合によりお休みになります。  今年もたくさんのお客様にご来店いただきありがとうございました。 来年もラーメン二郎生田駅前店をよろしくお願いします。 良いお年を！ https://t.co/Hib9TaK8fS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mBmn7SlhfnUsTixn0QYL-DJVI8Wbo-ue8NLi4dfBaJwXkP-xgDr4rwULCWhed-DyoftwELdhNXuRkvuW3JZt50NEFczsyEarzzlPom_Qs-Enqr_jcyLStZnY3ezXUuOJA5LBitWGEyNteqar0sBgGQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-14",
+      "hours": [],
+      "reason": "都合により",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-31T13:32:47.346Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 都合により"
+  },
+  {
+    "id": "sns_post_ikuta_20270126_3_2138628178298142823",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2138628178298142823",
+    "postedAt": "2026-12-31T13:27:46.000Z",
+    "postText": "1月の予定です。水曜定休日。 1日(金)昼営業のみ🟢 2日(土)昼営業のみ🟢 3日(日)昼営業のみ🟢 4日(月)、14日(木)、26日(火)は都合によりお休みになります。  今年もたくさんのお客様にご来店いただきありがとうございました。 来年もラーメン二郎生田駅前店をよろしくお願いします。 良いお年を！ https://t.co/Hib9TaK8fS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-mBmn7SlhfnUsTixn0QYL-DJVI8Wbo-ue8NLi4dfBaJwXkP-xgDr4rwULCWhed-DyoftwELdhNXuRkvuW3JZt50NEFczsyEarzzlPom_Qs-Enqr_jcyLStZnY3ezXUuOJA5LBitWGEyNteqar0sBgGQ=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-26",
+      "endDate": "2027-01-26",
+      "hours": [],
+      "reason": "都合により",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2026-12-31T13:32:47.360Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 都合により"
   }
 ]
