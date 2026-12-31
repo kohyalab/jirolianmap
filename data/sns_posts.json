@@ -78214,5 +78214,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "年内の営業終了に関する挨拶であり、営業スケジュールの変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2138599240230465589",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2138599240230465589",
+    "postedAt": "2026-12-31T11:32:46.000Z",
+    "postText": "今年も残すところ わずかとなりました 今年も関内店にとって 色々とありましたが スタッフ一同怪我なく 無事に過ごせる事が出来ました 来年も色々有るかとは 思いますが皆んなで楽しく 過ごせればと思います。 今年一年お世話になりました 来年もどうぞ宜しくお願いします 良いお年をお迎えください",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年末の挨拶投稿であり、営業情報の変更は含まれていません。"
   }
 ]
