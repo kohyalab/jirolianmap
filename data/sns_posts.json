@@ -78367,5 +78367,37 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウト販売（食材販売）の告知であり、店舗の通常営業時間の変更ではないため反映対象外。"
+  },
+  {
+    "id": "sns_post_mention_kameido_2138658042749325340",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2138658042749325340",
+    "postedAt": "2026-12-31T15:26:26.000Z",
+    "postText": "@funatsukazuki 明けましておめでとうございます✨本年もよろしくお願い致します🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_kameido_2138657162188738693",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2138657162188738693",
+    "postedAt": "2026-12-31T15:22:56.000Z",
+    "postText": "ベイブレードやってたら新年になってました笑 あけましておめでとうございます🙇‍♂️ https://t.co/6vsfIIfUqv",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BK3t6ozlSN5-UR6uzxrMn88ccUUAWUMac2Er66SO78HXPoxaMihZzZLmq_FOciqvIxhqN6WsBwprhbasFxxrsPIkXYk09Nmf7DyWpp0yAvfe-618RjUljmWMSvwr-Hu8bOmqsaX1OhiQ--iL3qVKdg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する言及はありません。"
   }
 ]
