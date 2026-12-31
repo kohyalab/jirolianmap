@@ -78334,5 +78334,38 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 都合により"
+  },
+  {
+    "id": "sns_post_routine_kameido_2138637489892143577",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2138637489892143577",
+    "postedAt": "2026-12-31T14:04:46.000Z",
+    "postText": "本日コミケに参加させていただきました。ありがたい話で色々な人から声をかけていただきました！来年島二郎できるかわかりませんがコミケにはまた参加させていただこうと思います。 皆さん本年は大変お世話になりました、来年もよろしくお願い致します！ https://t.co/HaPkHuf7hn",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-87aMJXv3m34OssfxjjysFI2pIk4ZFXFCA2ZF54rPxLTNVheeInxA5gBfnzNTWfT8F2DQIH0JbPJlxMXgyCa_l8yLg9no8Qhrgihlr_38sz6ChmxfM9769Otz2jsVfVm3COhv_jjRwYAZEczZXYlLMw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FGqJ8WNMN-Hi20k2sSS8By2InYCN3lTJd2WuCeQUoEuaz0q8o6JDUI8ywy-qG6Z0oUgsgUAk8Aoe5uc-kjRdn08qGPrCqW9WwUEmRoxVK1WsS4rRtNIFBla_jxEctoJpej4kCj6q_mmK-bqmahGGvw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "コミケ参加に関する日常投稿であり、営業情報の変更は含まれていません。"
+  },
+  {
+    "id": "sns_post_routine_hitotsubashi_2138638769347772725",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2138638769347772725",
+    "postedAt": "2026-12-31T14:09:51.000Z",
+    "postText": "1/1(金)の12時頃から、余った食材の販売を行います。  ・麺（300g入り）100円／60玉程度 ・豚 100gあたり200円（100円未満切り捨て）／20本程度 ・もやし 無料  こちらのツイートが削除され次第、販売終了となります。 食材が残っている場合も、開始から最大2時間程度で終了する予定です。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウト販売（食材販売）の告知であり、店舗の通常営業時間の変更ではないため反映対象外。"
   }
 ]
