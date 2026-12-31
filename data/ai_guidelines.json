@@ -2,6 +2,32 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_omiyakoenekimae_20261230_0_2138525995523289351",
+      "timestamp": "2026-12-31T13:28:55.202Z",
+      "shopId": "omiyakoenekimae",
+      "shopName": "大宮公園駅前店",
+      "postDate": "2026-12-31T06:41:43.000Z",
+      "postText": "今年も大変お世話になりました。  臨休多くてすみません。。 来年もどうぞよろしくお願い致します🙇 https://t.co/S9j9qLyvRw",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始休業",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-01",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "exact_apply",
+      "finalDetails": {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-01",
+        "hours": [],
+        "reason": "年末年始休業"
+      }
+    },
+    {
       "id": "sns_post_asakuragaido_20261231_0_2138200024890888660",
       "timestamp": "2026-12-30T18:30:42.981Z",
       "shopId": "asakuragaido",
@@ -6400,42 +6426,6 @@
         ],
         "reason": ""
       }
-    },
-    {
-      "id": "sns_post_aizuwakamatsu_20261206_1_2127378223579476411",
-      "timestamp": "2026-11-30T15:11:06.315Z",
-      "shopId": "aizuwakamatsu",
-      "shopName": "会津若松駅前店",
-      "postDate": "2026-11-30T12:24:27.000Z",
-      "postText": "毎度ありがとうございます。 12月の予定です。 クリスマス限定やります！ 詳細は後日X&Instagramでお知らせします！ よろしくお願いいたしますm(__)m https://t.co/ckOOpVhzSv",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "aiProposal": {
-        "type": "special_open",
-        "startDate": "2026-12-06",
-        "endDate": "2026-12-06",
-        "hours": [
-          [
-            11,
-            15
-          ]
-        ],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "auto_apply_confirmed",
-      "finalDetails": {
-        "startDate": "2026-12-06",
-        "endDate": "2026-12-06",
-        "hours": [
-          [
-            11,
-            15
-          ]
-        ],
-        "reason": ""
-      }
     }
   ],
   "evaluationStats": {
@@ -6445,6 +6435,11 @@
       "incorrect": 9
     },
     "byShop": {
+      "omiyakoenekimae": {
+        "correct": 9,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "asakuragaido": {
         "correct": 8,
         "unnecessary": 0,
@@ -6506,7 +6501,7 @@
         "incorrect": 0
       },
       "aizuwakamatsu": {
-        "correct": 3,
+        "correct": 2,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6542,11 +6537,6 @@
       },
       "kannai": {
         "correct": 7,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "omiyakoenekimae": {
-        "correct": 8,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6636,6 +6626,6 @@
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-30T18:30:42.981Z"
+    "updatedAt": "2026-12-31T13:28:55.210Z"
   }
 }
