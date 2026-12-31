@@ -78059,5 +78059,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの営業終了告知のため、反映対象外"
+  },
+  {
+    "id": "sns_post_routine_nishidai_2138508630001651795",
+    "shopId": "nishidai",
+    "shopName": "西台駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_nishidai/status/2138508630001651795",
+    "postedAt": "2026-12-31T05:32:43.000Z",
+    "postText": "@sevenearlypro 今年も大変お世話になりました。 セブンフードさんのおかげで安定した 業務が出来ています。 ありがとうございます。  来年もどうぞよろしくお願いいたします。  ラーメン二郎西台駅前店 藤澤　博",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "年末の挨拶投稿であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_daily_okinawa_2138515373037404246",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2138515373037404246",
+    "postedAt": "2026-12-31T05:59:31.000Z",
+    "postText": "お持ち帰り年越しそばですが、 キャンセルが出たため、若干ですが当日分がございます。 店頭スタッフまで直接お声掛けください。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
