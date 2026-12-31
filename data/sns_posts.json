@@ -78416,5 +78416,30 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は新年の挨拶であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_yaen2_20270101_0_2138683459333923260",
+    "shopId": "yaen2",
+    "shopName": "八王子野猿街道店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/Jiro_Yaenkaido2/status/2138683459333923260",
+    "postedAt": "2026-12-31T17:07:26.000Z",
+    "postText": "明けましておめでとうございます 今年もよろしくお願いします！ ６日から営業します！😃 https://t.co/ropbOPWGFH",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ln_zfLcdAO1WWL8IQyAuXU9B3WnVYXaZx2_Ks0zUBZVR_v6IhiOsp-MnGWnss-ceCgBrqAZKQ452GL7dmoQM_6mpfooL0HeYqedRDkRCnMr6BYwi399nBKzO0Fl8_GZw526jz_1FMArfxUwH-7UwWA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-05",
+      "hours": [],
+      "reason": "年末年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
