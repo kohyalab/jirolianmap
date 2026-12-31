@@ -8634,6 +8634,14 @@
         ]
       },
       {
+        "startDate": "2026-12-30",
+        "endDate": "2027-01-01",
+        "hours": [],
+        "reason": "年末年始休業",
+        "sourceUrl": "https://x.com/omiyapark26/status/2138525995523289351",
+        "_isAiImported": true
+      },
+      {
         "startDate": "2027-01-01",
         "endDate": "2027-01-01",
         "hours": []
