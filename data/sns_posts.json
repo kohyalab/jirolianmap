@@ -78029,5 +78029,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業再開の報告であり、具体的な臨時休業や営業時間変更の告知ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_routine_kotakibashi_2138504338096181400",
+    "shopId": "kotakibashi",
+    "shopName": "新宿小滝橋通り店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_otakibasi/status/2138504338096181400",
+    "postedAt": "2026-12-31T05:15:40.000Z",
+    "postText": "本日売り切れの為、 営業終了しました。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日売り切れによるリアルタイム営業終了の報告であり、臨時休業や営業時間変更には該当しません。"
+  },
+  {
+    "id": "sns_post_routine_hitotsubashi_2138505272746451268",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2138505272746451268",
+    "postedAt": "2026-12-31T05:19:23.000Z",
+    "postText": "15時にご来店された方まではご提供できますので、よろしくお願いいたします",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "リアルタイムの営業終了告知のため、反映対象外"
   }
 ]
