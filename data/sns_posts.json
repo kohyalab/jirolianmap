@@ -78399,5 +78399,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_kannai_2138675106553688109",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2138675106553688109",
+    "postedAt": "2026-12-31T16:34:14.000Z",
+    "postText": "本年も宜しくお願いします https://t.co/6cVbegprYw",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2ugmWz4qZcWFEzlApizxLxZDdHP4nQRTbqv4yMWmBkPH1ThImVcFRlfbpwHFqN88KlHKZLdi31UHAkfAi2fyBpAPlni9iaT-1rTo3zkQUV0TTbR-5v2T4-5H2kQANZB__wGlxmrkfUiIT_Vb--iC5Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は新年の挨拶であり、営業情報の変更に関する言及はありません。"
   }
 ]
