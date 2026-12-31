@@ -77874,5 +77874,50 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "テイクアウトの引き渡し時間に関する投稿であり、店舗の営業時間の変更ではないため反映不要。"
+  },
+  {
+    "id": "sns_post_kyoto_20270102_0_2138451292121161908",
+    "shopId": "kyoto",
+    "shopName": "京都店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kyoto/status/2138451292121161908",
+    "postedAt": "2026-12-31T01:44:53.000Z",
+    "postText": "おはようございます！実はゲリララーメンやろうと思ってたんですが、失敗しました！なので本年の営業は昨日で終了です。一年ありがとうございました！ 来年もよろしくお願いいたします！  1月2日お昼の部のみで営業いたします！",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_okinawa_2138451241667825893",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2138451241667825893",
+    "postedAt": "2026-12-31T01:44:41.000Z",
+    "postText": "本日なんと！もやしが入荷いたしました！  そのため、夜の部は年越しそばに加え 🍜🍜ラーメンも通常どおり販売いたします🍜🍜  青唐辛子も入荷しております。 昼の部からご提供いたします。 辛いものがお好きな方は、ぜひお試しください https://t.co/RNESWL6ymE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-WY3-K3_EJ2Px7eVpEZ3YOSRNa34RLClAqJVFhzDN7J1ipyfunlogjo5cDg5rFCLiylKd2JvxfXni2R6286bgEYWAAdw6fmomvqyV5cKvW3ukizCPqHA30llt47Ic_Z_jNkylym7ocF6Tempxk7vDoA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日も通常通り営業する旨の投稿であり、営業時間の変更はありません。"
   }
 ]
