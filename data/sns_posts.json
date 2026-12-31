@@ -78014,5 +78014,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "年内営業終了および年始の営業開始日（1月5日）に関する案内であり、既存の臨時スケジュール（2026-12-31〜2027-01-04 終日休業）に変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_hitotsubashi_2138492409529225520",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2138492409529225520",
+    "postedAt": "2026-12-31T04:28:16.000Z",
+    "postText": "営業再開いたします。よろしくお願いいたします",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業再開の報告であり、具体的な臨時休業や営業時間変更の告知ではないため変更なし。"
   }
 ]
