@@ -77831,5 +77831,33 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始休業"
+  },
+  {
+    "id": "sns_post_tachikawa_20261231_0_2138431956107084006",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2138431956107084006",
+    "postedAt": "2026-12-31T00:28:03.000Z",
+    "postText": "12/31(木)昼のみ営業で夜はお休みです。  昼10:00-15:00  持ち帰りラーメン限定20食、無くなりそうな時点で投稿します。  持ち帰り豚はラーメンを食べたついでで、 買えればいいな位の気持ちでお声掛けください♫ 余裕で出せそうならまたお知らせします。 (特に終盤)",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": [
+        [
+          10,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
