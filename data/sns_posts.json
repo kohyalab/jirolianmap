@@ -77859,5 +77859,20 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2138445288222453985",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2138445288222453985",
+    "postedAt": "2026-12-31T01:21:01.000Z",
+    "postText": "お引き渡し 11:00までとなっております！ よろしくお願い致します！ https://t.co/w90n1deEbX",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "テイクアウトの引き渡し時間に関する投稿であり、店舗の営業時間の変更ではないため反映不要。"
   }
 ]
