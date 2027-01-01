@@ -78505,5 +78505,88 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始営業"
+  },
+  {
+    "id": "sns_post_tachikawa_20270101_0_2138802152084828417",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2138802152084828417",
+    "postedAt": "2027-01-01T00:59:04.000Z",
+    "postText": "本年も宜しくお願いします。  1/1(金)昼のみ営業で夜はお休みです。  昼10:00-15:00  持ち帰りラーメン限定10食♪  持ち帰り1本豚も販売中です(無くなりそうになれば投稿します)。 https://t.co/upi7w8QnSz",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nuF-5rYrcWfQgb2oEOsG2yWn39cuk2O64Lt04bNsLOoa7Y6C5rXQx6LeX6HFxhK-NK7imMR5fC4fjF5W00W1ZaO98eyx_8ymiZZMeT6cHDPKhAahQphAFDBVEv5sGKPqjl6GuIMjgbDm4AFDx39eBg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "hours": [
+        [
+          10,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_sagamiohno_2138801441209020417",
+    "shopId": "sagamiohno",
+    "shopName": "相模大野店",
+    "postSource": "x",
+    "postUrl": "https://x.com/sumo_jiro/status/2138801441209020417",
+    "postedAt": "2027-01-01T00:56:15.000Z",
+    "postText": "新年明けまして おめでとうございます🎉  本年もよろしくお願い致します。 https://t.co/bnI3WaYxQH",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-q-AP1m1FI7mbh84YaALMVKC9TawYlSgXE0nNC-Vj-IhE0zHubkK3m7wUP4R1Bb3TzV9GsgBAZONez7TMq0tDXU6zJZ0s7kg8OZ4pSBlZtqjYfM-GPDeR2eeQbCc6a--q2PjG6W5muUokrD1G5yMoqg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-EbKBvI_I4-tebblK6VFBZGQQz0LJgd3EEXjV_c-pTHeShmX2oAqQT9lz-jhsR3ISbe5QmTXiAEqY4dp_y8E6fYPcLcLpBe7LBbmTwLqxeUWASFMdykwHo7MM-C24cqttqhtcC_8PYEi-98E5lZxeiA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QThqtHLXIwPdST9MMuLUSg489Xm881E_ZDC86xJSsEdBK9fGqFyV_YgGUsOBUVbMSla-ugK83jpXgCdtWmhtO0VAOqe_zVO8AJCLu1JQcBC5RK3XPj2RnYQHg6aIMcnM1ZdquizCQXtpFM4Zq5cfLw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--R7QTz7MWvI-bgrYW8EH_6pa4diQaL3EVoYep3Q4Ka1aDiHH0s196aJ_pNw5BXzK6Luj140OUzmXkAT9uzmW_8qx_oHBihUPHNDr6di5LNEJrfQyJ6oeEVSkPq21HIVpn_mfVKJQKQDXUfcHX5NXaQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ViCGTmTrfSwEiBLX3jdak6AtOzHYIP2jIXrWLJp3oLoOk1V6qP-Kcyk9lrKzgou0orayuaIMQrolIx7HTw3DBFxm1z6cpvRCzSFbLpHHVhySiM8zuQhaODWKgOye4poF96Fl-haFJ1hEHf06AQEX9Q==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-RVFir7pNViAjeV-E3alyZGX6TLuJG1Ay3vO_bzdz2StOfPELIV0riNfyOYG_wPXkmjwbFMNB3Tf5x7FpVxCTMNgOoO7Pc3JNdBExGNa_TTIvs1KkaJ8dUWJgSy-waZ6fa-hr6XyyP7klBHBAVvhxuQ=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は新年の挨拶であり、既に登録済みの臨時休業スケジュール（1/1〜1/6休業）に変更はありません。"
+  },
+  {
+    "id": "sns_post_okinawa_20270101_0_2138799437271208129",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2138799437271208129",
+    "postedAt": "2027-01-01T00:48:17.000Z",
+    "postText": "1月1日・2日の営業時間は、11:00〜15:00とさせていただきます。 なお、仕入価格の高騰に伴い、下記のとおり価格を改定させていただきます。  麺類一律 +100円 ブタ増し +100円 生卵 +50円  お客様にはご負担をおかけすることとなり誠に恐縮ですが、スタッフへの手当を確保のため、何卒ご理解ください。 https://t.co/2V9XGWVqcM",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-iYXhGoTrP6eBsnCViPyo528INzSxvTE7gRFRKc2hozXqUJiFUH7YEPk-Qz659gNYes2lYTGsaCFTp5HPDEf28uwn8CqR8JtHTZSovUEURxRLjdejfWcOaZouRwK55L4BVACZsqU52reQd8sroykrEg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-V3KPhw5yWUyFiOCs190pWPNi-KTtzq6izPMtwLmm9VEieafFqnQY0Omj92FdLKAVkHgkwhgo5hWtEzMlX1gqoOxRwheq3GdzhVIGibM8UmELcrM2GJpgvJZ59K9_XEvw0tGSy9TwHdZe5CZVv8PjoA=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年末年始の特別営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2027-01-01T01:02:27.682Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年末年始の特別営業"
   }
 ]
