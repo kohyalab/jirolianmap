@@ -3854,9 +3854,7 @@
           ]
         ],
         "reason": "特別営業",
-        "sourceUrl": "https://x.com/jirotachikawa/status/2127924021060882439",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-02T01:03:34.124Z"
+        "sourceUrl": "https://x.com/jirotachikawa/status/2127924021060882439"
       },
       {
         "startDate": "2026-12-22",
@@ -3872,9 +3870,7 @@
           ]
         ],
         "reason": "特別営業",
-        "sourceUrl": "https://x.com/jirotachikawa/status/2127924021060882439",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-02T01:03:34.143Z"
+        "sourceUrl": "https://x.com/jirotachikawa/status/2127924021060882439"
       },
       {
         "startDate": "2026-12-31",
@@ -3885,10 +3881,35 @@
             15
           ]
         ],
-        "reason": "",
-        "sourceUrl": "https://x.com/jirotachikawa/status/2137710461617689067",
-        "autoApplied": true,
-        "autoAppliedAt": "2026-12-29T01:01:09.909Z"
+        "sourceUrl": "https://x.com/jirotachikawa/status/2137710461617689067"
+      },
+      {
+        "startDate": "2027-01-12",
+        "endDate": "2027-01-12",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17,
+            21.5
+          ]
+        ]
+      },
+      {
+        "startDate": "2027-01-26",
+        "endDate": "2027-01-26",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17,
+            21.5
+          ]
+        ]
       }
     ],
     "shiftsByDay": {
