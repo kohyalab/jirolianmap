@@ -2692,6 +2692,20 @@
         "startDate": "2026-12-30",
         "endDate": "2027-01-03",
         "hours": []
+      },
+      {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "味噌ラーメン提供のため",
+        "sourceUrl": "https://x.com/kannaijiro/status/2138946761855262988",
+        "autoApplied": true,
+        "autoAppliedAt": "2027-01-01T11:00:55.273Z"
       }
     ],
     "shiftsByDay": {

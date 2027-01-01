@@ -78738,5 +78738,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な挨拶であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_kannai_20270102_0_2138946761855262988",
+    "shopId": "kannai",
+    "shopName": "横浜関内店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kannaijiro/status/2138946761855262988",
+    "postedAt": "2027-01-01T10:33:42.000Z",
+    "postText": "あけましておめでとうございます。 本年も宜しくお願いします。  去年は来年の正月こそは ゆっくりしようと心に決めていたのですが、、、 味噌作っちゃいました。 スタッフも数人来てくれる事になりましたので明日の昼の部のみとなりますが 味噌ラーメンやらせて頂きます！ https://t.co/oGkZZUXoQR",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kIgwD5DYPsKdgcuJZ1kczF172gRQXdLaqci9HCvizBT9yXGoN0OuEqer2fSdmxgcnLMBJC_-4yuwQaXJl_cEo_Xm1OqmqQbc9DhYT1eY6RnIJ7rqhStqZJngfsHHCN_XkrWZTwj8SjD9obUi5aIgWA=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          14.5
+        ]
+      ],
+      "reason": "味噌ラーメン提供のため",
+      "confidence": 0.95
+    },
+    "processed": true,
+    "processedAt": "2027-01-01T11:00:55.273Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 味噌ラーメン提供のため"
   }
 ]
