@@ -78688,8 +78688,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T21:48:47.500Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
@@ -78704,8 +78704,8 @@
     "postText": "@kiku1569 ありがとうございます！次島二郎できるかはわかりませんがまたコミケいらっしゃる時には僕からも挨拶に伺わせていただきます🙇‍♂️ぜひお店でもお待ちしてます✨",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T21:48:47.500Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -78719,8 +78719,8 @@
     "postText": "@AB10os なんか後ろでてんちょー！って叫んでる人いるなぁって思いましたが多分エビ10さんだろうなぁって思ってました笑",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T21:48:47.500Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -78734,8 +78734,8 @@
     "postText": "今年の初夢は \"一\"之江 野猿街道点\"2\" 三田本店",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T21:48:47.500Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な挨拶であり、営業情報の変更に関する言及はありません。"
   },
@@ -78767,7 +78767,9 @@
     "processedAt": "2027-01-01T11:00:55.273Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 味噌ラーメン提供のため"
+    "aiReason": "営業変更検出: 味噌ラーメン提供のため",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2027-01-01T21:47:57.170Z"
   },
   {
     "id": "sns_post_daily_kameido_2139015220635037872",
@@ -78779,8 +78781,8 @@
     "postText": "島二郎！おめでとう㊗️ https://t.co/0tjVw2RKl1",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T21:48:47.500Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -78797,8 +78799,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xbbWtU9RLGoPKFF37p_E5x3tOX7wNl5wqcLCG30nwb5mKU4eE_uZEcBhve9zf8ag7dRWB6sdT-t7Gw_Xej-PrFjYwM4Q7kp-Pq5a91En9HRb1p3CW2kwZ7mz0AWikTaUbmAJHWZkvbRHV6AXXRDxgA=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T21:48:47.500Z",
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する言及はありません。"
   },
@@ -78812,8 +78814,8 @@
     "postText": "@Shams_Qamar_JP ありがたいことにちょいちょい情報交換させていただいております✨あといつも海外のちいかわありがとうございます！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T21:48:47.500Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -78830,8 +78832,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xbbWtU9RLGoPKFF37p_E5x3tOX7wNl5wqcLCG30nwb5mKU4eE_uZEcBhve9zf8ag7dRWB6sdT-t7Gw_Xej-PrFjYwM4Q7kp-Pq5a91En9HRb1p3CW2kwZ7mz0AWikTaUbmAJHWZkvbRHV6AXXRDxgA=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T21:48:47.500Z",
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する記載はありません。"
   }
