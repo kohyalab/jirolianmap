@@ -78588,5 +78588,37 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始の特別営業"
+  },
+  {
+    "id": "sns_post_routine_kawagoe_2138825737184707054",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2138825737184707054",
+    "postedAt": "2027-01-01T02:32:47.000Z",
+    "postText": "明けましておめでとうございます 本年も、よろしくお願い致します  年始の初営業は １月２日 昼のみ営業です☀️ ○11:00~14:00  よろしくお願いします🙇‍♂️ https://t.co/9gTM289Owe",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Q3wzrLlhW0Y8l0eBf0GJrBoWMW9ca0mrxqu1uQEuh6zfF5QFgVdeNMKf1qP1xoqx3rKICqLBuowSJHooO8cykZmxo1AKbdJ7cTID3EoQhtsRTumwvo6CH752kIGcPWPgtjGwp2z45WzAubETWFt5Sg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は年始の挨拶および既報の1月2日の営業案内であり、新たな臨時休業や時間変更の告知は含まれていないため変更なし。"
+  },
+  {
+    "id": "sns_post_daily_hitotsubashi_2138828887245324668",
+    "shopId": "hitotsubashi",
+    "shopName": "一橋学園店",
+    "postSource": "x",
+    "postUrl": "https://x.com/1284jiro/status/2138828887245324668",
+    "postedAt": "2027-01-01T02:45:18.000Z",
+    "postText": "持ち帰りは終売いたしました",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
