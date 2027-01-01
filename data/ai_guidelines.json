@@ -2,6 +2,138 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_fujisawa_20270105_0_2138846339882688997",
+      "timestamp": "2027-01-01T04:55:38.763Z",
+      "shopId": "fujisawa",
+      "shopName": "湘南藤沢店",
+      "postDate": "2027-01-01T03:54:39.000Z",
+      "postText": "昨年大変お世話になりました。  本年もよろしくお願いいたします。  1月5日より火曜日ですが、営業スタートします。  皆様のご来店お待ちしております。 https://t.co/s9hOqNOdjT",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年始特別営業",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2027-01-05",
+        "endDate": "2027-01-05",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-05",
+        "endDate": "2027-01-05",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "reason": "年始特別営業"
+      }
+    },
+    {
+      "id": "sns_post_okinawa_20270101_0_2138799437271208129",
+      "timestamp": "2027-01-01T04:55:38.759Z",
+      "shopId": "okinawa",
+      "shopName": "沖縄店",
+      "postDate": "2027-01-01T00:48:17.000Z",
+      "postText": "1月1日・2日の営業時間は、11:00〜15:00とさせていただきます。 なお、仕入価格の高騰に伴い、下記のとおり価格を改定させていただきます。  麺類一律 +100円 ブタ増し +100円 生卵 +50円  お客様にはご負担をおかけすることとなり誠に恐縮ですが、スタッフへの手当を確保のため、何卒ご理解ください。 https://t.co/2V9XGWVqcM",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 年末年始の特別営業",
+      "aiProposal": {
+        "type": "temporary_hours",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            15
+          ]
+        ],
+        "reason": "年末年始の特別営業"
+      }
+    },
+    {
+      "id": "sns_post_ikuta_20270126_3_2138628178298142823",
+      "timestamp": "2027-01-01T04:55:38.755Z",
+      "shopId": "ikuta",
+      "shopName": "生田駅前店",
+      "postDate": "2026-12-31T13:27:46.000Z",
+      "postText": "1月の予定です。水曜定休日。 1日(金)昼営業のみ🟢 2日(土)昼営業のみ🟢 3日(日)昼営業のみ🟢 4日(月)、14日(木)、26日(火)は都合によりお休みになります。  今年もたくさんのお客様にご来店いただきありがとうございました。 来年もラーメン二郎生田駅前店をよろしくお願いします。 良いお年を！ https://t.co/Hib9TaK8fS",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2027-01-26",
+        "endDate": "2027-01-26",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-26",
+        "endDate": "2027-01-26",
+        "hours": [],
+        "reason": "都合により"
+      }
+    },
+    {
+      "id": "sns_post_ikuta_20270114_2_2138628178298142823",
+      "timestamp": "2027-01-01T04:55:38.751Z",
+      "shopId": "ikuta",
+      "shopName": "生田駅前店",
+      "postDate": "2026-12-31T13:27:46.000Z",
+      "postText": "1月の予定です。水曜定休日。 1日(金)昼営業のみ🟢 2日(土)昼営業のみ🟢 3日(日)昼営業のみ🟢 4日(月)、14日(木)、26日(火)は都合によりお休みになります。  今年もたくさんのお客様にご来店いただきありがとうございました。 来年もラーメン二郎生田駅前店をよろしくお願いします。 良いお年を！ https://t.co/Hib9TaK8fS",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 都合により",
+      "aiProposal": {
+        "type": "temporary_closure",
+        "startDate": "2027-01-14",
+        "endDate": "2027-01-14",
+        "hours": [],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-14",
+        "endDate": "2027-01-14",
+        "hours": [],
+        "reason": "都合により"
+      }
+    },
+    {
       "id": "sns_post_omiyakoenekimae_20261230_0_2138525995523289351",
       "timestamp": "2026-12-31T13:28:55.202Z",
       "shopId": "omiyakoenekimae",
@@ -6312,120 +6444,6 @@
         "hours": [],
         "reason": ""
       }
-    },
-    {
-      "id": "sns_post_sengawa_20261230_5_2127644777542017054",
-      "timestamp": "2026-12-02T16:03:47.802Z",
-      "shopId": "sengawa",
-      "shopName": "仙川店",
-      "postDate": "2026-12-01T06:03:39.000Z",
-      "postText": "本日17時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/yv5ks0Pjlq",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "aiProposal": {
-        "type": "temporary_closure",
-        "startDate": "2026-12-30",
-        "endDate": "2026-12-30",
-        "hours": [],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "exact_apply",
-      "finalDetails": {
-        "startDate": "2026-12-30",
-        "endDate": "2026-12-30",
-        "hours": [],
-        "reason": ""
-      }
-    },
-    {
-      "id": "sns_post_sengawa_20261214_2_2127644777542017054",
-      "timestamp": "2026-12-02T16:03:44.800Z",
-      "shopId": "sengawa",
-      "shopName": "仙川店",
-      "postDate": "2026-12-01T06:03:39.000Z",
-      "postText": "本日17時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/yv5ks0Pjlq",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "aiProposal": {
-        "type": "temporary_closure",
-        "startDate": "2026-12-14",
-        "endDate": "2026-12-14",
-        "hours": [],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "exact_apply",
-      "finalDetails": {
-        "startDate": "2026-12-14",
-        "endDate": "2026-12-14",
-        "hours": [],
-        "reason": ""
-      }
-    },
-    {
-      "id": "sns_post_nishidai_20261231_1_2127933692853276873",
-      "timestamp": "2026-12-02T16:03:37.443Z",
-      "shopId": "nishidai",
-      "shopName": "西台駅前店",
-      "postDate": "2026-12-02T01:11:42.000Z",
-      "postText": "おはようございます。 ご確認をお願いします。 https://t.co/CwAS9dRBnX https://t.co/X7AHGIyGnT",
-      "aiStatus": "match",
-      "aiReason": "既に登録済みの臨時スケジュールと一致",
-      "aiProposal": {
-        "type": "temporary_closure",
-        "startDate": "2026-12-31",
-        "endDate": "2027-01-03",
-        "hours": [],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "exact_apply",
-      "finalDetails": {
-        "startDate": "2026-12-31",
-        "endDate": "2027-01-03",
-        "hours": [],
-        "reason": "年末年始休業"
-      }
-    },
-    {
-      "id": "sns_post_aizuwakamatsu_20261220_4_2127378223579476411",
-      "timestamp": "2026-11-30T15:11:06.316Z",
-      "shopId": "aizuwakamatsu",
-      "shopName": "会津若松駅前店",
-      "postDate": "2026-11-30T12:24:27.000Z",
-      "postText": "毎度ありがとうございます。 12月の予定です。 クリスマス限定やります！ 詳細は後日X&Instagramでお知らせします！ よろしくお願いいたしますm(__)m https://t.co/ckOOpVhzSv",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "aiProposal": {
-        "type": "special_open",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "hours": [
-          [
-            11,
-            15
-          ]
-        ],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "auto_apply_confirmed",
-      "finalDetails": {
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "hours": [
-          [
-            11,
-            15
-          ]
-        ],
-        "reason": ""
-      }
     }
   ],
   "evaluationStats": {
@@ -6435,6 +6453,21 @@
       "incorrect": 9
     },
     "byShop": {
+      "fujisawa": {
+        "correct": 6,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "okinawa": {
+        "correct": 11,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
+      "ikuta": {
+        "correct": 12,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "omiyakoenekimae": {
         "correct": 9,
         "unnecessary": 0,
@@ -6442,16 +6475,6 @@
       },
       "asakuragaido": {
         "correct": 8,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "okinawa": {
-        "correct": 10,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "fujisawa": {
-        "correct": 5,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6501,7 +6524,7 @@
         "incorrect": 0
       },
       "aizuwakamatsu": {
-        "correct": 2,
+        "correct": 1,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6565,11 +6588,6 @@
         "unnecessary": 0,
         "incorrect": 0
       },
-      "ikuta": {
-        "correct": 10,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "maebashichiyoda": {
         "correct": 1,
         "unnecessary": 0,
@@ -6591,7 +6609,7 @@
         "incorrect": 0
       },
       "nishidai": {
-        "correct": 4,
+        "correct": 3,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6621,11 +6639,11 @@
         "incorrect": 0
       },
       "sengawa": {
-        "correct": 4,
+        "correct": 2,
         "unnecessary": 0,
         "incorrect": 0
       }
     },
-    "updatedAt": "2026-12-31T13:28:55.210Z"
+    "updatedAt": "2027-01-01T04:55:38.763Z"
   }
 }
