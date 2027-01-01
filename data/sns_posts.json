@@ -78663,5 +78663,35 @@
     "aiReason": "営業変更検出: 年始特別営業",
     "autoApplyConfirmed": true,
     "autoApplyConfirmedAt": "2027-01-01T04:55:38.747Z"
+  },
+  {
+    "id": "sns_post_mejirodai_20270102_0_2138922608146223264",
+    "shopId": "mejirodai",
+    "shopName": "めじろ台店",
+    "postSource": "x",
+    "postUrl": "https://x.com/mejirodai_jiro/status/2138922608146223264",
+    "postedAt": "2027-01-01T08:57:43.000Z",
+    "postText": "新年明けましておめでとう御座います  明日から2、3日は11〜15時の昼営業のみ なお麺はオーションと中力粉をブレンドした、いつもより加水高めな麺で営業します その間ブラックと辛いラーメンは休止するのでご注意下さい 今年一年もどうぞよろしくお願い致します🙇 https://t.co/hkyZOxiG7w",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-nNeAmo6hv4yBiAv-gKWIfmtUZZD1byOUTqOlT4fB0Dgwm7t7p8rQ2F8NTsLvpS0aDtSxwdkUvgPmxARv2eqQ1VVlBQROA97b0N12iayrZmvFr2g_iAnLeg-aCJKUs9tK8CzUPev_D9N0Y5z4DeffTg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
   }
 ]
