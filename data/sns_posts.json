@@ -78253,7 +78253,9 @@
     "processedAt": "2026-12-31T13:32:47.346Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 都合により"
+    "aiReason": "営業変更検出: 都合により",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2027-01-01T04:55:38.747Z"
   },
   {
     "id": "sns_post_ikuta_20270126_3_2138628178298142823",
@@ -78278,7 +78280,9 @@
     "processedAt": "2026-12-31T13:32:47.360Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 都合により"
+    "aiReason": "営業変更検出: 都合により",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2027-01-01T04:55:38.747Z"
   },
   {
     "id": "sns_post_routine_kameido_2138637489892143577",
@@ -78293,8 +78297,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-FGqJ8WNMN-Hi20k2sSS8By2InYCN3lTJd2WuCeQUoEuaz0q8o6JDUI8ywy-qG6Z0oUgsgUAk8Aoe5uc-kjRdn08qGPrCqW9WwUEmRoxVK1WsS4rRtNIFBla_jxEctoJpej4kCj6q_mmK-bqmahGGvw=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "aiStatus": "no_change",
     "aiReason": "コミケ参加に関する日常投稿であり、営業情報の変更は含まれていません。"
   },
@@ -78308,8 +78312,8 @@
     "postText": "1/1(金)の12時頃から、余った食材の販売を行います。  ・麺（300g入り）100円／60玉程度 ・豚 100gあたり200円（100円未満切り捨て）／20本程度 ・もやし 無料  こちらのツイートが削除され次第、販売終了となります。 食材が残っている場合も、開始から最大2時間程度で終了する予定です。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "aiStatus": "no_change",
     "aiReason": "テイクアウト販売（食材販売）の告知であり、店舗の通常営業時間の変更ではないため反映対象外。"
   },
@@ -78323,8 +78327,8 @@
     "postText": "@funatsukazuki 明けましておめでとうございます✨本年もよろしくお願い致します🙇‍♂️",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "aiStatus": "mention",
     "aiReason": "他アカウントへのメンションのため除外"
   },
@@ -78340,8 +78344,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-BK3t6ozlSN5-UR6uzxrMn88ccUUAWUMac2Er66SO78HXPoxaMihZzZLmq_FOciqvIxhqN6WsBwprhbasFxxrsPIkXYk09Nmf7DyWpp0yAvfe-618RjUljmWMSvwr-Hu8bOmqsaX1OhiQ--iL3qVKdg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する言及はありません。"
   },
@@ -78357,8 +78361,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-2ugmWz4qZcWFEzlApizxLxZDdHP4nQRTbqv4yMWmBkPH1ThImVcFRlfbpwHFqN88KlHKZLdi31UHAkfAi2fyBpAPlni9iaT-1rTo3zkQUV0TTbR-5v2T4-5H2kQANZB__wGlxmrkfUiIT_Vb--iC5Q=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は新年の挨拶であり、営業情報の変更に関する言及はありません。"
   },
@@ -78381,8 +78385,8 @@
       "reason": "年末年始休業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -78412,8 +78416,8 @@
       "reason": "年末年始営業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -78443,8 +78447,8 @@
       "reason": "年末年始営業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -78474,8 +78478,8 @@
       "reason": "年末年始営業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -78500,8 +78504,8 @@
       "reason": "年末年始営業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年末年始営業"
@@ -78530,8 +78534,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -78553,8 +78557,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-RVFir7pNViAjeV-E3alyZGX6TLuJG1Ay3vO_bzdz2StOfPELIV0riNfyOYG_wPXkmjwbFMNB3Tf5x7FpVxCTMNgOoO7Pc3JNdBExGNa_TTIvs1KkaJ8dUWJgSy-waZ6fa-hr6XyyP7klBHBAVvhxuQ=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は新年の挨拶であり、既に登録済みの臨時休業スケジュール（1/1〜1/6休業）に変更はありません。"
   },
@@ -78587,7 +78591,9 @@
     "processedAt": "2027-01-01T01:02:27.682Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年末年始の特別営業"
+    "aiReason": "営業変更検出: 年末年始の特別営業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2027-01-01T04:55:38.747Z"
   },
   {
     "id": "sns_post_routine_kawagoe_2138825737184707054",
@@ -78601,8 +78607,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-Q3wzrLlhW0Y8l0eBf0GJrBoWMW9ca0mrxqu1uQEuh6zfF5QFgVdeNMKf1qP1xoqx3rKICqLBuowSJHooO8cykZmxo1AKbdJ7cTID3EoQhtsRTumwvo6CH752kIGcPWPgtjGwp2z45WzAubETWFt5Sg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は年始の挨拶および既報の1月2日の営業案内であり、新たな臨時休業や時間変更の告知は含まれていないため変更なし。"
   },
@@ -78616,8 +78622,8 @@
     "postText": "持ち帰りは終売いたしました",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-01T04:55:44.314Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -78654,6 +78660,8 @@
     "processedAt": "2027-01-01T04:01:16.162Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 年始特別営業"
+    "aiReason": "営業変更検出: 年始特別営業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2027-01-01T04:55:38.747Z"
   }
 ]
