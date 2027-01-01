@@ -78851,5 +78851,35 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "野菜マシの対応不可に関する告知であり、営業時間の変更や臨時休業ではないため変更なし。"
+  },
+  {
+    "id": "sns_post_tachikawa_20270102_0_2139140925351968946",
+    "shopId": "tachikawa",
+    "shopName": "立川店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jirotachikawa/status/2139140925351968946",
+    "postedAt": "2027-01-01T23:25:14.000Z",
+    "postText": "1/2(土)昼のみ営業で夜はお休みです。  昼10:00-15:00 　※15時までにご来店の方、 　　売切れ無しでお作りします。  持ち帰りラーメンあります(限定と書いた為か昨日1セットしか売れず)。  持ち帰り1本豚も販売中♪ https://t.co/LT3D2kL7gE",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-U5eqEei9z_BfkXof-frT_FUvNopCTlIs9TK4Juh6le0qh3V3JiIuBOae2lu-dKa4dQJWPFTs1NCstdIsazlEOcHCfmVMATK6RGpkFiRYkJu_CLlIUDwLmEmKi_lhvk4AbqdisKBCSO0qHfulzSPIJg=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          10,
+          15
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
   }
 ]
