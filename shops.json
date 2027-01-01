@@ -4521,6 +4521,24 @@
         "sourceUrl": "https://x.com/fujirow26/status/2134395281634652173",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-19T21:33:00.489Z"
+      },
+      {
+        "startDate": "2027-01-05",
+        "endDate": "2027-01-05",
+        "hours": [
+          [
+            11,
+            14.5
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "reason": "年始特別営業",
+        "sourceUrl": "https://x.com/fujirow26/status/2138846339882688997",
+        "autoApplied": true,
+        "autoAppliedAt": "2027-01-01T04:01:16.162Z"
       }
     ],
     "shiftsByDay": {

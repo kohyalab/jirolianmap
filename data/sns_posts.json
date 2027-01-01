@@ -78620,5 +78620,40 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_fujisawa_20270105_0_2138846339882688997",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2138846339882688997",
+    "postedAt": "2027-01-01T03:54:39.000Z",
+    "postText": "昨年大変お世話になりました。  本年もよろしくお願いいたします。  1月5日より火曜日ですが、営業スタートします。  皆様のご来店お待ちしております。 https://t.co/s9hOqNOdjT",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-eOOJVw12W-CJQSfYAXEVg1afRekMw_wXvUdgz6JDboczNtwZvH1s241sjliyu7ARyP1aDqt788fmryJHahFBgpz9Q5RkgsEZvkJ21iszsbsRZYrrkPiKHxhgPTI9VlEIhGmj6GPUS6UAZ7t7ade8mA==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-OE8BuxKu9dEiLf2m69dZpghiRAyJEonFs3dzau5Mt16Mks64YUEHiD32nso1xwjcpTuigIVfxSYfSMdKLSu_-4Mk_fz4p20RNQ2ksgknSfbeWLYnN-yMZtOzym5UTbTrj9me_C2XLhIW1VulmC11Cw=="
+    ],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-05",
+      "hours": [
+        [
+          11,
+          14.5
+        ],
+        [
+          17,
+          21
+        ]
+      ],
+      "reason": "年始特別営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2027-01-01T04:01:16.162Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年始特別営業"
   }
 ]
