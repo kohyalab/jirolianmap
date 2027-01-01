@@ -2,6 +2,42 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_kannai_20270102_0_2138946761855262988",
+      "timestamp": "2027-01-01T21:47:57.172Z",
+      "shopId": "kannai",
+      "shopName": "横浜関内店",
+      "postDate": "2027-01-01T10:33:42.000Z",
+      "postText": "あけましておめでとうございます。 本年も宜しくお願いします。  去年は来年の正月こそは ゆっくりしようと心に決めていたのですが、、、 味噌作っちゃいました。 スタッフも数人来てくれる事になりましたので明日の昼の部のみとなりますが 味噌ラーメンやらせて頂きます！ https://t.co/oGkZZUXoQR",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 味噌ラーメン提供のため",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "confidence": 0.95
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11,
+            14.5
+          ]
+        ],
+        "reason": "味噌ラーメン提供のため"
+      }
+    },
+    {
       "id": "sns_post_fujisawa_20270105_0_2138846339882688997",
       "timestamp": "2027-01-01T04:55:38.763Z",
       "shopId": "fujisawa",
@@ -6418,32 +6454,6 @@
         "hours": [],
         "reason": ""
       }
-    },
-    {
-      "id": "sns_post_sengawa_20261231_6_2127644777542017054",
-      "timestamp": "2026-12-02T16:03:51.145Z",
-      "shopId": "sengawa",
-      "shopName": "仙川店",
-      "postDate": "2026-12-01T06:03:39.000Z",
-      "postText": "本日17時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/yv5ks0Pjlq",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "aiProposal": {
-        "type": "temporary_closure",
-        "startDate": "2026-12-31",
-        "endDate": "2026-12-31",
-        "hours": [],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "exact_apply",
-      "finalDetails": {
-        "startDate": "2026-12-31",
-        "endDate": "2026-12-31",
-        "hours": [],
-        "reason": ""
-      }
     }
   ],
   "evaluationStats": {
@@ -6453,6 +6463,11 @@
       "incorrect": 9
     },
     "byShop": {
+      "kannai": {
+        "correct": 8,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "fujisawa": {
         "correct": 6,
         "unnecessary": 0,
@@ -6558,11 +6573,6 @@
         "unnecessary": 0,
         "incorrect": 1
       },
-      "kannai": {
-        "correct": 7,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
       "koiwa": {
         "correct": 4,
         "unnecessary": 0,
@@ -6639,11 +6649,11 @@
         "incorrect": 0
       },
       "sengawa": {
-        "correct": 2,
+        "correct": 1,
         "unnecessary": 0,
         "incorrect": 0
       }
     },
-    "updatedAt": "2027-01-01T04:55:38.763Z"
+    "updatedAt": "2027-01-01T21:47:57.173Z"
   }
 }
