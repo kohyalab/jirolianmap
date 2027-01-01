@@ -78783,5 +78783,56 @@
     "processedAt": null,
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_kameido_2139032345659527487",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2139032345659527487",
+    "postedAt": "2027-01-01T16:13:47.000Z",
+    "postText": "いつも仲良くさせてもらってる鷹鳥屋さん@Shams_Qamar_JP といつもちいかわの情報を交換している漫画家の島本和彦先生@simakazu からちいかわグッズいただきました✨ありがとうございます！ https://t.co/nySR1BSA2P",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-IqfXZg_n8LSQUYQKpW-gorSn5aXIZNyBCaN6HeQVh2heoNngJWNfSL2zxDs9Z_DoEtnlDnoRBlQQk8nFOran6SyNkc2BjIf5wDrJvlLrhoN44tef2JXylpqLmKJXTte7TSf2W89FjB9t0c6W9B4cMw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xbbWtU9RLGoPKFF37p_E5x3tOX7wNl5wqcLCG30nwb5mKU4eE_uZEcBhve9zf8ag7dRWB6sdT-t7Gw_Xej-PrFjYwM4Q7kp-Pq5a91En9HRb1p3CW2kwZ7mz0AWikTaUbmAJHWZkvbRHV6AXXRDxgA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_mention_kameido_2139030566561624241",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2139030566561624241",
+    "postedAt": "2027-01-01T16:06:42.000Z",
+    "postText": "@Shams_Qamar_JP ありがたいことにちょいちょい情報交換させていただいております✨あといつも海外のちいかわありがとうございます！",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "mention",
+    "aiReason": "他アカウントへのメンションのため除外"
+  },
+  {
+    "id": "sns_post_routine_kameido_2139029685514432887",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2139029685514432887",
+    "postedAt": "2027-01-01T16:03:12.000Z",
+    "postText": "いつも仲良くさせてもらってる鷹鳥屋さん@Shams_Qamar_JP といつまちいかわの情報を交換している漫画家の島本和彦先生@simakazu からちいかわグッズいただきました✨ありがとうございます！ https://t.co/OMeqlyMuHw",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-IqfXZg_n8LSQUYQKpW-gorSn5aXIZNyBCaN6HeQVh2heoNngJWNfSL2zxDs9Z_DoEtnlDnoRBlQQk8nFOran6SyNkc2BjIf5wDrJvlLrhoN44tef2JXylpqLmKJXTte7TSf2W89FjB9t0c6W9B4cMw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-xbbWtU9RLGoPKFF37p_E5x3tOX7wNl5wqcLCG30nwb5mKU4eE_uZEcBhve9zf8ag7dRWB6sdT-t7Gw_Xej-PrFjYwM4Q7kp-Pq5a91En9HRb1p3CW2kwZ7mz0AWikTaUbmAJHWZkvbRHV6AXXRDxgA=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業情報の変更に関する記載はありません。"
   }
 ]
