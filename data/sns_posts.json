@@ -78836,5 +78836,20 @@
     "processedAt": "2027-01-01T21:48:47.500Z",
     "aiStatus": "no_change",
     "aiReason": "営業情報の変更に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_routine_kashiwa_2139134253439001056",
+    "shopId": "kashiwa",
+    "shopName": "柏店",
+    "postSource": "x",
+    "postUrl": "https://x.com/genkimoriya/status/2139134253439001056",
+    "postedAt": "2027-01-01T22:58:43.000Z",
+    "postText": "毎度お世話になっております。 ラーメン二郎柏店です。  本日、明日都合により野菜マシの対応が不可となります。  ご迷惑をおかけします。 どうぞ宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "野菜マシの対応不可に関する告知であり、営業時間の変更や臨時休業ではないため変更なし。"
   }
 ]
