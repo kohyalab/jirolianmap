@@ -79133,5 +79133,40 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な風景写真であり、営業情報の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_daily_sendai2_2139289057989681353",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2139289057989681353",
+    "postedAt": "2027-01-02T09:13:52.000Z",
+    "postText": "寒い中たくさんのお客様ありがとうございます！！ 列切れたので、おせちや餅に飽きた方は是非是非！！！ https://t.co/Qgx8UgrdcO",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
+  },
+  {
+    "id": "sns_post_routine_sendai2_2139288841257472422",
+    "shopId": "sendai2",
+    "shopName": "仙台店2",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_sendai1023/status/2139288841257472422",
+    "postedAt": "2027-01-02T09:13:00.000Z",
+    "postText": "まさかの送れてなくてワロタw せっかく書いたので再送信！！  あけましておめでとうございます！！昨年はありがとうございました！ 今年も宜しくお願いいたします！  今年はリクエストがあり、年越し二郎食べました笑笑 テイクアウトは、 https://t.co/TUwY8u298i",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-8yRyOKd5VemZcNVPWkCiBCYTi5J8WN7n8gzMJArW-mUHZ9q8bF4QkH7kZF_faxRouTj4Cj3aDYD6sLvwB9wWO2t1KHKO1yqBi85CWqHi9slWfKFGl_imJGfA6qTrzrnlBrJQoc0wNbyy2LKZ4Qog2A==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-1xBhmhx-ocAvWhpKR96fS-OUzk0yNI8uUG6CQosQFS4m8apbnqgYPoPGRhWAoCT6TPe4nX9Uwh7YZ_rRgr8W1UwN-_tU3HdxyNCCf-lLvtsOGD5wXQrkVo0xzuh64BfDehZ5yscw8LU0eoCktxipeQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-sHE9iYyiZ0LH48C3ZN5IQ50dFYN7DglU9CzprLG2HYMp4bW6smjLYxB68SuWsMH_HKa9pEtRuTf_Z6yVDyhwCzmVCcWgtGuI86RZjYhER6N8dvpy-PUGwCETJ5dzk1dD1C-w4FlXZU54dvARDgslvg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-S2ooLH5Ex5sMmc0Yke_VG8HjVusXk5s12ss5ga9Ndq2_UUwgJOS-JR_HG_SagMSVvSM_JAESTl7RTiOKcTCcAPoOqC4HT8o3D1rvT-cGIAFkB-fg6DglMEYI6uzrfdnAmRGc1Bmffk00K9M6UBUBUg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "新年の挨拶およびテイクアウトに関する日常投稿であり、営業時間の変更に関する言及はありません。"
   }
 ]
