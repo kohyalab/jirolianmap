@@ -78881,5 +78881,20 @@
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_routine_okinawa_2139143900518641934",
+    "shopId": "okinawa",
+    "shopName": "沖縄店",
+    "postSource": "x",
+    "postUrl": "https://x.com/okinawa_jiro/status/2139143900518641934",
+    "postedAt": "2027-01-01T23:37:03.000Z",
+    "postText": "本日は長期休業前、最後の営業となります。  用意している材料がなくなるまで営業いたしますので、ぜひお立ち寄りください！  なお、1月3日（日）〜7日（木）までお休みをいただきます。  本日も皆様のご来店をお待ちしております。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "本日(1/2)は通常営業、1/3〜1/7は既に登録済みの休業期間であるため変更なし。"
   }
 ]
