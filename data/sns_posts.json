@@ -79069,5 +79069,20 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な趣味の投稿であり、営業情報の変更に関する記載はありません。"
+  },
+  {
+    "id": "sns_post_daily_kameido_2139200520636317788",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2139200520636317788",
+    "postedAt": "2027-01-02T03:22:03.000Z",
+    "postText": "ハクメイとミコチ楽しみ✨ https://t.co/Xrr1Ym9SCl",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "daily",
+    "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
 ]
