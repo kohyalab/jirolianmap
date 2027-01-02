@@ -78896,5 +78896,133 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日(1/2)は通常営業、1/3〜1/7は既に登録済みの休業期間であるため変更なし。"
+  },
+  {
+    "id": "sns_post_kawagoe_20270102_0_2139153450789376192",
+    "shopId": "kawagoe",
+    "shopName": "川越店",
+    "postSource": "x",
+    "postUrl": "https://x.com/kwge26/status/2139153450789376192",
+    "postedAt": "2027-01-02T00:15:00.000Z",
+    "postText": "明けましておめでとうございます🎍  本日昼のみ営業です☃️ ○11:00~14:00  🍜持ち帰りあります！  ウーバーイーツ始めました🏍️  無料トッピング｢紅生姜｣あります☺️ トッピング時に「アレ」で！  よろしくお願いします🙇‍♂️",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          14
+        ]
+      ],
+      "reason": "",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業時間の変更を検出"
+  },
+  {
+    "id": "sns_post_routine_kashiwa_2139152830820925452",
+    "shopId": "kashiwa",
+    "shopName": "柏店",
+    "postSource": "x",
+    "postUrl": "https://x.com/genkimoriya/status/2139152830820925452",
+    "postedAt": "2027-01-02T00:12:33.000Z",
+    "postText": "鍋の対応は営業終了後となりますのでこちらも宜しくお願い致します。",
+    "mediaUrls": [],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
+  },
+  {
+    "id": "sns_post_ikuta_20270102_0_2139155811360534816",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2139155811360534816",
+    "postedAt": "2027-01-02T00:24:23.000Z",
+    "postText": "本日、ニラ玉あります🟢 売り切れなしで頑張ります。 宣告もなしです。  年始営業時間 1日(金) 11〜15時🟢夜お休み 2日(土) 11〜15時🟢夜お休み 3日(日) 11〜15時🟢夜お休み 4日(月)お休み 5日(火)から通常営業です。  よろしくお願いします！ https://t.co/6ZflWB5Tv3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-qUdBkPMGfJORre2iF-jiwz-k_3rNTpq9c8DKRptUwu5QURdZHW8giY1vSIdJnOiIRG1_TKyqLevAfFxtqNuMHbT0K0VUOTNKvIizHKCqEuuGrngeDbfUFiEGd9rOdUu6rGY4D5OBQISGNMfQA6R7Lw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20270103_1_2139155811360534816",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2139155811360534816",
+    "postedAt": "2027-01-02T00:24:23.000Z",
+    "postText": "本日、ニラ玉あります🟢 売り切れなしで頑張ります。 宣告もなしです。  年始営業時間 1日(金) 11〜15時🟢夜お休み 2日(土) 11〜15時🟢夜お休み 3日(日) 11〜15時🟢夜お休み 4日(月)お休み 5日(火)から通常営業です。  よろしくお願いします！ https://t.co/6ZflWB5Tv3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-qUdBkPMGfJORre2iF-jiwz-k_3rNTpq9c8DKRptUwu5QURdZHW8giY1vSIdJnOiIRG1_TKyqLevAfFxtqNuMHbT0K0VUOTNKvIizHKCqEuuGrngeDbfUFiEGd9rOdUu6rGY4D5OBQISGNMfQA6R7Lw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_hours",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "hours": [
+        [
+          11,
+          15
+        ]
+      ],
+      "reason": "年始営業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "match",
+    "aiReason": "既に登録済みの臨時スケジュールと一致"
+  },
+  {
+    "id": "sns_post_ikuta_20270104_2_2139155811360534816",
+    "shopId": "ikuta",
+    "shopName": "生田駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/ikuta_jiro/status/2139155811360534816",
+    "postedAt": "2027-01-02T00:24:23.000Z",
+    "postText": "本日、ニラ玉あります🟢 売り切れなしで頑張ります。 宣告もなしです。  年始営業時間 1日(金) 11〜15時🟢夜お休み 2日(土) 11〜15時🟢夜お休み 3日(日) 11〜15時🟢夜お休み 4日(月)お休み 5日(火)から通常営業です。  よろしくお願いします！ https://t.co/6ZflWB5Tv3",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-qUdBkPMGfJORre2iF-jiwz-k_3rNTpq9c8DKRptUwu5QURdZHW8giY1vSIdJnOiIRG1_TKyqLevAfFxtqNuMHbT0K0VUOTNKvIizHKCqEuuGrngeDbfUFiEGd9rOdUu6rGY4D5OBQISGNMfQA6R7Lw=="
+    ],
+    "detectedChange": {
+      "type": "temporary_closure",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "hours": [],
+      "reason": "年始休業",
+      "confidence": 1
+    },
+    "processed": false,
+    "processedAt": null,
+    "autoApplied": false,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 年始休業"
   }
 ]
