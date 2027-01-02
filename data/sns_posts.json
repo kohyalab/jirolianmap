@@ -79116,5 +79116,22 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、スケジュールの変更はありません。"
+  },
+  {
+    "id": "sns_post_routine_kameido_2139263969923891550",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2139263969923891550",
+    "postedAt": "2027-01-02T07:34:10.000Z",
+    "postText": "今度はお馬さん🐎 https://t.co/uOmV1Z0AIh https://t.co/QUpxTOIeJ2",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kL22Qx5mAV9s0asfbUvdBlePMKDFTw-CrZP_d19Uhmxm-DsXGPWJxmVeq3cegUjdN6CaberVUKrh-69tDm9sjbjjG_hRI8HHhkPZqCYdsEbw4gvkBuaverv2gkmAgNaP250XrH6eZh2svo76ZR1oZg=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的な風景写真であり、営業情報の変更に関する言及はありません。"
   }
 ]
