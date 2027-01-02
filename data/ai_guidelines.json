@@ -2,6 +2,42 @@
   "generalRules": [],
   "learnedFeedback": [
     {
+      "id": "sns_post_asakuragaido_20270102_0_2139169255245640187",
+      "timestamp": "2027-01-02T04:12:52.525Z",
+      "shopId": "asakuragaido",
+      "shopName": "朝倉街道駅前店",
+      "postDate": "2027-01-02T01:17:48.000Z",
+      "postText": "1/2(土)11:30-14:30特別営業いたします。 もやしの入荷がありませんので中華そば 豚と焼きあご等オリジナル魚粉(甲殻類含む)になります。 申し訳ございませんが麺かため等は不可、コールはニンニク有無のみなります。 1050円、大盛は現金100円でお願いいたします。 よろしくお願いいたします。",
+      "aiStatus": "schedule_change",
+      "aiReason": "営業変更検出: 祝日特別営業",
+      "aiProposal": {
+        "type": "special_open",
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ]
+        ],
+        "confidence": 1
+      },
+      "humanAction": "applied",
+      "evaluation": "correct",
+      "subReason": "auto_apply_confirmed",
+      "finalDetails": {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ]
+        ],
+        "reason": "祝日特別営業"
+      }
+    },
+    {
       "id": "sns_post_kannai_20270102_0_2138946761855262988",
       "timestamp": "2027-01-01T21:47:57.172Z",
       "shopId": "kannai",
@@ -6428,32 +6464,6 @@
         "hours": [],
         "reason": "年末年始休み"
       }
-    },
-    {
-      "id": "sns_post_sengawa_20270102_8_2127644777542017054",
-      "timestamp": "2026-12-02T16:04:00.952Z",
-      "shopId": "sengawa",
-      "shopName": "仙川店",
-      "postDate": "2026-12-01T06:03:39.000Z",
-      "postText": "本日17時から店内営業とテイクアウト販売します。テイクアウトはつけ麺に転用可能です。お薦めの調味料です。 https://t.co/yv5ks0Pjlq",
-      "aiStatus": "schedule_change",
-      "aiReason": "営業時間の変更を検出",
-      "aiProposal": {
-        "type": "temporary_closure",
-        "startDate": "2027-01-02",
-        "endDate": "2027-01-02",
-        "hours": [],
-        "confidence": 1
-      },
-      "humanAction": "applied",
-      "evaluation": "correct",
-      "subReason": "exact_apply",
-      "finalDetails": {
-        "startDate": "2027-01-02",
-        "endDate": "2027-01-02",
-        "hours": [],
-        "reason": ""
-      }
     }
   ],
   "evaluationStats": {
@@ -6463,6 +6473,11 @@
       "incorrect": 9
     },
     "byShop": {
+      "asakuragaido": {
+        "correct": 9,
+        "unnecessary": 0,
+        "incorrect": 0
+      },
       "kannai": {
         "correct": 8,
         "unnecessary": 0,
@@ -6485,11 +6500,6 @@
       },
       "omiyakoenekimae": {
         "correct": 9,
-        "unnecessary": 0,
-        "incorrect": 0
-      },
-      "asakuragaido": {
-        "correct": 8,
         "unnecessary": 0,
         "incorrect": 0
       },
@@ -6647,13 +6657,8 @@
         "correct": 2,
         "unnecessary": 0,
         "incorrect": 0
-      },
-      "sengawa": {
-        "correct": 1,
-        "unnecessary": 0,
-        "incorrect": 0
       }
     },
-    "updatedAt": "2027-01-01T21:47:57.173Z"
+    "updatedAt": "2027-01-02T04:12:52.525Z"
   }
 }
