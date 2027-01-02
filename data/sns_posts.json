@@ -79168,5 +79168,24 @@
     "processedAt": null,
     "aiStatus": "no_change",
     "aiReason": "新年の挨拶およびテイクアウトに関する日常投稿であり、営業時間の変更に関する言及はありません。"
+  },
+  {
+    "id": "sns_post_routine_fujisawa_2139304529955037291",
+    "shopId": "fujisawa",
+    "shopName": "湘南藤沢店",
+    "postSource": "x",
+    "postUrl": "https://x.com/fujirow26/status/2139304529955037291",
+    "postedAt": "2027-01-02T10:15:20.000Z",
+    "postText": "成龍さん行けて スーパー雪、風の大変な楽しい年明けキャンプでした⛺️ 無事帰ってこれました。 https://t.co/OGDBrzigiz",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-cu7IrHBh7uVPHkptMtpi1vcLHw5TeFKEpPvTDv6mI_EJBhs4Qzozvnydq54OZEx4AOsoTa8JUP9KuoeTPHk6iC8cqysxp49yHSTHjKts6htswfhbET1VMQB9E2xl6CYlyqRsS39kcHBDO6Uo-W7MQw==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hAKTyimPTffeIKowK5lgm14AYpyc9b_4VS907F29-hozLu-R0HZcOMS4Re0no9f9iMdSi0_hPhWbBbn386RV3KLC40NP2ejy4Xfw34HsGjAPmE2rtR0vvw0r3iqcJs7YrHSumxCf4hAMlMaw1Pb7XQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-DRYmv25iggMk4yIcCr2PNv5XAPtJAA_XT2ErCYSA-4Sj_JYAt7x3ZEtx6DxLWcOe7S3clHa-BUGf12OKpKQQBVHP6OzCvnZZv_GAVdTX9KkjrRKLGITCqhj48jazLOYUhSP7MkFSOiggk21zzVsZ2Q=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "営業変更なし（通常通り営業・雑談等）"
   }
 ]
