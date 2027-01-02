@@ -79024,5 +79024,33 @@
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年始休業"
+  },
+  {
+    "id": "sns_post_asakuragaido_20270102_0_2139169255245640187",
+    "shopId": "asakuragaido",
+    "shopName": "朝倉街道駅前店",
+    "postSource": "x",
+    "postUrl": "https://x.com/r26akgd/status/2139169255245640187",
+    "postedAt": "2027-01-02T01:17:48.000Z",
+    "postText": "1/2(土)11:30-14:30特別営業いたします。 もやしの入荷がありませんので中華そば 豚と焼きあご等オリジナル魚粉(甲殻類含む)になります。 申し訳ございませんが麺かため等は不可、コールはニンニク有無のみなります。 1050円、大盛は現金100円でお願いいたします。 よろしくお願いいたします。",
+    "mediaUrls": [],
+    "detectedChange": {
+      "type": "special_open",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "hours": [
+        [
+          11.5,
+          14.5
+        ]
+      ],
+      "reason": "祝日特別営業",
+      "confidence": 1
+    },
+    "processed": true,
+    "processedAt": "2027-01-02T01:32:32.205Z",
+    "autoApplied": true,
+    "aiStatus": "schedule_change",
+    "aiReason": "営業変更検出: 祝日特別営業"
   }
 ]

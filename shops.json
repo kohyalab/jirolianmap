@@ -10075,6 +10075,20 @@
         "sourceUrl": "https://x.com/r26akgd/status/2138200024890888660",
         "autoApplied": true,
         "autoAppliedAt": "2026-12-30T09:32:56.341Z"
+      },
+      {
+        "startDate": "2027-01-02",
+        "endDate": "2027-01-02",
+        "hours": [
+          [
+            11.5,
+            14.5
+          ]
+        ],
+        "reason": "祝日特別営業",
+        "sourceUrl": "https://x.com/r26akgd/status/2139169255245640187",
+        "autoApplied": true,
+        "autoAppliedAt": "2027-01-02T01:32:32.205Z"
       }
     ],
     "shiftsByDay": {
