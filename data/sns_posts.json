@@ -78847,8 +78847,8 @@
     "postText": "毎度お世話になっております。 ラーメン二郎柏店です。  本日、明日都合により野菜マシの対応が不可となります。  ご迷惑をおかけします。 どうぞ宜しくお願い致します。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "aiStatus": "no_change",
     "aiReason": "野菜マシの対応不可に関する告知であり、営業時間の変更や臨時休業ではないため変更なし。"
   },
@@ -78876,8 +78876,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -78892,8 +78892,8 @@
     "postText": "本日は長期休業前、最後の営業となります。  用意している材料がなくなるまで営業いたしますので、ぜひお立ち寄りください！  なお、1月3日（日）〜7日（木）までお休みをいただきます。  本日も皆様のご来店をお待ちしております。 よろしくお願いいたします。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "aiStatus": "no_change",
     "aiReason": "本日(1/2)は通常営業、1/3〜1/7は既に登録済みの休業期間であるため変更なし。"
   },
@@ -78919,8 +78919,8 @@
       "reason": "",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業時間の変更を検出"
@@ -78935,8 +78935,8 @@
     "postText": "鍋の対応は営業終了後となりますのでこちらも宜しくお願い致します。",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
   },
@@ -78964,8 +78964,8 @@
       "reason": "年始営業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -78994,8 +78994,8 @@
       "reason": "年始営業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "autoApplied": false,
     "aiStatus": "match",
     "aiReason": "既に登録済みの臨時スケジュールと一致"
@@ -79019,8 +79019,8 @@
       "reason": "年始休業",
       "confidence": 1
     },
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "autoApplied": false,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 年始休業"
@@ -79051,7 +79051,9 @@
     "processedAt": "2027-01-02T01:32:32.205Z",
     "autoApplied": true,
     "aiStatus": "schedule_change",
-    "aiReason": "営業変更検出: 祝日特別営業"
+    "aiReason": "営業変更検出: 祝日特別営業",
+    "autoApplyConfirmed": true,
+    "autoApplyConfirmedAt": "2027-01-02T04:12:52.524Z"
   },
   {
     "id": "sns_post_routine_kameido_2139194759201882473",
@@ -79065,8 +79067,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jI9nVxN5zBJ5uyv28fBtCJwRpe92IDWk2Uh6tHLFQkgdk5a44XCzD_V2cdcc505tcZb3lbQxpUy8qsXBToyesGkAFvBZFKvK4ERVLcmQEaCzpZBGaJAorzdcW8BcSQu_eTTYWejhh4HKzUAHl8IAOw=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な趣味の投稿であり、営業情報の変更に関する記載はありません。"
   },
@@ -79080,8 +79082,8 @@
     "postText": "ハクメイとミコチ楽しみ✨ https://t.co/Xrr1Ym9SCl",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T04:13:34.408Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   }
