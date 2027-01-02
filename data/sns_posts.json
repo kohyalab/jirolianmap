@@ -79097,8 +79097,8 @@
     "postText": "開店のツイート忘れてました！本日は只今お並びの方で終了です！",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T12:54:38.924Z",
     "aiStatus": "no_change",
     "aiReason": "リアルタイムの営業終了告知のため、スケジュール変更なし"
   },
@@ -79112,8 +79112,8 @@
     "postText": "本日の営業はただ今お並びの方で終了しました 申し訳ありませんがよろしくお願いします",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T12:54:38.924Z",
     "aiStatus": "no_change",
     "aiReason": "本日の営業終了告知のため、スケジュールの変更はありません。"
   },
@@ -79129,8 +79129,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-kL22Qx5mAV9s0asfbUvdBlePMKDFTw-CrZP_d19Uhmxm-DsXGPWJxmVeq3cegUjdN6CaberVUKrh-69tDm9sjbjjG_hRI8HHhkPZqCYdsEbw4gvkBuaverv2gkmAgNaP250XrH6eZh2svo76ZR1oZg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T12:54:38.924Z",
     "aiStatus": "no_change",
     "aiReason": "投稿内容は日常的な風景写真であり、営業情報の変更に関する言及はありません。"
   },
@@ -79144,8 +79144,8 @@
     "postText": "寒い中たくさんのお客様ありがとうございます！！ 列切れたので、おせちや餅に飽きた方は是非是非！！！ https://t.co/Qgx8UgrdcO",
     "mediaUrls": [],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T12:54:38.924Z",
     "aiStatus": "daily",
     "aiReason": "営業・日程関連のキーワードが含まれないため除外（日常・雑談）"
   },
@@ -79164,8 +79164,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-S2ooLH5Ex5sMmc0Yke_VG8HjVusXk5s12ss5ga9Ndq2_UUwgJOS-JR_HG_SagMSVvSM_JAESTl7RTiOKcTCcAPoOqC4HT8o3D1rvT-cGIAFkB-fg6DglMEYI6uzrfdnAmRGc1Bmffk00K9M6UBUBUg=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T12:54:38.924Z",
     "aiStatus": "no_change",
     "aiReason": "新年の挨拶およびテイクアウトに関する日常投稿であり、営業時間の変更に関する言及はありません。"
   },
@@ -79183,8 +79183,8 @@
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-DRYmv25iggMk4yIcCr2PNv5XAPtJAA_XT2ErCYSA-4Sj_JYAt7x3ZEtx6DxLWcOe7S3clHa-BUGf12OKpKQQBVHP6OzCvnZZv_GAVdTX9KkjrRKLGITCqhj48jazLOYUhSP7MkFSOiggk21zzVsZ2Q=="
     ],
     "detectedChange": null,
-    "processed": false,
-    "processedAt": null,
+    "processed": true,
+    "processedAt": "2027-01-02T12:54:38.924Z",
     "aiStatus": "no_change",
     "aiReason": "営業変更なし（通常通り営業・雑談等）"
   }
