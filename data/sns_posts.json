@@ -79052,5 +79052,22 @@
     "autoApplied": true,
     "aiStatus": "schedule_change",
     "aiReason": "営業変更検出: 祝日特別営業"
+  },
+  {
+    "id": "sns_post_routine_kameido_2139194759201882473",
+    "shopId": "kameido",
+    "shopName": "亀戸店",
+    "postSource": "x",
+    "postUrl": "https://x.com/jiro_kame/status/2139194759201882473",
+    "postedAt": "2027-01-02T02:59:09.000Z",
+    "postText": "新年1発目 https://t.co/X6onEGm6XS",
+    "mediaUrls": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-jI9nVxN5zBJ5uyv28fBtCJwRpe92IDWk2Uh6tHLFQkgdk5a44XCzD_V2cdcc505tcZb3lbQxpUy8qsXBToyesGkAFvBZFKvK4ERVLcmQEaCzpZBGaJAorzdcW8BcSQu_eTTYWejhh4HKzUAHl8IAOw=="
+    ],
+    "detectedChange": null,
+    "processed": false,
+    "processedAt": null,
+    "aiStatus": "no_change",
+    "aiReason": "投稿内容は日常的な趣味の投稿であり、営業情報の変更に関する記載はありません。"
   }
 ]
